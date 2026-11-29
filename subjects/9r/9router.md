@@ -1,6 +1,6 @@
 # 9router
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/decolua/9router, licensed MIT, written in JavaScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/9router
 - Test commit: `39e36d3d0c849e0e01dfeacddf111edf892448fc`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 42 to 42 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 17.6 to 42 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/9router
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8.2 | 42 | 3 | 3 | [run](https://argusic.com/run/6c9de159-ad3b-4e6f-bf1e-43978c798ae8) |
+| 2 | fail | 20 | n/a | 17.6 | 0 | 0 | [run](https://argusic.com/run/bd95c45c-cc5a-4818-b9da-de04e39d53ce) |
 
 ## What was observed on a clean machine
 

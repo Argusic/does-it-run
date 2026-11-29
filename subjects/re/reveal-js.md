@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/reveal-js
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.4 to 3.4 minutes
+- Valid runs: 2; wall time 3.4 to 3.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/reveal-js
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 3.4 | 5 | 5 | [run](https://argusic.com/run/7c1eb47b-e5fa-447a-8077-287dd4295b03) |
+| 2 | pass | 100 | 3 | 3.9 | 3 | 3 | [run](https://argusic.com/run/978648e4-ee83-4c0c-ae23-79b7e552cd26) |
 
 ## What was observed on a clean machine
 
@@ -31,5 +32,11 @@ Attempt 1:
 - 1 min: `Chrome crashpad_handler binary lacked execute permission`
 - `Chrome requires --no-sandbox in container (no root)`
 - 1 min: `No unzip utility available for extracting Chrome archive`
+
+Attempt 2:
+
+- 0.5 min: `npm install with Node v18 didn't install optional native binding @rolldown/binding-linux-x64-gnu, causing Vite build to fail`
+- 0.5 min: `Puppeteer's bundled Chrome (v152) was not downloaded during initial npm install due to Node version mismatch`
+- 0.2 min: `Chrome crashed with 'No usable sandbox' because test script adds --no-sandbox only when CI=true, which was not set`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

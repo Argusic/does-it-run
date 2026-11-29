@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/pocketbase
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 19.8 to 19.8 minutes
+- Valid runs: 2; wall time 4.2 to 19.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/pocketbase
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 19.8 | 1 | 1 | [run](https://argusic.com/run/dcbbaab8-28ab-4865-ac34-888d07971e4e) |
+| 2 | pass | 100 | 4 | 4.2 | 0 | 0 | [run](https://argusic.com/run/76b1a4c2-f5f8-44e3-bbea-ad32096151bb) |
 
 ## What was observed on a clean machine
 

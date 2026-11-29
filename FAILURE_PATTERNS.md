@@ -1,6 +1,6 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 16249 observed error lines in 7318 valid runs of 4033 tested subjects (generated 2026-11-28).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 16458 observed error lines in 7408 valid runs of 4082 tested subjects (generated 2026-11-29).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
@@ -8,18 +8,18 @@ A line is placed in the first group below whose rule it matches, in the order sh
 |---|---|---|---|
 | Port already in use | 17 | 0.1% | 15 |
 | Permission denied | 150 | 0.9% | 136 |
-| Missing system library or header | 834 | 5.1% | 440 |
-| Tool, runtime or component not installed | 2723 | 16.8% | 1694 |
-| Version mismatch | 1681 | 10.3% | 1169 |
-| Missing configuration or secret | 327 | 2.0% | 277 |
-| Source or download problem | 199 | 1.2% | 167 |
-| Network, timeout or service unreachable | 336 | 2.1% | 290 |
-| Dependency install or resolution failed | 1927 | 11.9% | 1278 |
-| Build or compile step failed | 673 | 4.1% | 531 |
-| The project's own tests failed | 1862 | 11.5% | 1059 |
-| Expected file or data not present | 256 | 1.6% | 232 |
-| Error inside the project's code | 189 | 1.2% | 160 |
-| Other | 5075 | 31.2% | 2220 |
+| Missing system library or header | 849 | 5.2% | 449 |
+| Tool, runtime or component not installed | 2756 | 16.7% | 1712 |
+| Version mismatch | 1711 | 10.4% | 1190 |
+| Missing configuration or secret | 329 | 2.0% | 279 |
+| Source or download problem | 201 | 1.2% | 168 |
+| Network, timeout or service unreachable | 340 | 2.1% | 294 |
+| Dependency install or resolution failed | 1947 | 11.8% | 1292 |
+| Build or compile step failed | 677 | 4.1% | 535 |
+| The project's own tests failed | 1884 | 11.4% | 1073 |
+| Expected file or data not present | 260 | 1.6% | 235 |
+| Error inside the project's code | 190 | 1.2% | 161 |
+| Other | 5147 | 31.3% | 2255 |
 
 ## Port already in use
 
@@ -59,7 +59,7 @@ Example runs:
 
 - 0ad, attempt 1: https://argusic.com/run/7c49b658-925d-4dc5-9752-5ad0a54e9d0b
 - 10x, attempt 1: https://argusic.com/run/b1dd685d-6833-46e9-a645-306bfa854f57
-- 33-js-concepts, attempt 1: https://argusic.com/run/e48e2ac6-2954-4ee0-8727-737d86014160
+- 1flowbase, attempt 2: https://argusic.com/run/70d3d497-1a0f-493c-96e6-2e761ee342bb
 
 ## Version mismatch
 
@@ -68,8 +68,8 @@ The tool or language version on the machine did not match what the project asks 
 Example runs:
 
 - 0ad, attempt 2: https://argusic.com/run/19c34cdc-acd7-4d8f-ba3a-b6f02169729a
+- 1flowbase, attempt 2: https://argusic.com/run/70d3d497-1a0f-493c-96e6-2e761ee342bb
 - 2fa, attempt 1: https://argusic.com/run/db3afea5-6210-4ddd-8230-a4cab1f62053
-- 33-js-concepts, attempt 1: https://argusic.com/run/e48e2ac6-2954-4ee0-8727-737d86014160
 
 ## Missing configuration or secret
 
@@ -107,9 +107,9 @@ Installing or resolving the project's dependencies did not finish cleanly.
 
 Example runs:
 
+- 1flowbase, attempt 2: https://argusic.com/run/70d3d497-1a0f-493c-96e6-2e761ee342bb
 - 1JPM, attempt 1: https://argusic.com/run/def113cd-8d61-4ecc-aeec-a9e8b915b0fa
 - 4gaBoards, attempt 1: https://argusic.com/run/0a378b5b-de92-4e0a-b039-d56d6bd9e645
-- 500-AI-Agents-Projects, attempt 1: https://argusic.com/run/230540eb-50de-4c61-ba6a-419e3094649b
 
 ## Build or compile step failed
 

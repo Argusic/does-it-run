@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/anime
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.3 to 2.3 minutes
+- Valid runs: 2; wall time 2 to 2.3 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,11 +21,16 @@ Evidence and recordings: https://argusic.com/subject/anime
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.4 | 2.3 | 1 | 1 | [run](https://argusic.com/run/013029ca-de11-4061-ae8c-bd8d1c832f51) |
+| 2 | pass | 100 | 0.5 | 2 | 1 | 1 | [run](https://argusic.com/run/dea4ceb7-8274-45b9-a48e-508770431f7c) |
 
 ## What was observed on a clean machine
 
 Attempt 1:
 
 - 2 min: `5 Node test failures: V8 optimization status assertion expects 49 but Node 18.19.1 returns 81 for same 'TurboFan optimized' state , V8 version difference`
+
+Attempt 2:
+
+- 1 min: `V8 optimization status value differs in Node 18 (sparkplug tier flag 1<<6=64 set alongside bits for function+optimized+TurboFan, making status 81 instead of 49)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

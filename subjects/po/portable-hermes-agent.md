@@ -1,0 +1,33 @@
+# portable-hermes-agent
+
+**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+
+Project: https://github.com/aivrar/portable-hermes-agent, licensed MIT, written in Python.
+
+Evidence and recordings: https://argusic.com/subject/portable-hermes-agent
+
+## Pinned environment
+
+- Project commit: `14ae73027a78b26db11cf09865fdc2ad7967629a`
+- Test commit: `14ae73027a78b26db11cf09865fdc2ad7967629a`
+- Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
+- Worker type: cpu
+- Test depth: real run
+- Valid runs: 1; wall time 19 to 19 minutes
+- Methodology: version 1.4, https://argusic.com/methodology
+
+## Runs
+
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
+|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 19 | 3 | 3 | [run](https://argusic.com/run/da8f1f20-6dac-4365-91d1-f69409ad4564) |
+
+## What was observed on a clean machine
+
+Attempt 1:
+
+- 3 min: `tkinter module not found (system package missing)`
+- 2 min: `agent-client-protocol 1.1.0 resolved from PyPI instead of pinned 0.9.0; broke ACP schema imports`
+- 1 min: `aiohttp not included by [dev] extra; gateway tests without it skipped`
+
+These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

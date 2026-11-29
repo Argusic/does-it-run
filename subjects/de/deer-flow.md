@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/deer-flow
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 61.7 to 61.7 minutes
+- Valid runs: 2; wall time 61.7 to 62.3 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/deer-flow
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 61.7 | 4 | 4 | [run](https://argusic.com/run/686691bf-5329-43e0-a397-8cc36eef8ee4) |
+| 2 | pass | 100 | 2 | 62.3 | 5 | 5 | [run](https://argusic.com/run/60ff7aff-a589-4680-87a0-44268347d598) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,13 @@ Attempt 1:
 - 1 min: `Pre-installed Node.js 18.19.1 is below the required 22+`
 - `Flaky concurrency test: test_concurrent_checkpointer_getter_creates_one_instance times out intermittently`
 - `No LLM models configured in config.yaml (fresh copy from template)`
+
+Attempt 2:
+
+- 1 min: `Node.js 18 pre-installed, project requires 22+`
+- 1 min: `uv (Python package manager) not pre-installed`
+- 1 min: `pnpm not pre-installed`
+- 1 min: `config.yaml had agents_api.enabled=false causing test failure`
+- 1 min: `No mock model in config caused test validation errors`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -1,6 +1,6 @@
 # Java
 
-**Verdict: runs.** Argusic Score 90 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 95 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/TheAlgorithms/Java, licensed MIT, written in Java.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/java
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 33.9 to 33.9 minutes
+- Valid runs: 2; wall time 2.4 to 33.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/java
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 90 | 32 | 33.9 | 2 | 1 | [run](https://argusic.com/run/f1a9dba1-4422-4837-b34d-dba96231ff1c) |
+| 2 | pass | 100 | 3 | 2.4 | 0 | 0 | [run](https://argusic.com/run/b462bbcc-30ff-4456-9a17-7aa778396628) |
 
 ## What was observed on a clean machine
 

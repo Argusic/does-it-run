@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/socket-io
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 30 to 30 minutes
+- Valid runs: 2; wall time 8.9 to 30 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/socket-io
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 29.1 | 30 | 9 | 9 | [run](https://argusic.com/run/75349f8b-d94b-46b0-8cf1-6221689208e4) |
+| 2 | pass | 100 | 3 | 8.9 | 4 | 4 | [run](https://argusic.com/run/d50c62ce-92da-4e9c-bc0b-7da4cc585940) |
 
 ## What was observed on a clean machine
 
@@ -35,5 +36,12 @@ Attempt 1:
 - `@socket.io/cluster-engine redis tests fail: no Redis server available`
 - `@socket.io/postgres-emitter tests fail: needs PostgreSQL server`
 - `@socket.io/redis-streams-emitter no tests discovered: requires Redis server`
+
+Attempt 2:
+
+- 1 min: `npm ci failed: package-lock.json missing entries for puppeteer-core, chromium-bidi, and other WebDriverIO deps`
+- `@fails-components/webtransport-transport-http3-quiche postinstall script fails on Node 18: import assertion syntax 'with { type: json }' not supported`
+- `uWebSockets.js v20.56.0 does not support Node 18 (requires Node 20+)`
+- `engine.io WebTransport test times out (needs native WebTransport module not available)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.
