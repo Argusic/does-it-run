@@ -1,6 +1,6 @@
 # Gladys
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/GladysAssistant/Gladys, licensed Apache-2.0, written in JavaScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/gladys
 - Test commit: `8574722f2ffb1fafc10868396cfefd38a1880586`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 82.8 to 82.8 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 10.5 to 82.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/gladys
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 82.8 | 7 | 7 | [run](https://argusic.com/run/e91270db-dbb6-4f45-a6a2-0adddb6b2f38) |
+| 2 | fail | 20 | n/a | 10.5 | 0 | 0 | [run](https://argusic.com/run/b25dce97-1e8f-4c51-9d02-d43b374e766c) |
 
 ## What was observed on a clean machine
 

@@ -1,6 +1,6 @@
 # ClickStack
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/ClickHouse/ClickStack, licensed MIT, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/clickstack
 - Test commit: `0262822da3bb638dc5fc8cbb2105ced6ba0c25ce`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 15.6 to 15.6 minutes
+- Test depth: run with mocked services, real run
+- Valid runs: 2; wall time 15.6 to 27.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/clickstack
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 2.5 | 15.6 | 2 | 2 | [run](https://argusic.com/run/49e9395b-bc9c-414b-a214-3d7ae9752c99) |
+| 2 | pass | 100 | 27 | 27.5 | 5 | 5 | [run](https://argusic.com/run/bfee310a-14f9-46fd-bc84-b55313d628ce) |
 
 ## What was observed on a clean machine
 
@@ -28,5 +29,13 @@ Attempt 1:
 
 - 3 min: `Default Node.js v18.19.1 doesn't support Array.prototype.toSorted() used in packages/app/src/components/DBSearchPageFilters.tsx`
 - `Docker not available in container - cannot start ClickHouse, MongoDB, or OTel collector for integration/E2E tests`
+
+Attempt 2:
+
+- 3 min: `Node.js v18.19.1 is too old - no corepack, yarn not installed. Yarn 4.13.0 had to be downloaded as a standalone binary from yarnpkg.com`
+- `No Docker available - cannot run docker compose for ClickHouse, MongoDB, or full dev stack`
+- 2 min: `yarn lint:fix hangs when run without a TTY (doesn't output progress)`
+- 1 min: `packages/cli: 4 test suites (tileRender, termchart, adhocChart, sourcemaps) fail because chalk v5 is ESM-only and Jest is configured for CJS`
+- 10 min: `packages/app: 10 suites fail (5379 pass, 77 fail) due to worker OOM for large test files and 3 timeout issues in UserPreferencesModal test`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

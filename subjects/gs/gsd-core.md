@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/gsd-core
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 35.2 to 35.2 minutes
+- Valid runs: 2; wall time 35.2 to 86.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/gsd-core
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 35 | 35.2 | 1 | 1 | [run](https://argusic.com/run/72f296f8-28b5-4b08-945f-233ac5f70b10) |
+| 2 | pass | 100 | 53 | 86.6 | 0 | 0 | [run](https://argusic.com/run/efaeefeb-d57d-4265-a97a-2d96256e351f) |
 
 ## What was observed on a clean machine
 

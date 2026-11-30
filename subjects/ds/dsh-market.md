@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/dsh-market
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 4.6 to 4.6 minutes
+- Valid runs: 2; wall time 4.1 to 4.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,12 @@ Evidence and recordings: https://argusic.com/subject/dsh-market
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 4.6 | 0 | 0 | [run](https://argusic.com/run/f2d8ee4e-d185-4f2b-83ea-7ec3fcf553ed) |
+| 2 | pass | 100 | 1 | 4.1 | 1 | 1 | [run](https://argusic.com/run/11dcb1b7-67f8-4fd2-9e15-a5e6ce1246ff) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 1 min: `Node.js v18 doesn't have styleText export in node:util needed by rolldown/tsdown`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

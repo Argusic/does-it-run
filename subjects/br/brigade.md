@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/brigade
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 46.7 to 46.7 minutes
+- Valid runs: 2; wall time 39.5 to 46.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/brigade
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 46.7 | 3 | 3 | [run](https://argusic.com/run/064473dd-3e86-4e0c-86b2-21203a03340f) |
+| 2 | pass | 100 | 6 | 39.5 | 3 | 3 | [run](https://argusic.com/run/7bb66a84-d892-4411-8d7a-4317c9290b8f) |
 
 ## What was observed on a clean machine
 
@@ -29,5 +30,11 @@ Attempt 1:
 - 0.5 min: `System Node.js v18.19.1 , Brigade requires >=22.12`
 - 0.5 min: `TypeScript compiler heap OOM (1GB default) during npm run build and npm test typecheck step`
 - `MCP e2e test (mcp-cmd.e2e.test.ts) spawnSync ETIMEDOUT , the test spawns a child node process with tsx which hangs without a configured provider/model`
+
+Attempt 2:
+
+- 2 min: `Node v18.19.1 below required v22.12 , installed nvm and Node v22.12`
+- `Pi SDK deps (@earendil-works/* 0.79.9) require Node >=22.19 but only 22.12 available , caused engine warnings but did not block install/build/test`
+- 3 min: `2 tests failed in org-tool.test.ts (format expected 'image' got 'columns') , playwright-core failed to launch Chromium because browsers not installed for project's playwright-core v1.62.1`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

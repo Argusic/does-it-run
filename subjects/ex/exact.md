@@ -1,6 +1,6 @@
 # exact
 
-**Verdict: not yet verified.** Not scored (no completed run has a score).
+**Verdict: could not verify.** Not scored (no completed run has a score).
 
 Project: https://github.com/expo/exact, licensed MIT, written in Rust.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/exact
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 1; wall time 99.1 to 99.1 minutes
+- Valid runs: 2; wall time 87 to 99.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/exact
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 99.1 | 0 | 0 | [run](https://argusic.com/run/6ca75ccd-59d6-4dff-9428-e933237d2443) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/e16654fe-5a61-44fd-a09f-5b9c876979b7) |
 
 ## What was observed on a clean machine
 

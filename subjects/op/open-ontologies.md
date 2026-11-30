@@ -1,6 +1,6 @@
 # open-ontologies
 
-**Verdict: not yet verified.** Not scored (no completed run has a score).
+**Verdict: could not verify.** Not scored (no completed run has a score).
 
 Project: https://github.com/fabio-rovai/open-ontologies, licensed MIT, written in Rust.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/open-ontologies
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 1; wall time 87 to 87 minutes
+- Valid runs: 2; wall time 87 to 87 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/open-ontologies
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/3f3ffadb-526c-48ae-b941-3a2b173f5572) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/4405020f-8baa-40ba-8325-5fd26e2cf4cb) |
 
 ## What was observed on a clean machine
 

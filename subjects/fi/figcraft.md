@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/figcraft
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 36.7 to 36.7 minutes
+- Valid runs: 2; wall time 36.7 to 51.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,13 @@ Evidence and recordings: https://argusic.com/subject/figcraft
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 36.7 | 0 | 0 | [run](https://argusic.com/run/cecfcf47-d01b-4d72-857c-c5ed27054d16) |
+| 2 | pass | 100 | 49 | 51.5 | 2 | 2 | [run](https://argusic.com/run/2f210d52-c8c0-48bc-860d-1ab3c8c737d4) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 16 min: `No Rust toolchain installed`
+- 2 min: `Clippy lint: unused ExitCode in 3 test calls`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

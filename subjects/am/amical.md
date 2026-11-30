@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/amical
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 22.9 to 22.9 minutes
+- Valid runs: 2; wall time 22.9 to 24 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/amical
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 24 | 22.9 | 4 | 4 | [run](https://argusic.com/run/87a66680-61cc-4876-bd88-1377568bf771) |
+| 2 | pass | 100 | 24 | 24 | 3 | 3 | [run](https://argusic.com/run/c6fc8a35-6055-40d1-849f-f358a69164e5) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,11 @@ Attempt 1:
 - 5 min: `libgomp.a static linking failed: not compiled with -fPIC, cannot link into shared .node extension`
 - 2 min: `System Node.js v18.19.1 too old, project requires >=24`
 - 1 min: `pnpm not available on system PATH`
+
+Attempt 2:
+
+- 3 min: `Node.js v18 in container, project requires >=24`
+- 1 min: `onnxruntime-node postinstall fails on Linux: metadata points to win-x64 path inside NuGet package causing download error`
+- 15 min: `whisper native addon linker error: relocation R_X86_64_TPOFF32 against hidden symbol 'gomp_tls_data' can not be used when making a shared object (static libgomp.a incompatible with .node shared lib)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

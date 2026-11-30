@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/openfuse
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 7.9 to 7.9 minutes
+- Valid runs: 2; wall time 7.9 to 8.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/openfuse
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 3.5 | 7.9 | 3 | 3 | [run](https://argusic.com/run/e64c7f85-a8b1-4315-a7b3-09ede93b76c4) |
+| 2 | pass with mocks | 92 | 8 | 8.1 | 0 | 0 | [run](https://argusic.com/run/326f9d3d-0fa8-4562-82f8-815baa2301ed) |
 
 ## What was observed on a clean machine
 

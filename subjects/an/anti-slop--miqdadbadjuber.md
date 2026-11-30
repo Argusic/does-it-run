@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/miqdadbadjuber/anti-slop, licensed MIT, written in JavaScript.
+Project: https://github.com/miqdadbadjuber/anti-slop, licensed MIT, written in Python.
 
 Evidence and recordings: https://argusic.com/run/3595bcb3-e4d6-4cf8-931a-0780eacb376e
 

@@ -1,6 +1,6 @@
 # numaflow
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/numaproj/numaflow, licensed Apache-2.0, written in Rust.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/numaflow
 - Test commit: `4ee902439445edea365bf88940df2abab11b2f57`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 39.7 to 39.7 minutes
+- Test depth: run with mocked services, real run
+- Valid runs: 2; wall time 11.1 to 39.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/numaflow
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 39 | 39.7 | 5 | 5 | [run](https://argusic.com/run/34632f36-2b20-4d78-9db2-8590caeaddab) |
+| 2 | pass | 100 | 6 | 11.1 | 0 | 0 | [run](https://argusic.com/run/94baf779-bb48-48a3-a1ae-769f2b3b8619) |
 
 ## What was observed on a clean machine
 

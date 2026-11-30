@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/openwhispr
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 71.4 to 71.4 minutes
+- Valid runs: 2; wall time 35 to 71.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/openwhispr
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 71.4 | 5 | 5 | [run](https://argusic.com/run/a7a1dee3-aab0-45dc-9ec9-1d9c1bccff0c) |
+| 2 | pass | 100 | 34 | 35 | 4 | 4 | [run](https://argusic.com/run/7e8924e7-6035-4bb7-84d4-cea77ab33334) |
 
 ## What was observed on a clean machine
 
@@ -31,5 +32,12 @@ Attempt 1:
 - `Node --experimental-strip-types does not resolve extensionless relative imports (import './logger' instead of './logger.ts')`
 - `JSON imports need import attributes and named exports don't work natively`
 - `require('.tsx') for JSX components fails with strip-types`
+
+Attempt 2:
+
+- 1 min: `System Node.js is v18, project requires Node.js >=24. Installed Node 24 binary.`
+- 20 min: `TypeScript extensionless imports (e.g. '../utils/languageSupport') fail with Node's --experimental-strip-types. 133 test files use dynamic import() of .ts files that break with tsx loader.`
+- 5 min: `EMFILE: too many open files from Vite watchers when running renderer-heavy tests concurrently.`
+- 1 min: `better-sqlite3 native binding compiled for Electron's Node.js, not system Node 24. Tests gracefully skip.`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.
