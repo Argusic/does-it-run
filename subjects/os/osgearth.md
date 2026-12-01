@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/osgearth
 - Test commit: `59f16569ec4de5f768ef0a8831480dc96662f5cf`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 73 to 73 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 73 to 117 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/osgearth
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 76 | 73 | 7 | 7 | [run](https://argusic.com/run/60593fda-7b3f-4dfa-90d8-c99b1ce04be0) |
+| 2 | timeout | none | n/a | 117 | 0 | 0 | [run](https://argusic.com/run/79dfc1ff-331e-4bc1-a12a-c130c6faaf59) |
 
 ## What was observed on a clean machine
 

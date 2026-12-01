@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/home-assistant-global-healt
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.4 to 2.4 minutes
+- Valid runs: 2; wall time 2.4 to 2.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/home-assistant-global-healt
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 2.4 | 0 | 0 | [run](https://argusic.com/run/742e684f-ec50-4276-b8ff-79ffeeca7d58) |
+| 2 | pass | 100 | 0.22 | 2.9 | 0 | 0 | [run](https://argusic.com/run/2723bfb1-609d-428c-97de-f76505df7e0d) |
 
 ## What was observed on a clean machine
 

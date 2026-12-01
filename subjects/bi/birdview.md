@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/birdview
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 6.6 to 6.6 minutes
+- Valid runs: 2; wall time 2.1 to 6.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/birdview
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.1 | 6.6 | 4 | 4 | [run](https://argusic.com/run/d288fd5a-4122-4065-9185-4b6a223bb3ce) |
+| 2 | pass | 100 | 0.1 | 2.1 | 0 | 0 | [run](https://argusic.com/run/fa10ab3d-14ea-4233-8627-89adc07f0ee4) |
 
 ## What was observed on a clean machine
 

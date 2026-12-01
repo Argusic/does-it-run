@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/clipy
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.4 to 2.4 minutes
+- Valid runs: 2; wall time 1.7 to 2.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,11 +21,16 @@ Evidence and recordings: https://argusic.com/subject/clipy
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 2.4 | 1 | 1 | [run](https://argusic.com/run/a141b75c-c011-41b0-b5f3-d9f0724781fa) |
+| 2 | pass | 100 | 1 | 1.7 | 1 | 1 | [run](https://argusic.com/run/09c04935-68f2-4a73-bd00-6bc9abb8a304) |
 
 ## What was observed on a clean machine
 
 Attempt 1:
 
 - 1 min: `Node.js v18.19.1 below required v20.19 , vitest v4 depends on rolldown which imports node:util.styleText (v21.7+)`
+
+Attempt 2:
+
+- 2 min: `Node.js v18.19.1 below minimum 20.19 , vitest/vite rolldown requires 'node:util' export styleText`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

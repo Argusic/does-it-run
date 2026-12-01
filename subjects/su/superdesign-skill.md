@@ -1,6 +1,6 @@
 # superdesign-skill
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 56 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/superdesigndev/superdesign-skill, licensed MIT, written in JavaScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/superdesign-skill
 - Test commit: `f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 5.8 to 5.8 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 2; wall time 4.2 to 5.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/superdesign-skill
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 6 | 5.8 | 4 | 4 | [run](https://argusic.com/run/b3fc745b-4580-4210-8d11-a23521765aa5) |
+| 2 | fail | 20 | n/a | 4.2 | 0 | 0 | [run](https://argusic.com/run/82acf841-4140-43d0-aac1-fd69f1113971) |
 
 ## What was observed on a clean machine
 

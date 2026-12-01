@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/osrm-backend
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 52.7 to 52.7 minutes
+- Valid runs: 2; wall time 52.7 to 83.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/osrm-backend
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 52 | 52.7 | 8 | 8 | [run](https://argusic.com/run/0a4ec2cc-6c94-4ef5-9091-5ff442f88bef) |
+| 2 | pass | 100 | 84 | 83.9 | 5 | 5 | [run](https://argusic.com/run/7730e642-df82-4b75-9166-33c4de2cabb4) |
 
 ## What was observed on a clean machine
 
@@ -34,5 +35,13 @@ Attempt 1:
 - 2 min: `Lua deb ships lua5.4-deb-multiarch.h in arch-specific path, not found by compiler`
 - 10 min: `Static libarchive.a needs OpenSSL/BZip2/Zstd/ZLib/LZMA transitive link deps`
 - 5 min: `TBB and Lua5.4 .a/.so files missing from vcpkg partial install`
+
+Attempt 2:
+
+- 5 min: `Missing system packages: ninja, unzip, zip, autoconf, automake, libtool`
+- 3 min: `vcpkg bootstrap failed: no unzip binary`
+- 25 min: `vcpkg binary cache corrupted by empty zip wrapper - restore/extract of cached packages produced empty directories`
+- 1 min: `CMake policy CMP0156 unknown to cmake 3.28`
+- 50 min: `Pre-built npm binaries require glibc 2.42+/GLIBCXX 3.4.34, container has glibc 2.39/GLIBCXX 3.4.33`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -1,0 +1,30 @@
+# automi
+
+**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+
+Project: https://github.com/vladimirvivien/automi, licensed MIT, written in Go.
+
+Evidence and recordings: https://argusic.com/subject/automi
+
+## Pinned environment
+
+- Project commit: `ec17c5b8afc2728f629e9b925cec62294b7bb34a`
+- Test commit: `ec17c5b8afc2728f629e9b925cec62294b7bb34a`
+- Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
+- Worker type: cpu
+- Test depth: real run
+- Valid runs: 2; wall time 1.8 to 2.5 minutes
+- Methodology: version 1.4, https://argusic.com/methodology
+
+## Runs
+
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
+|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 1.8 | 0 | 0 | [run](https://argusic.com/run/6081f1c5-467f-45f9-8c21-997eabf52a64) |
+| 2 | pass | 100 | 0.3 | 2.5 | 0 | 0 | [run](https://argusic.com/run/650b9245-93d5-4c31-ab21-f4f34a75eb04) |
+
+## What was observed on a clean machine
+
+No error was recorded during the valid runs.
+
+These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

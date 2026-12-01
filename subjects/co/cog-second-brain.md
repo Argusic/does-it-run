@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/cog-second-brain
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 4.6 to 4.6 minutes
+- Valid runs: 2; wall time 1.3 to 4.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/cog-second-brain
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 10 | 4.6 | 5 | 5 | [run](https://argusic.com/run/ab3bc3af-a247-4849-a3de-90259e1379f1) |
+| 2 | pass | 100 | 9 | 1.3 | 0 | 0 | [run](https://argusic.com/run/aa34154f-0880-41b1-b07a-96ba4d7d889d) |
 
 ## What was observed on a clean machine
 

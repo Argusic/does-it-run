@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/maverick-mcp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.8 to 3.8 minutes
+- Valid runs: 2; wall time 3.8 to 11.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/maverick-mcp
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 3.8 | 0 | 0 | [run](https://argusic.com/run/a949e1ed-418f-472a-97a4-4cc6cf7b2eb1) |
+| 2 | pass | 100 | 8 | 11.4 | 0 | 0 | [run](https://argusic.com/run/6eb9b62c-e707-46ac-8540-27a3102414e0) |
 
 ## What was observed on a clean machine
 

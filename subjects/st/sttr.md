@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/sttr
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 4 to 4 minutes
+- Valid runs: 2; wall time 4 to 5.3 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,12 @@ Evidence and recordings: https://argusic.com/subject/sttr
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 4 | 0 | 0 | [run](https://argusic.com/run/a5cfee68-e07a-42c0-982b-ac1c3582c78b) |
+| 2 | pass | 100 | 5 | 5.3 | 1 | 1 | [run](https://argusic.com/run/54b455c2-daa7-466b-b21e-6ce738cd0b42) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 3 min: `Go (golang) compiler not found in container`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

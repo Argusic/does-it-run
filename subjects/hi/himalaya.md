@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/himalaya
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.6 to 2.6 minutes
+- Valid runs: 2; wall time 2.6 to 3.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/himalaya
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0 | 2.6 | 0 | 0 | [run](https://argusic.com/run/8fe7efd5-038a-4328-98c1-0ec41748d620) |
+| 2 | pass | 100 | 3 | 3.8 | 0 | 0 | [run](https://argusic.com/run/1e06b9c6-60de-4ae1-ba9a-416fca4850bd) |
 
 ## What was observed on a clean machine
 
