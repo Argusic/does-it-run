@@ -1,6 +1,6 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 16873 observed error lines in 7596 valid runs of 4101 tested subjects (generated 2026-12-01).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 17058 observed error lines in 7670 valid runs of 4117 tested subjects (generated 2026-12-02).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
@@ -8,18 +8,18 @@ A line is placed in the first group below whose rule it matches, in the order sh
 |---|---|---|---|
 | Port already in use | 18 | 0.1% | 16 |
 | Permission denied | 152 | 0.9% | 137 |
-| Missing system library or header | 868 | 5.1% | 456 |
-| Tool, runtime or component not installed | 2828 | 16.8% | 1747 |
-| Version mismatch | 1771 | 10.5% | 1215 |
-| Missing configuration or secret | 335 | 2.0% | 285 |
-| Source or download problem | 208 | 1.2% | 172 |
-| Network, timeout or service unreachable | 348 | 2.1% | 300 |
-| Dependency install or resolution failed | 1987 | 11.8% | 1314 |
-| Build or compile step failed | 696 | 4.1% | 548 |
-| The project's own tests failed | 1953 | 11.6% | 1103 |
-| Expected file or data not present | 269 | 1.6% | 240 |
+| Missing system library or header | 892 | 5.2% | 465 |
+| Tool, runtime or component not installed | 2850 | 16.7% | 1758 |
+| Version mismatch | 1788 | 10.5% | 1226 |
+| Missing configuration or secret | 341 | 2.0% | 291 |
+| Source or download problem | 212 | 1.2% | 175 |
+| Network, timeout or service unreachable | 350 | 2.1% | 301 |
+| Dependency install or resolution failed | 2003 | 11.7% | 1324 |
+| Build or compile step failed | 711 | 4.2% | 555 |
+| The project's own tests failed | 1975 | 11.6% | 1114 |
+| Expected file or data not present | 276 | 1.6% | 245 |
 | Error inside the project's code | 197 | 1.2% | 167 |
-| Other | 5243 | 31.1% | 2287 |
+| Other | 5293 | 31.0% | 2299 |
 
 ## Port already in use
 
@@ -139,7 +139,7 @@ Example runs:
 
 - 4gaBoards, attempt 2: https://argusic.com/run/af7261ef-5680-4df7-ab4a-e9415ed44763
 - abacusai-bot, attempt 1: https://argusic.com/run/601a96e2-e87a-4c90-b994-fef9b8f8ec8e
-- aeon, attempt 2: https://argusic.com/run/bb5c0819-15a4-4abc-a213-a758d0f600b3
+- acebase, attempt 2: https://argusic.com/run/ce462d45-0e07-4ccd-9706-bee0e65f0e2f
 
 ## Error inside the project's code
 
@@ -157,6 +157,6 @@ Error lines that fit none of the groups above.
 
 Example runs:
 
-- 0ad, attempt 2: https://argusic.com/run/19c34cdc-acd7-4d8f-ba3a-b6f02169729a
+- 0ad, attempt 2: https://argusic.com/run/a3f8b8d5-9983-4188-9476-ad481c6956eb
 - 1JPM, attempt 1: https://argusic.com/run/def113cd-8d61-4ecc-aeec-a9e8b915b0fa
 - 33-js-concepts, attempt 1: https://argusic.com/run/e48e2ac6-2954-4ee0-8727-737d86014160

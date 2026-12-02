@@ -1,6 +1,6 @@
 # whirl
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 56 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/whirlchat/whirl, licensed MIT, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/whirl
 - Test commit: `1fb4754706c36ab4fe258720b770dbfa90addada`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 23.3 to 23.3 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 2; wall time 2.4 to 23.3 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/whirl
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 6 | 23.3 | 6 | 6 | [run](https://argusic.com/run/c4fff68a-1904-4fa2-9ba7-f7175634c968) |
+| 2 | fail | 20 | n/a | 2.4 | 0 | 0 | [run](https://argusic.com/run/1d88672c-94e0-4ebf-9ce2-e29a73c9d0d6) |
 
 ## What was observed on a clean machine
 

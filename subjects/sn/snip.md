@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/snip
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.2 to 2.2 minutes
+- Valid runs: 2; wall time 1.8 to 2.2 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/snip
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2.1 | 2.2 | 0 | 0 | [run](https://argusic.com/run/6c592197-c3c5-49f4-a3a4-6bf59254bc1b) |
+| 2 | pass | 100 | 2 | 1.8 | 0 | 0 | [run](https://argusic.com/run/4e3511d3-dc2b-4da8-9d22-d725c024cc34) |
 
 ## What was observed on a clean machine
 

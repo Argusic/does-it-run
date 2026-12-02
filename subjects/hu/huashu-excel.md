@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/huashu-excel
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 9.4 to 9.4 minutes
+- Valid runs: 2; wall time 2.2 to 9.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/huashu-excel
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 10 | 9.4 | 3 | 3 | [run](https://argusic.com/run/cce4563c-1481-459f-bccc-d47748de87be) |
+| 2 | pass | 100 | 0.5 | 2.2 | 0 | 0 | [run](https://argusic.com/run/ae22bbf0-7a06-4e04-9edd-9629994da63d) |
 
 ## What was observed on a clean machine
 

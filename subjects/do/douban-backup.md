@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/douban-backup
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 2.9 to 2.9 minutes
+- Valid runs: 2; wall time 1.6 to 2.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/douban-backup
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 4 | 2.9 | 0 | 0 | [run](https://argusic.com/run/0a47e321-f921-42c5-ab4f-1e82d1064a58) |
+| 2 | pass with mocks | 92 | 0.5 | 1.6 | 0 | 0 | [run](https://argusic.com/run/000e8b15-9035-4e4f-bd0d-dbd487bda9cc) |
 
 ## What was observed on a clean machine
 

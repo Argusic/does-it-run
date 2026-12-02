@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/rabiroute
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 44.9 to 44.9 minutes
+- Valid runs: 2; wall time 16.2 to 44.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/rabiroute
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 44.9 | 10 | 10 | [run](https://argusic.com/run/23913fd4-10e5-46fc-9d64-e87c6dbd8733) |
+| 2 | pass | 100 | 16 | 16.2 | 3 | 3 | [run](https://argusic.com/run/d8969870-2e1e-4aa1-b00b-9839d11ad6aa) |
 
 ## What was observed on a clean machine
 
@@ -36,5 +37,11 @@ Attempt 1:
 - 2 min: `Developer verification script passed an invalid experimental test-isolation flag`
 - 4 min: `Application shutdown converted a retirement timeout into an unconfirmed AggregateError`
 - 1 min: `Post-shutdown host status read encountered a missing stale process-lease control file`
+
+Attempt 2:
+
+- 5 min: `Container had Node.js v18.19.1 but project requires Node.js 22.13+`
+- `Linux Host --foreground mode crashed after Manager exited with code 1 (AggregateError: plugin teardown unconfirmed + AgentRequestStore unavailable)`
+- `16 test failures out of 5212 total , mostly NapCat adapter tests (no QQ/NapCat available) and Windows path assumptions`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

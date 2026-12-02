@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/bramble
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 7 to 7 minutes
+- Valid runs: 2; wall time 2.5 to 7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/bramble
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 9 | 7 | 3 | 3 | [run](https://argusic.com/run/86fee78c-2eeb-46ef-b0ac-e79d42644964) |
+| 2 | pass | 100 | 2.5 | 2.5 | 0 | 0 | [run](https://argusic.com/run/c6b13924-0cd1-4edf-b654-5280c58cb8b7) |
 
 ## What was observed on a clean machine
 

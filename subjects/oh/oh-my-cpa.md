@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/oh-my-cpa
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 16 to 16 minutes
+- Valid runs: 2; wall time 8.8 to 16 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/oh-my-cpa
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 15.75 | 16 | 4 | 4 | [run](https://argusic.com/run/3678ca32-6594-44ea-ba39-3512de2e81ea) |
+| 2 | pass | 100 | 25 | 8.8 | 1 | 1 | [run](https://argusic.com/run/8ac404f8-3451-43de-bd17-2c084b23a7ce) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,9 @@ Attempt 1:
 - 2.5 min: `Node.js is v18.19.1, requires v22.23.2`
 - 1 min: `pnpm not found`
 - `2 repository-test failures in maintenance/weekly lanes (fuzz and advisory)`
+
+Attempt 2:
+
+- `Required tool 'zip' was not found on PATH , 2 native-release self-tests fail`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/python-calamine
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.1 to 2.1 minutes
+- Valid runs: 2; wall time 2 to 2.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/python-calamine
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.5 | 2.1 | 2 | 2 | [run](https://argusic.com/run/4a7edee4-edd3-49da-81d3-0cc9646b3bb3) |
+| 2 | pass | 100 | 4.7 | 2 | 0 | 0 | [run](https://argusic.com/run/7ee4af83-3e88-44e6-a000-f7e3c3b8595d) |
 
 ## What was observed on a clean machine
 
