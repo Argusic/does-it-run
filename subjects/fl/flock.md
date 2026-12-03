@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/flock
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 6.6 to 6.6 minutes
+- Valid runs: 2; wall time 3.8 to 6.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/flock
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 6.6 | 1 | 1 | [run](https://argusic.com/run/93ad5f67-165e-48fa-aafb-e4c5a7b1fce1) |
+| 2 | pass | 100 | 8 | 3.8 | 0 | 0 | [run](https://argusic.com/run/95770655-fff6-4d36-944c-bdf6898d770c) |
 
 ## What was observed on a clean machine
 

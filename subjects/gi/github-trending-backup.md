@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/github-trending-backup
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 1.8 to 1.8 minutes
+- Valid runs: 2; wall time 1 to 1.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/github-trending-backup
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0 | 1.8 | 0 | 0 | [run](https://argusic.com/run/3e9e62d6-e4f0-494e-af1f-bbea2ba9a7a5) |
+| 2 | pass | 100 | 0 | 1 | 0 | 0 | [run](https://argusic.com/run/c262efaf-3efe-47a0-a1c2-c267022abe60) |
 
 ## What was observed on a clean machine
 

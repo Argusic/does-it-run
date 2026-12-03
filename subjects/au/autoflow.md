@@ -2,7 +2,7 @@
 
 **Verdict: could not verify.** Argusic Score 25 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/pingcap/autoflow, licensed Apache-2.0, written in TypeScript.
+Project: https://github.com/pingcap/autoflow, licensed Apache-2.0, written in Python.
 
 Evidence and recordings: https://argusic.com/subject/autoflow
 

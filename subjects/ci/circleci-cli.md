@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/circleci-cli
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 27.3 to 27.3 minutes
+- Valid runs: 2; wall time 10.8 to 27.3 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/circleci-cli
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1 | 27.3 | 2 | 2 | [run](https://argusic.com/run/f67d1ee5-15e3-4adf-8b0c-6ac1f404dae5) |
+| 2 | pass | 100 | 2.1 | 10.8 | 1 | 1 | [run](https://argusic.com/run/6184890f-f007-4024-be32-d5e41e066431) |
 
 ## What was observed on a clean machine
 
@@ -28,5 +29,9 @@ Attempt 1:
 
 - 3 min: `Go compiler not installed in container`
 - 6 min: `go test -race compilation timeout (>5 min)`
+
+Attempt 2:
+
+- 1.2 min: `Go binary not found in PATH`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

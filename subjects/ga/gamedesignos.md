@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/gamedesignos
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 5.5 to 5.5 minutes
+- Valid runs: 2; wall time 1.7 to 5.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/gamedesignos
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1 | 5.5 | 3 | 3 | [run](https://argusic.com/run/9df4119b-b2cc-4e44-a574-39e9047755d7) |
+| 2 | pass | 100 | 0.5 | 1.7 | 0 | 0 | [run](https://argusic.com/run/3206f02b-b9b2-40df-9f56-891a48a07e02) |
 
 ## What was observed on a clean machine
 

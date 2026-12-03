@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/qdrant-js
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 5.4 to 5.4 minutes
+- Valid runs: 2; wall time 5.4 to 5.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/qdrant-js
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.5 | 5.4 | 4 | 4 | [run](https://argusic.com/run/7bfa9cbb-7ca4-4a27-9df6-c44d34b27e88) |
+| 2 | pass | 100 | 1.5 | 5.5 | 3 | 3 | [run](https://argusic.com/run/bb5710db-56bc-4899-bbdd-21abe527b544) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,11 @@ Attempt 1:
 - 0.5 min: `pnpm was not installed`
 - `Build failed on first attempt due to crypto not defined in serialize-javascript under Node 18`
 - 1.5 min: `No Qdrant server running for integration tests`
+
+Attempt 2:
+
+- 0.5 min: `Host environment has Node.js v18 but project requires >=22.13.0`
+- 1 min: `Host environment has glibc 2.39 but latest qdrant releases require glibc >=2.43`
+- 0.5 min: `pnpm v11 requires node >=22; pnpm v9 installed first but rejected by lockfile engine check`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

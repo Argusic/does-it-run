@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/rapidgzip
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 7.9 to 7.9 minutes
+- Valid runs: 2; wall time 4.1 to 7.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/rapidgzip
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 7.9 | 5 | 5 | [run](https://argusic.com/run/60e02300-c589-4648-baf3-fe7f0fa63d50) |
+| 2 | pass | 100 | 2 | 4.1 | 1 | 1 | [run](https://argusic.com/run/7cbcde27-0b18-4c5f-8a16-b5f81d8b9cff) |
 
 ## What was observed on a clean machine
 
@@ -31,5 +32,9 @@ Attempt 1:
 - 1 min: `pytest testGIL.py failed 2 tests without -X dev`
 - 1 min: `unclosed RapidgzipFile aborts at interpreter exit with finalization message`
 - 3 min: `source build failed: Python.h not found (no python3-dev, no root)`
+
+Attempt 2:
+
+- 2 min: `Missing python3-dev (Python.h) and nasm - cannot build Cython/C++ extensions from source`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

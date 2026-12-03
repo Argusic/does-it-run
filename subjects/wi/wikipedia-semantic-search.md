@@ -1,6 +1,6 @@
 # wikipedia-semantic-search
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 56 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/upstash/wikipedia-semantic-search, licensed MIT, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/wikipedia-semantic-search
 - Test commit: `e0bad8f0c256cee13377dc861f9fd7b16018d9c9`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 30 to 30 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 2; wall time 14.7 to 30 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/wikipedia-semantic-search
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 30 | 30 | 5 | 5 | [run](https://argusic.com/run/36a9fddb-a2cc-461e-90e9-24137fb71426) |
+| 2 | fail | 20 | n/a | 14.7 | 0 | 0 | [run](https://argusic.com/run/36276945-f183-4bc5-b353-92e683d8a108) |
 
 ## What was observed on a clean machine
 

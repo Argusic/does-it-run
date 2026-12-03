@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/spire
 - Test commit: `d2abaccedcd88a42f891cfa698d2847da447781f`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 76.7 to 76.7 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 76.7 to 87 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/spire
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 25 | 76.7 | 7 | 7 | [run](https://argusic.com/run/a55bc6e0-d6a5-4b8b-83b8-41f6556e8284) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/a00db397-0367-438b-96c5-f82eb35e0f58) |
 
 ## What was observed on a clean machine
 

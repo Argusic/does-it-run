@@ -1,6 +1,6 @@
 # airAnime
 
-**Verdict: runs.** Argusic Score 90 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 91 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/txperl/airAnime, licensed MIT, written in JavaScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/airanime
 - Test commit: `bb0f9cceb0b5919c3632cedfd01bf50053b9ab95`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 6.3 to 6.3 minutes
+- Test depth: real run, run with mocked services
+- Valid runs: 2; wall time 6.3 to 7.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/airanime
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 90 | 6 | 6.3 | 2 | 1 | [run](https://argusic.com/run/b4c47190-35d7-452c-8465-b934a1e1eb94) |
+| 2 | pass with mocks | 92 | 0 | 7.1 | 0 | 0 | [run](https://argusic.com/run/5302e53d-e895-487d-949a-2b542d09bbaf) |
 
 ## What was observed on a clean machine
 

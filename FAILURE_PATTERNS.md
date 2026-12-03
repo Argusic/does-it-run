@@ -1,25 +1,25 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 17058 observed error lines in 7670 valid runs of 4117 tested subjects (generated 2026-12-02).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 17264 observed error lines in 7765 valid runs of 4133 tested subjects (generated 2026-12-03).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
 | Pattern | Error lines | Share | Subjects affected |
 |---|---|---|---|
 | Port already in use | 18 | 0.1% | 16 |
-| Permission denied | 152 | 0.9% | 137 |
-| Missing system library or header | 892 | 5.2% | 465 |
-| Tool, runtime or component not installed | 2850 | 16.7% | 1758 |
-| Version mismatch | 1788 | 10.5% | 1226 |
-| Missing configuration or secret | 341 | 2.0% | 291 |
-| Source or download problem | 212 | 1.2% | 175 |
-| Network, timeout or service unreachable | 350 | 2.1% | 301 |
-| Dependency install or resolution failed | 2003 | 11.7% | 1324 |
-| Build or compile step failed | 711 | 4.2% | 555 |
-| The project's own tests failed | 1975 | 11.6% | 1114 |
-| Expected file or data not present | 276 | 1.6% | 245 |
-| Error inside the project's code | 197 | 1.2% | 167 |
-| Other | 5293 | 31.0% | 2299 |
+| Permission denied | 153 | 0.9% | 138 |
+| Missing system library or header | 899 | 5.2% | 467 |
+| Tool, runtime or component not installed | 2885 | 16.7% | 1775 |
+| Version mismatch | 1816 | 10.5% | 1237 |
+| Missing configuration or secret | 343 | 2.0% | 292 |
+| Source or download problem | 217 | 1.3% | 176 |
+| Network, timeout or service unreachable | 355 | 2.1% | 305 |
+| Dependency install or resolution failed | 2028 | 11.7% | 1337 |
+| Build or compile step failed | 716 | 4.1% | 559 |
+| The project's own tests failed | 2014 | 11.7% | 1126 |
+| Expected file or data not present | 277 | 1.6% | 245 |
+| Error inside the project's code | 198 | 1.1% | 168 |
+| Other | 5345 | 31.0% | 2313 |
 
 ## Port already in use
 

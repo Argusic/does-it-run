@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/irrigation-unlimited
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 81.9 to 81.9 minutes
+- Valid runs: 2; wall time 39.2 to 81.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/irrigation-unlimited
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 81.9 | 4 | 4 | [run](https://argusic.com/run/b973557f-a880-47b2-bd0b-088aafb5cef6) |
+| 2 | pass | 100 | 1 | 39.2 | 1 | 1 | [run](https://argusic.com/run/0178483b-3c6c-468b-93b0-a852adbd65a2) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,9 @@ Attempt 1:
 - 7 min: `transient failure of tests/test_reload.py::test_service_reload_extend_shrink on the first full-suite run (event drift after config reload); no code changes present, isolated reruns and three subsequent full-suite runs all passed green`
 - 1 min: `black --check (repo's CI style gate) flagged 5 integration files as needing reformatting`
 - 2 min: `Home Assistant boot emits non-fatal turbojpeg camera error (native lib missing, no root); earlier config-dir discards during HA boot testing were bootstrap artifacts, not code errors`
+
+Attempt 2:
+
+- 3 min: `homeassistant.helpers.recorder no longer exports DATA_RECORDER in HA 2025.1.4; tests fail to import`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.
