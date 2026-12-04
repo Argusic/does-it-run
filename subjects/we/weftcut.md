@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/weftcut
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 31.1 to 31.1 minutes
+- Valid runs: 2; wall time 25.6 to 31.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/weftcut
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 31 | 31.1 | 8 | 8 | [run](https://argusic.com/run/5eea6c35-1a0b-46d2-a24a-b10b1f700a4f) |
+| 2 | pass | 100 | 26 | 25.6 | 6 | 6 | [run](https://argusic.com/run/3a56b4ab-28a5-4ec6-8273-2989e622e4b7) |
 
 ## What was observed on a clean machine
 
@@ -34,5 +35,14 @@ Attempt 1:
 - 3 min: `clang bindgen failed - limits.h not found`
 - `1 vitest test fails - rmSync on symlinked directory (Node 24)`
 - `1 script test fails - Playwright Chromium not installed`
+
+Attempt 2:
+
+- 1 min: `Node <24 (v18.19.1) required for npm compatibility`
+- 2 min: `Rust toolchain (rustup/cargo) not found`
+- 8 min: `napi:build:decode failed , libclang missing for ffmpeg-sys-next bindgen`
+- 1 min: `napi:build:decode failed , PKG_CONFIG_PATH not set for ffmpeg-lgpl .pc files`
+- 1 min: `napi:build:decode failed , clang couldn't find system C headers (limits.h)`
+- 1 min: `test:scripts , 1/100 failed: Playwright Chromium binary not available`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

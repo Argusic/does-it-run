@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/voiceflow
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 22.5 to 22.5 minutes
+- Valid runs: 2; wall time 10.5 to 22.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/voiceflow
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 22 | 22.5 | 5 | 5 | [run](https://argusic.com/run/1187eb48-6414-40b2-bb93-5ee3492c32fd) |
+| 2 | pass | 100 | 10 | 10.5 | 6 | 6 | [run](https://argusic.com/run/50a0afb3-ea84-42df-8d4b-da1e90874b89) |
 
 ## What was observed on a clean machine
 
@@ -31,5 +32,13 @@ Attempt 1:
 - 2 min: `PortAudio library missing - sounddevice cannot import`
 - 5 min: `@tailwindcss/oxide-linux-x64-gnu native binding requires Node >= 20 but system has Node 18`
 - 1 min: `pyperclip clipboard fails - xclip not installed`
+
+Attempt 2:
+
+- 0.5 min: `pnpm install failed with ERR_PNPM_IGNORED_BUILDS for esbuild`
+- 3 min: `evdev C extension cannot build (Python.h missing)`
+- 2 min: `sounddevice cannot load PortAudio (libportaudio2 missing)`
+- 1 min: `pyperclip clipboard tests fail (no xclip/wl-clipboard)`
+- 2 min: `Vite build fails @tailwindcss/oxide native binding (Node 18 too old)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

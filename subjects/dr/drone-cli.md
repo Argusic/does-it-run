@@ -1,6 +1,6 @@
 # drone-cli
 
-**Verdict: runs with mocks.** Argusic Score 82 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 87 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/harness/drone-cli, licensed Apache-2.0, written in Go.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/drone-cli
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 4.6 to 4.6 minutes
+- Valid runs: 2; wall time 1.9 to 4.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/drone-cli
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 82 | 7 | 4.6 | 4 | 2 | [run](https://argusic.com/run/86dc0ff3-1a83-4698-a432-5952edb8de64) |
+| 2 | pass with mocks | 92 | 4 | 1.9 | 0 | 0 | [run](https://argusic.com/run/c5c315e5-9e59-49df-ad45-14f673a30bb5) |
 
 ## What was observed on a clean machine
 

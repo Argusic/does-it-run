@@ -1,6 +1,6 @@
 # Linghun
 
-**Verdict: runs with mocks.** Argusic Score 86 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 53 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/linghungegeg/Linghun, licensed Apache-2.0, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/linghun
 - Test commit: `05d8457bd04aa1b0eec4608e4effccf799bd43ad`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 74.3 to 74.3 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 2; wall time 9.7 to 74.3 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/linghun
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 86 | 1.5 | 74.3 | 10 | 7 | [run](https://argusic.com/run/f845f1e6-8010-401d-9d21-a9fb31c0b4de) |
+| 2 | fail | 20 | n/a | 9.7 | 0 | 0 | [run](https://argusic.com/run/5f9fcf13-5725-4c67-ba6f-820f8b92d6de) |
 
 ## What was observed on a clean machine
 

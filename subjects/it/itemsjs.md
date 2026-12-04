@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/itemsjs
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2 to 2 minutes
+- Valid runs: 2; wall time 2 to 2.3 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/itemsjs
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.08 | 2 | 0 | 0 | [run](https://argusic.com/run/3f2b9a9b-68a2-4524-a6d8-e5d142d7fb70) |
+| 2 | pass | 100 | 0.5 | 2.3 | 0 | 0 | [run](https://argusic.com/run/0ca735ae-c078-4de2-9739-20da90f2aaaf) |
 
 ## What was observed on a clean machine
 

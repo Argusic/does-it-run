@@ -1,6 +1,6 @@
 # Odevio-CLI
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 56 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/Odevio/Odevio-CLI, licensed MIT, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/odevio-cli
 - Test commit: `f54272e6005c8553cb8b11582d412cd869077f31`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 43.3 to 43.3 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 2; wall time 12.5 to 43.3 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/odevio-cli
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 42 | 43.3 | 8 | 8 | [run](https://argusic.com/run/8c5ef56f-35aa-404f-b181-d9f2f3c7c3a8) |
+| 2 | fail | 20 | n/a | 12.5 | 0 | 0 | [run](https://argusic.com/run/1a6dd201-e083-4536-ad51-f4efa6611dab) |
 
 ## What was observed on a clean machine
 

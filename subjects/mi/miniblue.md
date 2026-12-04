@@ -1,6 +1,6 @@
 # miniblue
 
-**Verdict: runs.** Argusic Score 93.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/moabukar/miniblue, licensed MIT, written in Go.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/miniblue
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 9.6 to 9.6 minutes
+- Valid runs: 2; wall time 3.4 to 9.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/miniblue
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 93.33 | 6 | 9.6 | 3 | 2 | [run](https://argusic.com/run/ec12e26a-8c50-4aea-bbdb-cb96c4e7381b) |
+| 2 | pass | 100 | 2 | 3.4 | 0 | 0 | [run](https://argusic.com/run/0d873260-cad2-450d-ab3c-28c74d5f2282) |
 
 ## What was observed on a clean machine
 

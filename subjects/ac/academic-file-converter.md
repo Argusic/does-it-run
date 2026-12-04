@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/academic-file-converter
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 6.1 to 6.1 minutes
+- Valid runs: 2; wall time 2 to 6.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/academic-file-converter
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 6 | 6.1 | 0 | 0 | [run](https://argusic.com/run/a2594ceb-6572-4288-b29f-85315be8e4f3) |
+| 2 | pass | 100 | 2 | 2 | 0 | 0 | [run](https://argusic.com/run/5c59c9a7-8477-4ea4-81c6-4d4fa0a023f3) |
 
 ## What was observed on a clean machine
 

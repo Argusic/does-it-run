@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/pi-app
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 5.5 to 5.5 minutes
+- Valid runs: 2; wall time 5.5 to 7.2 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/pi-app
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 5.5 | 2 | 2 | [run](https://argusic.com/run/ef90a854-91b1-4c13-9b68-dd493c0cf69d) |
+| 2 | pass | 100 | 22 | 7.2 | 0 | 0 | [run](https://argusic.com/run/a7104b03-5498-47c5-8081-bc1a4d7d37e2) |
 
 ## What was observed on a clean machine
 

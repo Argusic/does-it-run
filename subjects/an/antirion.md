@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/antirion
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 16.5 to 16.5 minutes
+- Valid runs: 2; wall time 16.5 to 20.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/antirion
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2.6 | 16.5 | 0 | 0 | [run](https://argusic.com/run/b5ace79a-7e55-438f-80e9-8d24f2807ca4) |
+| 2 | pass | 100 | 6 | 20.6 | 0 | 0 | [run](https://argusic.com/run/09824908-da63-40f7-88d5-bd0bce58a35f) |
 
 ## What was observed on a clean machine
 

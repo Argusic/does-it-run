@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/sdk-java
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 71.1 to 71.1 minutes
+- Valid runs: 2; wall time 64.5 to 71.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,11 +21,18 @@ Evidence and recordings: https://argusic.com/subject/sdk-java
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 71.1 | 1 | 1 | [run](https://argusic.com/run/6ed82c8e-20ec-4c88-99c2-c3f462577500) |
+| 2 | pass | 100 | 64 | 64.5 | 3 | 3 | [run](https://argusic.com/run/c77b189f-5638-4ae4-94ef-feaaf0cdfad2) |
 
 ## What was observed on a clean machine
 
 Attempt 1:
 
 - `CancelWorkflowAsyncOperationTest.cancelAsyncOperationAbandon fails in container , requires cloud Nexus provisioning`
+
+Attempt 2:
+
+- 2 min: `Java not installed in PATH`
+- 5 min: `Flaky test testSuspendPolling in AsyncPollerTest: race condition caused reservedCount to be 2 instead of expected 1`
+- `Flaky test testFailingPoll in AsyncPollerTest: same race condition on reservedCount`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.
