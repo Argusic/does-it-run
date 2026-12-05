@@ -1,6 +1,6 @@
 # textbringer
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/shugo/textbringer, licensed MIT, written in Ruby.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/textbringer
 - Test commit: `8fe81059e70787a1fa2ea0ae10c8790a278d7b98`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 55.4 to 55.4 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 13.4 to 55.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/textbringer
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 57 | 55.4 | 3 | 3 | [run](https://argusic.com/run/770f9827-f2d8-4a85-9dcd-cfe2f109102a) |
+| 2 | fail | 20 | n/a | 13.4 | 0 | 0 | [run](https://argusic.com/run/003fc81b-dbc5-410d-bd21-015adf2a3077) |
 
 ## What was observed on a clean machine
 

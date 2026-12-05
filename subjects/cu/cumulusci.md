@@ -1,6 +1,6 @@
 # CumulusCI
 
-**Verdict: runs.** Argusic Score 97.1 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 98.6 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/SFDO-Tooling/CumulusCI, licensed BSD-3-Clause, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/cumulusci
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 38 to 38 minutes
+- Valid runs: 2; wall time 3 to 38 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/cumulusci
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 97.14 | 0.8 | 38 | 7 | 6 | [run](https://argusic.com/run/618b2102-3117-430b-996e-4916dff12732) |
+| 2 | pass | 100 | 1.5 | 3 | 0 | 0 | [run](https://argusic.com/run/2d0d9819-707a-4c68-a127-132b59a2b802) |
 
 ## What was observed on a clean machine
 

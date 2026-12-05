@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/pyosmium
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 20.4 to 20.4 minutes
+- Valid runs: 2; wall time 2.6 to 20.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/pyosmium
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 22 | 20.4 | 2 | 2 | [run](https://argusic.com/run/19facaf0-2b68-4b40-9f05-5c964617d427) |
+| 2 | pass | 100 | 5 | 2.6 | 0 | 0 | [run](https://argusic.com/run/9ab2eaa1-19c1-4f61-9d7c-79db0f8c09ee) |
 
 ## What was observed on a clean machine
 

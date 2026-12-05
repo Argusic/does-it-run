@@ -1,6 +1,6 @@
 # the-pair
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/timwuhaotian/the-pair, licensed Apache-2.0, written in Rust.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/the-pair
 - Test commit: `332bc2be80d5697538550efc1fcc359e466497a7`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 51.1 to 51.1 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 4.4 to 51.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/the-pair
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 50 | 51.1 | 5 | 5 | [run](https://argusic.com/run/15529f3f-ae04-49a2-8446-2b65dfd4fb25) |
+| 2 | fail | 20 | n/a | 4.4 | 0 | 0 | [run](https://argusic.com/run/03e26583-4fbe-4672-8a80-0f20eb2e2788) |
 
 ## What was observed on a clean machine
 

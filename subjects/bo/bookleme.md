@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/bookleme
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 1.2 to 1.2 minutes
+- Valid runs: 2; wall time 0.9 to 1.2 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,12 @@ Evidence and recordings: https://argusic.com/subject/bookleme
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0 | 1.2 | 0 | 0 | [run](https://argusic.com/run/52689cac-7566-4898-9acb-bc759942dbc5) |
+| 2 | pass | 100 | 0.5 | 0.9 | 1 | 1 | [run](https://argusic.com/run/657ac13e-68b8-46c5-b6ef-b27ac8f3cf92) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 0.5 min: `pyproject.toml missing package discovery config , 'pip install -e .' failed with flat-layout error`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

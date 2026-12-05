@@ -1,6 +1,6 @@
 # ir-search
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/djfksjd/ir-search, licensed MIT, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/ir-search
 - Test commit: `9ef913a40f3a06bbd08715078b947c60c0666fe0`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 3.8 to 3.8 minutes
+- Test depth: real run, run with mocked services
+- Valid runs: 2; wall time 0.8 to 3.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/ir-search
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1 | 3.8 | 1 | 1 | [run](https://argusic.com/run/4e59104f-27ea-4d94-8d1f-408616067b49) |
+| 2 | pass with mocks | 92 | 2 | 0.8 | 0 | 0 | [run](https://argusic.com/run/8bc06ec3-bb77-4b81-8642-d882d426ff18) |
 
 ## What was observed on a clean machine
 

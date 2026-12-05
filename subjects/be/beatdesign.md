@@ -1,6 +1,6 @@
 # BeatDesign
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/BeatAPI/BeatDesign, licensed Apache-2.0, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/beatdesign
 - Test commit: `d2ef270174426da119574e9aa096e86edb777b5d`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 6.1 to 6.1 minutes
+- Test depth: run with mocked services, real run
+- Valid runs: 2; wall time 4.6 to 6.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/beatdesign
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 27 | 6.1 | 4 | 4 | [run](https://argusic.com/run/819be58b-1b65-4379-b65f-62822454f552) |
+| 2 | pass | 100 | 8 | 4.6 | 0 | 0 | [run](https://argusic.com/run/ba4db767-9ba7-41bd-846a-86b005574a63) |
 
 ## What was observed on a clean machine
 

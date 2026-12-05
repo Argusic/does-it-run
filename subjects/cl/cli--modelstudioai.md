@@ -1,6 +1,6 @@
 # cli
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/modelstudioai/cli, licensed Apache-2.0, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/run/a1ad94fc-b423-475b-8c5b-8a0c6a5
 - Test commit: `8bbbbc722d70fb200641ef22b6f6d033aeae9f74`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 16.6 to 16.6 minutes
+- Test depth: run with mocked services, real run
+- Valid runs: 2; wall time 16.6 to 21.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/run/a1ad94fc-b423-475b-8c5b-8a0c6a5
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 35 | 16.6 | 7 | 7 | [run](https://argusic.com/run/a1ad94fc-b423-475b-8c5b-8a0c6a50ea4b) |
+| 2 | pass | 100 | 12 | 21.8 | 0 | 0 | [run](https://argusic.com/run/1d796a02-0c36-4273-8853-27c1ed0187fe) |
 
 ## What was observed on a clean machine
 

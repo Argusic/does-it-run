@@ -4,7 +4,7 @@
 
 Project: https://github.com/QuixiAI/nvdriver, licensed MIT, written in Rust.
 
-Evidence and recordings: https://argusic.com/subject/nvdriver
+Evidence and recordings: https://argusic.com/run/6e872506-ea24-425e-abe3-d9844edb7de2
 
 ## Pinned environment
 

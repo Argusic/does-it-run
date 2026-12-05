@@ -4,7 +4,7 @@
 
 Project: https://github.com/arjun988/blender-skills, licensed MIT, written in TypeScript.
 
-Evidence and recordings: https://argusic.com/subject/blender-skills
+Evidence and recordings: https://argusic.com/run/f4def976-7439-4df4-b79e-c9714183d84e
 
 ## Pinned environment
 

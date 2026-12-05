@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/mycompany
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 44.7 to 44.7 minutes
+- Valid runs: 2; wall time 27.2 to 44.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/mycompany
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 29.1 | 44.7 | 4 | 4 | [run](https://argusic.com/run/cd0323c5-c5aa-450d-87c8-3daf323ac823) |
+| 2 | pass | 100 | 28 | 27.2 | 6 | 6 | [run](https://argusic.com/run/d3b04b0a-ac2f-4746-9b6e-0dcae4174ff6) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,14 @@ Attempt 1:
 - 3 min: `No PostgreSQL installed - extracted version 15.4 binaries from embedded-postgres-binaries Maven artifact`
 - 2 min: `Corrupted commons-codec-1.11.jar on classpath caused 'zip END header not found' during server init`
 - 3 min: `inotify max_user_instances=128 limit caused 'too many open files' error on subsequent server starts`
+
+Attempt 2:
+
+- 5 min: `Java and Maven not installed in container`
+- 3 min: `Corrupted commons-codec-1.11.jar from lsfusion repo (checksum mismatch)`
+- 5 min: `PostgreSQL not installed and no root access for apt`
+- 1 min: `PostgreSQL could not create lock file at /var/run/postgresql`
+- 1 min: `JDBC driver could not parse socket-path URL`
+- 1 min: `PostgreSQL jit=on required libLLVM-17.so which was missing`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.
