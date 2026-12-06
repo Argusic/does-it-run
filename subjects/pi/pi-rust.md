@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/pi-rust
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 13 to 13 minutes
+- Valid runs: 2; wall time 13 to 30.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/pi-rust
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2.5 | 13 | 0 | 0 | [run](https://argusic.com/run/7ffb42da-7a06-4276-8419-36b05713ee7a) |
+| 2 | pass | 100 | 16 | 30.5 | 0 | 0 | [run](https://argusic.com/run/8c17ec77-08f7-4c27-a4ce-d803200085ba) |
 
 ## What was observed on a clean machine
 

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/kanban-python
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 1.2 to 1.2 minutes
+- Valid runs: 2; wall time 1.2 to 1.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/kanban-python
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2.1 | 1.2 | 0 | 0 | [run](https://argusic.com/run/85e0c68d-5f61-4a92-a4cc-51f1157a12c3) |
+| 2 | pass | 100 | 1 | 1.6 | 0 | 0 | [run](https://argusic.com/run/4c4c26cc-2b61-45bd-8aea-efb40ecfc782) |
 
 ## What was observed on a clean machine
 

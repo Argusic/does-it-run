@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/showtime
 - Test commit: `95c2394bf3e74dd7a51e44eeaa6b87cce387cb76`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 57.8 to 57.8 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 57.8 to 87 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/showtime
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 92 | 3 | 57.8 | 5 | 3 | [run](https://argusic.com/run/85dc2d0d-b146-467e-94b0-0c9512287d00) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/ac4d8938-34a6-4941-aca6-8e9056effdc9) |
 
 ## What was observed on a clean machine
 

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/stash
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 24.1 to 24.1 minutes
+- Valid runs: 2; wall time 18.2 to 24.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/stash
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 25 | 24.1 | 2 | 2 | [run](https://argusic.com/run/ad519f75-4821-4ecb-b7ca-da5b7a7565cc) |
+| 2 | pass | 100 | 18 | 18.2 | 5 | 5 | [run](https://argusic.com/run/fed0e597-09da-4a2e-a737-c35c6a8c10cb) |
 
 ## What was observed on a clean machine
 
@@ -28,5 +29,13 @@ Attempt 1:
 
 - 10 min: `PostgreSQL 16 not installed; required for backend tests`
 - 5 min: `Node 18 too old for frontend (vitest/rolldown need Node 22)`
+
+Attempt 2:
+
+- 1 min: `No uv Python package manager installed`
+- 1 min: `CLI tests: PackageNotFoundError for stashai`
+- 8 min: `Backend tests: no Postgres database running, no vector extension`
+- 4 min: `Frontend tests: Node v18 incompatible with vitest 4.x (needs styleText from node:util, Node 20+)`
+- 1 min: `www tests: same Node v18 incompatibility`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

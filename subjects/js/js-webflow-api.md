@@ -1,6 +1,6 @@
 # js-webflow-api
 
-**Verdict: runs with mocks.** Argusic Score 72 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 82 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/webflow/js-webflow-api, licensed MIT, written in TypeScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/js-webflow-api
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 4.9 to 4.9 minutes
+- Valid runs: 2; wall time 1.4 to 4.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/js-webflow-api
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 72 | 1 | 4.9 | 1 | 0 | [run](https://argusic.com/run/e790b3b8-d958-4465-a647-97ae59a9ef21) |
+| 2 | pass with mocks | 92 | 1.5 | 1.4 | 0 | 0 | [run](https://argusic.com/run/5c08876c-89c9-43b3-a1ef-bb5ba41a7aa0) |
 
 ## What was observed on a clean machine
 

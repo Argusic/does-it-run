@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/eec
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 6.8 to 6.8 minutes
+- Valid runs: 2; wall time 5 to 6.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/eec
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 6.8 | 3 | 3 | [run](https://argusic.com/run/5f1199e7-4766-4f0e-97ba-d84ab4478169) |
+| 2 | pass | 100 | 6 | 5 | 3 | 3 | [run](https://argusic.com/run/891f8654-a30a-4145-a777-37a02df2ce6d) |
 
 ## What was observed on a clean machine
 
@@ -29,5 +30,11 @@ Attempt 1:
 - 1 min: `Java not installed`
 - 1 min: `Maven not installed`
 - 1 min: `PictureTest failed (5 failures) - no ~/Pictures directory`
+
+Attempt 2:
+
+- 2 min: `Java JDK not available in container; needed JDK 8+ for Maven build`
+- 1 min: `Apache Maven not available in container`
+- `5 PictureTest failures: getLocalImages() looks for local images in ~/Pictures which was empty`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

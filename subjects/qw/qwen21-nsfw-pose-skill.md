@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/Arekejoker/qwen21-nsfw-pose-skill, licensed Apache-2.0, written in Python.
+Project: https://github.com/Arekejoker/qwen21-nsfw-pose-skill, licensed Apache-2.0, written in JavaScript.
 
 Evidence and recordings: https://argusic.com/subject/qwen21-nsfw-pose-skill
 

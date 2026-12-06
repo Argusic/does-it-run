@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/fingerproxy
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.9 to 3.9 minutes
+- Valid runs: 2; wall time 1.5 to 3.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/fingerproxy
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1 | 3.9 | 0 | 0 | [run](https://argusic.com/run/b4297658-7d69-4d27-a54a-f81b69aec492) |
+| 2 | pass | 100 | 3 | 1.5 | 0 | 0 | [run](https://argusic.com/run/9f1f6fa5-1a85-4f14-bce4-168bcc1e6de0) |
 
 ## What was observed on a clean machine
 

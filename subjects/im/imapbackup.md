@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/imapbackup
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 4.7 to 4.7 minutes
+- Valid runs: 2; wall time 4.7 to 4.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/imapbackup
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0.02 | 4.7 | 1 | 1 | [run](https://argusic.com/run/eb0d05eb-e236-4821-89be-2cfdc71d18bd) |
+| 2 | pass with mocks | 92 | 0 | 4.8 | 0 | 0 | [run](https://argusic.com/run/4096d124-35f4-4bb7-bb13-4ff75ec19edd) |
 
 ## What was observed on a clean machine
 

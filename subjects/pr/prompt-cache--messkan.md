@@ -4,7 +4,7 @@
 
 Project: https://github.com/messkan/prompt-cache, licensed MIT, written in Go.
 
-Evidence and recordings: https://argusic.com/subject/prompt-cache
+Evidence and recordings: https://argusic.com/run/939d5824-3418-4658-b804-769d8ea84948
 
 ## Pinned environment
 

@@ -1,6 +1,6 @@
 # digarr
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 56 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/iuliandita/digarr, licensed MIT, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/digarr
 - Test commit: `b65a8f5dca34d5a9a16339b82e4184581449d897`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 7.8 to 7.8 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 2; wall time 4.6 to 7.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/digarr
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 7 | 7.8 | 3 | 3 | [run](https://argusic.com/run/3df5973b-de4a-43a8-96dc-417b10a5dc59) |
+| 2 | fail | 20 | n/a | 4.6 | 0 | 0 | [run](https://argusic.com/run/501b07d9-a213-4e66-bf0b-e0f4f6eefcb1) |
 
 ## What was observed on a clean machine
 

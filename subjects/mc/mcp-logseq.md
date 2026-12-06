@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/mcp-logseq
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 1.1 to 1.1 minutes
+- Valid runs: 2; wall time 1.1 to 1.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/mcp-logseq
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.2 | 1.1 | 0 | 0 | [run](https://argusic.com/run/85592d1b-100c-4c21-8981-29a6fef70c6e) |
+| 2 | pass | 100 | 8 | 1.5 | 0 | 0 | [run](https://argusic.com/run/204fe70f-0778-4f86-8c4f-73d6e993d5f6) |
 
 ## What was observed on a clean machine
 

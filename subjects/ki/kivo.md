@@ -1,6 +1,6 @@
 # Kivo
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/TrisH0x2A/Kivo, licensed MIT, written in JavaScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/kivo
 - Test commit: `5a6efe4189cedf0b2be52672d92f368b6223997f`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 5.4 to 5.4 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 5.4 to 5.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/kivo
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 5.4 | 3 | 3 | [run](https://argusic.com/run/cabf0450-30ab-4d68-9e2b-568d1f074b70) |
+| 2 | fail | 20 | n/a | 5.8 | 0 | 0 | [run](https://argusic.com/run/e2886d59-f12a-4cd4-b633-4abd7ff101a2) |
 
 ## What was observed on a clean machine
 

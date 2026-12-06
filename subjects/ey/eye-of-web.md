@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/eye-of-web
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 11.7 to 11.7 minutes
+- Valid runs: 2; wall time 11.7 to 13.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/eye-of-web
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 6 | 11.7 | 3 | 3 | [run](https://argusic.com/run/ea53e8ef-a41a-4dde-aa3c-ee224366970c) |
+| 2 | pass with mocks | 92 | 14 | 13.6 | 4 | 4 | [run](https://argusic.com/run/9470421f-6e3b-4427-8a0b-cd6f84fd8cf5) |
 
 ## What was observed on a clean machine
 
@@ -29,5 +30,12 @@ Attempt 1:
 - `tgcrypto package failed to build (missing python3-dev / Python.h)`
 - `Torch/TorchVision not installed from requirements due to package being excluded for image size`
 - 2 min: `PostgreSQL and Milvus services unavailable in container; mock files created at src/mocks/db_mock.py`
+
+Attempt 2:
+
+- 2 min: `tgcrypto build failed - missing Python.h (python3-dev not installed, no root)`
+- 5 min: `No PostgreSQL server available (not installed, no root)`
+- 3 min: `No Milvus server available (requires Docker)`
+- 1 min: `sqlite3.Row did not support .get() method needed by user_controller`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

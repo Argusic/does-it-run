@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/hass-mcp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 2.3 to 2.3 minutes
+- Valid runs: 2; wall time 2.3 to 2.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/hass-mcp
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 2 | 2.3 | 0 | 0 | [run](https://argusic.com/run/30b74c03-d428-413c-963b-d15c23a2441b) |
+| 2 | pass with mocks | 92 | 1 | 2.5 | 0 | 0 | [run](https://argusic.com/run/5f48dd66-86f9-40cf-97ec-9d954a99b137) |
 
 ## What was observed on a clean machine
 
