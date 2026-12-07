@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/agentfs-claude
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 6.2 to 6.2 minutes
+- Valid runs: 2; wall time 5.5 to 6.2 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/agentfs-claude
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1 | 6.2 | 6 | 6 | [run](https://argusic.com/run/b27cdd44-f3de-48f1-9e5e-45510c0f515b) |
+| 2 | pass | 100 | 5 | 5.5 | 7 | 7 | [run](https://argusic.com/run/087153b4-7011-4b04-9bae-22929dda6371) |
 
 ## What was observed on a clean machine
 
@@ -31,5 +32,14 @@ Attempt 1:
 - 1 min: `LlamaParseReader constructed at module import time, throwing before tests could skip`
 - 1 min: `esbuild postinstall skipped, causing runtime issues`
 - 1 min: `Compiled test files in dist/ caused AgentFS database lock conflicts with src/ tests`
+
+Attempt 2:
+
+- 0.5 min: `pnpm not installed`
+- 1 min: `Node.js v18 too old for vitest 4.x (needs v22+)`
+- 0.5 min: `rolldown missing native binding for linux-x64-gnu`
+- 1 min: `LlamaParseReader instantiation fails at import time without LLAMA_CLOUD_API_KEY`
+- 0.5 min: `agentfs-sdk uses CJS require() on ES module @tursodatabase/database`
+- 0.5 min: `tsx not found for pnpm run mcp-start`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

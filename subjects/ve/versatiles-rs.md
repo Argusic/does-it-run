@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/versatiles-rs
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 23 to 23 minutes
+- Valid runs: 2; wall time 13.7 to 23 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/versatiles-rs
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 17 | 23 | 0 | 0 | [run](https://argusic.com/run/49dbeeb5-3c79-48fb-9bcc-2adf094bf0ff) |
+| 2 | pass | 100 | 21 | 13.7 | 0 | 0 | [run](https://argusic.com/run/bb2e886f-da04-498a-9c84-832a590655cf) |
 
 ## What was observed on a clean machine
 

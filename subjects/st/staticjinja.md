@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/staticjinja
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 1.5 to 1.5 minutes
+- Valid runs: 2; wall time 1.5 to 2.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,14 @@ Evidence and recordings: https://argusic.com/subject/staticjinja
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.22 | 1.5 | 0 | 0 | [run](https://argusic.com/run/5e7de313-8300-4ee3-b1d7-52f9398f950a) |
+| 2 | pass | 100 | 10 | 2.7 | 3 | 3 | [run](https://argusic.com/run/391594c5-3589-43e0-930a-f44c260a5800) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 5 min: `System has python3 but no python binary, breaking build.sh scripts`
+- 3 min: `staticjinja entrypoint not in PATH (venv install)`
+- 2 min: `test_entrypoints_no_args[command0] couldn't find bare staticjinja command`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

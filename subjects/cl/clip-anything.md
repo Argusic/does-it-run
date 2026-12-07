@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/clip-anything
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 7.5 to 7.5 minutes
+- Valid runs: 2; wall time 6.3 to 7.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/clip-anything
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 7.4 | 7.5 | 6 | 6 | [run](https://argusic.com/run/754ec920-1fe2-4b35-a17c-a6dd0b80e529) |
+| 2 | pass with mocks | 92 | 2 | 6.3 | 3 | 3 | [run](https://argusic.com/run/60c3220f-a2e5-4fa5-935f-cfdd80ed92fe) |
 
 ## What was observed on a clean machine
 
@@ -31,5 +32,10 @@ Attempt 1:
 - 1 min: `moviepy 2.x removed moviepy.editor module`
 - 0.3 min: `ffmpeg prompts for overwrite on temp_audio.wav`
 - 1 min: `Hardcoded 'Bearer groq-key' and groq.com URL in app.py`
+
+Attempt 2:
+
+- 1 min: `externally-managed-environment blocks system-wide pip install`
+- `the app.py ffmpeg command writes MP3 into a .wav filename (cosmetic)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/darkwrite
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 9.6 to 9.6 minutes
+- Valid runs: 2; wall time 5.6 to 9.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/darkwrite
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 9 | 9.6 | 4 | 4 | [run](https://argusic.com/run/d0edfd99-4abd-425d-8dd0-f5a441862f00) |
+| 2 | pass | 100 | 12 | 5.6 | 2 | 2 | [run](https://argusic.com/run/57315336-0bf4-4839-be87-337176c76826) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,10 @@ Attempt 1:
 - 1 min: `pnpm not found in base system`
 - 1 min: `Missing @rolldown/binding-linux-x64-gnu optional dependency`
 - 0.5 min: `@darkwrite/i18n package not built before frontend build`
+
+Attempt 2:
+
+- 2 min: `Node 18.19.1 too old for Vite 8 (needs 20.19+ / 22.12+)`
+- 1 min: `Rollup native binding @rolldown/binding-linux-x64-gnu not installed as optional dep`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

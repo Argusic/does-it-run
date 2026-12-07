@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/actions-template-sync
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 1.1 to 1.1 minutes
+- Valid runs: 2; wall time 0.8 to 1.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/actions-template-sync
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0 | 1.1 | 0 | 0 | [run](https://argusic.com/run/401241e7-ca25-4cf1-bafb-03f88c865516) |
+| 2 | pass | 100 | 0 | 0.8 | 0 | 0 | [run](https://argusic.com/run/e8827f93-f199-424f-9e43-a3958bcbd985) |
 
 ## What was observed on a clean machine
 

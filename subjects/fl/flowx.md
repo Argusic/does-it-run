@@ -1,6 +1,6 @@
 # FlowX
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/AIpRoBuilder/FlowX, licensed Apache-2.0, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/flowx
 - Test commit: `212a78e84d805c909d983cfc91dda0d9c38b62d9`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 34.9 to 34.9 minutes
+- Test depth: run with mocked services, real run
+- Valid runs: 2; wall time 14.3 to 34.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/flowx
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 38 | 34.9 | 8 | 8 | [run](https://argusic.com/run/84ee9132-4ca3-4d5e-b4db-f9fd9c1c69d5) |
+| 2 | pass | 100 | 14 | 14.3 | 3 | 3 | [run](https://argusic.com/run/c255b1d1-48b3-4a4c-a4ab-4d111e2554ce) |
 
 ## What was observed on a clean machine
 
@@ -33,5 +34,11 @@ Attempt 1:
 - 10 min: `A2A message/send with metadata.workflowId was rejected with 'a new workflow needs a requirement' because every message was regrouped through build_workflow; README promised the left-out continuation path.`
 - 8 min: `flowx-mcp over stdio emitted non-JSON lines (uvicorn 'INFO ... GET / HTTP/1.1 200 OK') on the stdout protocol channel after run_service/run_step, breaking clients.`
 - 5 min: `Global pip resolution was not clean (sse-starlette requires starlette>=0.49.1); during diagnosis I exercised fastapi 0.115.14/starlette 0.46.2 and the A2A failure reproduced identically, confirming it was not a version artifact.`
+
+Attempt 2:
+
+- 3 min: `Python development headers (Python.h) missing for pydaograph build`
+- 1 min: `ag_ui_workflow installed from HEAD (which renamed process_input parameter to 'files' not 'file_bytes') broke 11 tests`
+- `pytest not installed in venv`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

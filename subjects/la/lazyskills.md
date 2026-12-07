@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/lazyskills
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.5 to 3.5 minutes
+- Valid runs: 2; wall time 3.5 to 7.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,12 @@ Evidence and recordings: https://argusic.com/subject/lazyskills
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 3.5 | 0 | 0 | [run](https://argusic.com/run/f598ee04-08b8-4d5c-9947-9922179d0b30) |
+| 2 | pass | 100 | 2 | 7.8 | 1 | 1 | [run](https://argusic.com/run/d6e874f1-6f9a-492a-bf16-b2adb8021a1b) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 2 min: `Go binary not found in container (needed go 1.26.3+ per go.mod, apt only has 1.22)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

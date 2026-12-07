@@ -1,6 +1,6 @@
 # ObsLite
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/25Dark25/ObsLite, licensed MIT, written in Rust.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/obslite
 - Test commit: `38a8c7c75c40a878aa5476aee4e54f08ff7d5318`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 13.5 to 13.5 minutes
+- Test depth: run with mocked services, real run
+- Valid runs: 2; wall time 13.5 to 17.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/obslite
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 13 | 13.5 | 13 | 13 | [run](https://argusic.com/run/0c227988-6c1e-46b2-bc0e-00e62631775c) |
+| 2 | pass | 100 | 8 | 17.7 | 3 | 3 | [run](https://argusic.com/run/8fdb3c65-1748-4b45-9fae-c760163aadd7) |
 
 ## What was observed on a clean machine
 
@@ -39,5 +40,11 @@ Attempt 1:
 - 0.3 min: `Missing libdw.so.1 at runtime`
 - 0.5 min: `No D-Bus session bus running (portal crate needed it)`
 - 1 min: `Missing GStreamer plugin elements (appsrc, fakesrc, identity, x264 encoder) in tests`
+
+Attempt 2:
+
+- 1 min: `Rust toolchain not installed`
+- 5 min: `Missing GStreamer/GLib development packages (no root access)`
+- 2 min: `Missing GStreamer runtime plugins (appsrc, videotestsrc elements)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.
