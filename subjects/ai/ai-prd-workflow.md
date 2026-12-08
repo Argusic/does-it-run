@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/ai-prd-workflow
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.2 to 2.2 minutes
+- Valid runs: 2; wall time 2.2 to 2.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/ai-prd-workflow
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 2.2 | 1 | 1 | [run](https://argusic.com/run/6ea9662a-54be-4c30-bb08-bee784ed61ce) |
+| 2 | pass | 100 | 10 | 2.5 | 0 | 0 | [run](https://argusic.com/run/c29c9820-bc28-4101-92c1-98182b430755) |
 
 ## What was observed on a clean machine
 

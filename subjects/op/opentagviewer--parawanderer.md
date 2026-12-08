@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/run/3ca52f8f-32de-478e-84b7-eb457d3
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 9.1 to 9.1 minutes
+- Valid runs: 2; wall time 9.1 to 13.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,15 @@ Evidence and recordings: https://argusic.com/run/3ca52f8f-32de-478e-84b7-eb457d3
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 10.5 | 9.1 | 0 | 0 | [run](https://argusic.com/run/3ca52f8f-32de-478e-84b7-eb457d3b66b8) |
+| 2 | pass with mocks | 92 | 18 | 13.4 | 4 | 4 | [run](https://argusic.com/run/3f7f8bd2-dfdf-4024-a215-cdc16564229d) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 2 min: `No JDK or Java SDK in container`
+- 6 min: `No Android SDK`
+- 1 min: `No uv package manager in PATH`
+- 3 min: `Python test deps not installed`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -1,6 +1,6 @@
 # atuin
 
-**Verdict: runs.** Argusic Score 80 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 50 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/atuinsh/atuin, licensed MIT, written in Rust.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/atuin
 - Test commit: `1b812b3fcf84a381e3f82935cdc5ac924b7fb697`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 70.2 to 70.2 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 70.2 to 79.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/atuin
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 80 | 7.5 | 70.2 | 1 | 0 | [run](https://argusic.com/run/90ea8537-28f3-4340-a094-39eac299f7ff) |
+| 2 | fail | 20 | n/a | 79.1 | 0 | 0 | [run](https://argusic.com/run/b6f6592e-2623-4038-b1d7-ada590cd56d9) |
 
 ## What was observed on a clean machine
 

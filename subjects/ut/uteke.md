@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/uteke
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 14.1 to 14.1 minutes
+- Valid runs: 2; wall time 14.1 to 16.2 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/uteke
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12.9 | 14.1 | 2 | 2 | [run](https://argusic.com/run/5e53cf49-0f84-4a06-b1eb-9f4c2c20c7cb) |
+| 2 | pass | 100 | 12 | 16.2 | 0 | 0 | [run](https://argusic.com/run/53d0b4bb-7d45-479b-a0bc-de076bde7811) |
 
 ## What was observed on a clean machine
 

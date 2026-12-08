@@ -1,6 +1,6 @@
 # iva-agent
 
-**Verdict: runs.** Argusic Score 94 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 57 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/smixs/iva-agent, licensed MIT, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/iva-agent
 - Test commit: `b2cabffbb147a75358d6f4ca4d8d22efdc06d2a3`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 63.8 to 63.8 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 27.3 to 63.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/iva-agent
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 94 | 35 | 63.8 | 10 | 7 | [run](https://argusic.com/run/f03efc80-09ce-4a7e-a655-c80e60860584) |
+| 2 | fail | 20 | n/a | 27.3 | 0 | 0 | [run](https://argusic.com/run/a97aad7d-2d0a-4b04-b0fe-8b15dc24f1c2) |
 
 ## What was observed on a clean machine
 

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/product-microgateway
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 24.5 to 24.5 minutes
+- Valid runs: 2; wall time 17.5 to 24.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/product-microgateway
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 25 | 24.5 | 4 | 4 | [run](https://argusic.com/run/2eb218ca-3e30-49fd-885f-6a63eda5c01b) |
+| 2 | pass | 100 | 17 | 17.5 | 3 | 3 | [run](https://argusic.com/run/7f6aa242-ee50-4081-9c87-f57a21cad5fc) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,11 @@ Attempt 1:
 - 2 min: `Maven not available in container`
 - 5 min: `Go (golang.org) not available in container`
 - 5 min: `Missing config.toml/log_config.toml for adapter tests`
+
+Attempt 2:
+
+- 3 min: `golint failed: comment on exported function StartPrometheusMetricsServer should be of the form '// StartPrometheusMetricsServer ...'`
+- 1 min: `build.sh: golint command not found after go install`
+- 1 min: `build.sh: go vet -c=5 flag invalid in Go 1.18`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

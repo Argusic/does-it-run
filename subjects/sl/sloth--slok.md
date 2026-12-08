@@ -4,7 +4,7 @@
 
 Project: https://github.com/slok/sloth, licensed Apache-2.0, written in Go.
 
-Evidence and recordings: https://argusic.com/subject/sloth
+Evidence and recordings: https://argusic.com/run/abbb945b-5b7e-4b24-af41-cb2c004f2cfc
 
 ## Pinned environment
 

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/gptgrok2api
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 14 to 14 minutes
+- Valid runs: 2; wall time 2 to 14 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/gptgrok2api
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12.5 | 14 | 3 | 3 | [run](https://argusic.com/run/060f342c-675c-4bbb-843c-bcd74ecde02d) |
+| 2 | pass | 100 | 3.5 | 2 | 1 | 1 | [run](https://argusic.com/run/265aed2f-fb33-4f4f-9165-456c94f615b0) |
 
 ## What was observed on a clean machine
 
@@ -29,5 +30,9 @@ Attempt 1:
 - 1 min: `Python 3.13 required but not found`
 - 2 min: `uv not installed in container`
 - 3 min: `.env dummy auth key overrode config.json auth key at runtime`
+
+Attempt 2:
+
+- 1 min: `captcha-solver/turnstile/solve_test.py - ModuleNotFoundError: No module named cloakbrowser`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

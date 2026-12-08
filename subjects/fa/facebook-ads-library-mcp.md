@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/facebook-ads-library-mcp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 6.7 to 6.7 minutes
+- Valid runs: 2; wall time 2.6 to 6.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/facebook-ads-library-mcp
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 7 | 6.7 | 1 | 1 | [run](https://argusic.com/run/2902955d-19db-4c63-a064-6d8d2ec9f479) |
+| 2 | pass | 100 | 0.7 | 2.6 | 0 | 0 | [run](https://argusic.com/run/996321a4-e357-41da-85cd-21f295e6a0bc) |
 
 ## What was observed on a clean machine
 

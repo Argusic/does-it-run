@@ -1,6 +1,6 @@
 # ProductFlow
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/yuqie6/ProductFlow, licensed MIT, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/productflow
 - Test commit: `649a8a52f26a39327dac734b5cd0bcb8c9b2f1b0`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 7.9 to 7.9 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 3.6 to 7.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/productflow
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 16 | 7.9 | 4 | 4 | [run](https://argusic.com/run/36e50c3f-aee6-4716-975c-f6707196557c) |
+| 2 | fail | 20 | n/a | 3.6 | 0 | 0 | [run](https://argusic.com/run/3aab3c78-b8ff-4293-9bf7-99718bbb4c31) |
 
 ## What was observed on a clean machine
 

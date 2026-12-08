@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/ha-sun2
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 10.7 to 10.7 minutes
+- Valid runs: 2; wall time 9.1 to 10.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/ha-sun2
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 10.7 | 3 | 3 | [run](https://argusic.com/run/2dc52ac4-f91f-46cb-97c1-27eb134504dd) |
+| 2 | pass | 100 | 5 | 9.1 | 0 | 0 | [run](https://argusic.com/run/418d3649-4ea7-4a5d-a738-1d82fe1f6f06) |
 
 ## What was observed on a clean machine
 

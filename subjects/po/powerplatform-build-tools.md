@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/powerplatform-build-tools
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 7.4 to 7.4 minutes
+- Valid runs: 2; wall time 7.4 to 8.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/powerplatform-build-tools
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 7 | 7.4 | 3 | 3 | [run](https://argusic.com/run/807ba96f-b582-4cf4-8969-059222d6d8e6) |
+| 2 | pass with mocks | 92 | 2 | 8.1 | 4 | 4 | [run](https://argusic.com/run/3228938e-b7b1-4f72-9604-d7bd31e4e087) |
 
 ## What was observed on a clean machine
 
@@ -29,5 +30,12 @@ Attempt 1:
 - 4 min: `npm install failed with E401 - @microsoft/powerplatform-cli-wrapper requires GitHub Packages auth`
 - 1 min: `gulp compile crashed with JavaScript heap OOM (2GB default limit exceeded by webpack)`
 - `Functional and component tests require PA_BT_ORG_PASSWORD env var (Power Platform credentials)`
+
+Attempt 2:
+
+- 6 min: `Node v18 too old, project requires >=20`
+- 3 min: `Private @microsoft/powerplatform-cli-wrapper dependency requires GitHub auth`
+- 1 min: `Missing createCommandRunner in mock (used by gulp/pack.mjs)`
+- 1 min: `EnvironmentResult type missing environmentUrl property`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

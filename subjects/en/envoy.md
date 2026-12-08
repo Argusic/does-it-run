@@ -1,6 +1,6 @@
 # Envoy
 
-**Verdict: runs.** Argusic Score 90 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 55 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/regrevia/Envoy, licensed Apache-2.0, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/envoy
 - Test commit: `9428dc508b96e4510f90d051480f680f2af4dfef`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 23.7 to 23.7 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 3.3 to 23.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/envoy
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 90 | 2 | 23.7 | 12 | 6 | [run](https://argusic.com/run/f4c75e2f-319b-48ec-a127-9b0e3189b77d) |
+| 2 | fail | 20 | n/a | 3.3 | 0 | 0 | [run](https://argusic.com/run/e4096ff4-1f92-41ae-a56f-4fbfd77ac031) |
 
 ## What was observed on a clean machine
 

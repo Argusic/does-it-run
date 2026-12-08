@@ -1,6 +1,6 @@
 # chrome-agent
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/captivus/chrome-agent, licensed MIT, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/chrome-agent
 - Test commit: `1dd4a60c43da15d950131216147e6e3a4121a3d2`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 12.2 to 12.2 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 2.9 to 12.2 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/chrome-agent
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 18 | 12.2 | 4 | 4 | [run](https://argusic.com/run/fb9986a8-f188-4d46-baea-23743b2ae03f) |
+| 2 | fail | 20 | n/a | 2.9 | 0 | 0 | [run](https://argusic.com/run/afe0f8e8-6707-4fc4-9e17-84577bbfecde) |
 
 ## What was observed on a clean machine
 

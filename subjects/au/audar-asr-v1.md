@@ -1,6 +1,6 @@
 # Audar-ASR-V1
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/AudarAI/Audar-ASR-V1, licensed Apache-2.0, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/audar-asr-v1
 - Test commit: `9751231eb7c5039441611626840465dab8878174`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 26.9 to 26.9 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 15.5 to 26.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/audar-asr-v1
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 26.2 | 26.9 | 7 | 7 | [run](https://argusic.com/run/842802a6-c3e7-4afd-92a9-504fe998e70d) |
+| 2 | fail | 20 | n/a | 15.5 | 0 | 0 | [run](https://argusic.com/run/4a8e0a5f-8924-45f7-9d68-4952547d9611) |
 
 ## What was observed on a clean machine
 

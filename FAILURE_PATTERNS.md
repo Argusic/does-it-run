@@ -1,25 +1,25 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 18070 observed error lines in 8154 valid runs of 4171 tested subjects (generated 2026-12-07).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 18294 observed error lines in 8269 valid runs of 4185 tested subjects (generated 2026-12-08).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
 | Pattern | Error lines | Share | Subjects affected |
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
-| Permission denied | 157 | 0.9% | 141 |
-| Missing system library or header | 949 | 5.3% | 483 |
-| Tool, runtime or component not installed | 3024 | 16.7% | 1837 |
-| Version mismatch | 1915 | 10.6% | 1298 |
-| Missing configuration or secret | 357 | 2.0% | 303 |
-| Source or download problem | 227 | 1.3% | 185 |
-| Network, timeout or service unreachable | 371 | 2.1% | 317 |
-| Dependency install or resolution failed | 2108 | 11.7% | 1385 |
-| Build or compile step failed | 741 | 4.1% | 581 |
-| The project's own tests failed | 2123 | 11.7% | 1175 |
-| Expected file or data not present | 295 | 1.6% | 258 |
-| Error inside the project's code | 205 | 1.1% | 175 |
-| Other | 5579 | 30.9% | 2379 |
+| Permission denied | 160 | 0.9% | 143 |
+| Missing system library or header | 960 | 5.2% | 487 |
+| Tool, runtime or component not installed | 3064 | 16.7% | 1856 |
+| Version mismatch | 1944 | 10.6% | 1311 |
+| Missing configuration or secret | 364 | 2.0% | 306 |
+| Source or download problem | 230 | 1.3% | 188 |
+| Network, timeout or service unreachable | 375 | 2.0% | 321 |
+| Dependency install or resolution failed | 2130 | 11.6% | 1402 |
+| Build or compile step failed | 747 | 4.1% | 586 |
+| The project's own tests failed | 2151 | 11.8% | 1185 |
+| Expected file or data not present | 299 | 1.6% | 260 |
+| Error inside the project's code | 206 | 1.1% | 176 |
+| Other | 5645 | 30.9% | 2400 |
 
 ## Port already in use
 
@@ -68,8 +68,8 @@ The tool or language version on the machine did not match what the project asks 
 Example runs:
 
 - 0ad, attempt 2: https://argusic.com/run/19c34cdc-acd7-4d8f-ba3a-b6f02169729a
+- 100x-engineer-skill, attempt 2: https://argusic.com/run/fcf35f14-dbe0-4a69-b4b0-1e586e20bd45
 - 1flowbase, attempt 2: https://argusic.com/run/70d3d497-1a0f-493c-96e6-2e761ee342bb
-- 2fa, attempt 1: https://argusic.com/run/db3afea5-6210-4ddd-8230-a4cab1f62053
 
 ## Missing configuration or secret
 
@@ -109,7 +109,7 @@ Example runs:
 
 - 1flowbase, attempt 2: https://argusic.com/run/70d3d497-1a0f-493c-96e6-2e761ee342bb
 - 1JPM, attempt 1: https://argusic.com/run/def113cd-8d61-4ecc-aeec-a9e8b915b0fa
-- 4gaBoards, attempt 1: https://argusic.com/run/0a378b5b-de92-4e0a-b039-d56d6bd9e645
+- 4chan-downloader, attempt 2: https://argusic.com/run/15ce9e93-9eaf-4638-bdd3-c02cc1d9fb80
 
 ## Build or compile step failed
 
@@ -127,9 +127,9 @@ The project's test suite stopped with failures on the clean machine.
 
 Example runs:
 
+- 100x-engineer-skill, attempt 1: https://argusic.com/run/f7a0e9eb-f87b-4fff-b677-8934e2c3ceb6
 - 33-js-concepts, attempt 1: https://argusic.com/run/e48e2ac6-2954-4ee0-8727-737d86014160
 - 4gaBoards, attempt 2: https://argusic.com/run/af7261ef-5680-4df7-ab4a-e9415ed44763
-- 500-AI-Agents-Projects, attempt 1: https://argusic.com/run/230540eb-50de-4c61-ba6a-419e3094649b
 
 ## Expected file or data not present
 
@@ -157,6 +157,6 @@ Error lines that fit none of the groups above.
 
 Example runs:
 
-- 0ad, attempt 2: https://argusic.com/run/a3f8b8d5-9983-4188-9476-ad481c6956eb
+- 0ad, attempt 2: https://argusic.com/run/19c34cdc-acd7-4d8f-ba3a-b6f02169729a
+- 100x-engineer-skill, attempt 1: https://argusic.com/run/f7a0e9eb-f87b-4fff-b677-8934e2c3ceb6
 - 1JPM, attempt 1: https://argusic.com/run/def113cd-8d61-4ecc-aeec-a9e8b915b0fa
-- 33-js-concepts, attempt 1: https://argusic.com/run/e48e2ac6-2954-4ee0-8727-737d86014160

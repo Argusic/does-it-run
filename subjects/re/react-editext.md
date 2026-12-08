@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/react-editext
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.1 to 2.1 minutes
+- Valid runs: 2; wall time 1.8 to 2.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/react-editext
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.5 | 2.1 | 0 | 0 | [run](https://argusic.com/run/f569d61a-d78c-4d82-874a-25c39382b737) |
+| 2 | pass | 100 | 0.5 | 1.8 | 0 | 0 | [run](https://argusic.com/run/384e3038-1bff-4e9e-a284-5934ea95fcdd) |
 
 ## What was observed on a clean machine
 

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/heh
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.4 to 3.4 minutes
+- Valid runs: 2; wall time 2.5 to 3.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/heh
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.5 | 3.4 | 1 | 1 | [run](https://argusic.com/run/787ee6d9-1d4d-4fd6-843d-f8d22678650a) |
+| 2 | pass | 100 | 2 | 2.5 | 0 | 0 | [run](https://argusic.com/run/3ba2a443-8988-4244-9b70-961b7ded10c7) |
 
 ## What was observed on a clean machine
 

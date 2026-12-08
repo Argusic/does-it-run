@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/caddyui
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 4 to 4 minutes
+- Valid runs: 2; wall time 4 to 9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/caddyui
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 4 | 0 | 0 | [run](https://argusic.com/run/ab84ff32-f9f8-44f6-9762-db1850db6236) |
+| 2 | pass | 100 | 5 | 9 | 0 | 0 | [run](https://argusic.com/run/86f3e79c-e0df-4654-9e7c-d984eb818fd4) |
 
 ## What was observed on a clean machine
 
