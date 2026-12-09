@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/pythonbuddy
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 5.8 to 5.8 minutes
+- Valid runs: 2; wall time 4.6 to 5.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/pythonbuddy
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 5.8 | 9 | 9 | [run](https://argusic.com/run/c8e4b3d3-abc9-4bbd-868c-fe88f581ee2c) |
+| 2 | pass | 100 | 4 | 4.6 | 4 | 4 | [run](https://argusic.com/run/47c7afb2-76f8-4c32-9c89-9f6ddf7ba416) |
 
 ## What was observed on a clean machine
 
@@ -35,5 +36,12 @@ Attempt 1:
 - 0.3 min: `astroid==2.4.2 imports removed 'imp' module`
 - 0.3 min: `pylint==2.6.0 incompatible with astroid>=2.15`
 - 0.5 min: `epylint DeprecationWarning on stderr triggers pylint_config check`
+
+Attempt 2:
+
+- 1 min: `greenlet and typed-ast C extensions fail to build: missing Python.h (python3-dev not installed)`
+- 0.5 min: `from pylint import epylint fails: removed in pylint 3.x+`
+- 1 min: `epylint writes DeprecationWarning to stderr; app raises Exception on any stderr`
+- 0.5 min: `Flask session serializes datetimes as timezone-aware UTC; naive datetime.now() causes TypeError in slow()`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

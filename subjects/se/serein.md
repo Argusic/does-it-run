@@ -1,6 +1,6 @@
 # Serein
 
-**Verdict: runs.** Argusic Score 97.5 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 58.8 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/Yinglianchun/Serein, licensed MIT, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/serein
 - Test commit: `4d40ac8f9abaea5eb5eeeb8e37825a7c0783eb3c`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 86.6 to 86.6 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 5.1 to 86.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/serein
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 97.5 | 40 | 86.6 | 8 | 7 | [run](https://argusic.com/run/f98f2054-41bd-4ec8-9417-865338e11448) |
+| 2 | fail | 20 | n/a | 5.1 | 0 | 0 | [run](https://argusic.com/run/df4eb5ca-8c32-4535-a3e0-8bf9efde0d59) |
 
 ## What was observed on a clean machine
 

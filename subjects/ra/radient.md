@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/radient
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 24.8 to 24.8 minutes
+- Valid runs: 2; wall time 7.5 to 24.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/radient
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 15 | 24.8 | 7 | 7 | [run](https://argusic.com/run/a25ef300-90e7-47b2-a764-bc99edd7e3aa) |
+| 2 | pass | 100 | 1.5 | 7.5 | 3 | 3 | [run](https://argusic.com/run/98a64dc7-d644-43a0-aa5e-2051ccf935f0) |
 
 ## What was observed on a clean machine
 
@@ -33,5 +34,11 @@ Attempt 1:
 - 1 min: `RDKitMoleculeVectorizer crashes on invalid SMILES from FDA dataset`
 - `DefaultVideoDemuxTransform cannot decode AAC/mp4 via librosa+soundfile`
 - `accelerate() fails: torch ONNX exporter incompatible with sentence-transformers BatchEncoding input`
+
+Attempt 2:
+
+- 5 min: `Graph vectorizer _vectorize returned list instead of single Vector, causing AttributeError on .putmeta()`
+- 1 min: `Text vectorizer __init__.py __all__ list missing commas, causing implicit string concatenation of class names`
+- 40 min: `Lazy import prompt_install uses input() which raises EOFError in non-interactive environments`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

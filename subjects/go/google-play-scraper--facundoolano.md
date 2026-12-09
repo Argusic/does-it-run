@@ -4,7 +4,7 @@
 
 Project: https://github.com/facundoolano/google-play-scraper, licensed MIT, written in JavaScript.
 
-Evidence and recordings: https://argusic.com/subject/google-play-scraper
+Evidence and recordings: https://argusic.com/run/74ddee63-69f9-4ea1-b680-4696de27b210
 
 ## Pinned environment
 

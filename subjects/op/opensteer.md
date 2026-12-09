@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/opensteer
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 1.4 to 1.4 minutes
+- Valid runs: 2; wall time 1.4 to 1.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/opensteer
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 3 | 1.4 | 4 | 4 | [run](https://argusic.com/run/90b5091a-8e81-4b7c-ac9d-7e9653d69806) |
+| 2 | pass with mocks | 92 | 1.5 | 1.4 | 0 | 0 | [run](https://argusic.com/run/d9f63af3-2d5a-4dcd-b9d8-e55335a4d16a) |
 
 ## What was observed on a clean machine
 

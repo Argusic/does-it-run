@@ -1,0 +1,33 @@
+# WSM
+
+**Verdict: could not verify.** Argusic Score 20 of 100 (the mean of the recorded run scores; a timeout is not scored).
+
+Project: https://github.com/mxhm11cr/WSM, licensed Apache-2.0, written in C++.
+
+Evidence and recordings: https://argusic.com/subject/wsm
+
+## Pinned environment
+
+- Project commit: `92e4b99a743180aa0626fb4958c50ef61bf4d278`
+- Test commit: `92e4b99a743180aa0626fb4958c50ef61bf4d278`
+- Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
+- Worker type: cpu
+- Test depth: run with mocked services, no run possible
+- Valid runs: 2; wall time 4.1 to 10.3 minutes
+- Methodology: version 1.4, https://argusic.com/methodology
+
+## Runs
+
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
+|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 0.3 | 4.1 | 2 | 2 | [run](https://argusic.com/run/ccba386c-6324-43bc-a0ac-3fe1c02018da) |
+| 2 | fail | 20 | n/a | 10.3 | 0 | 0 | [run](https://argusic.com/run/3df9ec2b-046f-445d-9162-f17e3503f353) |
+
+## What was observed on a clean machine
+
+Attempt 1:
+
+- 0.3 min: `Missing Windows headers (windows.h, winsock2.h, WinHvPlatform, dxgi, dcomp, d3d11, user32, etc.) required by all C++ source files , not available on Linux and mingw-w64 cross-compiler cannot be installed without root`
+- `Missing WebView2 SDK in third_party/webview2/ required by WsmManager target`
+
+These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

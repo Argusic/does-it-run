@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/phulp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.6 to 2.6 minutes
+- Valid runs: 2; wall time 2.6 to 4.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/phulp
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 2.6 | 2 | 2 | [run](https://argusic.com/run/934b0db6-a0c5-4b53-bd56-b8fa655c91eb) |
+| 2 | pass | 100 | 3 | 4.1 | 7 | 7 | [run](https://argusic.com/run/70ed720c-7de1-4d71-a43e-c4fa58d41db4) |
 
 ## What was observed on a clean machine
 
@@ -28,5 +29,15 @@ Attempt 1:
 
 - 1 min: `PHP not installed in container`
 - 1 min: `PHPUnit 5.7 incompatible with PHP 8.3`
+
+Attempt 2:
+
+- 0.5 min: `PHP not installed in container`
+- 0.5 min: `php not on PATH for subprocesses spawned by Phulp exec()`
+- 0.5 min: `phpcs 3.4.2 syntax error on PHP 8.5 ($arg{0} removed)`
+- 0.5 min: `phpunit 5.7.27 fatal errors on PHP 8.5 (private final methods, GLOBALS ref)`
+- 0.5 min: `PHPUnit_Framework_TestCase not found in PHPUnit 9`
+- 0.5 min: `@expectedException annotations not supported in PHPUnit 9`
+- 0.3 min: `setMethods() deprecated in PHPUnit 9`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

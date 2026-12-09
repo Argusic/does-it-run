@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/freebucks-proxy
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 5.9 to 5.9 minutes
+- Valid runs: 2; wall time 5.8 to 5.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,14 @@ Evidence and recordings: https://argusic.com/subject/freebucks-proxy
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 5.9 | 0 | 0 | [run](https://argusic.com/run/0bdc7690-942b-4bf4-b800-130aa8bc788c) |
+| 2 | pass | 100 | 6 | 5.8 | 3 | 3 | [run](https://argusic.com/run/b542a2af-25dd-47c3-bbbe-38a505100aeb) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 3 min: `Go 1.26 not pre-installed`
+- `Frontend svelte-check out of memory (container RAM limit)`
+- 2 min: `Node.js 18 too old for tailwindcss native bindings`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

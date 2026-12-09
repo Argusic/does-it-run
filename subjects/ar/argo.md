@@ -1,6 +1,6 @@
 # argo
 
-**Verdict: runs.** Argusic Score 98.2 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 99.1 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/taxueseek/argo, licensed Apache-2.0, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/argo
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 60.5 to 60.5 minutes
+- Valid runs: 2; wall time 39.3 to 60.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/argo
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 98.18 | 65 | 60.5 | 11 | 10 | [run](https://argusic.com/run/ff37f4aa-0436-41cb-acf6-ecf3c13feb58) |
+| 2 | pass | 100 | 12 | 39.3 | 4 | 4 | [run](https://argusic.com/run/f0628e84-4422-4405-a9b1-dbf50ce783b4) |
 
 ## What was observed on a clean machine
 
@@ -37,5 +38,12 @@ Attempt 1:
 - 12 min: `test_funnel/test_race_fast_budget/test_lowlevel_smoke failed after installing rapidfuzz: fuzzy near-dup layer auto-enabled and collapsed template rows differing only by index`
 - 5 min: `test_local_image 5 tests failed: FileNotFoundError 'swiftc' (Vision helper needs macOS)`
 - 2 min: `health_check.py --all reports 0/18 local engines available (anti-bot, HTTP 302/400/422/429, redirect loop)`
+
+Attempt 2:
+
+- 1 min: `pip3 install pyyaml blocked by PEP 668 (external environment)`
+- `5 pre-existing test failures unrelated to install`
+- 3 min: `Optional dependencies missing: curl_cffi, rapidfuzz, numpy, bs4, lxml, pillow`
+- `18 health-check local engines all unavailable (expected without API keys)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

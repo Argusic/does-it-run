@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/kanban-tui
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 5 to 5 minutes
+- Valid runs: 2; wall time 3.1 to 5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/kanban-tui
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 5 | 2 | 2 | [run](https://argusic.com/run/3a97f564-ee5b-4c66-a560-5840c3762c4a) |
+| 2 | pass | 100 | 0.5 | 3.1 | 1 | 1 | [run](https://argusic.com/run/b3ce9521-5f84-45c0-866d-4d2595dddbfe) |
 
 ## What was observed on a clean machine
 
@@ -28,5 +29,9 @@ Attempt 1:
 
 - 4 min: `uv not installed in container; system pip blocked by PEP 668 externally-managed-environment`
 - 5 min: `14 test failures + 2 collection errors: ModuleNotFoundError atlassian (jira extra not in dev group), skills/mcp command test failures (pycli-mcp missing), test_config.py import errors`
+
+Attempt 2:
+
+- 0.5 min: `Missing optional dependencies atlassian-python-api (jira backend) and pycli-mcp (mcp server)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

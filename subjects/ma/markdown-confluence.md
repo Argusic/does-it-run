@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/markdown-confluence
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 8.7 to 8.7 minutes
+- Valid runs: 2; wall time 3.6 to 8.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/markdown-confluence
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 8.7 | 3 | 3 | [run](https://argusic.com/run/3925f13f-022a-44ca-a0e0-452447387a6d) |
+| 2 | pass | 100 | 0.3 | 3.6 | 0 | 0 | [run](https://argusic.com/run/67fd9782-fe5a-489e-b80b-c32cdbb8c564) |
 
 ## What was observed on a clean machine
 

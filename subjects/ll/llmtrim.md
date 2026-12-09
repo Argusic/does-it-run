@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/llmtrim
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 12 to 12 minutes
+- Valid runs: 2; wall time 12 to 15.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/llmtrim
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 12 | 2 | 2 | [run](https://argusic.com/run/883c5519-1d50-4659-84d3-4082cfb2398e) |
+| 2 | pass | 100 | 2 | 15.7 | 0 | 0 | [run](https://argusic.com/run/e1583434-9557-471d-92d1-d60aecd3455a) |
 
 ## What was observed on a clean machine
 

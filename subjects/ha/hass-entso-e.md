@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/hass-entso-e
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 40.4 to 40.4 minutes
+- Valid runs: 2; wall time 10.2 to 40.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/hass-entso-e
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 45 | 40.4 | 4 | 4 | [run](https://argusic.com/run/74b0af70-5fb6-4d1c-a542-17f267467994) |
+| 2 | pass with mocks | 92 | 10 | 10.2 | 1 | 1 | [run](https://argusic.com/run/6883862e-d715-461d-8732-b8392be1e45e) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,9 @@ Attempt 1:
 - 6 min: `HA crash: aiodns 3.2.0 + pycares 5.2.1 TypeError Channel.getaddrinfo() on DNS resolution`
 - 10 min: `HA default_config can not build/install C-extension deps (pyspeex-noise, netifaces, mutagen, libturbojpeg) because Python.h and system libs are missing without root`
 - 8 min: `test_be_15M_avg failed: parser did not fill sparse 15-min period hours into hourly buckets (expected 36.30 at 00:00-02:00; got 38.94 and missing keys)`
+
+Attempt 2:
+
+- 10 min: `Test file test_api_client.py had Windows-style path separators (\, ..\) and broken imports preventing execution on Linux`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.
