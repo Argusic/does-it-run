@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/release-downloader
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.2 to 3.2 minutes
+- Valid runs: 2; wall time 1.7 to 3.2 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/release-downloader
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.3 | 3.2 | 1 | 1 | [run](https://argusic.com/run/05ced52c-4bff-4377-950a-8bbd9092d9bb) |
+| 2 | pass | 100 | 0.8 | 1.7 | 0 | 0 | [run](https://argusic.com/run/7640fe98-44b6-4dd9-81b2-2ca759a8a84e) |
 
 ## What was observed on a clean machine
 

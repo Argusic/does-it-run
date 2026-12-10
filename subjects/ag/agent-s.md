@@ -2,7 +2,7 @@
 
 **Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/simular-ai/Agent-S, licensed Apache-2.0, written in Python.
+Project: https://github.com/simular-ai/Agent-S, licensed Apache-2.0, written in Swift.
 
 Evidence and recordings: https://argusic.com/subject/agent-s
 

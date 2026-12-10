@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/hikvision-client
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 2.6 to 2.6 minutes
+- Valid runs: 2; wall time 0.9 to 2.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/hikvision-client
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0.5 | 2.6 | 0 | 0 | [run](https://argusic.com/run/6a3f2eb5-8bcc-4748-aa48-71e6b3813372) |
+| 2 | pass with mocks | 92 | 0.17 | 0.9 | 0 | 0 | [run](https://argusic.com/run/76d8df78-5743-48ef-9b6d-2b1328793729) |
 
 ## What was observed on a clean machine
 

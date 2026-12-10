@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/event-management
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 24.7 to 24.7 minutes
+- Valid runs: 2; wall time 19.6 to 24.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/event-management
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1.5 | 24.7 | 5 | 5 | [run](https://argusic.com/run/e1000325-9d49-4606-bd89-90580ed23c94) |
+| 2 | pass | 100 | 19 | 19.6 | 5 | 5 | [run](https://argusic.com/run/fd1c7369-b6c4-4b2a-ae63-56eb4f84522a) |
 
 ## What was observed on a clean machine
 
@@ -31,5 +32,13 @@ Attempt 1:
 - 7 min: `FrankenPHP PHP CLI has seccomp sandbox (level 2) blocking network connections`
 - 1 min: `session_start(): Session cannot be started after headers have already been sent in index.php`
 - 4 min: `MariaDB server kept crashing in background mode due to stale PID files`
+
+Attempt 2:
+
+- 3 min: `No PHP interpreter available in container`
+- 6 min: `No MySQL/MariaDB server available`
+- 2 min: `PHP binary lacked session extension`
+- 4 min: `PHP cli-server blocked by pmmpthread compiled extension`
+- 1 min: `Database connection config used localhost (Unix socket) but socket path differed`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

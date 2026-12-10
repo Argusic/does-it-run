@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 91 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/timescale/pg-aiguide, licensed Apache-2.0, written in TypeScript.
+Project: https://github.com/timescale/pg-aiguide, licensed Apache-2.0, written in Python.
 
 Evidence and recordings: https://argusic.com/subject/pg-aiguide
 

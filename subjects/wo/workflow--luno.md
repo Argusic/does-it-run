@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/run/21b4b4e6-9f04-4c13-af61-0743ce7
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 4.3 to 4.3 minutes
+- Valid runs: 2; wall time 2.1 to 4.3 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,12 @@ Evidence and recordings: https://argusic.com/run/21b4b4e6-9f04-4c13-af61-0743ce7
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 4.3 | 0 | 0 | [run](https://argusic.com/run/21b4b4e6-9f04-4c13-af61-0743ce7c073f) |
+| 2 | pass | 100 | 1.5 | 2.1 | 1 | 1 | [run](https://argusic.com/run/fba8badf-da19-448a-a0b3-8fdae6fb28cf) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 1.5 min: `Go not installed in environment`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

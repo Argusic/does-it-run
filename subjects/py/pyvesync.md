@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/pyvesync
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 8.4 to 8.4 minutes
+- Valid runs: 2; wall time 3 to 8.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/pyvesync
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 3 | 8.4 | 5 | 5 | [run](https://argusic.com/run/5ad66907-ec53-4e7e-b322-015ce7e4f24f) |
+| 2 | pass with mocks | 92 | 2 | 3 | 0 | 0 | [run](https://argusic.com/run/124b6786-f0f2-4486-b526-3e946a60ffe0) |
 
 ## What was observed on a clean machine
 

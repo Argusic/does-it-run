@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/go-movies
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 20.2 to 20.2 minutes
+- Valid runs: 2; wall time 9.5 to 20.2 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/go-movies
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 20.2 | 4 | 4 | [run](https://argusic.com/run/ad655d85-859e-494f-899c-cd164b6f3652) |
+| 2 | pass | 100 | 7 | 9.5 | 2 | 2 | [run](https://argusic.com/run/eb73d226-5555-4200-b95a-8b599fa227d0) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,10 @@ Attempt 1:
 - `config/app.go missing (only app.go.backup present)`
 - 1 min: `Package resolution failed: go_movies/config not found under GOROOT`
 - 3 min: `Redis not installed in container`
+
+Attempt 2:
+
+- 2 min: `Go compiler (golang) not installed in container`
+- 3 min: `Redis not available`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

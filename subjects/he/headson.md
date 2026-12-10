@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/headson
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.9 to 2.9 minutes
+- Valid runs: 2; wall time 2.9 to 5.5 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,14 @@ Evidence and recordings: https://argusic.com/subject/headson
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 2.9 | 0 | 0 | [run](https://argusic.com/run/e7875536-baaf-4bdc-9e32-e5b7b2c25ef3) |
+| 2 | pass | 100 | 11 | 5.5 | 3 | 3 | [run](https://argusic.com/run/efe9e5d7-dd97-4273-9ded-b82b2e1e30f2) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 1 min: `No Rust toolchain pre-installed in container`
+- 1 min: `PEP 668 prevented direct pip install of maturin`
+- 1 min: `maturin develop failed due to --group flag unsupported by pip 24.0`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

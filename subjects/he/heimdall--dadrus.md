@@ -1,6 +1,6 @@
 # heimdall
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/dadrus/heimdall, licensed Apache-2.0, written in Go.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/run/fd3872a7-74ee-46fb-bb66-7c3dd0d
 - Test commit: `4e12733a8e35cd690030e3d4c62583e1a60331c8`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 32.1 to 32.1 minutes
+- Test depth: real run, run with mocked services
+- Valid runs: 2; wall time 9.6 to 32.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/run/fd3872a7-74ee-46fb-bb66-7c3dd0d
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 32.1 | 2 | 2 | [run](https://argusic.com/run/fd3872a7-74ee-46fb-bb66-7c3dd0d6586e) |
+| 2 | pass with mocks | 92 | 38 | 9.6 | 0 | 0 | [run](https://argusic.com/run/150c8dc9-4fb2-424b-af2b-ba961ea9bb9c) |
 
 ## What was observed on a clean machine
 

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/wireguard-vanity-keygen
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 5.8 to 5.8 minutes
+- Valid runs: 2; wall time 2.2 to 5.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/wireguard-vanity-keygen
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2.5 | 5.8 | 1 | 1 | [run](https://argusic.com/run/6d738443-fe97-4ad3-a7b1-1bc9597f7f1a) |
+| 2 | pass | 100 | 0.5 | 2.2 | 0 | 0 | [run](https://argusic.com/run/ad7c2e33-a9f9-4e75-ba3a-6e72a794772b) |
 
 ## What was observed on a clean machine
 

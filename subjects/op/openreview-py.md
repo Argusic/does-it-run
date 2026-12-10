@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/openreview-py
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 15.7 to 15.7 minutes
+- Valid runs: 2; wall time 2.6 to 15.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/openreview-py
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0.15 | 15.7 | 0 | 0 | [run](https://argusic.com/run/3611e936-d312-457d-918a-ecf6c5827401) |
+| 2 | pass with mocks | 92 | 1.5 | 2.6 | 0 | 0 | [run](https://argusic.com/run/2cf42869-aeef-45f8-bbfe-03ca010e9c89) |
 
 ## What was observed on a clean machine
 

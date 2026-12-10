@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/run/46fb186e-8757-4830-861c-b8c422e
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 24.6 to 24.6 minutes
+- Valid runs: 2; wall time 8.4 to 24.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/run/46fb186e-8757-4830-861c-b8c422e
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 23.4 | 24.6 | 7 | 7 | [run](https://argusic.com/run/46fb186e-8757-4830-861c-b8c422e01abc) |
+| 2 | pass | 100 | 0.43 | 8.4 | 5 | 5 | [run](https://argusic.com/run/8651cd32-2ed2-4617-a317-aef0f3fa2c5a) |
 
 ## What was observed on a clean machine
 
@@ -33,5 +34,13 @@ Attempt 1:
 - 1 min: `.toSorted() transpiled incorrectly by esbuild in vitest pipeline`
 - `128 store tests fail because isCommunity() returns true, disabling all PRO features (calendars, resources, baselines, undo/redo, autoscheduling, critical path, groupBy, split tasks, rollups, unscheduled tasks, history, WBS, clipboard)`
 - `Dev server fails with EMFILE (too many open files) in container`
+
+Attempt 2:
+
+- 0.5 min: `TypeError: Invalid value used in weak set , vitest workspace root resolution`
+- 2 min: `links.map(...).toSorted is not a function , Node 18 lacks ES2023 Array.toSorted`
+- 1 min: `Failed to load url wx-lib-state , missing package alias for vitest`
+- 1 min: `Failed to load url ../src/pro/ResourceDataTree , PRO modules missing in community edition`
+- 5 min: `134 PRO feature tests fail , resources, history, calendaring, split tasks, critical path, wbs, groups, rollups, baselines, clipboard, autoscheduling, undo/redo are all PRO-only features disabled by isCommunity() returning true`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

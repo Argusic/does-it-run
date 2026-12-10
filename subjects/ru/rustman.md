@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/rustman
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 17.7 to 17.7 minutes
+- Valid runs: 2; wall time 17.2 to 17.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/rustman
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 10 | 17.7 | 1 | 1 | [run](https://argusic.com/run/bf41d631-8d5f-4a78-92f8-633d6dbc9aef) |
+| 2 | pass | 100 | 12 | 17.2 | 0 | 0 | [run](https://argusic.com/run/86fbd6f7-09af-4934-b22b-34177899c890) |
 
 ## What was observed on a clean machine
 

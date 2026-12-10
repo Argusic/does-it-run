@@ -2,7 +2,7 @@
 
 **Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/veristack-ai/id-document-verification-api-python, licensed MIT, written in JavaScript.
+Project: https://github.com/veristack-ai/id-document-verification-api-python, licensed MIT, written in Python.
 
 Evidence and recordings: https://argusic.com/subject/id-document-verification-api-python
 
