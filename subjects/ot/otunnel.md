@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/otunnel
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.6 to 2.6 minutes
+- Valid runs: 2; wall time 2.6 to 3.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/otunnel
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 6 | 2.6 | 1 | 1 | [run](https://argusic.com/run/fe871c2e-59b9-4f24-95ee-b07f12b0a5ef) |
+| 2 | pass | 100 | 1.5 | 3.1 | 0 | 0 | [run](https://argusic.com/run/cfa43d00-6af3-4aa5-a3a9-8dfcb3346427) |
 
 ## What was observed on a clean machine
 

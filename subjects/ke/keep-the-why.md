@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/keep-the-why
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.6 to 3.6 minutes
+- Valid runs: 2; wall time 1.4 to 3.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/keep-the-why
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 3.6 | 0 | 0 | [run](https://argusic.com/run/1f136982-17d4-49d5-b551-713dee9571b4) |
+| 2 | pass | 100 | 6 | 1.4 | 0 | 0 | [run](https://argusic.com/run/18670eac-4377-42b4-b950-2f5080ba7230) |
 
 ## What was observed on a clean machine
 

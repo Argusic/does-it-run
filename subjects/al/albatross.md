@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/albatross
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 17.6 to 17.6 minutes
+- Valid runs: 2; wall time 7.7 to 17.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/albatross
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 15 | 17.6 | 3 | 3 | [run](https://argusic.com/run/46cb0e07-61c9-4661-a596-6a0a86df27e7) |
+| 2 | pass | 100 | 4.5 | 7.7 | 0 | 0 | [run](https://argusic.com/run/23119799-e8a6-4748-b813-669e13aee00c) |
 
 ## What was observed on a clean machine
 

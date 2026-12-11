@@ -1,25 +1,25 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 18621 observed error lines in 8466 valid runs of 4214 tested subjects (generated 2026-12-10).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 18823 observed error lines in 8563 valid runs of 4231 tested subjects (generated 2026-12-11).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
 | Pattern | Error lines | Share | Subjects affected |
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
-| Permission denied | 163 | 0.9% | 145 |
-| Missing system library or header | 971 | 5.2% | 488 |
-| Tool, runtime or component not installed | 3119 | 16.7% | 1878 |
-| Version mismatch | 1987 | 10.7% | 1334 |
-| Missing configuration or secret | 370 | 2.0% | 311 |
-| Source or download problem | 235 | 1.3% | 192 |
-| Network, timeout or service unreachable | 380 | 2.0% | 323 |
-| Dependency install or resolution failed | 2175 | 11.7% | 1426 |
-| Build or compile step failed | 756 | 4.1% | 593 |
-| The project's own tests failed | 2188 | 11.8% | 1199 |
-| Expected file or data not present | 302 | 1.6% | 263 |
-| Error inside the project's code | 212 | 1.1% | 182 |
-| Other | 5744 | 30.8% | 2428 |
+| Permission denied | 164 | 0.9% | 145 |
+| Missing system library or header | 982 | 5.2% | 491 |
+| Tool, runtime or component not installed | 3159 | 16.8% | 1895 |
+| Version mismatch | 2014 | 10.7% | 1346 |
+| Missing configuration or secret | 374 | 2.0% | 314 |
+| Source or download problem | 236 | 1.3% | 193 |
+| Network, timeout or service unreachable | 383 | 2.0% | 325 |
+| Dependency install or resolution failed | 2196 | 11.7% | 1436 |
+| Build or compile step failed | 764 | 4.1% | 600 |
+| The project's own tests failed | 2215 | 11.8% | 1212 |
+| Expected file or data not present | 305 | 1.6% | 265 |
+| Error inside the project's code | 214 | 1.1% | 184 |
+| Other | 5798 | 30.8% | 2442 |
 
 ## Port already in use
 
@@ -149,7 +149,7 @@ Example runs:
 
 - 500-AI-Agents-Projects, attempt 1: https://argusic.com/run/230540eb-50de-4c61-ba6a-419e3094649b
 - agenticsecurity, attempt 2: https://argusic.com/run/457ea4f0-16a9-4752-bb25-1312da3ccfa5
-- agentset, attempt 2: https://argusic.com/run/0891f4ce-3494-4a09-bce4-0f6d666394fd
+- agents-aea, attempt 2: https://argusic.com/run/90de5d47-14b5-49eb-9800-23039c972f17
 
 ## Other
 

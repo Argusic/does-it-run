@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/portable-hermes-agent
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 19 to 19 minutes
+- Valid runs: 2; wall time 19 to 43.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/portable-hermes-agent
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 19 | 3 | 3 | [run](https://argusic.com/run/da8f1f20-6dac-4365-91d1-f69409ad4564) |
+| 2 | pass | 100 | 0.4 | 43.6 | 0 | 0 | [run](https://argusic.com/run/f62b6515-b1c2-422c-8dba-c7b95c365e8c) |
 
 ## What was observed on a clean machine
 

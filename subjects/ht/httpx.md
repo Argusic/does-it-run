@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/httpx
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 33.2 to 33.2 minutes
+- Valid runs: 2; wall time 33.2 to 48.1 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/httpx
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 30 | 33.2 | 4 | 4 | [run](https://argusic.com/run/c459cc72-372d-4603-80df-fd5268686868) |
+| 2 | pass | 100 | 48 | 48.1 | 6 | 6 | [run](https://argusic.com/run/1ef8764b-dcd4-4fc3-9019-d5a2cb88282c) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,14 @@ Attempt 1:
 - 4 min: `Missing zlib, psych, fiddle, readline C extensions - zlib.h, yaml.h, ffi.h, readline.h headers absent`
 - 2 min: `ruby-filemagic 0.7.3 gem requires libmagic shared library and headers`
 - 14 min: `Full test suite 528 failures, 90 errors - nghttpx proxy returning 502 Bad Gateway (https://nghttp2.org/httpbin unreachable)`
+
+Attempt 2:
+
+- 5 min: `Ruby 3.2 not installed in container`
+- 1 min: `Missing libyaml-0.so.2 for psych.so extension`
+- 1 min: `Missing libncurses.so.6 for readline extension`
+- 2 min: `Missing ruby3.2-dev headers for native extension compilation`
+- 2 min: `ruby-filemagic native extension failed: missing libmagic`
+- 1 min: `nghttp2.org/httpbin returning 502`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

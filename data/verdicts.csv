@@ -61,7 +61,7 @@ agent-autoloop,agent-autoloop,runs,2026-11-04,2,60,https://github.com/KKKKhazix/
 agent-beacon,agent-beacon,runs,2026-11-09,2,96,https://github.com/Asymptote-Labs/agent-beacon,https://argusic.com/subject/agent-beacon
 agent-browser,agent-browser,runs,2026-11-01,2,100,https://github.com/vercel-labs/agent-browser,https://argusic.com/subject/agent-browser
 agent-browser-cli,agent-browser-cli,runs,2026-11-24,2,96,https://github.com/sleepinginsummer/agent-browser-cli,https://argusic.com/subject/agent-browser-cli
-agent-browser-mcp--335234131,agent-browser-mcp,runs with mocks,2026-10-28,1,92,https://github.com/335234131/agent-browser-mcp,https://argusic.com/run/a45f43d8-6b75-4e8f-af25-471e06de2c81
+agent-browser-mcp--335234131,agent-browser-mcp,runs with mocks,2026-12-10,2,92,https://github.com/335234131/agent-browser-mcp,https://argusic.com/run/a45f43d8-6b75-4e8f-af25-471e06de2c81
 agent-browser-mcp--azheyc,agent-browser-mcp,runs with mocks,2026-11-01,2,86,https://github.com/Azheyc/agent-browser-mcp,https://argusic.com/run/a172ad66-1c8a-4f8e-b951-4be3aea6348f
 agent-chrome-relay,agent-chrome-relay,runs,2026-10-26,1,100,https://github.com/aindeev/agent-chrome-relay,https://argusic.com/subject/agent-chrome-relay
 agent-deck,agent-deck,runs,2026-09-19,2,96,https://github.com/asheshgoplani/agent-deck,https://argusic.com/subject/agent-deck
@@ -91,10 +91,10 @@ agent-sprite-forge,agent-sprite-forge,runs,2026-11-07,2,60,https://github.com/0x
 agent-starter-pack,agent-starter-pack,runs,2026-09-28,2,90,https://github.com/GoogleCloudPlatform/agent-starter-pack,https://argusic.com/subject/agent-starter-pack
 agent-toolkit,agent-toolkit,runs,2026-11-11,2,90,https://github.com/softaworks/agent-toolkit,https://argusic.com/subject/agent-toolkit
 agent-toolkit-for-aws,agent-toolkit-for-aws,runs,2026-11-09,2,82,https://github.com/aws/agent-toolkit-for-aws,https://argusic.com/subject/agent-toolkit-for-aws
-agent-traffic-analytics,agent-traffic-analytics,runs,2026-12-06,1,100,https://github.com/tartini-ai/agent-traffic-analytics,https://argusic.com/subject/agent-traffic-analytics
+agent-traffic-analytics,agent-traffic-analytics,runs,2026-12-10,2,96.7,https://github.com/tartini-ai/agent-traffic-analytics,https://argusic.com/subject/agent-traffic-analytics
 agent-ui,agent-ui,could not verify,2026-10-05,2,80,https://github.com/agno-agi/agent-ui,https://argusic.com/subject/agent-ui
 agent-video-toolkit,agent-video-toolkit,runs,2026-11-30,2,100,https://github.com/digitalsamba/agent-video-toolkit,https://argusic.com/subject/agent-video-toolkit
-agent-workspace-linux,agent-workspace-linux,runs,2026-10-31,1,100,https://github.com/agent-sh/agent-workspace-linux,https://argusic.com/subject/agent-workspace-linux
+agent-workspace-linux,agent-workspace-linux,runs,2026-12-11,2,100,https://github.com/agent-sh/agent-workspace-linux,https://argusic.com/subject/agent-workspace-linux
 agentacct,agentacct,runs,2026-11-22,2,100,https://github.com/mikehasa/agentacct,https://argusic.com/subject/agentacct
 agentao,agentao,runs,2026-12-07,2,100,https://github.com/jin-bo/agentao,https://argusic.com/subject/agentao
 agentbox,agentbox,runs,2026-11-25,2,100,https://github.com/madarco/agentbox,https://argusic.com/subject/agentbox
@@ -107,7 +107,7 @@ agentfs-claude,agentfs-claude,runs,2026-12-07,2,100,https://github.com/run-llama
 agentgateway,agentgateway,could not verify,2026-09-29,2,,https://github.com/agentgateway/agentgateway,https://argusic.com/subject/agentgateway
 agentic-security,agentic_security,runs,2026-11-12,2,100,https://github.com/msoedov/agentic_security,https://argusic.com/subject/agentic-security
 agentic-awesome-skills,agentic-awesome-skills,runs,2026-11-01,2,95.7,https://github.com/sickn33/agentic-awesome-skills,https://argusic.com/subject/agentic-awesome-skills
-agentic-os,agentic-os,runs,2026-10-29,1,100,https://github.com/KbWen/agentic-os,https://argusic.com/subject/agentic-os
+agentic-os,agentic-os,runs,2026-12-10,2,100,https://github.com/KbWen/agentic-os,https://argusic.com/subject/agentic-os
 agentica,agentica,runs,2026-12-05,2,100,https://github.com/shibing624/agentica,https://argusic.com/subject/agentica
 agenticos,agenticos,runs,2026-11-23,2,96,https://github.com/vstorm-co/agenticos,https://argusic.com/subject/agenticos
 agenticx,AgenticX,could not verify,2026-10-19,2,20,https://github.com/DemonDamon/AgenticX,https://argusic.com/subject/agenticx
@@ -120,7 +120,7 @@ agents--astronomer,agents,runs,2026-12-02,2,96,https://github.com/astronomer/age
 agents--rivet-dev,agents,runs,2026-11-14,2,56.7,https://github.com/rivet-dev/agents,https://argusic.com/run/196d3a61-80b5-446c-ad66-eb86c7424755
 agents--scarletkc,agents,runs with mocks,2026-10-29,1,92,https://github.com/scarletkc/agents,https://argusic.com/run/28618f01-d398-46d3-be62-31efb3c8080e
 agents--wshobson,agents,runs,2026-09-21,3,98.7,https://github.com/wshobson/agents,https://argusic.com/run/876142a8-feb6-4768-bd6d-e260d708114c
-agents-aea,agents-aea,runs with mocks,2026-11-28,1,92,https://github.com/fetchai/agents-aea,https://argusic.com/subject/agents-aea
+agents-aea,agents-aea,runs with mocks,2026-12-11,2,92,https://github.com/fetchai/agents-aea,https://argusic.com/subject/agents-aea
 agents-cli,agents-cli,runs with mocks,2026-09-06,2,86,https://github.com/google/agents-cli,https://argusic.com/subject/agents-cli
 agents-universe,agents-universe,runs with mocks,2026-11-20,2,56,https://github.com/agents-universe/agents-universe,https://argusic.com/subject/agents-universe
 agentscope-java,agentscope-java,runs,2026-11-06,2,96,https://github.com/agentscope-ai/agentscope-java,https://argusic.com/subject/agentscope-java
@@ -146,7 +146,7 @@ ai-development-patterns,ai-development-patterns,runs,2026-11-23,2,100,https://gi
 ai-draw,ai-draw,runs,2026-11-20,2,60,https://github.com/bugkeep/ai-draw,https://argusic.com/subject/ai-draw
 ai-engineering-coach,AI-Engineering-Coach,runs,2026-11-08,2,96,https://github.com/microsoft/AI-Engineering-Coach,https://argusic.com/subject/ai-engineering-coach
 ai-engineering-from-scratch,ai-engineering-from-scratch,runs,2026-09-21,4,100,https://github.com/rohitg00/ai-engineering-from-scratch,https://argusic.com/subject/ai-engineering-from-scratch
-ai-fomo-skills,ai-fomo-skills,runs,2026-10-28,1,100,https://github.com/vincelele/ai-fomo-skills,https://argusic.com/subject/ai-fomo-skills
+ai-fomo-skills,ai-fomo-skills,runs,2026-12-10,2,60,https://github.com/vincelele/ai-fomo-skills,https://argusic.com/subject/ai-fomo-skills
 ai-gateway,ai-gateway,runs,2026-12-07,2,96,https://github.com/ferro-labs/ai-gateway,https://argusic.com/subject/ai-gateway
 ai-git-bot,ai-git-bot,runs,2026-11-21,1,100,https://github.com/tmseidel/ai-git-bot,https://argusic.com/subject/ai-git-bot
 ai-goofish-monitor,ai-goofish-monitor,runs with mocks,2026-09-22,3,92,https://github.com/Usagi-org/ai-goofish-monitor,https://argusic.com/subject/ai-goofish-monitor
@@ -178,17 +178,18 @@ aipex,AIPex,runs,2026-11-16,2,100,https://github.com/AIPexStudio/AIPex,https://a
 airanime,airAnime,runs,2026-12-03,2,91,https://github.com/txperl/airAnime,https://argusic.com/subject/airanime
 airrecord,airrecord,runs,2026-12-07,2,96,https://github.com/sirupsen/airrecord,https://argusic.com/subject/airrecord
 aisearch-openai-rag-audio,aisearch-openai-rag-audio,runs with mocks,2026-11-25,2,92,https://github.com/Azure-Samples/aisearch-openai-rag-audio,https://argusic.com/subject/aisearch-openai-rag-audio
-aisix,aisix,runs,2026-11-28,1,100,https://github.com/api7/aisix,https://argusic.com/subject/aisix
+aisix,aisix,runs,2026-12-10,2,96,https://github.com/api7/aisix,https://argusic.com/subject/aisix
 aislop,aislop,runs,2026-11-22,2,100,https://github.com/scanaislop/aislop,https://argusic.com/subject/aislop
 aisoc,AiSOC,runs,2026-11-06,2,94,https://github.com/beenuar/AiSOC,https://argusic.com/subject/aisoc
 aiwg,aiwg,runs,2026-11-30,2,60,https://github.com/jmagly/aiwg,https://argusic.com/subject/aiwg
-akena-watch,akena-watch,runs,2026-11-28,1,100,https://github.com/xic17/akena-watch,https://argusic.com/subject/akena-watch
+akena-watch,akena-watch,runs,2026-12-10,2,100,https://github.com/xic17/akena-watch,https://argusic.com/subject/akena-watch
 aktools,aktools,runs,2026-11-14,2,100,https://github.com/akfamily/aktools,https://argusic.com/subject/aktools
-albatross,Albatross,runs,2026-10-28,1,100,https://github.com/morganlinton/Albatross,https://argusic.com/subject/albatross
+albatross,Albatross,runs,2026-12-10,2,100,https://github.com/morganlinton/Albatross,https://argusic.com/subject/albatross
 alchemy-cms,alchemy_cms,runs,2026-11-21,2,60,https://github.com/AlchemyCMS/alchemy_cms,https://argusic.com/subject/alchemy-cms
 aleph,Aleph,runs,2026-11-20,2,100,https://github.com/Belluxx/Aleph,https://argusic.com/subject/aleph
 alertticker-card,AlertTicker-Card,runs with mocks,2026-10-24,2,61,https://github.com/djdevil/AlertTicker-Card,https://argusic.com/subject/alertticker-card
 algermusicplayer,AlgerMusicPlayer,runs,2026-11-18,2,96,https://github.com/algerkong/AlgerMusicPlayer,https://argusic.com/subject/algermusicplayer
+algoliasearch-client-go,algoliasearch-client-go,runs with mocks,2026-12-10,1,92,https://github.com/algolia/algoliasearch-client-go,https://argusic.com/subject/algoliasearch-client-go
 algoliasearch-client-javascript,algoliasearch-client-javascript,runs with mocks,2026-11-15,2,56,https://github.com/algolia/algoliasearch-client-javascript,https://argusic.com/subject/algoliasearch-client-javascript
 algoliasearch-client-php,algoliasearch-client-php,runs with mocks,2026-11-23,2,92,https://github.com/algolia/algoliasearch-client-php,https://argusic.com/subject/algoliasearch-client-php
 aliexpress-product-scraper,aliexpress-product-scraper,runs,2026-12-06,2,90,https://github.com/sudheer-ranga/aliexpress-product-scraper,https://argusic.com/subject/aliexpress-product-scraper
@@ -201,7 +202,7 @@ alook,alook,runs,2026-10-09,2,56.7,https://github.com/alookai/alook,https://argu
 alpaca-java,alpaca-java,could not verify,2026-11-28,2,80,https://github.com/Petersoj/alpaca-java,https://argusic.com/subject/alpaca-java
 alphacode,alphacode,could not verify,2026-11-27,2,,https://github.com/dragonked2/alphacode,https://argusic.com/subject/alphacode
 alphora,alphora,runs with mocks,2026-10-23,2,52.7,https://github.com/opencmit/alphora,https://argusic.com/subject/alphora
-alysiscode,AlysisCode,runs,2026-11-18,1,100,https://github.com/AlysisAi/AlysisCode,https://argusic.com/subject/alysiscode
+alysiscode,AlysisCode,runs,2026-12-11,2,100,https://github.com/AlysisAi/AlysisCode,https://argusic.com/subject/alysiscode
 amagine3d,Amagine3D,runs,2026-11-06,2,100,https://github.com/amagine-ai/Amagine3D,https://argusic.com/subject/amagine3d
 amazon-q-developer-cli,amazon-q-developer-cli,runs,2026-11-12,2,92.7,https://github.com/aws/amazon-q-developer-cli,https://argusic.com/subject/amazon-q-developer-cli
 amazon-skills,Amazon-Skills,runs,2026-11-21,2,100,https://github.com/nexscope-ai/Amazon-Skills,https://argusic.com/subject/amazon-skills
@@ -241,7 +242,7 @@ apalis,apalis,runs,2026-11-14,2,100,https://github.com/apalis-dev/apalis,https:/
 aperture--fluxninja,aperture,runs,2026-11-23,2,100,https://github.com/fluxninja/aperture,https://argusic.com/run/9fcac26b-c7ea-4113-bfb0-96ed906a9b1a
 aperture--lightninglabs,aperture,runs,2026-12-09,2,100,https://github.com/lightninglabs/aperture,https://argusic.com/run/77661f91-b25b-4e7e-9dc6-4991dae34b84
 apexyard,apexyard,runs,2026-11-26,2,96,https://github.com/me2resh/apexyard,https://argusic.com/subject/apexyard
-api,api,runs,2026-11-28,1,100,https://github.com/instant-dev/api,https://argusic.com/subject/api
+api,api,runs,2026-12-10,2,100,https://github.com/instant-dev/api,https://argusic.com/subject/api
 api-anything,api-anything,runs,2026-12-04,2,100,https://github.com/goodnight000/api-anything,https://argusic.com/subject/api-anything
 api-bricks-sdk,api-bricks-sdk,runs with mocks,2026-12-08,2,92,https://github.com/api-bricks/api-bricks-sdk,https://argusic.com/subject/api-bricks-sdk
 api-firewall,api-firewall,runs,2026-11-24,2,100,https://github.com/wallarm/api-firewall,https://argusic.com/subject/api-firewall
@@ -249,7 +250,7 @@ api-gateway,api-gateway,runs,2026-11-24,2,96,https://github.com/membrane/api-gat
 api-umbrella,api-umbrella,could not verify,2026-10-04,2,20,https://github.com/NatLabRockies/api-umbrella,https://argusic.com/subject/api-umbrella
 apiark,apiark,runs,2026-11-16,2,100,https://github.com/berbicanes/apiark,https://argusic.com/subject/apiark
 apiauto,APIAuto,runs,2026-11-11,2,96,https://github.com/TommyLemon/APIAuto,https://argusic.com/subject/apiauto
-apibrew,apibrew,runs with mocks,2026-11-28,1,92,https://github.com/tislib/apibrew,https://argusic.com/subject/apibrew
+apibrew,apibrew,runs with mocks,2026-12-10,2,71,https://github.com/tislib/apibrew,https://argusic.com/subject/apibrew
 apify-mcp-server,apify-mcp-server,runs,2026-09-23,3,73.3,https://github.com/apify/apify-mcp-server,https://argusic.com/subject/apify-mcp-server
 apinto,apinto,runs,2026-11-13,2,91.4,https://github.com/eolinker/apinto,https://argusic.com/subject/apinto
 apipark,APIPark,runs with mocks,2026-11-13,2,56,https://github.com/APIParkLab/APIPark,https://argusic.com/subject/apipark
@@ -312,7 +313,7 @@ atuin,atuin,runs,2026-12-07,2,50,https://github.com/atuinsh/atuin,https://argusi
 audar-asr-v1,Audar-ASR-V1,runs,2026-12-07,2,60,https://github.com/AudarAI/Audar-ASR-V1,https://argusic.com/subject/audar-asr-v1
 audioscript,AudioScript,could not verify,2026-11-25,2,25,https://github.com/niyongsheng/AudioScript,https://argusic.com/subject/audioscript
 audiotext,audiotext,runs,2026-12-05,2,86,https://github.com/HenestrosaDev/audiotext,https://argusic.com/subject/audiotext
-aural-oss,aural-oss,runs with mocks,2026-10-29,1,92,https://github.com/1146345502/aural-oss,https://argusic.com/subject/aural-oss
+aural-oss,aural-oss,runs,2026-12-11,2,96,https://github.com/1146345502/aural-oss,https://argusic.com/subject/aural-oss
 aurelio-finance,aurelio-finance,runs,2026-10-10,2,60,https://github.com/LosaLosSantos/aurelio-finance,https://argusic.com/subject/aurelio-finance
 aurora,aurora,runs,2026-10-30,1,100,https://github.com/capjamesg/aurora,https://argusic.com/subject/aurora
 aurral,aurral,runs,2026-11-12,2,100,https://github.com/lklynet/aurral,https://argusic.com/subject/aurral
@@ -382,10 +383,10 @@ beachpatrol,beachpatrol,runs,2026-11-20,2,100,https://github.com/sebastiancarlos
 beads-ui,beads-ui,runs,2026-11-22,2,100,https://github.com/mantoni/beads-ui,https://argusic.com/subject/beads-ui
 beanbun,Beanbun,runs,2026-11-18,2,93.5,https://github.com/kiddyuchina/Beanbun,https://argusic.com/subject/beanbun
 beatdesign,BeatDesign,runs,2026-12-04,2,96,https://github.com/BeatAPI/BeatDesign,https://argusic.com/subject/beatdesign
-beatify,beatify,runs,2026-10-29,1,100,https://github.com/mholzi/beatify,https://argusic.com/subject/beatify
+beatify,beatify,runs,2026-12-11,2,100,https://github.com/mholzi/beatify,https://argusic.com/subject/beatify
 beautifulrust,BeautifulRust,runs,2026-11-13,2,100,https://github.com/morganlinton/BeautifulRust,https://argusic.com/subject/beautifulrust
 beever-atlas,beever-atlas,runs with mocks,2026-10-20,2,56,https://github.com/Beever-AI/beever-atlas,https://argusic.com/subject/beever-atlas
-bella-openapi,bella-openapi,runs with mocks,2026-11-28,1,92,https://github.com/LianjiaTech/bella-openapi,https://argusic.com/subject/bella-openapi
+bella-openapi,bella-openapi,runs with mocks,2026-12-11,2,92,https://github.com/LianjiaTech/bella-openapi,https://argusic.com/subject/bella-openapi
 bento,bento,runs,2026-09-24,3,100,https://github.com/nyblnet/bento,https://argusic.com/subject/bento
 besser,BESSER,runs,2026-11-06,1,100,https://github.com/BESSER-PEARL/BESSER,https://argusic.com/subject/besser
 best-claude-hud,best-claude-hud,runs,2026-11-20,2,100,https://github.com/GaoSSR/best-claude-hud,https://argusic.com/subject/best-claude-hud
@@ -416,6 +417,7 @@ bivac,bivac,runs,2026-12-05,2,100,https://github.com/camptocamp/bivac,https://ar
 bkmr,bkmr,runs,2026-12-09,2,100,https://github.com/sysid/bkmr,https://argusic.com/subject/bkmr
 bla,bla,runs,2026-11-30,2,100,https://github.com/qybaihe/bla,https://argusic.com/subject/bla
 blackcandy,blackcandy,runs,2026-09-25,3,100,https://github.com/blackcandy-org/blackcandy,https://argusic.com/subject/blackcandy
+blade,blade,runs,2026-12-10,2,100,https://github.com/bladejava/blade,https://argusic.com/subject/blade
 bladebro,bladebro,runs,2026-12-01,2,100,https://github.com/dondai44423/bladebro,https://argusic.com/subject/bladebro
 blades,blades,runs with mocks,2026-11-22,2,86,https://github.com/go-kratos/blades,https://argusic.com/subject/blades
 blazingmq,blazingmq,runs,2026-10-01,2,100,https://github.com/bloomberg/blazingmq,https://argusic.com/subject/blazingmq
@@ -436,7 +438,7 @@ booklogr,booklogr,runs,2026-11-24,2,100,https://github.com/Mozzo1000/booklogr,ht
 bookstack,BookStack,runs with mocks,2026-11-02,2,56,https://github.com/BookStackApp/BookStack,https://argusic.com/subject/bookstack
 boost,boost,runs,2026-11-09,2,100,https://github.com/laravel/boost,https://argusic.com/subject/boost
 boringtun,boringtun,runs,2026-11-06,2,96,https://github.com/cloudflare/boringtun,https://argusic.com/subject/boringtun
-boschshc-hass,boschshc-hass,runs with mocks,2026-10-28,1,92,https://github.com/tschamm/boschshc-hass,https://argusic.com/subject/boschshc-hass
+boschshc-hass,boschshc-hass,runs,2026-12-11,2,96,https://github.com/tschamm/boschshc-hass,https://argusic.com/subject/boschshc-hass
 boss-agent-cli,boss-agent-cli,runs,2026-11-11,2,96,https://github.com/can4hou6joeng4/boss-agent-cli,https://argusic.com/subject/boss-agent-cli
 boss-zhipin-scraper,boss-zhipin-scraper,runs with mocks,2026-11-13,2,92,https://github.com/eatmoreduck/boss-zhipin-scraper,https://argusic.com/subject/boss-zhipin-scraper
 boterdrop-solver,Boterdrop-Solver,runs with mocks,2026-10-30,2,56,https://github.com/najibyahya/Boterdrop-Solver,https://argusic.com/subject/boterdrop-solver
@@ -485,7 +487,7 @@ buildwithclaude,buildwithclaude,runs with mocks,2026-11-09,2,84,https://github.c
 bumblebee,bumblebee,runs,2026-11-07,2,100,https://github.com/perplexityai/bumblebee,https://argusic.com/subject/bumblebee
 bundlewatch,bundlewatch,runs,2026-12-03,2,100,https://github.com/bundlewatch/bundlewatch,https://argusic.com/subject/bundlewatch
 bunqueue,bunqueue,runs,2026-10-17,2,60,https://github.com/egeominotti/bunqueue,https://argusic.com/subject/bunqueue
-busbar,busbar,runs,2026-10-30,1,100,https://github.com/GetBusbar/busbar,https://argusic.com/subject/busbar
+busbar,busbar,runs,2026-12-11,2,100,https://github.com/GetBusbar/busbar,https://argusic.com/subject/busbar
 bustub,bustub,runs,2026-09-24,3,83.3,https://github.com/cmu-db/bustub,https://argusic.com/subject/bustub
 butterbase,butterbase,runs with mocks,2026-10-03,2,56,https://github.com/butterbase-ai/butterbase,https://argusic.com/subject/butterbase
 button-card,button-card,could not verify,2026-10-03,2,80,https://github.com/custom-cards/button-card,https://argusic.com/subject/button-card
@@ -521,8 +523,9 @@ cassandra-gocql-driver,cassandra-gocql-driver,runs,2026-11-11,2,96,https://githu
 cassandra-nodejs-driver,cassandra-nodejs-driver,runs,2026-11-16,2,96,https://github.com/apache/cassandra-nodejs-driver,https://argusic.com/subject/cassandra-nodejs-driver
 castafiore,Castafiore,could not verify,2026-09-10,2,80,https://github.com/sawyerf/Castafiore,https://argusic.com/subject/castafiore
 castor,castor,runs,2026-11-26,2,88.9,https://github.com/jolicode/castor,https://argusic.com/subject/castor
+caswaf,caswaf,runs with mocks,2026-12-10,2,56,https://github.com/caswaf/caswaf,https://argusic.com/subject/caswaf
 cataclysm-dda,Cataclysm-DDA,runs,2026-09-05,3,100,https://github.com/CleverRaven/Cataclysm-DDA,https://argusic.com/subject/cataclysm-dda
-catalyst,catalyst,runs with mocks,2026-11-28,1,92,https://github.com/bigcommerce/catalyst,https://argusic.com/subject/catalyst
+catalyst,catalyst,runs with mocks,2026-12-10,2,92,https://github.com/bigcommerce/catalyst,https://argusic.com/subject/catalyst
 catbus,catbus,runs with mocks,2026-11-24,2,92,https://github.com/cv-cat/catbus,https://argusic.com/subject/catbus
 catchme,CatchMe,could not verify,2026-10-19,2,20,https://github.com/HKUDS/CatchMe,https://argusic.com/subject/catchme
 catgpt-gateway,CatGPT-Gateway,runs with mocks,2026-12-07,2,92,https://github.com/GautamVhavle/CatGPT-Gateway,https://argusic.com/subject/catgpt-gateway
@@ -607,7 +610,7 @@ claude-context,claude-context,runs with mocks,2026-09-23,3,92,https://github.com
 claude-desktop-zh-cn,claude-desktop-zh-cn,could not verify,2026-09-28,2,10,https://github.com/javaht/claude-desktop-zh-cn,https://argusic.com/subject/claude-desktop-zh-cn
 claude-for-legal,claude-for-legal,runs,2026-11-04,2,100,https://github.com/anthropics/claude-for-legal,https://argusic.com/subject/claude-for-legal
 claude-howto,claude-howto,runs,2026-11-01,2,100,https://github.com/luongnv89/claude-howto,https://argusic.com/subject/claude-howto
-claude-marketing,claude-marketing,runs with mocks,2026-12-09,1,92,https://github.com/thatrebeccarae/claude-marketing,https://argusic.com/subject/claude-marketing
+claude-marketing,claude-marketing,runs with mocks,2026-12-11,2,92,https://github.com/thatrebeccarae/claude-marketing,https://argusic.com/subject/claude-marketing
 claude-obsidian,claude-obsidian,runs,2026-11-03,2,100,https://github.com/AgriciDaniel/claude-obsidian,https://argusic.com/subject/claude-obsidian
 claude-ops,claude-ops,runs,2026-11-25,2,60,https://github.com/Lifecycle-Innovations-Limited/claude-ops,https://argusic.com/subject/claude-ops
 claude-plugins-official,claude-plugins-official,runs,2026-10-24,2,60,https://github.com/anthropics/claude-plugins-official,https://argusic.com/subject/claude-plugins-official
@@ -645,7 +648,7 @@ cli-menu,cli-menu,runs,2026-11-12,2,100,https://github.com/php-school/cli-menu,h
 cli-printing-press,cli-printing-press,could not verify,2026-09-03,3,,https://github.com/mvanhorn/cli-printing-press,https://argusic.com/subject/cli-printing-press
 cliamp,cliamp,runs,2026-09-25,3,100,https://github.com/bjarneo/cliamp,https://argusic.com/subject/cliamp
 clickstack,ClickStack,runs,2026-11-29,2,96,https://github.com/ClickHouse/ClickStack,https://argusic.com/subject/clickstack
-client--tetiva-app,client,runs,2026-10-27,1,100,https://github.com/tetiva-app/client,https://argusic.com/run/800cb43e-a7ba-4627-b95c-f14c68f8c61e
+client--tetiva-app,client,runs,2026-12-10,2,96,https://github.com/tetiva-app/client,https://argusic.com/run/800cb43e-a7ba-4627-b95c-f14c68f8c61e
 client--digitaloceanphp,Client,runs,2026-11-23,2,96,https://github.com/DigitalOceanPHP/Client,https://argusic.com/run/36a999a5-2502-45a2-9007-95a3a8b1daa9
 client--gitlabphp,Client,runs,2026-11-20,2,97.5,https://github.com/GitLabPHP/Client,https://argusic.com/run/b01dc9a9-9f13-4c3c-80a4-da833475cd74
 client-js,client-js,runs with mocks,2026-12-09,2,92,https://github.com/massive-com/client-js,https://argusic.com/subject/client-js
@@ -680,7 +683,7 @@ cocoindex-code,cocoindex-code,runs,2026-09-06,1,100,https://github.com/cocoindex
 codanna,codanna,runs,2026-11-22,2,100,https://github.com/bartolli/codanna,https://argusic.com/subject/codanna
 code-cli,code-cli,runs,2026-11-28,1,100,https://github.com/autohandai/code-cli,https://argusic.com/subject/code-cli
 code-graph-rag,code-graph-rag,runs,2026-11-07,2,86.7,https://github.com/vitali87/code-graph-rag,https://argusic.com/subject/code-graph-rag
-code-input,code-input,runs,2026-10-28,1,100,https://github.com/WebCoder49/code-input,https://argusic.com/subject/code-input
+code-input,code-input,runs,2026-12-11,2,100,https://github.com/WebCoder49/code-input,https://argusic.com/subject/code-input
 code-mode,code-mode,runs,2026-11-14,2,100,https://github.com/universal-tool-calling-protocol/code-mode,https://argusic.com/subject/code-mode
 code-on-incus,code-on-incus,runs,2026-11-22,2,96,https://github.com/mensfeld/code-on-incus,https://argusic.com/subject/code-on-incus
 code-server,code-server,runs,2026-09-20,3,70.7,https://github.com/coder/code-server,https://argusic.com/subject/code-server
@@ -698,7 +701,7 @@ codejar,codejar,runs,2026-11-12,2,96,https://github.com/antonmedv/codejar,https:
 codekanban,CodeKanban,runs,2026-10-29,1,100,https://github.com/fy0/CodeKanban,https://argusic.com/subject/codekanban
 codemachine-cli,CodeMachine-CLI,could not verify,2026-10-03,2,75,https://github.com/moazbuilds/CodeMachine-CLI,https://argusic.com/subject/codemachine-cli
 codemap,codemap,runs,2026-11-23,2,96,https://github.com/JordanCoin/codemap,https://argusic.com/subject/codemap
-codemirror-editor-vue3,codemirror-editor-vue3,runs,2026-10-28,1,100,https://github.com/rennzhang/codemirror-editor-vue3,https://argusic.com/subject/codemirror-editor-vue3
+codemirror-editor-vue3,codemirror-editor-vue3,runs,2026-12-10,2,90,https://github.com/rennzhang/codemirror-editor-vue3,https://argusic.com/subject/codemirror-editor-vue3
 codenomad,CodeNomad,runs,2026-11-11,2,90,https://github.com/NeuralNomadsAI/CodeNomad,https://argusic.com/subject/codenomad
 codeseek,codeseek,runs,2026-11-22,2,100,https://github.com/CodeBendKit/codeseek,https://argusic.com/subject/codeseek
 codesight,codesight,runs,2026-11-15,2,100,https://github.com/Houseofmvps/codesight,https://argusic.com/subject/codesight
@@ -724,7 +727,7 @@ codify,codify,runs,2026-11-24,2,100,https://github.com/Sidiora-Labs/codify,https
 codync,Codync,runs,2026-11-30,2,95,https://github.com/leepokai/Codync,https://argusic.com/subject/codync
 cog,cog,runs,2026-09-19,2,100,https://github.com/arun1729/cog,https://argusic.com/subject/cog
 cog-second-brain,COG-second-brain,runs,2026-11-30,2,100,https://github.com/huytieu/COG-second-brain,https://argusic.com/subject/cog-second-brain
-cogent,cogent,runs,2026-10-29,1,100,https://github.com/cogentcore/cogent,https://argusic.com/subject/cogent
+cogent,cogent,runs,2026-12-11,2,100,https://github.com/cogentcore/cogent,https://argusic.com/subject/cogent
 cognee,cognee,runs,2026-11-02,2,100,https://github.com/topoteretes/cognee,https://argusic.com/subject/cognee
 coi,coi,runs,2026-11-22,2,96,https://github.com/coipond/coi,https://argusic.com/subject/coi
 colanode,colanode,runs,2026-09-24,3,100,https://github.com/colanode/colanode,https://argusic.com/subject/colanode
@@ -834,7 +837,7 @@ crowi,crowi,runs,2026-11-19,2,100,https://github.com/crowi/crowi,https://argusic
 crucible,crucible,runs,2026-12-08,2,100,https://github.com/codepawl/crucible,https://argusic.com/subject/crucible
 cs,cs,runs,2026-11-19,2,100,https://github.com/boyter/cs,https://argusic.com/subject/cs
 csp,csp,runs,2026-12-02,2,96.7,https://github.com/Point72/csp,https://argusic.com/subject/csp
-cspapers-org,cspapers.org,runs,2026-10-28,1,100,https://github.com/swkim101/cspapers.org,https://argusic.com/subject/cspapers-org
+cspapers-org,cspapers.org,runs,2026-12-10,2,100,https://github.com/swkim101/cspapers.org,https://argusic.com/subject/cspapers-org
 ctx,ctx,runs,2026-11-18,2,100,https://github.com/ctxrs/ctx,https://argusic.com/subject/ctx
 ctxport,ctxport,runs,2026-11-24,2,100,https://github.com/nicepkg/ctxport,https://argusic.com/subject/ctxport
 cubrid,cubrid,runs,2026-09-20,2,60,https://github.com/CUBRID/cubrid,https://argusic.com/subject/cubrid
@@ -945,7 +948,7 @@ devo,devo,runs,2026-12-06,2,60,https://github.com/7df-lab/devo,https://argusic.c
 devopness,devopness,runs,2026-11-25,2,100,https://github.com/devopness/devopness,https://argusic.com/subject/devopness
 devops-ai-guidelines,devops-ai-guidelines,runs with mocks,2026-11-14,2,92,https://github.com/VersusControl/devops-ai-guidelines,https://argusic.com/subject/devops-ai-guidelines
 devops-basics,devops-basics,could not verify,2026-10-05,2,80,https://github.com/tungbq/devops-basics,https://argusic.com/subject/devops-basics
-devrescue,devrescue,runs,2026-12-04,1,100,https://github.com/brunnojob/devrescue,https://argusic.com/subject/devrescue
+devrescue,devrescue,runs,2026-12-10,2,100,https://github.com/brunnojob/devrescue,https://argusic.com/subject/devrescue
 devspace--devspace-sh,devspace,runs,2026-09-24,3,87.3,https://github.com/devspace-sh/devspace,https://argusic.com/run/604b5acb-47cd-44e2-9cca-ad48daab3a6f
 devspace--waishnav,devspace,runs,2026-11-07,2,100,https://github.com/Waishnav/devspace,https://argusic.com/run/af907b2a-2b99-4845-af63-9916aca88202
 devvm,devvm,runs with mocks,2026-11-22,2,72,https://github.com/devvmhq/devvm,https://argusic.com/subject/devvm
@@ -997,6 +1000,7 @@ docker-postgres-backup-local,docker-postgres-backup-local,runs,2026-11-18,2,100,
 docker-traefik,Docker-Traefik,could not verify,2026-09-25,3,50,https://github.com/SimpleHomelab/Docker-Traefik,https://argusic.com/subject/docker-traefik
 docker-vackup,docker-vackup,runs with mocks,2026-10-19,2,86,https://github.com/BretFisher/docker-vackup,https://argusic.com/subject/docker-vackup
 docker-volume-backup,docker-volume-backup,runs,2026-11-08,2,100,https://github.com/offen/docker-volume-backup,https://argusic.com/subject/docker-volume-backup
+dockerfile-roast,dockerfile-roast,runs,2026-12-10,2,100,https://github.com/immanuwell/dockerfile-roast,https://argusic.com/subject/dockerfile-roast
 dockit,dockit,runs,2026-11-18,2,50,https://github.com/geek-fun/dockit,https://argusic.com/subject/dockit
 dockly,dockly,runs with mocks,2026-11-08,2,92,https://github.com/lirantal/dockly,https://argusic.com/subject/dockly
 dockside,dockside,runs,2026-12-06,2,96,https://github.com/newsnowlabs/dockside,https://argusic.com/subject/dockside
@@ -1014,9 +1018,9 @@ domain-locker,domain-locker,runs,2026-09-18,2,100,https://github.com/lissy93/dom
 domainstack-io,domainstack.io,runs,2026-09-09,4,93.3,https://github.com/jakejarvis/domainstack.io,https://argusic.com/subject/domainstack-io
 dooit,dooit,runs,2026-11-10,2,100,https://github.com/dooit-org/dooit,https://argusic.com/subject/dooit
 doom-engine-windows,doom-engine-windows,runs,2026-12-01,2,96,https://github.com/Kite725/doom-engine-windows,https://argusic.com/subject/doom-engine-windows
-doorman,doorman,runs with mocks,2026-10-28,1,92,https://github.com/doorman-dev/doorman,https://argusic.com/subject/doorman
+doorman,doorman,runs with mocks,2026-12-10,2,56,https://github.com/doorman-dev/doorman,https://argusic.com/subject/doorman
 dopbase,dopbase,runs,2026-11-29,2,60,https://github.com/dophq/dopbase,https://argusic.com/subject/dopbase
-dorabot,dorabot,runs with mocks,2026-10-28,1,78.7,https://github.com/suitedaces/dorabot,https://argusic.com/subject/dorabot
+dorabot,dorabot,runs with mocks,2026-12-10,2,85.3,https://github.com/suitedaces/dorabot,https://argusic.com/subject/dorabot
 doracms,DoraCMS,runs with mocks,2026-11-09,2,92,https://github.com/doramart/DoraCMS,https://argusic.com/subject/doracms
 doriax,doriax,runs,2026-10-12,2,60,https://github.com/doriaxengine/doriax,https://argusic.com/subject/doriax
 doris-flink-connector,doris-flink-connector,runs,2026-09-19,2,96.7,https://github.com/apache/doris-flink-connector,https://argusic.com/subject/doris-flink-connector
@@ -1061,6 +1065,7 @@ dsh-purge--kingcharleslzy-ai,dsh-purge,runs with mocks,2026-11-07,2,46,https://g
 dsh-purge--mmparko,dsh-purge,runs with mocks,2026-11-11,2,86,https://github.com/mmparko/dsh-purge,https://argusic.com/run/c2993538-4532-407c-805f-49df0af60e0f
 dsh-purge--yujunzhixue,dsh-purge,runs with mocks,2026-10-08,2,67.7,https://github.com/YuJunZhiXue/dsh-purge,https://argusic.com/run/6d203f0f-aea5-4404-a164-379bf6735622
 dsh-research-report,dsh-research-report,runs,2026-10-30,1,100,https://github.com/PerryLink/dsh-research-report,https://argusic.com/subject/dsh-research-report
+dsh-rewind,dsh-rewind,runs,2026-12-10,2,100,https://github.com/SiriLee/dsh-rewind,https://argusic.com/subject/dsh-rewind
 dsh-routing-suite,dsh-routing-suite,runs,2026-11-06,2,75,https://github.com/yjh051108/dsh-routing-suite,https://argusic.com/subject/dsh-routing-suite
 dsh-superagent-prototype,dsh-superagent-prototype,runs with mocks,2026-11-02,2,71,https://github.com/deepseek-ai/dsh-superagent-prototype,https://argusic.com/subject/dsh-superagent-prototype
 dsh-univer-office,dsh-univer-office,runs,2026-11-22,2,96,https://github.com/dream-num/dsh-univer-office,https://argusic.com/subject/dsh-univer-office
@@ -1099,7 +1104,7 @@ ecommerce-api,ecommerce_api,could not verify,2026-10-25,2,50,https://github.com/
 ecommerce-codeigniter-bootstrap,Ecommerce-CodeIgniter-Bootstrap,runs,2026-11-15,2,96,https://github.com/kirilkirkov/Ecommerce-CodeIgniter-Bootstrap,https://argusic.com/subject/ecommerce-codeigniter-bootstrap
 ecommerce-laravel-bootstrap,Ecommerce-Laravel-Bootstrap,runs,2026-10-27,2,60,https://github.com/kirilkirkov/Ecommerce-Laravel-Bootstrap,https://argusic.com/subject/ecommerce-laravel-bootstrap
 ecommerce-skills,eCommerce-Skills,runs,2026-11-30,2,96,https://github.com/nexscope-ai/eCommerce-Skills,https://argusic.com/subject/ecommerce-skills
-ecommerce-template,ecommerce-template,runs with mocks,2026-10-28,1,92,https://github.com/MarcosCamara01/ecommerce-template,https://argusic.com/subject/ecommerce-template
+ecommerce-template,ecommerce-template,runs with mocks,2026-12-10,2,92,https://github.com/MarcosCamara01/ecommerce-template,https://argusic.com/subject/ecommerce-template
 ecommerce-visual-copywriting-skill,ecommerce-visual-copywriting-skill,runs,2026-11-19,2,100,https://github.com/feichanggege/ecommerce-visual-copywriting-skill,https://argusic.com/subject/ecommerce-visual-copywriting-skill
 ecommerceapi,EcommerceAPI,runs with mocks,2026-11-23,2,92,https://github.com/rasadov/EcommerceAPI,https://argusic.com/subject/ecommerceapi
 ecowitt2mqtt,ecowitt2mqtt,runs,2026-12-08,2,100,https://github.com/bachya/ecowitt2mqtt,https://argusic.com/subject/ecowitt2mqtt
@@ -1146,13 +1151,13 @@ enrichable,enrichable,runs,2026-12-07,2,96,https://github.com/context-dot-dev/en
 enroute,enroute,runs,2026-12-02,2,100,https://github.com/enroute-sh/enroute,https://argusic.com/subject/enroute
 enterpriseagentframework,EnterpriseAgentFramework,runs,2026-09-19,2,100,https://github.com/w8123/EnterpriseAgentFramework,https://argusic.com/subject/enterpriseagentframework
 entt,entt,runs,2026-11-03,2,100,https://github.com/skypjack/entt,https://argusic.com/subject/entt
-env-ci,env-ci,runs,2026-10-28,1,100,https://github.com/semantic-release/env-ci,https://argusic.com/subject/env-ci
+env-ci,env-ci,runs,2026-12-11,2,100,https://github.com/semantic-release/env-ci,https://argusic.com/subject/env-ci
 env-cmd,env-cmd,runs,2026-11-13,2,100,https://github.com/toddbluhm/env-cmd,https://argusic.com/subject/env-cmd
 envoy,Envoy,runs,2026-12-07,2,55,https://github.com/regrevia/Envoy,https://argusic.com/subject/envoy
 epiq,epiq,runs,2026-10-18,2,60,https://github.com/ljtn/epiq,https://argusic.com/subject/epiq
 eplustv,EPlusTV,runs,2026-12-08,2,100,https://github.com/tonywagner/EPlusTV,https://argusic.com/subject/eplustv
 epr,epr,runs,2026-11-23,2,100,https://github.com/wustho/epr,https://argusic.com/subject/epr
-epubjs-react-native,epubjs-react-native,runs with mocks,2026-11-28,1,92,https://github.com/victorsoares96/epubjs-react-native,https://argusic.com/subject/epubjs-react-native
+epubjs-react-native,epubjs-react-native,runs with mocks,2026-12-10,2,92,https://github.com/victorsoares96/epubjs-react-native,https://argusic.com/subject/epubjs-react-native
 erda,erda,runs,2026-11-10,2,96,https://github.com/erda-project/erda,https://argusic.com/subject/erda
 erduo-broll-loop-engineering,erduo-broll-loop-engineering,runs,2026-12-10,2,100,https://github.com/erduo1998-cell/erduo-broll-loop-engineering,https://argusic.com/subject/erduo-broll-loop-engineering
 erupt,erupt,runs,2026-11-08,2,100,https://github.com/erupts/erupt,https://argusic.com/subject/erupt
@@ -1182,11 +1187,11 @@ exa-mcp-server,exa-mcp-server,runs with mocks,2026-09-24,3,92,https://github.com
 exact,exact,could not verify,2026-11-30,2,,https://github.com/expo/exact,https://argusic.com/subject/exact
 examples--chromedp,examples,runs,2026-11-30,2,100,https://github.com/chromedp/examples,https://argusic.com/run/8abd75fe-024c-4a3d-8ebe-8cd07b2793b5
 examples--elevenlabs,examples,runs with mocks,2026-11-24,2,92,https://github.com/elevenlabs/examples,https://argusic.com/run/728ae98e-8995-4c46-841c-4f8d570e489b
-examples--hyperbrowserai,examples,runs with mocks,2026-10-28,1,92,https://github.com/hyperbrowserai/examples,https://argusic.com/run/7bcf4ae3-8a1e-46ef-beb9-55ad512df39e
+examples--hyperbrowserai,examples,runs with mocks,2026-12-11,2,92,https://github.com/hyperbrowserai/examples,https://argusic.com/run/7bcf4ae3-8a1e-46ef-beb9-55ad512df39e
 excalidraw,excalidraw,runs,2026-09-20,6,100,https://github.com/excalidraw/excalidraw,https://argusic.com/subject/excalidraw
 excalidraw-cli,excalidraw-cli,runs,2026-12-07,2,95,https://github.com/swiftlysingh/excalidraw-cli,https://argusic.com/subject/excalidraw-cli
 excalidraw-converter,excalidraw-converter,runs,2026-12-08,2,100,https://github.com/sindrel/excalidraw-converter,https://argusic.com/subject/excalidraw-converter
-excaliself,excaliself,runs,2026-12-02,1,100,https://github.com/maciekzygmunt/excaliself,https://argusic.com/subject/excaliself
+excaliself,excaliself,runs,2026-12-11,2,100,https://github.com/maciekzygmunt/excaliself,https://argusic.com/subject/excaliself
 excel,excel,runs,2026-12-09,2,100,https://github.com/nusr/excel,https://argusic.com/subject/excel
 excel-mcp-server,excel-mcp-server,runs,2026-11-08,2,60,https://github.com/haris-musa/excel-mcp-server,https://argusic.com/subject/excel-mcp-server
 excelize,excelize,runs,2026-09-22,3,100,https://github.com/qax-os/excelize,https://argusic.com/subject/excelize
@@ -1253,7 +1258,7 @@ fesod,fesod,runs,2026-09-24,3,100,https://github.com/apache/fesod,https://argusi
 fess,fess,could not verify,2026-09-12,2,47.5,https://github.com/codelibs/fess,https://argusic.com/subject/fess
 fetch-php,fetch-php,runs,2026-12-03,2,96,https://github.com/Thavarshan/fetch-php,https://argusic.com/subject/fetch-php
 fettle,fettle,runs,2026-09-20,2,91,https://github.com/mehatab/fettle,https://argusic.com/subject/fettle
-ffetch,ffetch,runs,2026-10-28,1,100,https://github.com/fetch-kit/ffetch,https://argusic.com/subject/ffetch
+ffetch,ffetch,runs,2026-12-10,2,100,https://github.com/fetch-kit/ffetch,https://argusic.com/subject/ffetch
 ffmpeg-skill,ffmpeg-skill,runs,2026-11-08,2,100,https://github.com/kajisho5/ffmpeg-skill,https://argusic.com/subject/ffmpeg-skill
 figcraft,figcraft,runs,2026-11-29,2,100,https://github.com/storytold/figcraft,https://argusic.com/subject/figcraft
 figma-context-mcp,Figma-Context-MCP,runs,2026-09-22,3,94.7,https://github.com/GLips/Figma-Context-MCP,https://argusic.com/subject/figma-context-mcp
@@ -1527,7 +1532,7 @@ goshop,goshop,runs,2026-12-04,2,100,https://github.com/quangdangfit/goshop,https
 gost,gost,runs,2026-11-05,2,100,https://github.com/go-gost/gost,https://argusic.com/subject/gost
 got,got,runs,2026-09-28,2,60,https://github.com/sindresorhus/got,https://argusic.com/subject/got
 gotatun,gotatun,runs,2026-11-15,2,96,https://github.com/mullvad/gotatun,https://argusic.com/subject/gotatun
-gotenbergbundle,GotenbergBundle,runs with mocks,2026-10-29,1,92,https://github.com/sensiolabs/GotenbergBundle,https://argusic.com/subject/gotenbergbundle
+gotenbergbundle,GotenbergBundle,runs with mocks,2026-12-10,2,92,https://github.com/sensiolabs/GotenbergBundle,https://argusic.com/subject/gotenbergbundle
 gout,gout,runs,2026-11-30,2,100,https://github.com/guonaihong/gout,https://argusic.com/subject/gout
 goutoujunshi,goutoujunshi,runs,2026-11-05,2,96,https://github.com/shengjidaguai-china/goutoujunshi,https://argusic.com/subject/goutoujunshi
 gpa,GPA,runs,2026-11-10,2,100,https://github.com/AutoArk/GPA,https://argusic.com/subject/gpa
@@ -1548,7 +1553,7 @@ gpt-with-taste,gpt-with-taste,runs,2026-11-30,2,100,https://github.com/NB-Corp/g
 gptgrok2api,gptGrok2api,runs,2026-12-08,2,100,https://github.com/AuuCoder/gptGrok2api,https://argusic.com/subject/gptgrok2api
 gptme,gptme,runs,2026-11-08,2,96,https://github.com/gptme/gptme,https://argusic.com/subject/gptme
 gptportal,GPTPortal,runs,2026-12-04,2,96,https://github.com/Zaki-1052/GPTPortal,https://argusic.com/subject/gptportal
-gracy,gracy,runs,2026-10-28,1,100,https://github.com/guilatrova/gracy,https://argusic.com/subject/gracy
+gracy,gracy,runs,2026-12-10,2,100,https://github.com/guilatrova/gracy,https://argusic.com/subject/gracy
 grafana-operator,grafana-operator,runs,2026-11-15,2,92.7,https://github.com/grafana/grafana-operator,https://argusic.com/subject/grafana-operator
 grafbase,grafbase,runs,2026-11-18,2,100,https://github.com/grafbase/grafbase,https://argusic.com/subject/grafbase
 graft,Graft,runs,2026-09-23,3,100,https://github.com/trailhq/Graft,https://argusic.com/subject/graft
@@ -1653,7 +1658,7 @@ herdr-reviewr,herdr-reviewr,runs,2026-11-19,2,100,https://github.com/persiyanov/
 herdr-web-ui,herdr-web-ui,runs,2026-11-12,2,96,https://github.com/devswha/herdr-web-ui,https://argusic.com/subject/herdr-web-ui
 hermes-desktop,hermes-desktop,runs with mocks,2026-11-03,2,92,https://github.com/fathah/hermes-desktop,https://argusic.com/subject/hermes-desktop
 hermes-hudui,hermes-hudui,runs,2026-11-23,2,100,https://github.com/joeynyc/hermes-hudui,https://argusic.com/subject/hermes-hudui
-hermes-life-os,hermes-life-os,runs,2026-10-29,1,100,https://github.com/Lethe044/hermes-life-os,https://argusic.com/subject/hermes-life-os
+hermes-life-os,hermes-life-os,runs,2026-12-10,2,100,https://github.com/Lethe044/hermes-life-os,https://argusic.com/subject/hermes-life-os
 hermes-teammates,hermes-teammates,runs with mocks,2026-11-30,1,92,https://github.com/100yenadmin/hermes-teammates,https://argusic.com/subject/hermes-teammates
 hermes-webui,hermes-webui,runs,2026-11-02,2,90,https://github.com/nesquena/hermes-webui,https://argusic.com/subject/hermes-webui
 hermes3d,Hermes3D,runs with mocks,2026-12-05,2,92,https://github.com/iamlukethedev/Hermes3D,https://argusic.com/subject/hermes3d
@@ -1701,6 +1706,7 @@ homelab,homelab,runs,2026-12-04,2,100,https://github.com/mortennordbye/homelab,h
 homelable,homelable,runs,2026-09-30,2,60,https://github.com/Pouzor/homelable,https://argusic.com/subject/homelable
 homespan,HomeSpan,runs with mocks,2026-10-04,2,71,https://github.com/HomeSpan/HomeSpan,https://argusic.com/subject/homespan
 hometiles,HomeTiles,runs with mocks,2026-12-08,2,92,https://github.com/GalusPeres/HomeTiles,https://argusic.com/subject/hometiles
+homurareader,HomuraReader,runs,2026-12-10,1,93.3,https://github.com/Leon-Ning-san/HomuraReader,https://argusic.com/subject/homurareader
 hoprig,hoprig,runs,2026-12-08,2,94,https://github.com/allswebtech/hoprig,https://argusic.com/subject/hoprig
 horizon--horizon-rust,horizon,runs,2026-11-06,2,75,https://github.com/horizon-rust/horizon,https://argusic.com/run/a4c4ca18-1583-4a89-bc45-99f6bb9eff69
 horizon--ludovic111,horizon,runs with mocks,2026-11-06,2,61,https://github.com/ludovic111/horizon,https://argusic.com/run/9a497bfd-3cde-4e76-9dc6-65c3dcbd689e
@@ -1722,7 +1728,7 @@ httplug,httplug,runs,2026-11-11,2,100,https://github.com/php-http/httplug,https:
 httpmq,httpmq,runs,2026-12-07,2,100,https://github.com/sysulq/httpmq,https://argusic.com/subject/httpmq
 httpoison,httpoison,runs,2026-11-11,2,100,https://github.com/edgurgel/httpoison,https://argusic.com/subject/httpoison
 httprunner,httprunner,could not verify,2026-09-30,2,20,https://github.com/httprunner/httprunner,https://argusic.com/subject/httprunner
-httpx,httpx,runs,2026-11-28,1,100,https://github.com/HoneyryderChuck/httpx,https://argusic.com/subject/httpx
+httpx,httpx,runs,2026-12-10,2,100,https://github.com/HoneyryderChuck/httpx,https://argusic.com/subject/httpx
 huashu-art-motion,huashu-art-motion,runs,2026-11-06,2,100,https://github.com/alchaincyf/huashu-art-motion,https://argusic.com/subject/huashu-art-motion
 huashu-chrome,huashu-chrome,runs,2026-11-24,2,96,https://github.com/alchaincyf/huashu-chrome,https://argusic.com/subject/huashu-chrome
 huashu-excel,huashu-excel,runs,2026-12-02,2,100,https://github.com/alchaincyf/huashu-excel,https://argusic.com/subject/huashu-excel
@@ -1781,6 +1787,7 @@ infinite-canvas,infinite-canvas,runs,2026-11-04,2,96,https://github.com/basketik
 infinite-image-browsing,infinite-image-browsing,runs,2026-11-15,2,96,https://github.com/zanllp/infinite-image-browsing,https://argusic.com/subject/infinite-image-browsing
 infinitunes,infinitunes,runs with mocks,2026-09-19,2,87.7,https://github.com/rajput-hemant/infinitunes,https://argusic.com/subject/infinitunes
 infinity,infinity,runs,2026-09-30,2,60,https://github.com/infiniflow/infinity,https://argusic.com/subject/infinity
+infino,infino,runs,2026-12-10,1,100,https://github.com/infino-ai/infino,https://argusic.com/subject/infino
 influxdb,influxdb,could not verify,2026-09-07,2,20,https://github.com/influxdata/influxdb,https://argusic.com/subject/influxdb
 inframap,inframap,runs,2026-11-12,2,100,https://github.com/cycloidio/inframap,https://argusic.com/subject/inframap
 innodb-java-reader,innodb-java-reader,runs,2026-12-02,2,100,https://github.com/alibaba/innodb-java-reader,https://argusic.com/subject/innodb-java-reader
@@ -1816,7 +1823,7 @@ ironcalc,IronCalc,runs,2026-09-25,3,100,https://github.com/ironcalc/IronCalc,htt
 ironcurtain,ironcurtain,runs,2026-11-23,2,86,https://github.com/provos/ironcurtain,https://argusic.com/subject/ironcurtain
 irrigation-unlimited,irrigation_unlimited,runs,2026-12-02,2,100,https://github.com/rgc99/irrigation_unlimited,https://argusic.com/subject/irrigation-unlimited
 isahc,isahc,runs,2026-11-22,2,100,https://github.com/sagebind/isahc,https://argusic.com/subject/isahc
-isocast,isocast,runs,2026-11-18,1,100,https://github.com/anomalyco/isocast,https://argusic.com/subject/isocast
+isocast,isocast,runs,2026-12-11,2,100,https://github.com/anomalyco/isocast,https://argusic.com/subject/isocast
 ispotify,ISpotify,runs with mocks,2026-10-05,1,92,https://github.com/RubinLabs26/ISpotify,https://argusic.com/subject/ispotify
 issue-status,issue-status,runs,2026-09-19,2,96,https://github.com/tadhglewis/issue-status,https://argusic.com/subject/issue-status
 itemsjs,itemsjs,runs,2026-12-04,2,100,https://github.com/itemsapi/itemsjs,https://argusic.com/subject/itemsjs
@@ -1906,7 +1913,7 @@ jx,jx,runs,2026-11-08,2,100,https://github.com/jenkins-x/jx,https://argusic.com/
 k2tf,k2tf,runs,2026-11-18,2,100,https://github.com/sl1pm4t/k2tf,https://argusic.com/subject/k2tf
 k8s,k8s,runs,2026-12-07,2,92,https://github.com/Thakurvaibhav/k8s,https://argusic.com/subject/k8s
 k8spacket,k8spacket,runs,2026-10-10,2,75,https://github.com/k8spacket/k8spacket,https://argusic.com/subject/k8spacket
-k8ssandra-operator,k8ssandra-operator,runs with mocks,2026-10-28,1,92,https://github.com/k8ssandra/k8ssandra-operator,https://argusic.com/subject/k8ssandra-operator
+k8ssandra-operator,k8ssandra-operator,runs,2026-12-10,2,96,https://github.com/k8ssandra/k8ssandra-operator,https://argusic.com/subject/k8ssandra-operator
 k8up,k8up,runs,2026-11-19,2,96,https://github.com/k8up-io/k8up,https://argusic.com/subject/k8up
 kadath,KADATH,runs,2026-12-09,2,96,https://github.com/i3T4AN/KADATH,https://argusic.com/subject/kadath
 kaibanjs,KaibanJS,could not verify,2026-10-07,2,20,https://github.com/kaiban-ai/KaibanJS,https://argusic.com/subject/kaibanjs
@@ -1927,7 +1934,7 @@ karpathy-llm-wiki,karpathy-llm-wiki,runs,2026-11-11,2,100,https://github.com/Ast
 karpor,karpor,runs,2026-11-13,2,96,https://github.com/KusionStack/karpor,https://argusic.com/subject/karpor
 katana,katana,runs,2026-11-02,2,100,https://github.com/projectdiscovery/katana,https://argusic.com/subject/katana
 kdenlive,kdenlive,runs with mocks,2026-09-05,3,33.3,https://github.com/KDE/kdenlive,https://argusic.com/subject/kdenlive
-keep-the-why,keep-the-why,runs,2026-10-29,1,100,https://github.com/oliver-zehentleitner/keep-the-why,https://argusic.com/subject/keep-the-why
+keep-the-why,keep-the-why,runs,2026-12-11,2,100,https://github.com/oliver-zehentleitner/keep-the-why,https://argusic.com/subject/keep-the-why
 keifu,keifu,runs,2026-11-22,2,100,https://github.com/trasta298/keifu,https://argusic.com/subject/keifu
 kelos,kelos,runs,2026-12-05,2,100,https://github.com/kelos-dev/kelos,https://argusic.com/subject/kelos
 kelvin,kelvin,runs,2026-12-05,2,96,https://github.com/stefanwichmann/kelvin,https://argusic.com/subject/kelvin
@@ -2022,7 +2029,7 @@ last30days-skill,last30days-skill,runs,2026-11-28,2,96,https://github.com/mvanho
 lattice,lattice,runs,2026-10-31,1,80,https://github.com/techygarg/lattice,https://argusic.com/subject/lattice
 launchstack,LaunchStack,runs,2026-09-13,2,90,https://github.com/Deodat-Lawson/LaunchStack,https://argusic.com/subject/launchstack
 lavish-axi,lavish-axi,runs,2026-11-08,2,60,https://github.com/kunchenguid/lavish-axi,https://argusic.com/subject/lavish-axi
-lazy-bird,lazy-bird,runs,2026-10-29,1,100,https://github.com/yusufkaraaslan/lazy-bird,https://argusic.com/subject/lazy-bird
+lazy-bird,lazy-bird,runs,2026-12-11,2,100,https://github.com/yusufkaraaslan/lazy-bird,https://argusic.com/subject/lazy-bird
 lazycodex,lazycodex,runs with mocks,2026-11-09,2,78.7,https://github.com/code-yeongyu/lazycodex,https://argusic.com/subject/lazycodex
 lazydocker,lazydocker,runs,2026-11-29,2,100,https://github.com/jesseduffield/lazydocker,https://argusic.com/subject/lazydocker
 lazygit,lazygit,runs,2026-09-20,3,100,https://github.com/jesseduffield/lazygit,https://argusic.com/subject/lazygit
@@ -2046,7 +2053,7 @@ leon,leon,runs,2026-11-03,2,100,https://github.com/leon-ai/leon,https://argusic.
 letsmarkdown-com,LetsMarkdown.com,runs,2026-11-22,2,100,https://github.com/Cveinnt/LetsMarkdown.com,https://argusic.com/subject/letsmarkdown-com
 letterpad,letterpad,runs,2026-11-22,2,100,https://github.com/letterpad/letterpad,https://argusic.com/subject/letterpad
 levelrail,levelrail,could not verify,2026-11-12,2,20,https://github.com/glincker/levelrail,https://argusic.com/subject/levelrail
-lexicon,Lexicon,runs,2026-10-29,1,100,https://github.com/AashishH15/Lexicon,https://argusic.com/subject/lexicon
+lexicon,Lexicon,runs,2026-12-10,2,96,https://github.com/AashishH15/Lexicon,https://argusic.com/subject/lexicon
 libhv,libhv,runs,2026-11-05,2,100,https://github.com/ithewei/libhv,https://argusic.com/subject/libhv
 libmdbx,libmdbx,runs,2026-09-18,2,100,https://github.com/Mithril-mine/libmdbx,https://argusic.com/subject/libmdbx
 libra,Libra,runs,2026-12-07,2,90,https://github.com/NetX-lab/Libra,https://argusic.com/subject/libra
@@ -2120,7 +2127,7 @@ lollms-hub,lollms_hub,runs,2026-11-24,2,96,https://github.com/ParisNeo/lollms_hu
 longmemory,LongMemory,runs,2026-11-08,2,100,https://github.com/CaviraOSS/LongMemory,https://argusic.com/subject/longmemory
 loom,loom,runs,2026-12-08,2,96,https://github.com/ClickHouse/loom,https://argusic.com/subject/loom
 loomflow,LoomFlow,runs with mocks,2026-10-31,1,92,https://github.com/banmu123/LoomFlow,https://argusic.com/subject/loomflow
-loomix,loomix,runs,2026-10-28,1,100,https://github.com/haaarshsingh/loomix,https://argusic.com/subject/loomix
+loomix,loomix,runs,2026-12-10,2,100,https://github.com/haaarshsingh/loomix,https://argusic.com/subject/loomix
 loongcollector,loongcollector,runs,2026-11-30,2,96.7,https://github.com/alibaba/loongcollector,https://argusic.com/subject/loongcollector
 loongsuite-go,loongsuite-go,runs,2026-11-20,2,100,https://github.com/alibaba/loongsuite-go,https://argusic.com/subject/loongsuite-go
 loop-engineering,loop-engineering,runs,2026-11-04,2,100,https://github.com/cobusgreyling/loop-engineering,https://argusic.com/subject/loop-engineering
@@ -2227,7 +2234,7 @@ mcp-gsc,mcp-gsc,runs,2026-11-12,2,96,https://github.com/AminForou/mcp-gsc,https:
 mcp-language-server,mcp-language-server,runs,2026-11-14,2,96.7,https://github.com/isaacphi/mcp-language-server,https://argusic.com/subject/mcp-language-server
 mcp-logseq,mcp-logseq,runs,2026-12-05,2,100,https://github.com/ergut/mcp-logseq,https://argusic.com/subject/mcp-logseq
 mcp-memory-service,mcp-memory-service,runs,2026-11-12,2,100,https://github.com/doobidoo/mcp-memory-service,https://argusic.com/subject/mcp-memory-service
-mcp-n8n-workflow-builder,mcp-n8n-workflow-builder,runs with mocks,2026-10-29,1,92,https://github.com/salacoste/mcp-n8n-workflow-builder,https://argusic.com/subject/mcp-n8n-workflow-builder
+mcp-n8n-workflow-builder,mcp-n8n-workflow-builder,runs,2026-12-11,2,96,https://github.com/salacoste/mcp-n8n-workflow-builder,https://argusic.com/subject/mcp-n8n-workflow-builder
 mcp-nest,MCP-Nest,runs,2026-11-23,2,100,https://github.com/rekog-labs/MCP-Nest,https://argusic.com/subject/mcp-nest
 mcp-nixos,mcp-nixos,runs,2026-11-21,2,100,https://github.com/utensils/mcp-nixos,https://argusic.com/subject/mcp-nixos
 mcp-notion-server,mcp-notion-server,runs,2026-10-12,2,60,https://github.com/suekou/mcp-notion-server,https://argusic.com/subject/mcp-notion-server
@@ -2267,7 +2274,7 @@ mem0,mem0,runs with mocks,2026-10-31,2,92,https://github.com/mem0ai/mem0,https:/
 memento-mcp,memento-mcp,runs with mocks,2026-12-03,2,92,https://github.com/gannonh/memento-mcp,https://argusic.com/subject/memento-mcp
 memfree,memfree,runs with mocks,2026-10-07,2,56,https://github.com/memfreeme/memfree,https://argusic.com/subject/memfree
 memlayer,memlayer,runs with mocks,2026-12-07,2,92,https://github.com/divagr18/memlayer,https://argusic.com/subject/memlayer
-memoket-kite,memoket-kite,runs with mocks,2026-10-29,1,92,https://github.com/memoket/memoket-kite,https://argusic.com/subject/memoket-kite
+memoket-kite,memoket-kite,runs with mocks,2026-12-11,2,92,https://github.com/memoket/memoket-kite,https://argusic.com/subject/memoket-kite
 memora,memora,runs,2026-11-22,2,100,https://github.com/agentic-box/memora,https://argusic.com/subject/memora
 memorix,memorix,runs,2026-11-20,2,100,https://github.com/AVIDS2/memorix,https://argusic.com/subject/memorix
 memory-os,memory-os,runs,2026-09-18,2,96,https://github.com/ClaudioDrews/memory-os,https://argusic.com/subject/memory-os
@@ -2288,7 +2295,7 @@ meshlan,MeshLAN,runs,2026-10-29,2,60,https://github.com/zhaoxuya520/MeshLAN,http
 message-bus,message-bus,runs,2026-12-08,2,100,https://github.com/vardius/message-bus,https://argusic.com/subject/message-bus
 message-io,message-io,runs,2026-11-18,2,100,https://github.com/lemunozm/message-io,https://argusic.com/subject/message-io
 messer-swipe,messer-swipe,runs with mocks,2026-11-22,2,92,https://github.com/jakobbjelver/messer-swipe,https://argusic.com/subject/messer-swipe
-meta-llm-charter,meta-llm-charter,runs,2026-10-28,1,100,https://github.com/entropyvortex/meta-llm-charter,https://argusic.com/subject/meta-llm-charter
+meta-llm-charter,meta-llm-charter,runs,2026-12-10,2,100,https://github.com/entropyvortex/meta-llm-charter,https://argusic.com/subject/meta-llm-charter
 meta2d-js,meta2d.js,could not verify,2026-10-09,2,80,https://github.com/le5le-com/meta2d.js,https://argusic.com/subject/meta2d-js
 metalsmith,metalsmith,runs,2026-11-05,2,100,https://github.com/metalsmith/metalsmith,https://argusic.com/subject/metalsmith
 metamcp,metamcp,runs,2026-11-10,2,100,https://github.com/metatool-ai/metamcp,https://argusic.com/subject/metamcp
@@ -2309,6 +2316,7 @@ middleman,middleman,runs,2026-11-06,2,100,https://github.com/middleman/middleman
 middleman-blog,middleman-blog,runs,2026-12-07,2,100,https://github.com/middleman/middleman-blog,https://argusic.com/subject/middleman-blog
 midea-auto-cloud,midea_auto_cloud,could not verify,2026-10-25,2,65,https://github.com/sususweet/midea_auto_cloud,https://argusic.com/subject/midea-auto-cloud
 miflora,miflora,runs with mocks,2026-12-05,2,92,https://github.com/basnijholt/miflora,https://argusic.com/subject/miflora
+mijia-desktop,mijia-desktop,runs,2026-12-10,2,96,https://github.com/ALittlePandaMan/mijia-desktop,https://argusic.com/subject/mijia-desktop
 mikrodash,MikroDash,runs,2026-11-24,2,96,https://github.com/SecOps-7/MikroDash,https://argusic.com/subject/mikrodash
 milvus,milvus,runs,2026-11-01,2,60,https://github.com/milvus-io/milvus,https://argusic.com/subject/milvus
 mimi--yuxino,mimi,runs with mocks,2026-11-20,2,89.5,https://github.com/yuxino/mimi,https://argusic.com/run/c9f8c2e6-78e0-4014-ad11-0611c30837db
@@ -2437,6 +2445,7 @@ nanobrowser,nanobrowser,runs,2026-09-22,3,90.7,https://github.com/nanobrowser/na
 nanoc,nanoc,runs,2026-11-12,2,100,https://github.com/nanoc/nanoc,https://argusic.com/subject/nanoc
 nanoclaw,nanoclaw,runs,2026-11-02,2,96,https://github.com/nanocoai/nanoclaw,https://argusic.com/subject/nanoclaw
 nanogen,nanogen,runs,2026-10-31,1,100,https://github.com/doug2k1/nanogen,https://argusic.com/subject/nanogen
+nanolize,nanolize,runs,2026-12-10,2,100,https://github.com/NVlabs/nanolize,https://argusic.com/subject/nanolize
 nanzi-ai-agent-platform,nanzi-ai-agent-platform,runs with mocks,2026-10-30,2,61,https://github.com/RandyChen1985/nanzi-ai-agent-platform,https://argusic.com/subject/nanzi-ai-agent-platform
 naomi,Naomi,runs with mocks,2026-12-08,2,92,https://github.com/NaomiProject/Naomi,https://argusic.com/subject/naomi
 nassav,NASSAV,runs with mocks,2026-10-20,2,56,https://github.com/Satoing/NASSAV,https://argusic.com/subject/nassav
@@ -2562,7 +2571,7 @@ nx2navi,NX2navi,could not verify,2026-11-19,2,50,https://github.com/tangerinetur
 nxnative,nxnative,runs,2026-10-29,2,90,https://github.com/seedds/nxnative,https://argusic.com/subject/nxnative
 nylon,nylon,runs,2026-10-19,2,60,https://github.com/encodeous/nylon,https://argusic.com/subject/nylon
 nymphcast,NymphCast,runs with mocks,2026-11-11,2,56,https://github.com/MayaPosch/NymphCast,https://argusic.com/subject/nymphcast
-nyquest,nyquest,runs,2026-10-28,1,100,https://github.com/bdbai/nyquest,https://argusic.com/subject/nyquest
+nyquest,nyquest,runs,2026-12-10,2,96.7,https://github.com/bdbai/nyquest,https://argusic.com/subject/nyquest
 oak,oak,runs,2026-11-13,2,60,https://github.com/oakmound/oak,https://argusic.com/subject/oak
 oak-keyring,oak-keyring,runs,2026-10-29,1,100,https://github.com/OpenKeyring/oak-keyring,https://argusic.com/subject/oak-keyring
 obengine,ObEngine,runs,2026-11-21,2,96,https://github.com/ObEngine/ObEngine,https://argusic.com/subject/obengine
@@ -2586,6 +2595,7 @@ ocpp,ocpp,runs,2026-12-04,2,100,https://github.com/lbbrhzn/ocpp,https://argusic.
 octocode,octocode,runs,2026-12-01,2,100,https://github.com/Muvon/octocode,https://argusic.com/subject/octocode
 octomind,octomind,runs,2026-11-27,2,90,https://github.com/Muvon/octomind,https://argusic.com/subject/octomind
 octop,Octop,runs,2026-11-04,2,100,https://github.com/TencentCloud/Octop,https://argusic.com/subject/octop
+octop-harness,octop-harness,runs,2026-12-10,1,100,https://github.com/TencentCloud/octop-harness,https://argusic.com/subject/octop-harness
 octopus-si-os,Octopus-SI-OS,runs with mocks,2026-11-22,2,85.3,https://github.com/miuuyy/Octopus-SI-OS,https://argusic.com/subject/octopus-si-os
 odd-platform,odd-platform,runs,2026-11-15,2,100,https://github.com/opendatadiscovery/odd-platform,https://argusic.com/subject/odd-platform
 oddsharvester,OddsHarvester,runs,2026-12-09,2,100,https://github.com/jordantete/OddsHarvester,https://argusic.com/subject/oddsharvester
@@ -2719,7 +2729,7 @@ openmaic,OpenMAIC,runs,2026-09-21,3,100,https://github.com/THU-MAIC/OpenMAIC,htt
 openmanus,OpenManus,runs,2026-11-01,2,95,https://github.com/FoundationAgents/OpenManus,https://argusic.com/subject/openmanus
 openmeld,openmeld,runs,2026-11-15,2,92.9,https://github.com/amplifthq/openmeld,https://argusic.com/subject/openmeld
 openmuse,openmuse,could not verify,2026-10-03,2,20,https://github.com/CopilotKit/openmuse,https://argusic.com/subject/openmuse
-opennamu,openNAMU,runs,2026-10-28,1,100,https://github.com/openNAMU/openNAMU,https://argusic.com/subject/opennamu
+opennamu,openNAMU,runs,2026-12-10,2,60,https://github.com/openNAMU/openNAMU,https://argusic.com/subject/opennamu
 openosint,OpenOSINT,runs,2026-11-13,2,100,https://github.com/OpenOSINT/OpenOSINT,https://argusic.com/subject/openosint
 openoutreach,OpenOutreach,runs,2026-11-16,2,100,https://github.com/eracle/OpenOutreach,https://argusic.com/subject/openoutreach
 openpets,openpets,runs,2026-11-15,2,100,https://github.com/OpenPetsHQ/openpets,https://argusic.com/subject/openpets
@@ -2730,7 +2740,7 @@ openreader,openreader,runs with mocks,2026-10-18,2,56,https://github.com/richard
 openresearch,OpenResearch,runs,2026-11-05,2,100,https://github.com/alphaXiv/OpenResearch,https://argusic.com/subject/openresearch
 openreview-py,openreview-py,runs with mocks,2026-12-09,2,92,https://github.com/openreview/openreview-py,https://argusic.com/subject/openreview-py
 openscience,openscience,could not verify,2026-10-03,2,20,https://github.com/synthetic-sciences/openscience,https://argusic.com/subject/openscience
-openscribe,OpenScribe,runs,2026-10-29,1,100,https://github.com/sammargolis/OpenScribe,https://argusic.com/subject/openscribe
+openscribe,OpenScribe,runs,2026-12-10,2,100,https://github.com/sammargolis/OpenScribe,https://argusic.com/subject/openscribe
 openserp,openserp,runs,2026-11-14,2,96,https://github.com/karust/openserp,https://argusic.com/subject/openserp
 openshot-qt,openshot-qt,runs,2026-09-24,3,80.7,https://github.com/OpenShot/openshot-qt,https://argusic.com/subject/openshot-qt
 opensource-clipping,opensource-clipping,runs,2026-11-26,2,96,https://github.com/NaufalRizqullah/opensource-clipping,https://argusic.com/subject/opensource-clipping
@@ -2748,7 +2758,7 @@ opentelemetry-collector,opentelemetry-collector,runs,2026-11-05,2,95,https://git
 opentelemetry-go-instrumentation,opentelemetry-go-instrumentation,runs,2026-11-19,2,96,https://github.com/open-telemetry/opentelemetry-go-instrumentation,https://argusic.com/subject/opentelemetry-go-instrumentation
 openttd,OpenTTD,runs,2026-09-23,3,100,https://github.com/OpenTTD/OpenTTD,https://argusic.com/subject/openttd
 opentypeless,opentypeless,runs with mocks,2026-11-30,2,56,https://github.com/tover0314-w/opentypeless,https://argusic.com/subject/opentypeless
-openusage,openusage,runs,2026-10-29,1,100,https://github.com/janekbaraniewski/openusage,https://argusic.com/subject/openusage
+openusage,openusage,runs,2026-12-10,2,96,https://github.com/janekbaraniewski/openusage,https://argusic.com/subject/openusage
 openvlharness,OpenVLHarness,runs,2026-11-25,2,90,https://github.com/uclanlp/OpenVLHarness,https://argusic.com/subject/openvlharness
 openvpn-install,openvpn-install,could not verify,2026-10-06,2,20,https://github.com/hwdsl2/openvpn-install,https://argusic.com/subject/openvpn-install
 openwhispr,openwhispr,runs,2026-11-29,2,100,https://github.com/OpenWhispr/openwhispr,https://argusic.com/subject/openwhispr
@@ -2786,7 +2796,7 @@ osrm-backend,osrm-backend,runs,2026-11-30,2,100,https://github.com/Project-OSRM/
 otari,otari,runs,2026-11-20,2,96,https://github.com/mozilla-ai/otari,https://argusic.com/subject/otari
 otel-cli,otel-cli,runs,2026-11-23,2,100,https://github.com/equinix-labs/otel-cli,https://argusic.com/subject/otel-cli
 otterwiki,otterwiki,runs,2026-11-14,2,100,https://github.com/redimp/otterwiki,https://argusic.com/subject/otterwiki
-otunnel,otunnel,runs,2026-10-28,1,100,https://github.com/ooclab/otunnel,https://argusic.com/subject/otunnel
+otunnel,otunnel,runs,2026-12-10,2,100,https://github.com/ooclab/otunnel,https://argusic.com/subject/otunnel
 ouroboros--q00,ouroboros,runs with mocks,2026-09-24,4,88.7,https://github.com/Q00/ouroboros,https://argusic.com/run/60480488-3353-4b59-956c-9eb20800863a
 ouroboros--razzant,ouroboros,runs,2026-11-14,2,100,https://github.com/razzant/ouroboros,https://argusic.com/run/1741e5ae-9ce8-47a1-a4aa-9bd759350883
 outetts,OuteTTS,runs with mocks,2026-11-15,2,92,https://github.com/edwko/OuteTTS,https://argusic.com/subject/outetts
@@ -2830,7 +2840,7 @@ paritok-4b-v1,paritok-4b-v1,runs,2026-09-18,2,96,https://github.com/Paritok-offi
 parklife,parklife,runs,2026-12-07,2,100,https://github.com/benpickles/parklife,https://argusic.com/subject/parklife
 parlant,parlant,runs with mocks,2026-11-03,2,86.2,https://github.com/emcie-co/parlant,https://argusic.com/subject/parlant
 parlor,parlor,runs with mocks,2026-11-12,2,92,https://github.com/fikrikarim/parlor,https://argusic.com/subject/parlor
-parse-dmarc,parse-dmarc,runs,2026-10-29,1,100,https://github.com/dmarcguardhq/parse-dmarc,https://argusic.com/subject/parse-dmarc
+parse-dmarc,parse-dmarc,runs,2026-12-11,2,100,https://github.com/dmarcguardhq/parse-dmarc,https://argusic.com/subject/parse-dmarc
 parse-video,parse-video,runs,2026-11-19,2,96,https://github.com/wujunwei928/parse-video,https://argusic.com/subject/parse-video
 password-manager,Password-Manager,runs,2026-10-24,2,60,https://github.com/eusonlito/Password-Manager,https://argusic.com/subject/password-manager
 pasteguard,pasteguard,runs with mocks,2026-11-21,2,88.7,https://github.com/sgasser/pasteguard,https://argusic.com/subject/pasteguard
@@ -2958,7 +2968,7 @@ ponytail,ponytail,runs,2026-09-20,4,98,https://github.com/DietrichGebert/ponytai
 ponzu,ponzu,runs,2026-11-07,2,100,https://github.com/ponzu-cms/ponzu,https://argusic.com/subject/ponzu
 port-buddy,port-buddy,runs,2026-11-26,2,100,https://github.com/amak-tech/port-buddy,https://argusic.com/subject/port-buddy
 portabase,portabase,runs,2026-11-13,2,100,https://github.com/Portabase/portabase,https://argusic.com/subject/portabase
-portable-hermes-agent,portable-hermes-agent,runs,2026-11-28,1,100,https://github.com/aivrar/portable-hermes-agent,https://argusic.com/subject/portable-hermes-agent
+portable-hermes-agent,portable-hermes-agent,runs,2026-12-10,2,100,https://github.com/aivrar/portable-hermes-agent,https://argusic.com/subject/portable-hermes-agent
 portable-local-studio,Portable-Local-Studio,runs,2026-11-12,2,96,https://github.com/techjarves/Portable-Local-Studio,https://argusic.com/subject/portable-local-studio
 postbot,postbot,could not verify,2026-10-07,2,20,https://github.com/gitcoffee-os/postbot,https://argusic.com/subject/postbot
 postgres,postgres,runs,2026-11-05,2,100,https://github.com/porsager/postgres,https://argusic.com/subject/postgres
@@ -3254,7 +3264,7 @@ rsmq,rsmq,runs,2026-10-05,2,60,https://github.com/smrchy/rsmq,https://argusic.co
 rspress,rspress,runs,2026-11-11,2,100,https://github.com/web-infra-dev/rspress,https://argusic.com/subject/rspress
 rsyntaxtextarea,RSyntaxTextArea,runs,2026-11-18,2,100,https://github.com/bobbylight/RSyntaxTextArea,https://argusic.com/subject/rsyntaxtextarea
 rtk,rtk,runs,2026-09-20,4,80,https://github.com/rtk-ai/rtk,https://argusic.com/subject/rtk
-rtl8196e-gateway,rtl8196e-gateway,runs with mocks,2026-10-29,1,82,https://github.com/jnilo1/rtl8196e-gateway,https://argusic.com/subject/rtl8196e-gateway
+rtl8196e-gateway,rtl8196e-gateway,runs with mocks,2026-12-11,2,87,https://github.com/jnilo1/rtl8196e-gateway,https://argusic.com/subject/rtl8196e-gateway
 rtm,rtm,runs,2026-11-22,2,100,https://github.com/nfrechette/rtm,https://argusic.com/subject/rtm
 ruby-openai,ruby-openai,runs with mocks,2026-11-09,2,92,https://github.com/alexrudall/ruby-openai,https://argusic.com/subject/ruby-openai
 ruby-progressbar,ruby-progressbar,runs,2026-11-14,2,100,https://github.com/jfelchner/ruby-progressbar,https://argusic.com/subject/ruby-progressbar
@@ -3285,7 +3295,7 @@ rxrust,rxRust,runs,2026-11-19,2,100,https://github.com/rxRust/rxRust,https://arg
 rythe-engine,Rythe-Engine,could not verify,2026-10-19,2,20,https://github.com/Rythe-Interactive/Rythe-Engine,https://argusic.com/subject/rythe-engine
 s3-proxy,s3-proxy,runs,2026-12-07,2,96,https://github.com/oxyno-zeta/s3-proxy,https://argusic.com/subject/s3-proxy
 sad,sad,runs,2026-11-12,2,100,https://github.com/ms-jpq/sad,https://argusic.com/subject/sad
-safari-mcp,safari-mcp,runs with mocks,2026-11-28,1,82,https://github.com/achiya-automation/safari-mcp,https://argusic.com/subject/safari-mcp
+safari-mcp,safari-mcp,runs with mocks,2026-12-10,2,51,https://github.com/achiya-automation/safari-mcp,https://argusic.com/subject/safari-mcp
 sag-wiki,SAG-Wiki,runs,2026-11-16,2,90,https://github.com/Zleap-AI/SAG-Wiki,https://argusic.com/subject/sag-wiki
 sagify,sagify,runs with mocks,2026-10-21,1,92,https://github.com/Kenza-AI/sagify,https://argusic.com/subject/sagify
 saleor,saleor,runs,2026-11-02,2,100,https://github.com/saleor/saleor,https://argusic.com/subject/saleor
@@ -3297,7 +3307,7 @@ sandbase-harness,sandbase-harness,runs,2026-11-24,2,96,https://github.com/sandba
 sandboxd,sandboxd,runs,2026-11-20,2,60,https://github.com/tastyeffectco/sandboxd,https://argusic.com/subject/sandboxd
 sandstorm,sandstorm,runs,2026-11-07,2,96,https://github.com/deeplethe/sandstorm,https://argusic.com/subject/sandstorm
 saq,saq,runs,2026-11-21,2,100,https://github.com/tobymao/saq,https://argusic.com/subject/saq
-satoridb,satoriDB,runs,2026-11-28,1,100,https://github.com/nubskr/satoriDB,https://argusic.com/subject/satoridb
+satoridb,satoriDB,runs,2026-12-10,2,60,https://github.com/nubskr/satoriDB,https://argusic.com/subject/satoridb
 sayna,sayna,runs,2026-12-07,2,96,https://github.com/SaynaAI/sayna,https://argusic.com/subject/sayna
 scalardb,scalardb,runs,2026-11-24,2,96,https://github.com/scalar-labs/scalardb,https://argusic.com/subject/scalardb
 scalecube-services,scalecube-services,runs,2026-11-24,2,80,https://github.com/scalecube/scalecube-services,https://argusic.com/subject/scalecube-services
@@ -3375,7 +3385,7 @@ serverless-express,serverless-express,runs,2026-11-07,2,95,https://github.com/Co
 serverless-java-container,serverless-java-container,runs,2026-11-30,2,100,https://github.com/aws/serverless-java-container,https://argusic.com/subject/serverless-java-container
 serviette,serviette,runs with mocks,2026-11-01,2,61,https://github.com/pathwaycom/serviette,https://argusic.com/subject/serviette
 session-kit,session-kit,runs with mocks,2026-12-03,2,56,https://github.com/dob323/session-kit,https://argusic.com/subject/session-kit
-session-knowledge,session-knowledge,runs,2026-10-25,1,100,https://github.com/nameforjt-afk/session-knowledge,https://argusic.com/subject/session-knowledge
+session-knowledge,session-knowledge,runs,2026-12-11,2,100,https://github.com/nameforjt-afk/session-knowledge,https://argusic.com/subject/session-knowledge
 setup-php,setup-php,runs,2026-11-09,2,91,https://github.com/shivammathur/setup-php,https://argusic.com/subject/setup-php
 sh,sh,runs with mocks,2026-11-09,2,86.3,https://github.com/kejilion/sh,https://argusic.com/subject/sh
 shadcn-ui-mcp-server,shadcn-ui-mcp-server,runs,2026-11-10,2,100,https://github.com/Jpisnice/shadcn-ui-mcp-server,https://argusic.com/subject/shadcn-ui-mcp-server
@@ -3456,6 +3466,7 @@ slatedb,slatedb,runs,2026-09-12,2,60,https://github.com/slatedb/slatedb,https://
 sled,sled,runs,2026-11-05,2,100,https://github.com/spacejam/sled,https://argusic.com/subject/sled
 sleekdb,SleekDB,runs,2026-11-20,2,100,https://github.com/SleekDB/SleekDB,https://argusic.com/subject/sleekdb
 sleepless-agent,sleepless-agent,runs with mocks,2026-11-21,2,87,https://github.com/context-machine-lab/sleepless-agent,https://argusic.com/subject/sleepless-agent
+sleepytoken,sleepytoken,runs,2026-12-10,2,100,https://github.com/erkamyaman/sleepytoken,https://argusic.com/subject/sleepytoken
 slidev,slidev,runs,2026-11-01,2,100,https://github.com/slidevjs/slidev,https://argusic.com/subject/slidev
 sloth--slok,sloth,runs,2026-11-11,2,96,https://github.com/slok/sloth,https://argusic.com/run/abbb945b-5b7e-4b24-af41-cb2c004f2cfc
 sloth--clivern,Sloth,runs,2026-12-07,1,100,https://github.com/Clivern/Sloth,https://argusic.com/run/f3cf339e-e331-4029-85f2-4ead23ae391a
@@ -3564,7 +3575,7 @@ stk-code,stk-code,runs,2026-09-24,3,90.7,https://github.com/supertuxkart/stk-cod
 stormcrawler,stormcrawler,runs,2026-11-19,2,100,https://github.com/apache/stormcrawler,https://argusic.com/subject/stormcrawler
 strata,Strata,runs with mocks,2026-11-02,2,92,https://github.com/Niko1221/Strata,https://argusic.com/subject/strata
 streama,streama,runs,2026-11-29,2,100,https://github.com/streamaserver/streama,https://argusic.com/subject/streama
-streamcore-server,streamcore-server,runs with mocks,2026-10-28,1,92,https://github.com/streamcoreai/streamcore-server,https://argusic.com/subject/streamcore-server
+streamcore-server,streamcore-server,runs with mocks,2026-12-10,2,86,https://github.com/streamcoreai/streamcore-server,https://argusic.com/subject/streamcore-server
 streampipes,streampipes,runs,2026-10-14,2,60,https://github.com/apache/streampipes,https://argusic.com/subject/streampipes
 streamrag,StreamRAG,runs with mocks,2026-11-18,2,56,https://github.com/video-db/StreamRAG,https://argusic.com/subject/streamrag
 streamyfin,streamyfin,runs,2026-09-24,3,78.9,https://github.com/streamyfin/streamyfin,https://argusic.com/subject/streamyfin
@@ -3618,7 +3629,9 @@ tabby,tabby,could not verify,2026-09-20,3,70,https://github.com/Eugeny/tabby,htt
 tableau,tableau,runs,2026-12-07,2,100,https://github.com/elixir-tools/tableau,https://argusic.com/subject/tableau
 tabulate,tabulate,runs,2026-11-12,2,100,https://github.com/p-ranav/tabulate,https://argusic.com/subject/tabulate
 tach,tach,runs,2026-11-10,2,100,https://github.com/tach-org/tach,https://argusic.com/subject/tach
-tagref,tagref,runs,2026-10-28,1,100,https://github.com/stepchowfun/tagref,https://argusic.com/subject/tagref
+tachyon,tachyon,runs,2026-12-10,2,100,https://github.com/marselnenaj/tachyon,https://argusic.com/subject/tachyon
+tagref,tagref,runs,2026-12-10,2,100,https://github.com/stepchowfun/tagref,https://argusic.com/subject/tagref
+tailchrome,tailchrome,runs,2026-12-10,1,100,https://github.com/dantraynor/tailchrome,https://argusic.com/subject/tailchrome
 tailscale,tailscale,runs,2026-11-02,2,100,https://github.com/tailscale/tailscale,https://argusic.com/subject/tailscale
 takumi,takumi,runs,2026-09-08,4,100,https://github.com/kane50613/takumi,https://argusic.com/subject/takumi
 talivia,talivia,runs,2026-09-05,2,100,https://github.com/talivia-group/talivia,https://argusic.com/subject/talivia
@@ -3679,7 +3692,7 @@ tg-archive,tg-archive,runs with mocks,2026-10-10,2,56,https://github.com/knadh/t
 thanos,thanos,runs,2026-11-03,2,100,https://github.com/thanos-io/thanos,https://argusic.com/subject/thanos
 thclaws,thClaws,runs,2026-11-18,2,96,https://github.com/thClaws/thClaws,https://argusic.com/subject/thclaws
 the-pair,the-pair,runs,2026-12-04,2,60,https://github.com/timwuhaotian/the-pair,https://argusic.com/subject/the-pair
-thehive4py,TheHive4py,runs with mocks,2026-10-28,1,92,https://github.com/TheHive-Project/TheHive4py,https://argusic.com/subject/thehive4py
+thehive4py,TheHive4py,runs with mocks,2026-12-10,2,82,https://github.com/TheHive-Project/TheHive4py,https://argusic.com/subject/thehive4py
 theia-ide,theia-ide,runs,2026-11-24,2,96,https://github.com/eclipse-theia/theia-ide,https://argusic.com/subject/theia-ide
 themes,themes,runs,2026-11-19,2,100,https://github.com/warpdotdev/themes,https://argusic.com/subject/themes
 thesvg,thesvg,runs,2026-11-10,2,97.5,https://github.com/glincker/thesvg,https://argusic.com/subject/thesvg
@@ -3774,7 +3787,8 @@ trpc-agent-go,trpc-agent-go,runs,2026-11-13,2,100,https://github.com/trpc-group/
 trueforge,trueforge,runs,2026-11-06,2,90,https://github.com/truefoundry/trueforge,https://argusic.com/subject/trueforge
 trustgraph,trustgraph,runs with mocks,2026-11-10,2,92,https://github.com/trustgraph-ai/trustgraph,https://argusic.com/subject/trustgraph
 tsdproxy,tsdproxy,runs with mocks,2026-11-13,2,92,https://github.com/almeidapaulopt/tsdproxy,https://argusic.com/subject/tsdproxy
-tsink,tsink,runs,2026-09-20,2,100,https://github.com/aidlx/tsink,https://argusic.com/subject/tsink
+tsink--aidlx,tsink,runs,2026-09-20,2,100,https://github.com/aidlx/tsink,https://argusic.com/run/c37e72fd-2a32-4ab7-8cc6-c0e6631f6bb8
+tsink--cantrepro,tsink,runs,2026-12-10,2,100,https://github.com/cantrepro/tsink,https://argusic.com/run/08ba7b49-5d34-4053-b627-894f2e2fa019
 tsk,tsk,runs,2026-12-08,2,100,https://github.com/smarzban/tsk,https://argusic.com/subject/tsk
 tstack,tstack,runs with mocks,2026-12-02,2,92,https://github.com/t3dotgg/tstack,https://argusic.com/subject/tstack
 tsuml2,TsUML2,runs,2026-12-06,2,100,https://github.com/demike/TsUML2,https://argusic.com/subject/tsuml2
@@ -3860,7 +3874,7 @@ universal-remote-card,universal-remote-card,could not verify,2026-11-27,2,80,htt
 unla,Unla,could not verify,2026-10-04,2,,https://github.com/AmoyLab/Unla,https://argusic.com/subject/unla
 unlimited-ocr,Unlimited-OCR,runs with mocks,2026-11-02,2,92,https://github.com/baidu/Unlimited-OCR,https://argusic.com/subject/unlimited-ocr
 unqlite-python,unqlite-python,runs,2026-09-19,2,100,https://github.com/coleifer/unqlite-python,https://argusic.com/subject/unqlite-python
-unsnooze,unsnooze,runs,2026-10-29,1,100,https://github.com/saaranshM/unsnooze,https://argusic.com/subject/unsnooze
+unsnooze,unsnooze,runs,2026-12-11,2,100,https://github.com/saaranshM/unsnooze,https://argusic.com/subject/unsnooze
 updo,updo,runs,2026-11-18,2,100,https://github.com/Owloops/updo,https://argusic.com/subject/updo
 upsonic,Upsonic,runs,2026-09-05,3,100,https://github.com/Upsonic/Upsonic,https://argusic.com/subject/upsonic
 upstat,upstat,runs,2026-09-20,2,100,https://github.com/chamanbravo/upstat,https://argusic.com/subject/upstat
@@ -3895,7 +3909,7 @@ vector,vector,runs,2026-11-02,2,100,https://github.com/vectordotdev/vector,https
 vector-db-benchmark,vector-db-benchmark,runs with mocks,2026-12-05,2,92,https://github.com/qdrant/vector-db-benchmark,https://argusic.com/subject/vector-db-benchmark
 vector-db-from-scratch,vector-db-from-scratch,runs,2026-11-22,2,100,https://github.com/skyzh/vector-db-from-scratch,https://argusic.com/subject/vector-db-from-scratch
 vector-graph-rag,vector-graph-rag,runs,2026-12-06,2,96,https://github.com/zilliztech/vector-graph-rag,https://argusic.com/subject/vector-graph-rag
-vector-storage,vector-storage,runs with mocks,2026-10-28,1,92,https://github.com/nitaiaharoni1/vector-storage,https://argusic.com/subject/vector-storage
+vector-storage,vector-storage,runs with mocks,2026-12-10,2,56,https://github.com/nitaiaharoni1/vector-storage,https://argusic.com/subject/vector-storage
 vectorcraft,vectorcraft,could not verify,2026-10-09,2,20,https://github.com/storytold/vectorcraft,https://argusic.com/subject/vectorcraft
 vectordbbench,VectorDBBench,runs,2026-10-10,2,60,https://github.com/zilliztech/VectorDBBench,https://argusic.com/subject/vectordbbench
 vectordbz,vectordbz,runs with mocks,2026-12-09,2,92,https://github.com/vectordbz/vectordbz,https://argusic.com/subject/vectordbz
@@ -3912,14 +3926,14 @@ versatiles-rs,versatiles-rs,runs,2026-12-06,2,100,https://github.com/versatiles-
 versus-incident,versus-incident,runs,2026-11-20,2,60,https://github.com/VersusControl/versus-incident,https://argusic.com/subject/versus-incident
 vexa,vexa,runs,2026-11-10,2,96,https://github.com/Vexa-ai/vexa,https://argusic.com/subject/vexa
 vhs,vhs,runs,2026-09-22,3,100,https://github.com/charmbracelet/vhs,https://argusic.com/subject/vhs
-vibe-coding-guide,Vibe_coding_guide,runs,2026-10-28,1,100,https://github.com/Lling0000/Vibe_coding_guide,https://argusic.com/subject/vibe-coding-guide
+vibe-coding-guide,Vibe_coding_guide,runs,2026-12-10,2,100,https://github.com/Lling0000/Vibe_coding_guide,https://argusic.com/subject/vibe-coding-guide
 vibe-astock,vibe-astock,runs,2026-09-19,2,96,https://github.com/simonlin1212/vibe-astock,https://argusic.com/subject/vibe-astock
 vibe-check-mcp-server,vibe-check-mcp-server,runs,2026-12-01,2,100,https://github.com/PV-Bhat/vibe-check-mcp-server,https://argusic.com/subject/vibe-check-mcp-server
 vibe-coding-cn,vibe-coding-cn,runs,2026-09-26,1,100,https://github.com/tradecatlabs/vibe-coding-cn,https://argusic.com/subject/vibe-coding-cn
 vibe-coding-prompt-template,vibe-coding-prompt-template,runs,2026-11-09,2,100,https://github.com/KhazP/vibe-coding-prompt-template,https://argusic.com/subject/vibe-coding-prompt-template
 vibe-kanban,vibe-kanban,runs with mocks,2026-09-25,2,92,https://github.com/BloopAI/vibe-kanban,https://argusic.com/subject/vibe-kanban
 vibe-log-cli,vibe-log-cli,runs,2026-12-06,2,96,https://github.com/vibe-log/vibe-log-cli,https://argusic.com/subject/vibe-log-cli
-vibe-seller,vibe-seller,runs,2026-12-02,1,100,https://github.com/zpoint/vibe-seller,https://argusic.com/subject/vibe-seller
+vibe-seller,vibe-seller,runs,2026-12-11,2,100,https://github.com/zpoint/vibe-seller,https://argusic.com/subject/vibe-seller
 vibe-skills,Vibe-Skills,runs,2026-09-17,2,93.5,https://github.com/foryourhealth111-pixel/Vibe-Skills,https://argusic.com/subject/vibe-skills
 vibe-trading,Vibe-Trading,runs,2026-09-21,3,97.3,https://github.com/HKUDS/Vibe-Trading,https://argusic.com/subject/vibe-trading
 vibe-wise,vibe-wise,runs,2026-11-08,2,100,https://github.com/nykooi1/vibe-wise,https://argusic.com/subject/vibe-wise
@@ -3937,6 +3951,8 @@ victoriametrics,VictoriaMetrics,runs,2026-11-02,2,100,https://github.com/Victori
 vidbee,VidBee,runs,2026-11-26,2,90,https://github.com/nexmoe/VidBee,https://argusic.com/subject/vidbee
 vidcutter,vidcutter,runs,2026-09-18,2,100,https://github.com/ozmartian/vidcutter,https://argusic.com/subject/vidcutter
 viddy,viddy,runs,2026-11-07,2,100,https://github.com/sachaos/viddy,https://argusic.com/subject/viddy
+video-agent-skills,video-agent-skills,runs,2026-12-10,2,100,https://github.com/Melvynx/video-agent-skills,https://argusic.com/subject/video-agent-skills
+video-mover,video-mover,runs,2026-12-10,2,90,https://github.com/toki-plus/video-mover,https://argusic.com/subject/video-mover
 video-podcast-maker,video-podcast-maker,runs,2026-11-13,2,100,https://github.com/Agents365-ai/video-podcast-maker,https://argusic.com/subject/video-podcast-maker
 video-react,video-react,runs,2026-11-10,2,100,https://github.com/video-react/video-react,https://argusic.com/subject/video-react
 video-use,video-use,runs,2026-11-02,2,96,https://github.com/browser-use/video-use,https://argusic.com/subject/video-use
@@ -3947,7 +3963,7 @@ vim-anywhere,vim-anywhere,runs with mocks,2026-11-09,2,92,https://github.com/ckn
 vinote,ViNote,runs,2026-12-02,2,100,https://github.com/zrt-ai-lab/ViNote,https://argusic.com/subject/vinote
 viralforge,ViralForge,runs,2026-11-26,2,100,https://github.com/fendouai/ViralForge,https://argusic.com/subject/viralforge
 vision-agents,Vision-Agents,runs,2026-11-05,2,96,https://github.com/GetStream/Vision-Agents,https://argusic.com/subject/vision-agents
-visualize-ruby,visualize_ruby,runs,2026-10-28,1,100,https://github.com/zeisler/visualize_ruby,https://argusic.com/subject/visualize-ruby
+visualize-ruby,visualize_ruby,runs,2026-12-10,2,100,https://github.com/zeisler/visualize_ruby,https://argusic.com/subject/visualize-ruby
 vit,vit,runs,2026-11-22,2,100,https://github.com/LucasHJin/vit,https://argusic.com/subject/vit
 vite-vue3-lowcode,vite-vue3-lowcode,runs,2026-12-07,2,96,https://github.com/buqiyuan/vite-vue3-lowcode,https://argusic.com/subject/vite-vue3-lowcode
 viu,viu,runs,2026-11-09,2,100,https://github.com/atanunq/viu,https://argusic.com/subject/viu
@@ -3975,11 +3991,11 @@ voxelize,voxelize,runs,2026-11-23,2,100,https://github.com/voxelize/voxelize,htt
 voxmel,VoxMel,runs with mocks,2026-12-07,2,56,https://github.com/VoxDance-Lab/VoxMel,https://argusic.com/subject/voxmel
 voxtmini,VoxtMini,runs with mocks,2026-11-20,2,92,https://github.com/hehehai/VoxtMini,https://argusic.com/subject/voxtmini
 voxtype,voxtype,runs,2026-11-13,2,60,https://github.com/peteonrails/voxtype,https://argusic.com/subject/voxtype
-vprox,vprox,runs,2026-10-28,1,100,https://github.com/modal-labs/vprox,https://argusic.com/subject/vprox
+vprox,vprox,runs,2026-12-10,2,100,https://github.com/modal-labs/vprox,https://argusic.com/subject/vprox
 vps-audit,vps-audit,runs,2026-11-09,2,60,https://github.com/nuver-labs/vps-audit,https://argusic.com/subject/vps-audit
 vrct,VRCT,runs,2026-10-20,2,60,https://github.com/misyaguziya/VRCT,https://argusic.com/subject/vrct
 vscode-front-matter,vscode-front-matter,could not verify,2026-10-03,2,30,https://github.com/estruyf/vscode-front-matter,https://argusic.com/subject/vscode-front-matter
-vscode-mermaid-preview,vscode-mermaid-preview,runs with mocks,2026-10-28,1,92,https://github.com/Mermaid-Chart/vscode-mermaid-preview,https://argusic.com/subject/vscode-mermaid-preview
+vscode-mermaid-preview,vscode-mermaid-preview,runs,2026-12-10,2,96,https://github.com/Mermaid-Chart/vscode-mermaid-preview,https://argusic.com/subject/vscode-mermaid-preview
 vscode-restclient,vscode-restclient,could not verify,2026-09-29,2,65,https://github.com/Huachao/vscode-restclient,https://argusic.com/subject/vscode-restclient
 vtcode,VTCode,runs,2026-11-30,2,60,https://github.com/vinhnx/VTCode,https://argusic.com/subject/vtcode
 vue-chartjs,vue-chartjs,runs,2026-09-29,2,60,https://github.com/apertureless/vue-chartjs,https://argusic.com/subject/vue-chartjs
@@ -4187,13 +4203,14 @@ zero--gitlawb,zero,runs,2026-11-13,2,100,https://github.com/Gitlawb/zero,https:/
 zero--twigpine,zero,runs,2026-11-13,2,100,https://github.com/Twigpine/zero,https://argusic.com/run/7283309d-68ef-49b5-b173-eaf58c94ff0d
 zero-breach-toolkit,Zero-Breach-Toolkit,runs,2026-11-08,2,100,https://github.com/interplains/Zero-Breach-Toolkit,https://argusic.com/subject/zero-breach-toolkit
 zero2agent,zero2Agent,runs,2026-11-19,2,80,https://github.com/ranxi2001/zero2Agent,https://argusic.com/subject/zero2agent
+zeroclaw,zeroclaw,runs with mocks,2026-12-10,2,56,https://github.com/zeroclaw-labs/zeroclaw,https://argusic.com/subject/zeroclaw
 zerocode,zerocode,runs,2026-11-19,2,100,https://github.com/authorjapps/zerocode,https://argusic.com/subject/zerocode
 zerolang,zerolang,runs,2026-11-07,2,96.7,https://github.com/vercel-labs/zerolang,https://argusic.com/subject/zerolang
 zeron,zeron,runs,2026-11-26,2,100,https://github.com/zeronsh/zeron,https://argusic.com/subject/zeron
 zeroshot,zeroshot,runs,2026-11-30,2,97.5,https://github.com/the-open-engine/zeroshot,https://argusic.com/subject/zeroshot
 zha-device-handlers,zha-device-handlers,runs,2026-11-18,2,100,https://github.com/zigpy/zha-device-handlers,https://argusic.com/subject/zha-device-handlers
 zhikuncode,zhikuncode,runs,2026-09-19,2,100,https://github.com/zhikunqingtao/zhikuncode,https://argusic.com/subject/zhikuncode
-zigflow,zigflow,runs,2026-10-29,1,100,https://github.com/zigflow/zigflow,https://argusic.com/subject/zigflow
+zigflow,zigflow,runs,2026-12-10,2,100,https://github.com/zigflow/zigflow,https://argusic.com/subject/zigflow
 zigzag,zigzag,runs,2026-11-20,2,90,https://github.com/simpsoka/zigzag,https://argusic.com/subject/zigzag
 zipkin,zipkin,runs,2026-11-03,2,100,https://github.com/openzipkin/zipkin,https://argusic.com/subject/zipkin
 ziwei-doushu,ziwei-doushu,runs,2026-11-03,2,100,https://github.com/Renhuai123/ziwei-doushu,https://argusic.com/subject/ziwei-doushu
