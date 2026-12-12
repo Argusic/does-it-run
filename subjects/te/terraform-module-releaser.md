@@ -1,6 +1,6 @@
 # terraform-module-releaser
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 56 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/techpivot/terraform-module-releaser, licensed MIT, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/terraform-module-releaser
 - Test commit: `5260b01ca93bf6b56a05ea623f99bcd95be8667e`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 4.1 to 4.1 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 2; wall time 4.1 to 4.8 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/terraform-module-releaser
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 3.5 | 4.1 | 3 | 3 | [run](https://argusic.com/run/efd0dc67-7754-49ba-86d2-c97d7abdb524) |
+| 2 | fail | 20 | n/a | 4.8 | 0 | 0 | [run](https://argusic.com/run/825f0e0e-11bd-4dd8-8919-d21aa745ca7c) |
 
 ## What was observed on a clean machine
 

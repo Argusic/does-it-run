@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/chinastudyfree
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 6.4 to 6.4 minutes
+- Valid runs: 2; wall time 4.6 to 6.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/chinastudyfree
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 6.6 | 6.4 | 2 | 2 | [run](https://argusic.com/run/bedb9dfd-239e-41b0-b84e-7244600b8c7e) |
+| 2 | pass | 100 | 3.5 | 4.6 | 2 | 2 | [run](https://argusic.com/run/ce6e069c-2839-48d0-baf4-8349b62c6725) |
 
 ## What was observed on a clean machine
 
@@ -28,5 +29,9 @@ Attempt 1:
 
 - 2.5 min: `Node.js 18.19.1 too old for Next.js 16 (needs >=20.9.0) and vitest 5 (needs >=22.12.0)`
 - 0.5 min: `npx picks system Node 18 for Next.js build`
+
+Attempt 2:
+
+- 1.5 min: `Node.js 18.19.1 is too old for Next.js 16 (requires >=20.9.0), causing build failure`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

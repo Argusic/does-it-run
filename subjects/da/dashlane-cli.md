@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/dashlane-cli
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2 to 2 minutes
+- Valid runs: 2; wall time 1.7 to 2 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/dashlane-cli
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 10 | 2 | 2 | 2 | [run](https://argusic.com/run/77df94bb-2eaf-45c7-befb-7c5424827c76) |
+| 2 | pass | 100 | 0.5 | 1.7 | 0 | 0 | [run](https://argusic.com/run/33a27f34-11f4-4a44-8e8c-8328c987294f) |
 
 ## What was observed on a clean machine
 

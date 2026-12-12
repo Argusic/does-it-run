@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/run/0b3023dc-6469-4783-bea0-98c44b7
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 13.7 to 13.7 minutes
+- Valid runs: 2; wall time 3.1 to 13.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/run/0b3023dc-6469-4783-bea0-98c44b7
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 15 | 13.7 | 4 | 4 | [run](https://argusic.com/run/0b3023dc-6469-4783-bea0-98c44b724e0e) |
+| 2 | pass | 100 | 6 | 3.1 | 5 | 5 | [run](https://argusic.com/run/697a52b2-5c72-4e64-ac51-726b7bfc8681) |
 
 ## What was observed on a clean machine
 
@@ -30,5 +31,13 @@ Attempt 1:
 - 3 min: `Missing required PHP extensions (curl, phar, fileinfo, iconv, mbstring, intl, xml, xdebug, dom, simplexml, xmlwriter, tokenizer)`
 - 1 min: `xsl.so and zip.so failed to load (missing system libraries libxslt.so.1 and libzip.so.4)`
 - 2 min: `Composer install failed due to missing zip/unzip support`
+
+Attempt 2:
+
+- 2 min: `PHP runtime not found in container (command 'php' returned exit code 127)`
+- 1 min: `Composer not found in container`
+- 1 min: `ext-intl missing from common static PHP build (required by aplus/language dependency)`
+- 1 min: `ext-xdebug in composer.json require-dev blocks install; xdebug cannot be loaded in static PHP build`
+- 1 min: `3 test failures due to curl 8.23.0 returning more verbose DNS error messages (e.g. 'Could not resolve host: domain.tld (Domain name not found)')`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

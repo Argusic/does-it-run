@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/glim
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.3 to 3.3 minutes
+- Valid runs: 2; wall time 3.3 to 3.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/glim
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 3.3 | 0 | 0 | [run](https://argusic.com/run/ed6f2549-f0b6-4cb4-966e-29d3eb4575d2) |
+| 2 | pass | 100 | 2.5 | 3.9 | 0 | 0 | [run](https://argusic.com/run/76ff964a-be5f-47f5-bc09-6f8ccd1b90fb) |
 
 ## What was observed on a clean machine
 

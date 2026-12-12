@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/frontends
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 10 to 10 minutes
+- Valid runs: 2; wall time 4.6 to 10 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/frontends
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | n/a | 10 | 2 | 2 | [run](https://argusic.com/run/971f2237-7316-4f10-b79c-e1126014bbee) |
+| 2 | pass | 100 | 9 | 4.6 | 1 | 1 | [run](https://argusic.com/run/6090c074-64b9-4b78-8098-cdc4ef70aa63) |
 
 ## What was observed on a clean machine
 
@@ -28,5 +29,9 @@ Attempt 1:
 
 - 5 min: `Node.js v18.19.1 is too old; project requires Node ^22.19.0 || ^24.11.0 || >=26.0.0`
 - 1 min: `pnpm not available in the environment`
+
+Attempt 2:
+
+- 6 min: `Node.js v18.19.1 is below project engine requirement (^22.19.0) and pnpm was not installed`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

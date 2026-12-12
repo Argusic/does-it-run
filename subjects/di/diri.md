@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 56 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/cristicretu/diri, licensed AGPL-3.0, written in Rust.
+Project: https://github.com/cristicretu/diri, licensed AGPL-3.0, written in Odin.
 
 Evidence and recordings: https://argusic.com/subject/diri
 

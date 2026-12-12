@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/skills-constitution
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 4.7 to 4.7 minutes
+- Valid runs: 2; wall time 4.7 to 7.2 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,11 +21,16 @@ Evidence and recordings: https://argusic.com/subject/skills-constitution
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 15 | 4.7 | 1 | 1 | [run](https://argusic.com/run/a0926478-4467-48cb-bfa4-1e2624efe464) |
+| 2 | pass | 100 | 10 | 7.2 | 1 | 1 | [run](https://argusic.com/run/1b6f828c-181e-41ca-8d27-13e55637f736) |
 
 ## What was observed on a clean machine
 
 Attempt 1:
 
 - 12 min: `gate_failsafe pre-flight R4a/R4b failed: os.replace() on Linux bypasses file permissions, so making state file read-only did not trigger write_fail/auto_trip`
+
+Attempt 2:
+
+- 18 min: `gate_failsafe R4a/R4b tests (write failure detection + auto-trip) failed on Linux because os.chmod(file, S_IREAD) does not prevent os.replace() , Linux rename() checks directory permissions, not file permissions. Health log and kill switch`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

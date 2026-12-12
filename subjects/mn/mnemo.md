@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/mnemo
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.3 to 3.3 minutes
+- Valid runs: 2; wall time 3.3 to 7.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,13 @@ Evidence and recordings: https://argusic.com/subject/mnemo
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.6 | 3.3 | 0 | 0 | [run](https://argusic.com/run/e5b76dc0-cb03-4177-baf2-337f4a9ec974) |
+| 2 | pass | 100 | 7 | 7.4 | 2 | 2 | [run](https://argusic.com/run/9bbed249-7aba-425f-b609-479a5fad1081) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 2 min: `Mock LLM server responded without a 'role' field in the chat message, causing serde deserialization failure of ChatResponse in the Rust client, which made extract_with_fallback silently return empty entities`
+- 1 min: `RetrievalQuery required all fields to be present in the JSON body (no serde default), mismatch with API docs that list defaults`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

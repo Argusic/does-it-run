@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/usememos/memos, licensed MIT, written in TypeScript.
+Project: https://github.com/usememos/memos, licensed MIT, written in Go.
 
 Evidence and recordings: https://argusic.com/run/2a836002-ca18-4c2b-9e54-21b4844a77cb
 

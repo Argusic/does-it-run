@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/dsh-research-report
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 1.7 to 1.7 minutes
+- Valid runs: 2; wall time 1.6 to 1.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/dsh-research-report
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 1.7 | 1 | 1 | [run](https://argusic.com/run/97c51b72-c294-43ac-9be8-1cc55f9139da) |
+| 2 | pass | 100 | 0.25 | 1.6 | 0 | 0 | [run](https://argusic.com/run/880aa744-4eaf-47a6-a526-26b907a54289) |
 
 ## What was observed on a clean machine
 

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/function-mesh
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 7.7 to 7.7 minutes
+- Valid runs: 2; wall time 4 to 7.7 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/function-mesh
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1.5 | 7.7 | 2 | 2 | [run](https://argusic.com/run/db716652-3692-47d9-ab7b-b4bad3ff1f5b) |
+| 2 | pass | 100 | 2 | 4 | 0 | 0 | [run](https://argusic.com/run/6222159c-07c0-4f51-b90a-e3277549c0d3) |
 
 ## What was observed on a clean machine
 

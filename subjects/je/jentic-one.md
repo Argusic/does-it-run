@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/jentic-one
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 34 to 34 minutes
+- Valid runs: 2; wall time 24.3 to 34 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/jentic-one
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 10 | 34 | 6 | 6 | [run](https://argusic.com/run/d06e3887-6cfb-418e-963f-b296c08503db) |
+| 2 | pass | 100 | 0.5 | 24.3 | 0 | 0 | [run](https://argusic.com/run/805066d8-a655-486a-b39e-45e7519e2a8c) |
 
 ## What was observed on a clean machine
 

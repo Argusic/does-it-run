@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/fastcopy
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 6.4 to 6.4 minutes
+- Valid runs: 2; wall time 6 to 6.4 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,9 +21,16 @@ Evidence and recordings: https://argusic.com/subject/fastcopy
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 19 | 6.4 | 0 | 0 | [run](https://argusic.com/run/190a54c3-ddfa-4575-af8e-da2c6fbcb4a7) |
+| 2 | pass | 100 | 6 | 6 | 5 | 5 | [run](https://argusic.com/run/cee31f62-1a1a-4cf5-b214-4930f9930b2f) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 2:
+
+- 2 min: `Java, Maven, Ant not installed in container`
+- 1 min: `Maven compiler plugin disabled (phase=none) for IntelliJ-only workflow`
+- 1 min: `ideauidesigner-maven-plugin (1.0-beta-2) not available on Maven Central`
+- 1 min: `validate step required pre-compiled classes from IntelliJ`
+- 1 min: `fastcopy-ui profile activeByDefault with unresolved JetBrains dependencies`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

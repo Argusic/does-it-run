@@ -1,6 +1,6 @@
 # weaviate-python-client
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/weaviate/weaviate-python-client, licensed BSD-3-Clause, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/weaviate-python-client
 - Test commit: `3aac4cdfc94356ba0a25da105bbf6a25e1264aee`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 9.6 to 9.6 minutes
+- Test depth: real run, run with mocked services
+- Valid runs: 2; wall time 7.1 to 9.6 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/weaviate-python-client
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 9.6 | 2 | 2 | [run](https://argusic.com/run/be2b8d50-3653-4513-b4d5-3de9762eb2dd) |
+| 2 | pass with mocks | 92 | 2 | 7.1 | 0 | 0 | [run](https://argusic.com/run/5628ae72-4873-4d51-aaee-30dc5395ca3a) |
 
 ## What was observed on a clean machine
 

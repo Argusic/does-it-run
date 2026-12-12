@@ -1,6 +1,6 @@
 # discountify
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/Safemood/discountify, licensed MIT, written in PHP.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/discountify
 - Test commit: `3fbae147fa8d44d761e365d18a8b594224ff918a`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 5.9 to 5.9 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 1.9 to 5.9 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/discountify
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0 | 5.9 | 0 | 0 | [run](https://argusic.com/run/31518bf5-9b60-4a1a-ad85-c7d2912ae47a) |
+| 2 | fail | 20 | n/a | 1.9 | 0 | 0 | [run](https://argusic.com/run/9f63e5da-eaff-4c4e-bbe4-b899d951aed9) |
 
 ## What was observed on a clean machine
 

@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/jumpstarter
 - Test commit: `e84abc2dc59f6f517aee70a89567c0aa51c1a8cf`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 1; wall time 74.2 to 74.2 minutes
+- Test depth: real run, no run possible
+- Valid runs: 2; wall time 74.2 to 87 minutes
 - Methodology: version 1.4, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/jumpstarter
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
 |---|---|---|---|---|---|---|---|
 | 1 | pass | 95 | 80 | 74.2 | 8 | 6 | [run](https://argusic.com/run/208d4db5-1911-43e6-9d92-e41cdd81d245) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/29884cc2-192a-497d-a10e-dadc800ffc20) |
 
 ## What was observed on a clean machine
 
