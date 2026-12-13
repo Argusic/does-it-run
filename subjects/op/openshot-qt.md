@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/openshot-qt
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 26 to 35.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass with mocks | 92 | 25 | 26 | 6 | 6 | [run](https://argusic.com/run/e80f44c8-ee82-4ea3-a9e2-dd7217bed107) |
-| 2 | pass | 100 | 34 | 34.4 | 4 | 4 | [run](https://argusic.com/run/6ac67596-a797-42e3-86ec-3722e33fe937) |
-| 3 | fail | 50 | 35 | 35.4 | 8 | 8 | [run](https://argusic.com/run/f5e56ae0-0b2b-4d3e-a9db-ba681aeb9060) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass with mocks | 92 | 25 | 26 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e80f44c8-ee82-4ea3-a9e2-dd7217bed107) |
+| 2 | pass | 100 | 34 | 34.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6ac67596-a797-42e3-86ec-3722e33fe937) |
+| 3 | fail | 50 | 35 | 35.4 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/f5e56ae0-0b2b-4d3e-a9db-ba681aeb9060) |
 
 ## What was observed on a clean machine
 

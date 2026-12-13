@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/ipatool
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 2 to 8.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.46 | 8.3 | 2 | 2 | [run](https://argusic.com/run/8885a66d-330e-4987-a617-c84d42110c6a) |
-| 2 | pass with mocks | 92 | 1 | 2 | 0 | 0 | [run](https://argusic.com/run/f8bb4d4f-4c58-4c3d-bf25-6ad5741363cf) |
-| 3 | pass | 100 | 2 | 6 | 1 | 1 | [run](https://argusic.com/run/962d8454-80a4-4f59-8601-932350542db4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.46 | 8.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8885a66d-330e-4987-a617-c84d42110c6a) |
+| 2 | pass with mocks | 92 | 1 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f8bb4d4f-4c58-4c3d-bf25-6ad5741363cf) |
+| 3 | pass | 100 | 2 | 6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/962d8454-80a4-4f59-8601-932350542db4) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aiodocker
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 1.6 to 21.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.5 | 1.6 | 0 | 0 | [run](https://argusic.com/run/e3b1536a-b494-4a75-929c-f07d0f21dfd9) |
-| 2 | pass with mocks | 92 | 16 | 21.3 | 4 | 4 | [run](https://argusic.com/run/3b75d671-ab7d-44bb-9b9e-110eebf2112f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.5 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e3b1536a-b494-4a75-929c-f07d0f21dfd9) |
+| 2 | pass with mocks | 92 | 16 | 21.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3b75d671-ab7d-44bb-9b9e-110eebf2112f) |
 
 ## What was observed on a clean machine
 

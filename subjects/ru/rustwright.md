@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rustwright
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17 to 68 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 68 | 6 | 6 | [run](https://argusic.com/run/2eb4c106-bd8f-4557-8352-9ccbde01614d) |
-| 2 | pass | 90 | 3 | 17 | 2 | 1 | [run](https://argusic.com/run/521275b2-4b52-4567-8b76-3c4294dc6c82) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 68 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/2eb4c106-bd8f-4557-8352-9ccbde01614d) |
+| 2 | pass | 90 | 3 | 17 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/521275b2-4b52-4567-8b76-3c4294dc6c82) |
 
 ## What was observed on a clean machine
 

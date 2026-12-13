@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openmeld
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 49.5 to 59.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 49.5 | 5 | 5 | [run](https://argusic.com/run/49304d25-8694-4a24-9df3-91c8502980be) |
-| 2 | pass | 85.71 | 12 | 59.2 | 7 | 2 | [run](https://argusic.com/run/9460609a-7fc1-4066-b227-38507bd78afc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 49.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/49304d25-8694-4a24-9df3-91c8502980be) |
+| 2 | pass | 85.71 | 12 | 59.2 | 7 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9460609a-7fc1-4066-b227-38507bd78afc) |
 
 ## What was observed on a clean machine
 

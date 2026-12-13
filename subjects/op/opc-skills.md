@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opc-skills
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 4.4 to 23.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 26 | 23.9 | 4 | 2 | [run](https://argusic.com/run/d6defdad-f9cc-4ac6-a80a-92027a25d7f5) |
-| 2 | fail | 20 | n/a | 4.4 | 0 | 0 | [run](https://argusic.com/run/e1f5c6a0-e04f-4950-8336-dd84195c1b00) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 26 | 23.9 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d6defdad-f9cc-4ac6-a80a-92027a25d7f5) |
+| 2 | fail | 20 | n/a | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e1f5c6a0-e04f-4950-8336-dd84195c1b00) |
 
 ## What was observed on a clean machine
 

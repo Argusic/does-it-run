@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cassandra-nodejs-driver
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.2 to 13 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 1.2 | 1 | 1 | [run](https://argusic.com/run/66ad8bc7-791a-4f86-a76f-6dfd0b30d32f) |
-| 2 | pass | 100 | 0.5 | 13 | 2 | 2 | [run](https://argusic.com/run/2be3eeb8-530f-4a6e-8379-ba52fdd8749b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 1.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/66ad8bc7-791a-4f86-a76f-6dfd0b30d32f) |
+| 2 | pass | 100 | 0.5 | 13 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2be3eeb8-530f-4a6e-8379-ba52fdd8749b) |
 
 ## What was observed on a clean machine
 

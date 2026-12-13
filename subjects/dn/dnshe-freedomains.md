@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dnshe-freedomains
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.9 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 4.6 | 0 | 0 | [run](https://argusic.com/run/c461a8e3-e9ed-4805-9788-c38738f59afd) |
-| 2 | pass with mocks | 87 | 5 | 1.9 | 4 | 3 | [run](https://argusic.com/run/2562417c-5b87-4374-b7d4-5721763b3b6c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c461a8e3-e9ed-4805-9788-c38738f59afd) |
+| 2 | pass with mocks | 87 | 5 | 1.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2562417c-5b87-4374-b7d4-5721763b3b6c) |
 
 ## What was observed on a clean machine
 

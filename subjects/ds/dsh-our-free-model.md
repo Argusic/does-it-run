@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dsh-our-free-model
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.5 to 16.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 16.2 | 2 | 2 | [run](https://argusic.com/run/569d4478-3113-4411-888e-7a8184e921b3) |
-| 2 | pass with mocks | 92 | 6 | 5.5 | 1 | 1 | [run](https://argusic.com/run/cafd47ec-d57a-4d15-82f4-26c6d22b6ca9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 16.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/569d4478-3113-4411-888e-7a8184e921b3) |
+| 2 | pass with mocks | 92 | 6 | 5.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cafd47ec-d57a-4d15-82f4-26c6d22b6ca9) |
 
 ## What was observed on a clean machine
 

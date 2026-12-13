@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shell-gpt
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.6 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 8.5 | 1 | 1 | [run](https://argusic.com/run/7d05128a-ebe5-4ccb-a64e-676cbd2821e5) |
-| 2 | pass with mocks | 92 | 0.3 | 3.6 | 3 | 3 | [run](https://argusic.com/run/563608cb-570f-4f45-8253-449887171885) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 8.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7d05128a-ebe5-4ccb-a64e-676cbd2821e5) |
+| 2 | pass with mocks | 92 | 0.3 | 3.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/563608cb-570f-4f45-8253-449887171885) |
 
 ## What was observed on a clean machine
 

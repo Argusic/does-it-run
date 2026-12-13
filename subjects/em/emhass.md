@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/emhass
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 15.3 to 25.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4.5 | 25.6 | 3 | 3 | [run](https://argusic.com/run/31ec77fc-6ea9-4182-a8c8-5b0b9373bdc1) |
-| 2 | pass with mocks | 85.33 | 23 | 15.3 | 3 | 2 | [run](https://argusic.com/run/4a381dd9-85f5-4697-aa56-2ff50f9af1d1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4.5 | 25.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/31ec77fc-6ea9-4182-a8c8-5b0b9373bdc1) |
+| 2 | pass with mocks | 85.33 | 23 | 15.3 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4a381dd9-85f5-4697-aa56-2ff50f9af1d1) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dao-code
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.9 to 11.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 10.9 | 2 | 2 | [run](https://argusic.com/run/872f95a2-0b5e-426a-b483-3d9d39140427) |
-| 2 | pass | 100 | 12 | 11.8 | 3 | 3 | [run](https://argusic.com/run/296c9cef-40eb-49e6-90ab-b5d47c673f63) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 10.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/872f95a2-0b5e-426a-b483-3d9d39140427) |
+| 2 | pass | 100 | 12 | 11.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/296c9cef-40eb-49e6-90ab-b5d47c673f63) |
 
 ## What was observed on a clean machine
 

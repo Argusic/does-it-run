@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/mcp-text-editor
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2 to 2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 1.2 to 2 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 2 | 0 | 0 | [run](https://argusic.com/run/15a11204-f728-4300-a71c-4bcd31f45474) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/15a11204-f728-4300-a71c-4bcd31f45474) |
+| 2 | pass | 100 | 3 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/deeafec6-1abb-408f-b93f-6905d3080bc1) |
 
 ## What was observed on a clean machine
 

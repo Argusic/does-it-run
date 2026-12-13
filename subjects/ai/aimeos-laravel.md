@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aimeos-laravel
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 27 to 41.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 89.14 | 32 | 27 | 7 | 6 | [run](https://argusic.com/run/7b1282bb-5ebb-4cad-ad43-5bca7cc51564) |
-| 2 | pass with mocks | 92 | 8 | 41.2 | 2 | 2 | [run](https://argusic.com/run/dc9c263a-0979-42f1-8fd3-25fc751df67b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 89.14 | 32 | 27 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7b1282bb-5ebb-4cad-ad43-5bca7cc51564) |
+| 2 | pass with mocks | 92 | 8 | 41.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dc9c263a-0979-42f1-8fd3-25fc751df67b) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jkvideo
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 6.6 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.3 | 6.6 | 3 | 3 | [run](https://argusic.com/run/a3b47a83-82eb-49de-9318-4ac6eb9758f0) |
-| 2 | fail | 80 | 18.47 | 7.8 | 4 | 4 | [run](https://argusic.com/run/930ce265-df20-4638-b1e2-4159414a4117) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.3 | 6.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a3b47a83-82eb-49de-9318-4ac6eb9758f0) |
+| 2 | fail | 80 | 18.47 | 7.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/930ce265-df20-4638-b1e2-4159414a4117) |
 
 ## What was observed on a clean machine
 

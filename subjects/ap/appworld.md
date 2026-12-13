@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/appworld
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 33.8 to 37.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 35 | 37.4 | 5 | 5 | [run](https://argusic.com/run/d0f68967-d8cb-4435-986b-44cf3338df1c) |
-| 2 | pass | 100 | 31 | 33.8 | 5 | 5 | [run](https://argusic.com/run/31965cb4-60d8-4c05-9edb-512edcec8b3d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 35 | 37.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d0f68967-d8cb-4435-986b-44cf3338df1c) |
+| 2 | pass | 100 | 31 | 33.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/31965cb4-60d8-4c05-9edb-512edcec8b3d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gridcraft
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 70.1 to 73.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 73.5 | 0 | 0 | [run](https://argusic.com/run/01d4c37c-5e9b-4add-ad95-7c42fd48ee48) |
-| 2 | fail | 20 | n/a | 70.1 | 0 | 0 | [run](https://argusic.com/run/c8506f8c-c29f-471e-ae59-770ea164a419) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 73.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01d4c37c-5e9b-4add-ad95-7c42fd48ee48) |
+| 2 | fail | 20 | n/a | 70.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c8506f8c-c29f-471e-ae59-770ea164a419) |
 
 ## What was observed on a clean machine
 

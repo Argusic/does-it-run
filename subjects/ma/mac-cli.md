@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/mac-cli
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 6.4 to 6.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.33 | 6.4 | 1 | 1 | [run](https://argusic.com/run/3d310ae2-f18a-4185-9d8b-f211261ddf64) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.33 | 6.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3d310ae2-f18a-4185-9d8b-f211261ddf64) |
 
 ## What was observed on a clean machine
 

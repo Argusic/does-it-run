@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-ssh-manager
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.9 to 9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 12 | 9 | 2 | 1 | [run](https://argusic.com/run/42b53f75-c032-408a-84e0-29915db0d5f1) |
-| 2 | pass with mocks | 92 | 0.1 | 1.9 | 0 | 0 | [run](https://argusic.com/run/03417019-2af4-4db0-bbfc-0b505562bd0f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 12 | 9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/42b53f75-c032-408a-84e0-29915db0d5f1) |
+| 2 | pass with mocks | 92 | 0.1 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/03417019-2af4-4db0-bbfc-0b505562bd0f) |
 
 ## What was observed on a clean machine
 

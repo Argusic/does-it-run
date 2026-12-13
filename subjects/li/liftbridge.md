@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/liftbridge
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 12.1 to 20.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 22 | 20.7 | 2 | 2 | [run](https://argusic.com/run/69e7db86-1184-4474-9dd3-a3c9ce4f5bac) |
-| 2 | pass with mocks | 92 | 12 | 12.1 | 4 | 4 | [run](https://argusic.com/run/709bcec3-acdd-43bc-906b-e094ae80ce91) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 22 | 20.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/69e7db86-1184-4474-9dd3-a3c9ce4f5bac) |
+| 2 | pass with mocks | 92 | 12 | 12.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/709bcec3-acdd-43bc-906b-e094ae80ce91) |
 
 ## What was observed on a clean machine
 

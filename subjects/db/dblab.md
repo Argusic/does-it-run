@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dblab
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 8.7 to 27.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 3.5 | 27.2 | 3 | 3 | [run](https://argusic.com/run/09d8a631-4121-44e6-a518-5a9edb62a110) |
-| 2 | pass with mocks | 92 | 8 | 8.7 | 0 | 0 | [run](https://argusic.com/run/78ebfe70-d360-45de-b002-e31b7a8aa476) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 3.5 | 27.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/09d8a631-4121-44e6-a518-5a9edb62a110) |
+| 2 | pass with mocks | 92 | 8 | 8.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/78ebfe70-d360-45de-b002-e31b7a8aa476) |
 
 ## What was observed on a clean machine
 

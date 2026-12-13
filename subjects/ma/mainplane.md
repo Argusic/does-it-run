@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mainplane
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.4 to 15.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5.3 | 5.4 | 3 | 3 | [run](https://argusic.com/run/2cf5ab24-6cc5-437a-b824-9b0a7f176553) |
-| 2 | pass | 100 | 12 | 15.7 | 0 | 0 | [run](https://argusic.com/run/439a8728-192b-4482-bfdf-27b5ce541e8c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5.3 | 5.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2cf5ab24-6cc5-437a-b824-9b0a7f176553) |
+| 2 | pass | 100 | 12 | 15.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/439a8728-192b-4482-bfdf-27b5ce541e8c) |
 
 ## What was observed on a clean machine
 

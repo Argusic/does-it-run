@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jenkins-library
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.6 to 14.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 10 | 14.4 | 2 | 1 | [run](https://argusic.com/run/806b8313-d610-4f94-ab45-a8239117b0ff) |
-| 2 | pass | 100 | 2.5 | 7.6 | 0 | 0 | [run](https://argusic.com/run/a496ea10-d584-43c6-9968-5c15fe0290f5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 10 | 14.4 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/806b8313-d610-4f94-ab45-a8239117b0ff) |
+| 2 | pass | 100 | 2.5 | 7.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a496ea10-d584-43c6-9968-5c15fe0290f5) |
 
 ## What was observed on a clean machine
 

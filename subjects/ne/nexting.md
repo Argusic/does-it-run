@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nexting
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 19.4 to 39.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 39.7 | 5 | 5 | [run](https://argusic.com/run/0ae1f13c-cdf4-468d-9313-69c54fe45d50) |
-| 2 | pass with mocks | 92 | 18 | 19.4 | 2 | 2 | [run](https://argusic.com/run/733408cf-e385-43e5-b14f-86aa8d2ff511) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 39.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0ae1f13c-cdf4-468d-9313-69c54fe45d50) |
+| 2 | pass with mocks | 92 | 18 | 19.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/733408cf-e385-43e5-b14f-86aa8d2ff511) |
 
 ## What was observed on a clean machine
 

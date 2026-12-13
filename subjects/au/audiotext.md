@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/audiotext
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.4 to 15.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 8.4 | 2 | 2 | [run](https://argusic.com/run/efa56f02-99d1-4746-9382-a3638534774f) |
-| 2 | pass with mocks | 72 | 14.3 | 15.2 | 1 | 0 | [run](https://argusic.com/run/69ba5055-2c4c-47d4-83ee-8f5c6ffdf42a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9 | 8.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/efa56f02-99d1-4746-9382-a3638534774f) |
+| 2 | pass with mocks | 72 | 14.3 | 15.2 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/69ba5055-2c4c-47d4-83ee-8f5c6ffdf42a) |
 
 ## What was observed on a clean machine
 

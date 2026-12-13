@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/anymodelbot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.2 to 18.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 13.2 | 2 | 2 | [run](https://argusic.com/run/bda1896a-5865-46b2-8ec7-ef3622b8f0c5) |
-| 2 | pass | 100 | 8 | 18.5 | 2 | 2 | [run](https://argusic.com/run/aed74ca2-ee4d-46ea-9448-3f8433d50ce1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 13 | 13.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bda1896a-5865-46b2-8ec7-ef3622b8f0c5) |
+| 2 | pass | 100 | 8 | 18.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/aed74ca2-ee4d-46ea-9448-3f8433d50ce1) |
 
 ## What was observed on a clean machine
 

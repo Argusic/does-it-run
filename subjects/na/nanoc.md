@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nanoc
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 21.4 to 44.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 41 | 44.2 | 9 | 9 | [run](https://argusic.com/run/35768f9a-8a9a-4483-bde5-c18b229da5a4) |
-| 2 | pass | 100 | 16 | 21.4 | 4 | 4 | [run](https://argusic.com/run/b7eb5437-f942-4e28-9357-e5fcfa69bc8a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 41 | 44.2 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/35768f9a-8a9a-4483-bde5-c18b229da5a4) |
+| 2 | pass | 100 | 16 | 21.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b7eb5437-f942-4e28-9357-e5fcfa69bc8a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fast-agent
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 19.4 to 30.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 19.4 | 0 | 0 | [run](https://argusic.com/run/93653658-ade5-468a-bab1-2f70a1377419) |
-| 2 | pass | 100 | 0.15 | 30.2 | 2 | 2 | [run](https://argusic.com/run/ce15db30-6af2-4c1e-9582-9529a05ab44d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 19.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/93653658-ade5-468a-bab1-2f70a1377419) |
+| 2 | pass | 100 | 0.15 | 30.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ce15db30-6af2-4c1e-9582-9529a05ab44d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/moss-ttsd
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 17.4 to 25.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 25.3 | 2 | 2 | [run](https://argusic.com/run/d03528ea-cef1-4517-8010-0664bac3cb57) |
-| 2 | fail | 40 | 27 | 17.4 | 4 | 2 | [run](https://argusic.com/run/adc29431-ca26-42d5-9c84-c59a7b421758) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 25.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d03528ea-cef1-4517-8010-0664bac3cb57) |
+| 2 | fail | 40 | 27 | 17.4 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/adc29431-ca26-42d5-9c84-c59a7b421758) |
 
 ## What was observed on a clean machine
 

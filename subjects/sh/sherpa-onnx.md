@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sherpa-onnx
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.1 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 5.1 | 4 | 4 | [run](https://argusic.com/run/7e58fc4c-3ceb-4899-9ea5-12e4a76f6ad5) |
-| 2 | pass | 100 | 7 | 7.2 | 6 | 6 | [run](https://argusic.com/run/d3bc0c81-bbe6-42f7-a0f7-b662d0d812c0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 5.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7e58fc4c-3ceb-4899-9ea5-12e4a76f6ad5) |
+| 2 | pass | 100 | 7 | 7.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/d3bc0c81-bbe6-42f7-a0f7-b662d0d812c0) |
 
 ## What was observed on a clean machine
 

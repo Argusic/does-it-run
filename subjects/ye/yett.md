@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/yett
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 30.7 to 30.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 22 | 30.7 | 2 | 1 | [run](https://argusic.com/run/33e61850-4f59-452b-b03f-9370a7c5ba58) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 22 | 30.7 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/33e61850-4f59-452b-b03f-9370a7c5ba58) |
 
 ## What was observed on a clean machine
 

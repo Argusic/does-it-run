@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/llm-scraper
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 23.9 to 49.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 23.9 | 2 | 2 | [run](https://argusic.com/run/9cb495bc-81b4-49a2-b8c1-5d59c6a77d2b) |
-| 2 | pass with mocks | 92 | 47.6 | 49.4 | 4 | 4 | [run](https://argusic.com/run/692a91e5-7e67-4ff7-b7aa-1e68bc95fb4c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 23.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9cb495bc-81b4-49a2-b8c1-5d59c6a77d2b) |
+| 2 | pass with mocks | 92 | 47.6 | 49.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/692a91e5-7e67-4ff7-b7aa-1e68bc95fb4c) |
 
 ## What was observed on a clean machine
 

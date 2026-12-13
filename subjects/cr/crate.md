@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/crate
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 27.2 to 44.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 44 | 44.9 | 4 | 4 | [run](https://argusic.com/run/239466dd-6a6e-4ea3-a4d9-bda4d32cf226) |
-| 2 | pass | 100 | 36 | 36.6 | 1 | 1 | [run](https://argusic.com/run/75ab6b38-fb1b-4ab9-8769-53ffbb7b3525) |
-| 3 | pass | 100 | 30 | 27.2 | 1 | 1 | [run](https://argusic.com/run/018c34d7-33fe-4c1e-8f48-909e25d81107) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 44 | 44.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/239466dd-6a6e-4ea3-a4d9-bda4d32cf226) |
+| 2 | pass | 100 | 36 | 36.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/75ab6b38-fb1b-4ab9-8769-53ffbb7b3525) |
+| 3 | pass | 100 | 30 | 27.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/018c34d7-33fe-4c1e-8f48-909e25d81107) |
 
 ## What was observed on a clean machine
 

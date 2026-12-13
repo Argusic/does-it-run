@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/prism-browser-community
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.5 to 3.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.5 | 1 | 1 | [run](https://argusic.com/run/68e578a9-f0fd-4ed9-9dc2-3ebba3d7011f) |
-| 2 | pass | 100 | 2 | 2.5 | 1 | 1 | [run](https://argusic.com/run/ca03cc4e-792d-4ff6-9bb9-a619a8c6af13) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/68e578a9-f0fd-4ed9-9dc2-3ebba3d7011f) |
+| 2 | pass | 100 | 2 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ca03cc4e-792d-4ff6-9bb9-a619a8c6af13) |
 
 ## What was observed on a clean machine
 

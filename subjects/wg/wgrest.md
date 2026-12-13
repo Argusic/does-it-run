@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wgrest
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.8 to 3.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 2 | 2.8 | 2 | 1 | [run](https://argusic.com/run/5d5ca0dd-38f1-42e5-9226-2e69f336b85e) |
-| 2 | fail | 20 | n/a | 3.3 | 0 | 0 | [run](https://argusic.com/run/77205e41-e5af-40d8-9c0c-e39184f4e822) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 2 | 2.8 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5d5ca0dd-38f1-42e5-9226-2e69f336b85e) |
+| 2 | fail | 20 | n/a | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/77205e41-e5af-40d8-9c0c-e39184f4e822) |
 
 ## What was observed on a clean machine
 

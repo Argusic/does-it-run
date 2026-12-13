@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fluent-bit
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 36.2 to 48.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 30 | 36.2 | 5 | 4 | [run](https://argusic.com/run/9c7e36d9-fb60-470e-a966-556cb01dcddd) |
-| 2 | pass | 100 | 15 | 48.7 | 5 | 5 | [run](https://argusic.com/run/2419dff2-8e0f-4ef9-ad75-c8398628254b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 30 | 36.2 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9c7e36d9-fb60-470e-a966-556cb01dcddd) |
+| 2 | pass | 100 | 15 | 48.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2419dff2-8e0f-4ef9-ad75-c8398628254b) |
 
 ## What was observed on a clean machine
 

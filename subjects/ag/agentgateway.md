@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agentgateway
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/6ff4b6f5-d976-45de-8574-024bcc9808a8) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/242b469a-e974-450a-aaf4-dac1726c27bf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ff4b6f5-d976-45de-8574-024bcc9808a8) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/242b469a-e974-450a-aaf4-dac1726c27bf) |
 
 ## What was observed on a clean machine
 

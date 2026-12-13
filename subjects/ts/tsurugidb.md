@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tsurugidb
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 7.6 to 30.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 30.5 | 0 | 0 | [run](https://argusic.com/run/ebcb4886-28e8-46ee-a68b-316e36ef6858) |
-| 2 | fail | 20 | 11 | 7.6 | 1 | 1 | [run](https://argusic.com/run/c50dfc6b-f02f-486b-bb32-153943698ed3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 30.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ebcb4886-28e8-46ee-a68b-316e36ef6858) |
+| 2 | fail | 20 | 11 | 7.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c50dfc6b-f02f-486b-bb32-153943698ed3) |
 
 ## What was observed on a clean machine
 

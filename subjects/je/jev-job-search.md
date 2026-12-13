@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jev-job-search
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.6 to 2.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 1.6 | 2 | 2 | [run](https://argusic.com/run/61642bbd-9a8b-471f-b137-e2919483e3ad) |
-| 2 | pass | 100 | 6.5 | 2.8 | 2 | 2 | [run](https://argusic.com/run/823afe80-522c-43b4-bb74-4e2866a78130) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 1.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/61642bbd-9a8b-471f-b137-e2919483e3ad) |
+| 2 | pass | 100 | 6.5 | 2.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/823afe80-522c-43b4-bb74-4e2866a78130) |
 
 ## What was observed on a clean machine
 

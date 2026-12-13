@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ttyper
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.8 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.9 | 0 | 0 | [run](https://argusic.com/run/ae984dda-397a-4d80-a8ff-d39dadbf4596) |
-| 2 | pass | 100 | 1.5 | 2.8 | 0 | 0 | [run](https://argusic.com/run/255cd2dd-dd79-451f-b1ec-45ec75e9953e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ae984dda-397a-4d80-a8ff-d39dadbf4596) |
+| 2 | pass | 100 | 1.5 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/255cd2dd-dd79-451f-b1ec-45ec75e9953e) |
 
 ## What was observed on a clean machine
 

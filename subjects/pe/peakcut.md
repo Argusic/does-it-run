@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/peakcut
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 13.9 to 28.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 28.6 | 2 | 2 | [run](https://argusic.com/run/13a778da-a6be-4153-934e-dbb070df3cf4) |
-| 2 | fail | 20 | n/a | 13.9 | 0 | 0 | [run](https://argusic.com/run/224a9d9a-bea9-45b7-978f-1ec5799a510e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 28.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/13a778da-a6be-4153-934e-dbb070df3cf4) |
+| 2 | fail | 20 | n/a | 13.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/224a9d9a-bea9-45b7-978f-1ec5799a510e) |
 
 ## What was observed on a clean machine
 

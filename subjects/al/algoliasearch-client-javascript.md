@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/algoliasearch-client-javasc
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 9 to 31.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 31 | 31.3 | 3 | 3 | [run](https://argusic.com/run/4276758f-1576-4b3b-a6c2-cd8432042d88) |
-| 2 | fail | 20 | n/a | 9 | 0 | 0 | [run](https://argusic.com/run/18aa0a1d-c773-4608-8061-f0343fc8fe65) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 31 | 31.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4276758f-1576-4b3b-a6c2-cd8432042d88) |
+| 2 | fail | 20 | n/a | 9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/18aa0a1d-c773-4608-8061-f0343fc8fe65) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/smart-admin
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 18 to 20.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 5.2 | 18 | 1 | 1 | [run](https://argusic.com/run/ada08e82-a9dd-4621-91e7-5f49ff14d0c5) |
-| 2 | fail | 60 | 20 | 20.2 | 1 | 0 | [run](https://argusic.com/run/92b6613a-003b-4a64-a2f5-7b76bc2eca24) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 5.2 | 18 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ada08e82-a9dd-4621-91e7-5f49ff14d0c5) |
+| 2 | fail | 60 | 20 | 20.2 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/92b6613a-003b-4a64-a2f5-7b76bc2eca24) |
 
 ## What was observed on a clean machine
 

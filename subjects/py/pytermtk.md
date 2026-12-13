@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pytermtk
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.6 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 1.6 | 1 | 1 | [run](https://argusic.com/run/edc6f772-b4e8-4951-9ef9-5f87506855f9) |
-| 2 | pass | 100 | 2 | 2.7 | 0 | 0 | [run](https://argusic.com/run/f3e265b5-0ca7-4c40-8601-1e6175d372cb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 1.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/edc6f772-b4e8-4951-9ef9-5f87506855f9) |
+| 2 | pass | 100 | 2 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f3e265b5-0ca7-4c40-8601-1e6175d372cb) |
 
 ## What was observed on a clean machine
 

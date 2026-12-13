@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codex-router
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 12 to 29.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 29.2 | 0 | 0 | [run](https://argusic.com/run/41c47dfb-b95f-4c1f-916f-22527e89099e) |
-| 2 | fail | 20 | n/a | 12 | 0 | 0 | [run](https://argusic.com/run/8372644a-fe5d-41d1-92cc-adf68ac87160) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 29.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/41c47dfb-b95f-4c1f-916f-22527e89099e) |
+| 2 | fail | 20 | n/a | 12 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8372644a-fe5d-41d1-92cc-adf68ac87160) |
 
 ## What was observed on a clean machine
 

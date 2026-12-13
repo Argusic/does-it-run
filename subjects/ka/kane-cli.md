@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kane-cli
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 5.3 to 6.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 5.3 | 3 | 3 | [run](https://argusic.com/run/eb9d50cd-3a7a-4081-b3e8-87e32e9c6928) |
-| 2 | pass with mocks | 92 | 0.25 | 6.6 | 3 | 3 | [run](https://argusic.com/run/21a2924d-5d28-486d-a189-7d3e9bd19b70) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 5.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/eb9d50cd-3a7a-4081-b3e8-87e32e9c6928) |
+| 2 | pass with mocks | 92 | 0.25 | 6.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/21a2924d-5d28-486d-a189-7d3e9bd19b70) |
 
 ## What was observed on a clean machine
 

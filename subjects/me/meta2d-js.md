@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/meta2d-js
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 9.5 to 24.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 9 | 9.5 | 4 | 4 | [run](https://argusic.com/run/6e36db9c-a4e1-488f-8d03-32fd30820b63) |
-| 2 | fail | 80 | 23 | 24.8 | 2 | 2 | [run](https://argusic.com/run/248d02ae-eae5-4604-b486-219647b80cef) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 9 | 9.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6e36db9c-a4e1-488f-8d03-32fd30820b63) |
+| 2 | fail | 80 | 23 | 24.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/248d02ae-eae5-4604-b486-219647b80cef) |
 
 ## What was observed on a clean machine
 

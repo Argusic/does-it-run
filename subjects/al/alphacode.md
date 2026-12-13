@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/alphacode
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/bbcbb87d-17b2-4b50-9b43-56d1b686fff2) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/ebbd044d-d7c9-4145-b133-d21ea1b5e0ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bbcbb87d-17b2-4b50-9b43-56d1b686fff2) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ebbd044d-d7c9-4145-b133-d21ea1b5e0ea) |
 
 ## What was observed on a clean machine
 

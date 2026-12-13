@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/astrlink
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 17.8 to 32 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 17.8 | 5 | 5 | [run](https://argusic.com/run/5c171a78-cdd2-4def-bf5c-b8ab10022007) |
-| 2 | pass with mocks | 92 | 26 | 32 | 5 | 5 | [run](https://argusic.com/run/6fa61ace-23da-42cb-a43a-be99af5b92be) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 17.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/5c171a78-cdd2-4def-bf5c-b8ab10022007) |
+| 2 | pass with mocks | 92 | 26 | 32 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6fa61ace-23da-42cb-a43a-be99af5b92be) |
 
 ## What was observed on a clean machine
 

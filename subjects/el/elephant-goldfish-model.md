@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/elephant-goldfish-model
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.1 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 1 | 3 | 1 | 0 | [run](https://argusic.com/run/1188ee8a-65cc-476c-a072-021f8b994e3a) |
-| 2 | pass with mocks | 92 | 1 | 1.1 | 0 | 0 | [run](https://argusic.com/run/f87803ab-0660-4589-8a49-5bb0cf8a9e52) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 1 | 3 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1188ee8a-65cc-476c-a072-021f8b994e3a) |
+| 2 | pass with mocks | 92 | 1 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f87803ab-0660-4589-8a49-5bb0cf8a9e52) |
 
 ## What was observed on a clean machine
 

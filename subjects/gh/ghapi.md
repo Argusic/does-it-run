@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ghapi
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.5 to 6.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 6.6 | 4 | 4 | [run](https://argusic.com/run/b7e342dc-11ba-4ba5-8096-8c6773bca894) |
-| 2 | pass | 100 | 0 | 3.5 | 3 | 3 | [run](https://argusic.com/run/d58f5203-6e44-4571-82f9-1e23951368bd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 6.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b7e342dc-11ba-4ba5-8096-8c6773bca894) |
+| 2 | pass | 100 | 0 | 3.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d58f5203-6e44-4571-82f9-1e23951368bd) |
 
 ## What was observed on a clean machine
 

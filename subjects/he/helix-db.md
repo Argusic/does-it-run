@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/helix-db
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 51.3 to 55.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 55.6 | 0 | 0 | [run](https://argusic.com/run/ecb498fc-4c8c-40a7-ae9d-db76a677ca95) |
-| 2 | pass | 100 | 51 | 51.3 | 0 | 0 | [run](https://argusic.com/run/6f83610d-752c-44db-83bb-1f10892dae0a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 55.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ecb498fc-4c8c-40a7-ae9d-db76a677ca95) |
+| 2 | pass | 100 | 51 | 51.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6f83610d-752c-44db-83bb-1f10892dae0a) |
 
 ## What was observed on a clean machine
 

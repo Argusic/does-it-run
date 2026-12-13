@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/goanime
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 42.6 to 63.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 35 | 63.8 | 2 | 2 | [run](https://argusic.com/run/f3deace4-e6c4-412b-97e8-ef16e5fea995) |
-| 2 | pass with mocks | 85.33 | 42 | 42.6 | 3 | 2 | [run](https://argusic.com/run/18a540c2-d715-4137-afb5-269ea1c0e7ce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 35 | 63.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f3deace4-e6c4-412b-97e8-ef16e5fea995) |
+| 2 | pass with mocks | 85.33 | 42 | 42.6 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/18a540c2-d715-4137-afb5-269ea1c0e7ce) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/guzzle
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 25.4 to 35.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 35.5 | 7 | 7 | [run](https://argusic.com/run/4e962675-e9e8-439f-86b4-78542661f014) |
-| 2 | pass | 96 | 8 | 25.4 | 5 | 4 | [run](https://argusic.com/run/9cd1a6fe-8376-4dc8-b085-ab3186507844) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 35.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/4e962675-e9e8-439f-86b4-78542661f014) |
+| 2 | pass | 96 | 8 | 25.4 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9cd1a6fe-8376-4dc8-b085-ab3186507844) |
 
 ## What was observed on a clean machine
 

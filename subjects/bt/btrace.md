@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/btrace
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.5 to 33.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 33.9 | 2 | 2 | [run](https://argusic.com/run/45ea682d-6da9-4aac-b3e2-77aeced750aa) |
-| 2 | pass | 100 | 20 | 17.5 | 3 | 3 | [run](https://argusic.com/run/73fa8529-381e-4dd2-b243-821310d6e4ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.5 | 33.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/45ea682d-6da9-4aac-b3e2-77aeced750aa) |
+| 2 | pass | 100 | 20 | 17.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/73fa8529-381e-4dd2-b243-821310d6e4ea) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/serenity-skill
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2.4 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 3 | 4.2 | 0 | 0 | [run](https://argusic.com/run/78090412-62e2-4c0c-ad60-9095d2718c8c) |
-| 2 | pass | 100 | 2 | 2.4 | 0 | 0 | [run](https://argusic.com/run/33024260-fba6-48d6-aa36-0cf93203162a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 3 | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/78090412-62e2-4c0c-ad60-9095d2718c8c) |
+| 2 | pass | 100 | 2 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/33024260-fba6-48d6-aa36-0cf93203162a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tradingmcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.1 to 1.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 1.1 | 0 | 0 | [run](https://argusic.com/run/f83878e2-9d20-408d-9c4e-acdb29a54626) |
-| 2 | pass | 100 | 0.1 | 1.6 | 0 | 0 | [run](https://argusic.com/run/6fabcc89-acea-4f2f-ad95-fac337ca0939) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f83878e2-9d20-408d-9c4e-acdb29a54626) |
+| 2 | pass | 100 | 0.1 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6fabcc89-acea-4f2f-ad95-fac337ca0939) |
 
 ## What was observed on a clean machine
 

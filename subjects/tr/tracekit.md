@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tracekit
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 36.3 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/79b84847-c1ae-45b9-8a0a-caab72f05238) |
-| 2 | fail | 20 | n/a | 36.3 | 0 | 0 | [run](https://argusic.com/run/551b0d9d-03ad-4691-9e72-79a1f604796e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/79b84847-c1ae-45b9-8a0a-caab72f05238) |
+| 2 | fail | 20 | n/a | 36.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/551b0d9d-03ad-4691-9e72-79a1f604796e) |
 
 ## What was observed on a clean machine
 

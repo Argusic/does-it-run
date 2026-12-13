@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ngrok-rust
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 6.8 to 14.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 14 | 14.9 | 2 | 1 | [run](https://argusic.com/run/c6d58f58-2df5-4e00-8207-a32e37cb0d49) |
-| 2 | fail | 60 | 3 | 6.8 | 1 | 0 | [run](https://argusic.com/run/d9d5645d-d887-4716-b962-d98b28905cbb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 14 | 14.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c6d58f58-2df5-4e00-8207-a32e37cb0d49) |
+| 2 | fail | 60 | 3 | 6.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d9d5645d-d887-4716-b962-d98b28905cbb) |
 
 ## What was observed on a clean machine
 

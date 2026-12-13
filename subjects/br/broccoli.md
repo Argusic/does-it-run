@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/broccoli
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 6.7 to 42.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.3 | 42.2 | 1 | 1 | [run](https://argusic.com/run/ad81a11b-4312-4ac5-bafb-c66990e73209) |
-| 2 | fail | 20 | n/a | 6.7 | 0 | 0 | [run](https://argusic.com/run/bcf20ecf-defa-4a48-9f35-03ca0e8f96fd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.3 | 42.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ad81a11b-4312-4ac5-bafb-c66990e73209) |
+| 2 | fail | 20 | n/a | 6.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bcf20ecf-defa-4a48-9f35-03ca0e8f96fd) |
 
 ## What was observed on a clean machine
 

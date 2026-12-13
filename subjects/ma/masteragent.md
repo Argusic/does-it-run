@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/masteragent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.7 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.2 | 0 | 0 | [run](https://argusic.com/run/fcebebdc-07c4-4b1b-884e-26c00eb38c67) |
-| 2 | pass | 100 | 2 | 1.7 | 0 | 0 | [run](https://argusic.com/run/271ac468-912a-46b1-908d-1892243c6a63) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fcebebdc-07c4-4b1b-884e-26c00eb38c67) |
+| 2 | pass | 100 | 2 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/271ac468-912a-46b1-908d-1892243c6a63) |
 
 ## What was observed on a clean machine
 

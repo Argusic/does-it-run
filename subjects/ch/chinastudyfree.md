@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chinastudyfree
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 6.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6.6 | 6.4 | 2 | 2 | [run](https://argusic.com/run/bedb9dfd-239e-41b0-b84e-7244600b8c7e) |
-| 2 | pass | 100 | 3.5 | 4.6 | 2 | 2 | [run](https://argusic.com/run/ce6e069c-2839-48d0-baf4-8349b62c6725) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6.6 | 6.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bedb9dfd-239e-41b0-b84e-7244600b8c7e) |
+| 2 | pass | 100 | 3.5 | 4.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ce6e069c-2839-48d0-baf4-8349b62c6725) |
 
 ## What was observed on a clean machine
 

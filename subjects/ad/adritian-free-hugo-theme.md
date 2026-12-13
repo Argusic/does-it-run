@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/adritian-free-hugo-theme
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.1 to 20.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 52 | 20.1 | 5 | 5 | [run](https://argusic.com/run/59dc36a3-002f-443c-8396-740a477dc415) |
-| 2 | pass | 97.5 | 8 | 9.1 | 8 | 7 | [run](https://argusic.com/run/6e686c3c-7594-4746-a3e9-1b055d93d3a9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 52 | 20.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/59dc36a3-002f-443c-8396-740a477dc415) |
+| 2 | pass | 97.5 | 8 | 9.1 | 8 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/6e686c3c-7594-4746-a3e9-1b055d93d3a9) |
 
 ## What was observed on a clean machine
 

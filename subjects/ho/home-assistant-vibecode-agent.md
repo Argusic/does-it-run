@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/home-assistant-vibecode-age
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.8 to 10.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 10.1 | 2 | 2 | [run](https://argusic.com/run/121a9eea-6967-4fd0-9974-b10afc9d5ad8) |
-| 2 | pass with mocks | 85.33 | 9 | 6.8 | 3 | 2 | [run](https://argusic.com/run/aeee1b60-1c78-4a50-a89b-ed1b1e54e78b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 10.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/121a9eea-6967-4fd0-9974-b10afc9d5ad8) |
+| 2 | pass with mocks | 85.33 | 9 | 6.8 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/aeee1b60-1c78-4a50-a89b-ed1b1e54e78b) |
 
 ## What was observed on a clean machine
 

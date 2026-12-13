@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/free-pmo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.8 to 8.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 7.8 | 2 | 2 | [run](https://argusic.com/run/2073728b-5304-43df-86a6-ce6022df2d31) |
-| 2 | pass | 100 | 21 | 8.4 | 2 | 2 | [run](https://argusic.com/run/023b780d-b760-46b0-8fda-09ab09802bb4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 7.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2073728b-5304-43df-86a6-ce6022df2d31) |
+| 2 | pass | 100 | 21 | 8.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/023b780d-b760-46b0-8fda-09ab09802bb4) |
 
 ## What was observed on a clean machine
 

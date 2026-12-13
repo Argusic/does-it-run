@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/book-to-skill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 3.4 to 4.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 4.5 | 0 | 0 | [run](https://argusic.com/run/5d4798ee-8653-492b-ba9a-409cd3a1d71c) |
-| 2 | pass | 100 | 5 | 4.7 | 0 | 0 | [run](https://argusic.com/run/01553c8b-2142-44e3-8d3f-1b5f74a63a23) |
-| 3 | pass | 100 | 6 | 3.4 | 0 | 0 | [run](https://argusic.com/run/6aab2cb4-896d-4d53-aad8-b2f193216d0a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 4.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5d4798ee-8653-492b-ba9a-409cd3a1d71c) |
+| 2 | pass | 100 | 5 | 4.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01553c8b-2142-44e3-8d3f-1b5f74a63a23) |
+| 3 | pass | 100 | 6 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6aab2cb4-896d-4d53-aad8-b2f193216d0a) |
 
 ## What was observed on a clean machine
 

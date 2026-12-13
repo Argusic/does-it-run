@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tbls
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 11.9 to 44.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 44 | 44.3 | 4 | 4 | [run](https://argusic.com/run/74ed87b1-ca60-4f4d-8e4e-21bb2db8b334) |
-| 2 | pass | 100 | 12 | 11.9 | 3 | 3 | [run](https://argusic.com/run/5f151bab-1d59-4dea-8344-4e885d3e29ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 44 | 44.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/74ed87b1-ca60-4f4d-8e4e-21bb2db8b334) |
+| 2 | pass | 100 | 12 | 11.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5f151bab-1d59-4dea-8344-4e885d3e29ea) |
 
 ## What was observed on a clean machine
 

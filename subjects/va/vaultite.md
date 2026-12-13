@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vaultite
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 13.1 to 18.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 18.6 | 0 | 0 | [run](https://argusic.com/run/b41c72a7-085a-4d27-b0b7-8529b8f94498) |
-| 2 | pass | 100 | 1.5 | 13.1 | 3 | 3 | [run](https://argusic.com/run/4bb2ed91-c5e1-4c86-99d3-ba7ca3a4f929) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 18.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b41c72a7-085a-4d27-b0b7-8529b8f94498) |
+| 2 | pass | 100 | 1.5 | 13.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4bb2ed91-c5e1-4c86-99d3-ba7ca3a4f929) |
 
 ## What was observed on a clean machine
 

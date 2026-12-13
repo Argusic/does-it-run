@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/airrecord
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.6 to 11.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 11.5 | 7 | 7 | [run](https://argusic.com/run/97ca1627-9a9c-4783-9a38-4843d082ae67) |
-| 2 | pass with mocks | 92 | 5 | 7.6 | 4 | 4 | [run](https://argusic.com/run/2c886385-9c27-4c23-bd9f-3542c3426675) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11 | 11.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/97ca1627-9a9c-4783-9a38-4843d082ae67) |
+| 2 | pass with mocks | 92 | 5 | 7.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2c886385-9c27-4c23-bd9f-3542c3426675) |
 
 ## What was observed on a clean machine
 

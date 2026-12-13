@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/docling-studio
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.9 to 10.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6.9 | 1 | 1 | [run](https://argusic.com/run/86f3fdef-debd-4a75-ba5b-10c85cacbfea) |
-| 2 | pass | 100 | 10 | 10.7 | 1 | 1 | [run](https://argusic.com/run/df83427b-1283-44b2-90d5-41a48ea9e9d7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 6.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/86f3fdef-debd-4a75-ba5b-10c85cacbfea) |
+| 2 | pass | 100 | 10 | 10.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/df83427b-1283-44b2-90d5-41a48ea9e9d7) |
 
 ## What was observed on a clean machine
 

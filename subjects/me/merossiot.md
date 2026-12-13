@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/merossiot
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.6 to 19.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.25 | 19.3 | 2 | 2 | [run](https://argusic.com/run/bc496ae0-7c39-4a1d-b49d-e2f295a75d16) |
-| 2 | pass with mocks | 72 | 0.5 | 8.6 | 1 | 0 | [run](https://argusic.com/run/ff9078b7-54bd-4827-8766-6a6605933772) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.25 | 19.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bc496ae0-7c39-4a1d-b49d-e2f295a75d16) |
+| 2 | pass with mocks | 72 | 0.5 | 8.6 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ff9078b7-54bd-4827-8766-6a6605933772) |
 
 ## What was observed on a clean machine
 

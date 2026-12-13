@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/prefect
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 21.8 to 38.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 21.8 | 0 | 0 | [run](https://argusic.com/run/5b5f455a-7678-4167-8185-cb521751412d) |
-| 2 | pass with mocks | 92 | 3 | 38.6 | 3 | 3 | [run](https://argusic.com/run/b1c86312-a31d-462a-b639-960410b3c7e1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 21.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5b5f455a-7678-4167-8185-cb521751412d) |
+| 2 | pass with mocks | 92 | 3 | 38.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b1c86312-a31d-462a-b639-960410b3c7e1) |
 
 ## What was observed on a clean machine
 

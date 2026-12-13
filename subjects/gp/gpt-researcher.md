@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/gpt-researcher
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 23.2 to 67.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 85.33 | 12 | 38 | 3 | 2 | [run](https://argusic.com/run/b89d9cd6-5bb7-4bc0-a7c5-7b80299d44f6) |
-| 2 | pass with mocks | 92 | 9 | 67.9 | 2 | 2 | [run](https://argusic.com/run/b2a8dad6-7c79-4d3e-b001-c8ab140573fb) |
-| 3 | pass with mocks | 92 | 1.7 | 23.2 | 0 | 0 | [run](https://argusic.com/run/430382d8-ca1e-4be2-9ebd-47fd35bac40b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 85.33 | 12 | 38 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b89d9cd6-5bb7-4bc0-a7c5-7b80299d44f6) |
+| 2 | pass with mocks | 92 | 9 | 67.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b2a8dad6-7c79-4d3e-b001-c8ab140573fb) |
+| 3 | pass with mocks | 92 | 1.7 | 23.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/430382d8-ca1e-4be2-9ebd-47fd35bac40b) |
 
 ## What was observed on a clean machine
 

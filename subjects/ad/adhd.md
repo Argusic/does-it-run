@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/adhd
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.8 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 13.6 | 0 | 0 | [run](https://argusic.com/run/ea284482-3abe-4a64-bce2-c6680680b6e5) |
-| 2 | fail | 50 | 3 | 4.8 | 1 | 1 | [run](https://argusic.com/run/72d15942-9f2a-4e3a-87ba-e537cf451149) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 13.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ea284482-3abe-4a64-bce2-c6680680b6e5) |
+| 2 | fail | 50 | 3 | 4.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/72d15942-9f2a-4e3a-87ba-e537cf451149) |
 
 ## What was observed on a clean machine
 

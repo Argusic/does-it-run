@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codejar
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.6 to 5.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 5.7 | 0 | 0 | [run](https://argusic.com/run/7721a0d5-88b9-4903-891a-8dfeb23d5aea) |
-| 2 | pass with mocks | 92 | 0.5 | 2.6 | 0 | 0 | [run](https://argusic.com/run/3dd3d9c3-b4c3-47f2-9e81-3e0b7081fc55) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 5.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7721a0d5-88b9-4903-891a-8dfeb23d5aea) |
+| 2 | pass with mocks | 92 | 0.5 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3dd3d9c3-b4c3-47f2-9e81-3e0b7081fc55) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/terminal-browser
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 3.7 to 9.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 0 | 3.7 | 0 | 0 | [run](https://argusic.com/run/0cb3edfc-c3ee-4242-981c-f92fb1f73658) |
-| 2 | pass with mocks | 92 | 7 | 9.4 | 4 | 4 | [run](https://argusic.com/run/200b4875-6c5f-4421-a79c-4f189fff9a6c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 0 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0cb3edfc-c3ee-4242-981c-f92fb1f73658) |
+| 2 | pass with mocks | 92 | 7 | 9.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/200b4875-6c5f-4421-a79c-4f189fff9a6c) |
 
 ## What was observed on a clean machine
 

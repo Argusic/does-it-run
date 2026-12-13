@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flowctl
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.7 to 10.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 10.7 | 6 | 6 | [run](https://argusic.com/run/cfeb5996-e10e-45cd-ba5a-09a242ea4426) |
-| 2 | pass | 100 | 7.7 | 7.7 | 5 | 5 | [run](https://argusic.com/run/91c6d89b-09b3-4eb8-8101-aebbf946eed3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9 | 10.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/cfeb5996-e10e-45cd-ba5a-09a242ea4426) |
+| 2 | pass | 100 | 7.7 | 7.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/91c6d89b-09b3-4eb8-8101-aebbf946eed3) |
 
 ## What was observed on a clean machine
 

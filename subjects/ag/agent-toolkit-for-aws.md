@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-toolkit-for-aws
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4 to 8.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 0.5 | 4 | 4 | 0 | [run](https://argusic.com/run/273a9e50-3438-4fbc-89f0-ccea6890f0ee) |
-| 2 | pass with mocks | 84 | 12 | 8.3 | 5 | 3 | [run](https://argusic.com/run/f3748797-91f4-406c-a94d-feab784c1ac3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 0.5 | 4 | 4 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/273a9e50-3438-4fbc-89f0-ccea6890f0ee) |
+| 2 | pass with mocks | 84 | 12 | 8.3 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f3748797-91f4-406c-a94d-feab784c1ac3) |
 
 ## What was observed on a clean machine
 

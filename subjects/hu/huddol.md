@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/huddol
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 30 to 65 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 30 | 7 | 7 | [run](https://argusic.com/run/204f5675-86da-4389-aad8-a920b162b424) |
-| 2 | pass | 100 | 26 | 65 | 6 | 6 | [run](https://argusic.com/run/4865595d-706e-4bd8-a94f-c8e02053c202) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 30 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/204f5675-86da-4389-aad8-a920b162b424) |
+| 2 | pass | 100 | 26 | 65 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/4865595d-706e-4bd8-a94f-c8e02053c202) |
 
 ## What was observed on a clean machine
 

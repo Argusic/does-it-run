@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cc-safety-net
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.9 to 33.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 86.67 | 5 | 14.9 | 3 | 1 | [run](https://argusic.com/run/2495d2fd-d4f7-4984-91c5-579c733d2489) |
-| 2 | pass | 100 | 2 | 33.9 | 5 | 5 | [run](https://argusic.com/run/ca2c7a44-3f0d-42ad-bb99-a5deb87ab545) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 86.67 | 5 | 14.9 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2495d2fd-d4f7-4984-91c5-579c733d2489) |
+| 2 | pass | 100 | 2 | 33.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ca2c7a44-3f0d-42ad-bb99-a5deb87ab545) |
 
 ## What was observed on a clean machine
 

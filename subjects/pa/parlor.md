@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/parlor
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 76.8 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 22 | 76.8 | 5 | 5 | [run](https://argusic.com/run/6cfbcde9-eb24-4ccc-b8cd-0e6fc8479fac) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/a172d53f-99e5-4b0e-85d0-f8367b3da450) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 22 | 76.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6cfbcde9-eb24-4ccc-b8cd-0e6fc8479fac) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a172d53f-99e5-4b0e-85d0-f8367b3da450) |
 
 ## What was observed on a clean machine
 

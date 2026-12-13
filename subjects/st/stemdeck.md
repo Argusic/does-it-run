@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/stemdeck
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.7 to 19.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 19.5 | 1 | 1 | [run](https://argusic.com/run/7f1fe170-b721-48bc-9273-e5e7b0bc270a) |
-| 2 | pass | 100 | 2.5 | 11.7 | 1 | 1 | [run](https://argusic.com/run/e9007e44-6f89-4592-b223-833a624c3caa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 19.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7f1fe170-b721-48bc-9273-e5e7b0bc270a) |
+| 2 | pass | 100 | 2.5 | 11.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e9007e44-6f89-4592-b223-833a624c3caa) |
 
 ## What was observed on a clean machine
 

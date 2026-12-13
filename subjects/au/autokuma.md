@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/autokuma
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 4; wall time 6.7 to 87.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 12 | 23.6 | 1 | 1 | [run](https://argusic.com/run/78b67556-6f1c-43e4-bdf9-11bed130295d) |
-| 1 | fail | 80 | 3.5 | 6.7 | 1 | 1 | [run](https://argusic.com/run/8e3901d8-1447-4e5a-9bd3-7549c02bc61d) |
-| 2 | timeout | none | 49 | 49.5 | 4 | 4 | [run](https://argusic.com/run/06437a9a-4df3-4552-9681-f061e9c97dd7) |
-| 2 | timeout | none | n/a | 87.2 | 0 | 0 | [run](https://argusic.com/run/49d2af0e-7526-400c-ae1b-c4d0924e84cf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 12 | 23.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/78b67556-6f1c-43e4-bdf9-11bed130295d) |
+| 1 | fail | 80 | 3.5 | 6.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8e3901d8-1447-4e5a-9bd3-7549c02bc61d) |
+| 2 | timeout | none | 49 | 49.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/06437a9a-4df3-4552-9681-f061e9c97dd7) |
+| 2 | timeout | none | n/a | 87.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/49d2af0e-7526-400c-ae1b-c4d0924e84cf) |
 
 ## What was observed on a clean machine
 

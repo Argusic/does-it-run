@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rapidgzip
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.1 to 7.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 7.9 | 5 | 5 | [run](https://argusic.com/run/60e02300-c589-4648-baf3-fe7f0fa63d50) |
-| 2 | pass | 100 | 2 | 4.1 | 1 | 1 | [run](https://argusic.com/run/7cbcde27-0b18-4c5f-8a16-b5f81d8b9cff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 7.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/60e02300-c589-4648-baf3-fe7f0fa63d50) |
+| 2 | pass | 100 | 2 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7cbcde27-0b18-4c5f-8a16-b5f81d8b9cff) |
 
 ## What was observed on a clean machine
 

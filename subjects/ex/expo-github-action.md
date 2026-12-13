@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/expo-github-action
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.6 to 5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 4.6 | 2 | 2 | [run](https://argusic.com/run/43639b13-c402-411d-95e5-477dcbbb3f2e) |
-| 2 | pass with mocks | 92 | 1 | 5 | 1 | 1 | [run](https://argusic.com/run/3f1777d0-318a-42e1-bbfb-f135a9180771) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 4.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/43639b13-c402-411d-95e5-477dcbbb3f2e) |
+| 2 | pass with mocks | 92 | 1 | 5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3f1777d0-318a-42e1-bbfb-f135a9180771) |
 
 ## What was observed on a clean machine
 

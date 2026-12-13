@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/petdex
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 10.6 to 24 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.8 | 24 | 3 | 3 | [run](https://argusic.com/run/1ff4a376-63b1-421a-9616-6c8c596665b2) |
-| 2 | pass | 100 | 1.5 | 10.6 | 3 | 3 | [run](https://argusic.com/run/fa7fcadb-a3e8-489b-9aaa-20a419daca20) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.8 | 24 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1ff4a376-63b1-421a-9616-6c8c596665b2) |
+| 2 | pass | 100 | 1.5 | 10.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fa7fcadb-a3e8-489b-9aaa-20a419daca20) |
 
 ## What was observed on a clean machine
 

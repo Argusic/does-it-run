@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/synology-api
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.1 to 13.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 13.1 | 4 | 4 | [run](https://argusic.com/run/e1230b88-1fbd-4c1c-8e0e-8ba867c70d38) |
-| 2 | pass with mocks | 92 | 2 | 1.1 | 1 | 1 | [run](https://argusic.com/run/9f44f46b-3831-4091-947b-8b9b83aae01c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 13.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e1230b88-1fbd-4c1c-8e0e-8ba867c70d38) |
+| 2 | pass with mocks | 92 | 2 | 1.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9f44f46b-3831-4091-947b-8b9b83aae01c) |
 
 ## What was observed on a clean machine
 

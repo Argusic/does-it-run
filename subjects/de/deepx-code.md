@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deepx-code
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 4.4 to 12.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 4.4 | 0 | 0 | [run](https://argusic.com/run/c7aaddfa-f26c-4337-8048-2fe65e2ed98e) |
-| 2 | fail | 20 | n/a | 12.7 | 0 | 0 | [run](https://argusic.com/run/66c74eea-18be-489a-8c9b-93a7d5e30b74) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c7aaddfa-f26c-4337-8048-2fe65e2ed98e) |
+| 2 | fail | 20 | n/a | 12.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/66c74eea-18be-489a-8c9b-93a7d5e30b74) |
 
 ## What was observed on a clean machine
 

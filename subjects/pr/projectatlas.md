@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/projectatlas
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 28 to 35.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 95 | 1.5 | 35.6 | 4 | 3 | [run](https://argusic.com/run/cae2ba7a-3a52-4909-8bd8-a8d5445f544a) |
-| 2 | pass | 100 | 2 | 28 | 3 | 3 | [run](https://argusic.com/run/2da392ae-25e2-4656-9dcf-e1117a013c5e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 95 | 1.5 | 35.6 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cae2ba7a-3a52-4909-8bd8-a8d5445f544a) |
+| 2 | pass | 100 | 2 | 28 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2da392ae-25e2-4656-9dcf-e1117a013c5e) |
 
 ## What was observed on a clean machine
 

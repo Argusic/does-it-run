@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/pikiwidb
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 31.7 to 51.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9.5 | 31.7 | 3 | 3 | [run](https://argusic.com/run/836b0ac5-d729-4f38-83cd-bab9d1a5fe4e) |
-| 2 | pass | 100 | 27 | 45.6 | 2 | 2 | [run](https://argusic.com/run/56f4b3e9-f220-4902-83ac-7b590aaab1a8) |
-| 3 | fail | 20 | n/a | 51.5 | 0 | 0 | [run](https://argusic.com/run/0bca64ad-f955-4f9e-995d-058588eddaa8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9.5 | 31.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/836b0ac5-d729-4f38-83cd-bab9d1a5fe4e) |
+| 2 | pass | 100 | 27 | 45.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/56f4b3e9-f220-4902-83ac-7b590aaab1a8) |
+| 3 | fail | 20 | n/a | 51.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0bca64ad-f955-4f9e-995d-058588eddaa8) |
 
 ## What was observed on a clean machine
 

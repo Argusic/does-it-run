@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cpa-manager-plus
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.6 to 24.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 11.6 | 1 | 1 | [run](https://argusic.com/run/dcbc2a63-92a0-47d0-94e2-9330e5cede4a) |
-| 2 | pass | 100 | 21 | 24.4 | 1 | 1 | [run](https://argusic.com/run/beef21ed-b0c3-483e-98ff-7a7f7d5789e1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 11.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/dcbc2a63-92a0-47d0-94e2-9330e5cede4a) |
+| 2 | pass | 100 | 21 | 24.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/beef21ed-b0c3-483e-98ff-7a7f7d5789e1) |
 
 ## What was observed on a clean machine
 

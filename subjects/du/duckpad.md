@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/duckpad
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 28.7 to 37.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 28.7 | 0 | 0 | [run](https://argusic.com/run/a31781ad-bcfd-4f47-a056-d1d593d2d334) |
-| 2 | pass | 100 | 2 | 37.9 | 2 | 2 | [run](https://argusic.com/run/7cf91a9c-ca32-40a4-9301-bf18ad2298cf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 28.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a31781ad-bcfd-4f47-a056-d1d593d2d334) |
+| 2 | pass | 100 | 2 | 37.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7cf91a9c-ca32-40a4-9301-bf18ad2298cf) |
 
 ## What was observed on a clean machine
 

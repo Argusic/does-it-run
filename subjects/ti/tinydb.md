@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/tinydb
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 1.8 to 3.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.3 | 1.8 | 0 | 0 | [run](https://argusic.com/run/c8642b71-3b5d-40ba-9c84-26438199b1e6) |
-| 2 | pass | 100 | 0.3 | 2 | 0 | 0 | [run](https://argusic.com/run/fbf4df59-5760-4581-8518-f6f107d11111) |
-| 3 | pass | 100 | 15 | 3.1 | 3 | 3 | [run](https://argusic.com/run/04d63596-12ef-444a-8bc6-2c2fe98959cd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.3 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c8642b71-3b5d-40ba-9c84-26438199b1e6) |
+| 2 | pass | 100 | 0.3 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fbf4df59-5760-4581-8518-f6f107d11111) |
+| 3 | pass | 100 | 15 | 3.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/04d63596-12ef-444a-8bc6-2c2fe98959cd) |
 
 ## What was observed on a clean machine
 

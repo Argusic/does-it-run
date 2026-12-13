@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/hyperdx
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 21.1 to 42.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.2 | 0 | 0 | [run](https://argusic.com/run/6c999fb7-ebf9-4b8c-9e0f-0da8f0ae50f4) |
-| 2 | pass | 93.33 | 12 | 28.2 | 3 | 2 | [run](https://argusic.com/run/3ed07543-a4b6-4739-b57b-9749fe5e91ec) |
-| 3 | pass | 100 | 20.4 | 21.1 | 1 | 1 | [run](https://argusic.com/run/8ba1de59-ca3f-46ae-8e44-42b95a61cad4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6c999fb7-ebf9-4b8c-9e0f-0da8f0ae50f4) |
+| 2 | pass | 93.33 | 12 | 28.2 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3ed07543-a4b6-4739-b57b-9749fe5e91ec) |
+| 3 | pass | 100 | 20.4 | 21.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8ba1de59-ca3f-46ae-8e44-42b95a61cad4) |
 
 ## What was observed on a clean machine
 

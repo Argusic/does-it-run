@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/ai-youtube-shorts-generator
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 10.2 to 17.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.2 | 12.2 | 2 | 2 | [run](https://argusic.com/run/4327a267-507e-4887-ae23-c0c4b70acad6) |
-| 2 | pass with mocks | 92 | 1 | 17.2 | 1 | 1 | [run](https://argusic.com/run/1166d411-e950-4194-a39d-30cbd0a9e9c9) |
-| 3 | pass with mocks | 92 | 0.04 | 10.2 | 0 | 0 | [run](https://argusic.com/run/2bdd5b7e-2117-4993-afb1-14940ae6d27c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.2 | 12.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4327a267-507e-4887-ae23-c0c4b70acad6) |
+| 2 | pass with mocks | 92 | 1 | 17.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1166d411-e950-4194-a39d-30cbd0a9e9c9) |
+| 3 | pass with mocks | 92 | 0.04 | 10.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2bdd5b7e-2117-4993-afb1-14940ae6d27c) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/async-http-client
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.6 to 30.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 30.1 | 1 | 1 | [run](https://argusic.com/run/85a71dde-f56c-4e9a-91fa-38b66bcd12ad) |
-| 2 | pass | 100 | 10 | 10.6 | 2 | 2 | [run](https://argusic.com/run/403f8972-3cc8-4a3d-9caf-335b35302e89) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 30.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/85a71dde-f56c-4e9a-91fa-38b66bcd12ad) |
+| 2 | pass | 100 | 10 | 10.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/403f8972-3cc8-4a3d-9caf-335b35302e89) |
 
 ## What was observed on a clean machine
 

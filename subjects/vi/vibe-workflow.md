@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vibe-workflow
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.3 to 16.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 16 | 16.2 | 3 | 3 | [run](https://argusic.com/run/f01d5f9d-c338-4d73-9c6b-f4ebcaff1783) |
-| 2 | pass with mocks | 92 | 5 | 6.3 | 2 | 2 | [run](https://argusic.com/run/680a5275-eca5-4698-848c-2046f6c5a214) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 16 | 16.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f01d5f9d-c338-4d73-9c6b-f4ebcaff1783) |
+| 2 | pass with mocks | 92 | 5 | 6.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/680a5275-eca5-4698-848c-2046f6c5a214) |
 
 ## What was observed on a clean machine
 

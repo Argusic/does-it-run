@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/meilisearch-ui
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 21.6 to 23 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 17 | 21.6 | 4 | 4 | [run](https://argusic.com/run/5e216b67-cbfa-4c40-b74d-4e1dae6507b8) |
-| 2 | pass with mocks | 92 | 45 | 23 | 8 | 8 | [run](https://argusic.com/run/6b13df8f-c191-4206-b697-a114d4eefd9c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 17 | 21.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5e216b67-cbfa-4c40-b74d-4e1dae6507b8) |
+| 2 | pass with mocks | 92 | 45 | 23 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/6b13df8f-c191-4206-b697-a114d4eefd9c) |
 
 ## What was observed on a clean machine
 

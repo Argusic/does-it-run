@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/typst
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.5 to 21.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10.5 | 21.7 | 0 | 0 | [run](https://argusic.com/run/616b11ef-8c78-427f-a9d6-12f9d987fa4b) |
-| 2 | pass | 100 | 17 | 17.5 | 0 | 0 | [run](https://argusic.com/run/baa6ebee-1c49-4f1f-95a8-fdc4f595f7c5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10.5 | 21.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/616b11ef-8c78-427f-a9d6-12f9d987fa4b) |
+| 2 | pass | 100 | 17 | 17.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/baa6ebee-1c49-4f1f-95a8-fdc4f595f7c5) |
 
 ## What was observed on a clean machine
 

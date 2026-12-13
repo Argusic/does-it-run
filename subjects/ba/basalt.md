@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/basalt
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 24.2 to 45 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 2 | 24.2 | 2 | 2 | [run](https://argusic.com/run/126842e9-2f48-44c5-a3b3-0ecae8805599) |
-| 2 | pass with mocks | 92 | 44 | 45 | 4 | 4 | [run](https://argusic.com/run/19ca4881-f9c3-4650-8462-8ac52feb0541) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 2 | 24.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/126842e9-2f48-44c5-a3b3-0ecae8805599) |
+| 2 | pass with mocks | 92 | 44 | 45 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/19ca4881-f9c3-4650-8462-8ac52feb0541) |
 
 ## What was observed on a clean machine
 

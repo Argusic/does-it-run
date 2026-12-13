@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/ods
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 15.3 to 26.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 27 | 26.8 | 8 | 8 | [run](https://argusic.com/run/f084b9f4-83f9-446f-b5a0-3718fedab126) |
-| 2 | pass with mocks | 92 | 5 | 26.4 | 5 | 5 | [run](https://argusic.com/run/1b253565-4e95-4a68-913b-e65f469bc6a1) |
-| 3 | pass with mocks | 92 | 48 | 15.3 | 4 | 4 | [run](https://argusic.com/run/f7d8b975-0007-4e79-897e-894d1ccf3431) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 27 | 26.8 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/f084b9f4-83f9-446f-b5a0-3718fedab126) |
+| 2 | pass with mocks | 92 | 5 | 26.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1b253565-4e95-4a68-913b-e65f469bc6a1) |
+| 3 | pass with mocks | 92 | 48 | 15.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f7d8b975-0007-4e79-897e-894d1ccf3431) |
 
 ## What was observed on a clean machine
 

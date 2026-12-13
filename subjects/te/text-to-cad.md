@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/text-to-cad
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 31.9 to 55.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 55.9 | 0 | 0 | [run](https://argusic.com/run/297af85c-3e1c-4b91-845a-a4ecd2a11122) |
-| 2 | pass | 100 | 30 | 31.9 | 4 | 4 | [run](https://argusic.com/run/e7f2ea2b-8d6c-41c5-a36a-cef0514c891f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 55.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/297af85c-3e1c-4b91-845a-a4ecd2a11122) |
+| 2 | pass | 100 | 30 | 31.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e7f2ea2b-8d6c-41c5-a36a-cef0514c891f) |
 
 ## What was observed on a clean machine
 

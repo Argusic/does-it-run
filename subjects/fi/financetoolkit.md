@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/financetoolkit
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 27.5 to 37.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 37.2 | 0 | 0 | [run](https://argusic.com/run/36f5dedc-6b5d-4578-ac71-e610267c0427) |
-| 2 | fail | 80 | 4 | 27.5 | 5 | 5 | [run](https://argusic.com/run/096528cf-c82a-479f-a671-b8d553f86459) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 37.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/36f5dedc-6b5d-4578-ac71-e610267c0427) |
+| 2 | fail | 80 | 4 | 27.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/096528cf-c82a-479f-a671-b8d553f86459) |
 
 ## What was observed on a clean machine
 

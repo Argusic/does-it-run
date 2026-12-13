@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pocketbase
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.2 to 19.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 19.8 | 1 | 1 | [run](https://argusic.com/run/dcbbaab8-28ab-4865-ac34-888d07971e4e) |
-| 2 | pass | 100 | 4 | 4.2 | 0 | 0 | [run](https://argusic.com/run/76b1a4c2-f5f8-44e3-bbea-ad32096151bb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 19.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/dcbbaab8-28ab-4865-ac34-888d07971e4e) |
+| 2 | pass | 100 | 4 | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/76b1a4c2-f5f8-44e3-bbea-ad32096151bb) |
 
 ## What was observed on a clean machine
 

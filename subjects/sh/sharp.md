@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sharp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.2 to 29.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 98 | 25 | 29.5 | 10 | 9 | [run](https://argusic.com/run/cc86e63a-631c-48ee-bbef-407ca9e6fb71) |
-| 2 | pass | 100 | 4 | 5.2 | 1 | 1 | [run](https://argusic.com/run/c4bba3f1-c221-40d8-ab2e-b8eba80e4621) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 98 | 25 | 29.5 | 10 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/cc86e63a-631c-48ee-bbef-407ca9e6fb71) |
+| 2 | pass | 100 | 4 | 5.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c4bba3f1-c221-40d8-ab2e-b8eba80e4621) |
 
 ## What was observed on a clean machine
 

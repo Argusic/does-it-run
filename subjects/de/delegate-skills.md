@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/delegate-skills
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 29.9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/3ef87235-208f-4348-804f-debdb685eda8) |
-| 2 | pass | 100 | 12 | 29.9 | 2 | 2 | [run](https://argusic.com/run/2613a79b-5096-4071-83e2-dc73dbde8986) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3ef87235-208f-4348-804f-debdb685eda8) |
+| 2 | pass | 100 | 12 | 29.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2613a79b-5096-4071-83e2-dc73dbde8986) |
 
 ## What was observed on a clean machine
 

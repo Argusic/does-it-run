@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cliproxyapi-dashboard
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.7 to 10.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9 | 10.4 | 4 | 4 | [run](https://argusic.com/run/cee6beae-7a30-4b68-bec5-e908f10fc836) |
-| 2 | pass | 100 | 5 | 4.7 | 1 | 1 | [run](https://argusic.com/run/8d1b1f14-1176-4617-acb2-b1fd9c618955) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 9 | 10.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/cee6beae-7a30-4b68-bec5-e908f10fc836) |
+| 2 | pass | 100 | 5 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8d1b1f14-1176-4617-acb2-b1fd9c618955) |
 
 ## What was observed on a clean machine
 

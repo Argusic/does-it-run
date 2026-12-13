@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/seekstorm
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 62.6 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 62.6 | 2 | 2 | [run](https://argusic.com/run/25345b20-ee1e-462c-ac5a-460775bb3827) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/933a4b36-5abc-4647-92fc-99c16096d3da) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 62.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/25345b20-ee1e-462c-ac5a-460775bb3827) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/933a4b36-5abc-4647-92fc-99c16096d3da) |
 
 ## What was observed on a clean machine
 

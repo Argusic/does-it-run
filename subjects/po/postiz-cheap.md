@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/postiz-cheap
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.2 to 8.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 8.2 | 1 | 1 | [run](https://argusic.com/run/0db4fd52-bfc1-40e1-9d63-db99b6379c88) |
-| 2 | pass with mocks | 92 | 8 | 7.2 | 4 | 4 | [run](https://argusic.com/run/569e22ab-7dc3-4df5-a98e-3024e3ea87ba) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 8.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0db4fd52-bfc1-40e1-9d63-db99b6379c88) |
+| 2 | pass with mocks | 92 | 8 | 7.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/569e22ab-7dc3-4df5-a98e-3024e3ea87ba) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/binance
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.2 to 4.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 4.7 | 1 | 1 | [run](https://argusic.com/run/2a7e65d7-4dfd-4cd3-9606-3d9b1dd3f5a1) |
-| 2 | pass with mocks | 92 | 0.17 | 3.2 | 3 | 3 | [run](https://argusic.com/run/2a15e46b-eabe-4b31-a908-2c1f3fb75056) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2a7e65d7-4dfd-4cd3-9606-3d9b1dd3f5a1) |
+| 2 | pass with mocks | 92 | 0.17 | 3.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2a15e46b-eabe-4b31-a908-2c1f3fb75056) |
 
 ## What was observed on a clean machine
 

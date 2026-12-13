@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/adk-python
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 13.6 to 58.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 58.9 | 0 | 0 | [run](https://argusic.com/run/0849274b-6637-494a-845e-4257cf5d9f8d) |
-| 2 | pass | 100 | 0.5 | 13.6 | 1 | 1 | [run](https://argusic.com/run/a33ce9d1-4407-4d89-a357-1749004308af) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 58.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0849274b-6637-494a-845e-4257cf5d9f8d) |
+| 2 | pass | 100 | 0.5 | 13.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a33ce9d1-4407-4d89-a357-1749004308af) |
 
 ## What was observed on a clean machine
 

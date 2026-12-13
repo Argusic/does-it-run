@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deep-searcher
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 0.5 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.5 | 0 | 0 | [run](https://argusic.com/run/65545184-16ca-47b8-ad56-3a0d06176d88) |
-| 2 | pass with mocks | 92 | 1.5 | 4.6 | 2 | 2 | [run](https://argusic.com/run/5b21db37-8d31-4fc6-8c9b-e6247a7f1bc7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/65545184-16ca-47b8-ad56-3a0d06176d88) |
+| 2 | pass with mocks | 92 | 1.5 | 4.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5b21db37-8d31-4fc6-8c9b-e6247a7f1bc7) |
 
 ## What was observed on a clean machine
 

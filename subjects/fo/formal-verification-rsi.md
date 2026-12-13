@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/formal-verification-rsi
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 30.4 to 80.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 80.6 | 1 | 1 | [run](https://argusic.com/run/db541974-6a37-4b73-ae4a-872854ba6684) |
-| 2 | pass | 100 | 16 | 30.4 | 1 | 1 | [run](https://argusic.com/run/c787663c-dd6b-47b8-aad0-5bc5d956a2b7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 80.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/db541974-6a37-4b73-ae4a-872854ba6684) |
+| 2 | pass | 100 | 16 | 30.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c787663c-dd6b-47b8-aad0-5bc5d956a2b7) |
 
 ## What was observed on a clean machine
 

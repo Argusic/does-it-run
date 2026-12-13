@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kiwi-edit
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 6.4 to 8.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 40 | 4.5 | 8.4 | 4 | 2 | [run](https://argusic.com/run/8438e21f-41ee-4bf8-afcc-1e5dfbd8bbc4) |
-| 2 | fail | 45 | 8 | 6.4 | 4 | 3 | [run](https://argusic.com/run/a6b5c838-1a83-44fa-a921-26a77cb78433) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 40 | 4.5 | 8.4 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8438e21f-41ee-4bf8-afcc-1e5dfbd8bbc4) |
+| 2 | fail | 45 | 8 | 6.4 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a6b5c838-1a83-44fa-a921-26a77cb78433) |
 
 ## What was observed on a clean machine
 

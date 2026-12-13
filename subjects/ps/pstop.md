@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pstop
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 11.9 to 41.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 13.33 | 12 | 11.9 | 3 | 2 | [run](https://argusic.com/run/b2ceea74-d6fa-490e-8828-19cc0fe4bf2a) |
-| 2 | fail | 50 | 37 | 41.4 | 3 | 3 | [run](https://argusic.com/run/d5943fa9-839e-46fd-a4e5-4096fffdd55f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 13.33 | 12 | 11.9 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b2ceea74-d6fa-490e-8828-19cc0fe4bf2a) |
+| 2 | fail | 50 | 37 | 41.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d5943fa9-839e-46fd-a4e5-4096fffdd55f) |
 
 ## What was observed on a clean machine
 

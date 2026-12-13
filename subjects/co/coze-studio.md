@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/coze-studio
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 28.9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/65603987-675f-46e4-b847-579b8f72fb29) |
-| 2 | pass with mocks | 92 | 28.3 | 28.9 | 5 | 5 | [run](https://argusic.com/run/dcd2d516-7a7e-4fc4-a6a1-1b9df0827d1d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/65603987-675f-46e4-b847-579b8f72fb29) |
+| 2 | pass with mocks | 92 | 28.3 | 28.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dcd2d516-7a7e-4fc4-a6a1-1b9df0827d1d) |
 
 ## What was observed on a clean machine
 

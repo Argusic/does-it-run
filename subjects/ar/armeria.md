@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/armeria
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 63.2 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/9af53506-7618-464f-a96b-4e81a44603ff) |
-| 2 | pass | 100 | 12 | 63.2 | 3 | 3 | [run](https://argusic.com/run/e6ce53dc-f1bf-49f2-a2ab-2bc5788d17b5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9af53506-7618-464f-a96b-4e81a44603ff) |
+| 2 | pass | 100 | 12 | 63.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e6ce53dc-f1bf-49f2-a2ab-2bc5788d17b5) |
 
 ## What was observed on a clean machine
 

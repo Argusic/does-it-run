@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-animated-shorts
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.2 to 10.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 3.2 | 2 | 2 | [run](https://argusic.com/run/12ffea79-0f78-4974-809c-ff903f0a962c) |
-| 2 | pass with mocks | 92 | 13 | 10.7 | 1 | 1 | [run](https://argusic.com/run/aefba6f8-907d-4d5d-bb4d-27bf1f1a5c12) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 3.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/12ffea79-0f78-4974-809c-ff903f0a962c) |
+| 2 | pass with mocks | 92 | 13 | 10.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/aefba6f8-907d-4d5d-bb4d-27bf1f1a5c12) |
 
 ## What was observed on a clean machine
 

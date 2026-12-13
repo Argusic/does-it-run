@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-skills
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 8.2 to 40.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 86.29 | 5 | 40.5 | 7 | 5 | [run](https://argusic.com/run/74f9b7a2-6a16-4ee0-bc89-cdc7365d0c1b) |
-| 2 | fail | 80 | 3.5 | 8.2 | 2 | 2 | [run](https://argusic.com/run/29a61041-5a2e-4b4e-ad4f-51a1d31553a2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 86.29 | 5 | 40.5 | 7 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/74f9b7a2-6a16-4ee0-bc89-cdc7365d0c1b) |
+| 2 | fail | 80 | 3.5 | 8.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/29a61041-5a2e-4b4e-ad4f-51a1d31553a2) |
 
 ## What was observed on a clean machine
 

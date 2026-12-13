@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tmuxp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.7 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 10.6 | 8 | 8 | [run](https://argusic.com/run/90e4b4c3-2d88-4257-9166-f2351684454f) |
-| 2 | pass | 100 | 7 | 7.7 | 5 | 5 | [run](https://argusic.com/run/393149a0-80aa-482f-9722-095296aee48c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 22 | 10.6 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/90e4b4c3-2d88-4257-9166-f2351684454f) |
+| 2 | pass | 100 | 7 | 7.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/393149a0-80aa-482f-9722-095296aee48c) |
 
 ## What was observed on a clean machine
 

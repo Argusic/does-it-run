@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/atomic-agent
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 25.6 to 58.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 58.1 | 2 | 2 | [run](https://argusic.com/run/7e63a2a3-05f4-49ad-a765-0942c753eca8) |
-| 2 | pass with mocks | 92 | 5 | 25.6 | 3 | 3 | [run](https://argusic.com/run/66f37cc3-e3d2-4952-9538-20f6dbeb3c33) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 58.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7e63a2a3-05f4-49ad-a765-0942c753eca8) |
+| 2 | pass with mocks | 92 | 5 | 25.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/66f37cc3-e3d2-4952-9538-20f6dbeb3c33) |
 
 ## What was observed on a clean machine
 

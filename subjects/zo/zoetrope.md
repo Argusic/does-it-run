@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zoetrope
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.5 to 3.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 3.8 | 0 | 0 | [run](https://argusic.com/run/eabfa1b4-cc2c-4f7a-857e-31824b982672) |
-| 2 | fail | 20 | n/a | 0.5 | 0 | 0 | [run](https://argusic.com/run/9b848b4d-44db-43a2-be45-34bd9508adc1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/eabfa1b4-cc2c-4f7a-857e-31824b982672) |
+| 2 | fail | 20 | n/a | 0.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9b848b4d-44db-43a2-be45-34bd9508adc1) |
 
 ## What was observed on a clean machine
 

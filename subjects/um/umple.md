@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/umple
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 21.6 to 44.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 38 | 44.4 | 5 | 4 | [run](https://argusic.com/run/88f0a4c6-605e-4223-896a-8fa6b9a39945) |
-| 2 | fail | 20 | n/a | 21.6 | 0 | 0 | [run](https://argusic.com/run/fcb4cc26-115b-494a-aa19-917c466b53dd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 38 | 44.4 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/88f0a4c6-605e-4223-896a-8fa6b9a39945) |
+| 2 | fail | 20 | n/a | 21.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fcb4cc26-115b-494a-aa19-917c466b53dd) |
 
 ## What was observed on a clean machine
 

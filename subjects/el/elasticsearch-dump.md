@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/elasticsearch-dump
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 42.9 to 49.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 42.9 | 0 | 0 | [run](https://argusic.com/run/973e045a-24a8-49a5-980f-20989d1b4a12) |
-| 2 | pass with mocks | 92 | 0.07 | 49.5 | 1 | 1 | [run](https://argusic.com/run/03616568-637f-412e-8aaa-fa4fabdbf139) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 42.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/973e045a-24a8-49a5-980f-20989d1b4a12) |
+| 2 | pass with mocks | 92 | 0.07 | 49.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/03616568-637f-412e-8aaa-fa4fabdbf139) |
 
 ## What was observed on a clean machine
 

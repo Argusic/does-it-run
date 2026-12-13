@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/arangodb-java-driver
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 13.2 to 22.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 22.6 | 0 | 0 | [run](https://argusic.com/run/36cbae7d-6de9-441b-ae44-c23bc78d9b71) |
-| 2 | pass | 100 | 14.5 | 13.2 | 5 | 5 | [run](https://argusic.com/run/4604ff1d-a8bb-4147-b37e-b95c72962b07) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 22.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/36cbae7d-6de9-441b-ae44-c23bc78d9b71) |
+| 2 | pass | 100 | 14.5 | 13.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/4604ff1d-a8bb-4147-b37e-b95c72962b07) |
 
 ## What was observed on a clean machine
 

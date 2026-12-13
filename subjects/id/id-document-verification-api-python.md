@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/id-document-verification-ap
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 2.7 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 2.7 | 2 | 2 | [run](https://argusic.com/run/f1b5179c-e1fd-4b50-9827-028974d3a229) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.5 | 2.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f1b5179c-e1fd-4b50-9827-028974d3a229) |
 
 ## What was observed on a clean machine
 

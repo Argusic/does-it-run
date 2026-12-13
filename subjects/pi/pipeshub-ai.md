@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/pipeshub-ai
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 3; wall time 44.7 to 65.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14.2 | 65.6 | 6 | 6 | [run](https://argusic.com/run/8a61fbb1-9599-49a6-9cca-7cfab89b5ff0) |
-| 2 | fail | 20 | n/a | 44.7 | 0 | 0 | [run](https://argusic.com/run/73116157-03ab-4601-b0ff-0d4431fce2ee) |
-| 3 | pass with mocks | 92 | 60 | 61.8 | 4 | 4 | [run](https://argusic.com/run/553ddd90-5b8e-49e7-8000-3fc493b238fb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 14.2 | 65.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/8a61fbb1-9599-49a6-9cca-7cfab89b5ff0) |
+| 2 | fail | 20 | n/a | 44.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/73116157-03ab-4601-b0ff-0d4431fce2ee) |
+| 3 | pass with mocks | 92 | 60 | 61.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/553ddd90-5b8e-49e7-8000-3fc493b238fb) |
 
 ## What was observed on a clean machine
 

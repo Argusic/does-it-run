@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/otterwiki
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4 to 5.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 4 | 0 | 0 | [run](https://argusic.com/run/37422bec-4993-4b83-b323-a23c5521de23) |
-| 2 | pass | 100 | 0.5 | 5.4 | 0 | 0 | [run](https://argusic.com/run/b16d8318-b3db-47df-a762-44fd3c235a91) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/37422bec-4993-4b83-b323-a23c5521de23) |
+| 2 | pass | 100 | 0.5 | 5.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b16d8318-b3db-47df-a762-44fd3c235a91) |
 
 ## What was observed on a clean machine
 

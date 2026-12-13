@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/relivator
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.6 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 8.5 | 2 | 2 | [run](https://argusic.com/run/13585b23-86ee-4584-b549-490b61c3a701) |
-| 2 | pass with mocks | 92 | 9 | 7.6 | 4 | 4 | [run](https://argusic.com/run/e4016a7d-4e9a-456e-a6dc-79db52c649dd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 8.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/13585b23-86ee-4584-b549-490b61c3a701) |
+| 2 | pass with mocks | 92 | 9 | 7.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e4016a7d-4e9a-456e-a6dc-79db52c649dd) |
 
 ## What was observed on a clean machine
 

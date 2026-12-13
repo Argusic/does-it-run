@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rustic
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.4 to 27.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10.5 | 27.2 | 0 | 0 | [run](https://argusic.com/run/ef83a820-640a-4906-ac5e-4dfbbb0e9fd7) |
-| 2 | pass | 100 | 0.17 | 12.4 | 0 | 0 | [run](https://argusic.com/run/0072a21d-04c6-43c2-8b46-cd497912d380) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10.5 | 27.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ef83a820-640a-4906-ac5e-4dfbbb0e9fd7) |
+| 2 | pass | 100 | 0.17 | 12.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0072a21d-04c6-43c2-8b46-cd497912d380) |
 
 ## What was observed on a clean machine
 

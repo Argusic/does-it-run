@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/wigggle-ui
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 4; wall time 6 to 9.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 8.9 | 1 | 1 | [run](https://argusic.com/run/6166152b-5122-40a4-beb1-6d5bc6cfe629) |
-| 1 | fail | 80 | 2 | 9.3 | 1 | 1 | [run](https://argusic.com/run/26f380b6-9ccd-47a3-95be-2ef2806d00a9) |
-| 2 | pass | 100 | 8 | 6.7 | 2 | 2 | [run](https://argusic.com/run/1894e552-cfbb-4b31-bf34-84e0e8e91c49) |
-| 3 | pass | 100 | 2 | 6 | 1 | 1 | [run](https://argusic.com/run/98f95d48-84c6-4128-a955-020bcd916bd1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 8.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6166152b-5122-40a4-beb1-6d5bc6cfe629) |
+| 1 | fail | 80 | 2 | 9.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/26f380b6-9ccd-47a3-95be-2ef2806d00a9) |
+| 2 | pass | 100 | 8 | 6.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1894e552-cfbb-4b31-bf34-84e0e8e91c49) |
+| 3 | pass | 100 | 2 | 6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/98f95d48-84c6-4128-a955-020bcd916bd1) |
 
 ## What was observed on a clean machine
 

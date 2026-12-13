@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/irodori-tts
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.8 to 18.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 7.8 | 0 | 0 | [run](https://argusic.com/run/575fd737-5f35-4c25-92b2-1e11f906843a) |
-| 2 | pass with mocks | 92 | 5 | 18.7 | 3 | 3 | [run](https://argusic.com/run/4bbcdc7f-7a80-406e-bbd0-2a8a7e14149d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 7.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/575fd737-5f35-4c25-92b2-1e11f906843a) |
+| 2 | pass with mocks | 92 | 5 | 18.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4bbcdc7f-7a80-406e-bbd0-2a8a7e14149d) |
 
 ## What was observed on a clean machine
 

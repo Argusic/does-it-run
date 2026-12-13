@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/netbeans
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 30.8 to 38.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 30.8 | 2 | 2 | [run](https://argusic.com/run/477a7c2b-634f-4e56-ac2a-60485d8a7517) |
-| 2 | fail | 80 | 37 | 38.1 | 3 | 3 | [run](https://argusic.com/run/13d9c32f-b6ef-4ca2-bb8c-362997221992) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 27 | 30.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/477a7c2b-634f-4e56-ac2a-60485d8a7517) |
+| 2 | fail | 80 | 37 | 38.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/13d9c32f-b6ef-4ca2-bb8c-362997221992) |
 
 ## What was observed on a clean machine
 

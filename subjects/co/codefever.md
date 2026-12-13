@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codefever
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.2 to 0.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/104036e5-fdd0-4c3c-9957-b93df66ba608) |
-| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/d013f8e3-1ae0-4590-8b25-66dedd78ba80) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/104036e5-fdd0-4c3c-9957-b93df66ba608) |
+| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d013f8e3-1ae0-4590-8b25-66dedd78ba80) |
 
 ## What was observed on a clean machine
 

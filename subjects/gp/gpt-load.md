@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/gpt-load
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 8.1 to 20.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 8.9 | 0 | 0 | [run](https://argusic.com/run/6ee45d33-464d-4568-9e2b-cf3321cc07a7) |
-| 2 | pass | 100 | 45 | 20.3 | 5 | 5 | [run](https://argusic.com/run/b1acd6c9-92ad-4080-a2fc-3b19ac1731ea) |
-| 3 | pass | 100 | 10 | 8.1 | 3 | 3 | [run](https://argusic.com/run/3ec3c17c-ff33-49a0-8431-bafad2efcdc6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9 | 8.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ee45d33-464d-4568-9e2b-cf3321cc07a7) |
+| 2 | pass | 100 | 45 | 20.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b1acd6c9-92ad-4080-a2fc-3b19ac1731ea) |
+| 3 | pass | 100 | 10 | 8.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3ec3c17c-ff33-49a0-8431-bafad2efcdc6) |
 
 ## What was observed on a clean machine
 

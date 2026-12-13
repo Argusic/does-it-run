@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/lx-music-desktop
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 3; wall time 10.5 to 17.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 10 | 10.5 | 2 | 2 | [run](https://argusic.com/run/e1cb1621-bc07-41f1-b2ff-2a5a3d897c1c) |
-| 2 | fail | 80 | 12 | 13.3 | 4 | 4 | [run](https://argusic.com/run/36a7a5ed-77c3-4811-aef5-747872499d30) |
-| 3 | fail | 80 | 15 | 17.5 | 6 | 6 | [run](https://argusic.com/run/03cff48b-b46d-4565-b7ad-92ee032156ed) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 10 | 10.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e1cb1621-bc07-41f1-b2ff-2a5a3d897c1c) |
+| 2 | fail | 80 | 12 | 13.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/36a7a5ed-77c3-4811-aef5-747872499d30) |
+| 3 | fail | 80 | 15 | 17.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/03cff48b-b46d-4565-b7ad-92ee032156ed) |
 
 ## What was observed on a clean machine
 

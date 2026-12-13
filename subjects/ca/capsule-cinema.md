@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/capsule-cinema
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.1 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 4.1 | 3 | 3 | [run](https://argusic.com/run/fd99b20f-084e-407e-8708-43999eb6fddc) |
-| 2 | pass | 100 | 3 | 4.6 | 0 | 0 | [run](https://argusic.com/run/0c670c76-00da-4a97-812b-03ec1388504d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 4.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fd99b20f-084e-407e-8708-43999eb6fddc) |
+| 2 | pass | 100 | 3 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0c670c76-00da-4a97-812b-03ec1388504d) |
 
 ## What was observed on a clean machine
 

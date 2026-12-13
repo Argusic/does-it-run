@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/gitui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 7.8 to 32.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 31 | 32.8 | 3 | 3 | [run](https://argusic.com/run/134a99b9-1959-4d2b-a5de-0d5601e7c47a) |
-| 2 | pass | 93.33 | 10 | 10.8 | 3 | 2 | [run](https://argusic.com/run/8da94a59-004e-4d40-9afd-d25cba4dda22) |
-| 3 | pass | 100 | 2.5 | 7.8 | 3 | 3 | [run](https://argusic.com/run/5e240865-6b3a-4b5b-8c84-4be6421d31b2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 31 | 32.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/134a99b9-1959-4d2b-a5de-0d5601e7c47a) |
+| 2 | pass | 93.33 | 10 | 10.8 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8da94a59-004e-4d40-9afd-d25cba4dda22) |
+| 3 | pass | 100 | 2.5 | 7.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5e240865-6b3a-4b5b-8c84-4be6421d31b2) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/copilot-api
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.8 to 17.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 17.1 | 3 | 3 | [run](https://argusic.com/run/4ad48dc4-cb26-4688-b258-cea4d8957d1c) |
-| 2 | pass with mocks | 92 | 2 | 4.8 | 2 | 2 | [run](https://argusic.com/run/d0995196-acbe-4fe2-8c84-2a993e1a548b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 17.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4ad48dc4-cb26-4688-b258-cea4d8957d1c) |
+| 2 | pass with mocks | 92 | 2 | 4.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d0995196-acbe-4fe2-8c84-2a993e1a548b) |
 
 ## What was observed on a clean machine
 

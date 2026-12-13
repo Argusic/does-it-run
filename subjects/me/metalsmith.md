@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/metalsmith
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.2 to 4.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3.2 | 1 | 1 | [run](https://argusic.com/run/bc08cce0-2f61-4e10-a32d-784e87e2881d) |
-| 2 | pass | 100 | 0.5 | 4.3 | 1 | 1 | [run](https://argusic.com/run/7190b995-d62a-42ec-b74e-c021a46f8e44) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 3.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bc08cce0-2f61-4e10-a32d-784e87e2881d) |
+| 2 | pass | 100 | 0.5 | 4.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7190b995-d62a-42ec-b74e-c021a46f8e44) |
 
 ## What was observed on a clean machine
 

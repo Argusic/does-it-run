@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/restc-cpp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 12.9 to 15.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 15.8 | 3 | 3 | [run](https://argusic.com/run/12b89c91-34df-48ed-888d-fd75ca47f3de) |
-| 2 | pass | 100 | 15 | 12.9 | 5 | 5 | [run](https://argusic.com/run/8efe9a7c-bb87-4bd4-9b34-c2a5990119d4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 15.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/12b89c91-34df-48ed-888d-fd75ca47f3de) |
+| 2 | pass | 100 | 15 | 12.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/8efe9a7c-bb87-4bd4-9b34-c2a5990119d4) |
 
 ## What was observed on a clean machine
 

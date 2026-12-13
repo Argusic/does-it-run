@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/k8spacket
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.9 to 11.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 2 | 11.9 | 2 | 2 | [run](https://argusic.com/run/af3e7265-e03f-47ef-81de-d36f0ab4654d) |
-| 2 | pass | 100 | 6 | 5.9 | 1 | 1 | [run](https://argusic.com/run/2e756699-4c0a-4b91-b58d-7f5655ea93a0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 2 | 11.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/af3e7265-e03f-47ef-81de-d36f0ab4654d) |
+| 2 | pass | 100 | 6 | 5.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2e756699-4c0a-4b91-b58d-7f5655ea93a0) |
 
 ## What was observed on a clean machine
 

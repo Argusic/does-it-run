@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/openra
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 10 to 13.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12.9 | 13.4 | 1 | 1 | [run](https://argusic.com/run/cfc11d40-0f7f-412e-b0e1-0ed12bcda538) |
-| 2 | pass | 100 | 1.5 | 10 | 0 | 0 | [run](https://argusic.com/run/15be4611-2b91-478a-acc8-28d32132d89e) |
-| 3 | pass | 100 | 1 | 10 | 0 | 0 | [run](https://argusic.com/run/7457d4dd-b857-48e7-8d75-8d8a4636e555) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12.9 | 13.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cfc11d40-0f7f-412e-b0e1-0ed12bcda538) |
+| 2 | pass | 100 | 1.5 | 10 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/15be4611-2b91-478a-acc8-28d32132d89e) |
+| 3 | pass | 100 | 1 | 10 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7457d4dd-b857-48e7-8d75-8d8a4636e555) |
 
 ## What was observed on a clean machine
 

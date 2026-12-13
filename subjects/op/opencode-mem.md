@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opencode-mem
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8.9 to 12.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.1 | 12.6 | 1 | 1 | [run](https://argusic.com/run/fa071492-03fc-4cd7-a34c-a31f09172d5c) |
-| 2 | pass | 100 | 14 | 8.9 | 2 | 2 | [run](https://argusic.com/run/3e3c5dba-4d5a-45bd-b562-bc717f2379c3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.1 | 12.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fa071492-03fc-4cd7-a34c-a31f09172d5c) |
+| 2 | pass | 100 | 14 | 8.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3e3c5dba-4d5a-45bd-b562-bc717f2379c3) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/slidev
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.6 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 9.1 | 3 | 3 | [run](https://argusic.com/run/d45e35c3-a657-4544-b677-a1df62d9e245) |
-| 2 | pass | 100 | 4.5 | 5.6 | 3 | 3 | [run](https://argusic.com/run/3425b0fd-6a0c-497b-9af4-0babd96db21b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d45e35c3-a657-4544-b677-a1df62d9e245) |
+| 2 | pass | 100 | 4.5 | 5.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3425b0fd-6a0c-497b-9af4-0babd96db21b) |
 
 ## What was observed on a clean machine
 

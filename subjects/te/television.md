@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/television
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 19.6 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/27cdcfe0-5cc7-43cc-9654-2309e84d3dba) |
-| 2 | pass | 100 | 40 | 41.4 | 1 | 1 | [run](https://argusic.com/run/2dec894a-0887-419c-9a59-96dcbb4a074b) |
-| 3 | pass | 100 | 3 | 19.6 | 3 | 3 | [run](https://argusic.com/run/11784a1f-362d-4642-992f-553bbac33f25) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/27cdcfe0-5cc7-43cc-9654-2309e84d3dba) |
+| 2 | pass | 100 | 40 | 41.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2dec894a-0887-419c-9a59-96dcbb4a074b) |
+| 3 | pass | 100 | 3 | 19.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/11784a1f-362d-4642-992f-553bbac33f25) |
 
 ## What was observed on a clean machine
 

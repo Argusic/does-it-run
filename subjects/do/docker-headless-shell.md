@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/docker-headless-shell
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 1.9 to 9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 9 | 3 | 3 | [run](https://argusic.com/run/c8ee9f06-7b8e-4a32-9f4a-e1120e188d8d) |
-| 2 | fail | 20 | 15 | 1.9 | 7 | 7 | [run](https://argusic.com/run/93929a75-b086-4309-b5bd-a20043a61549) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c8ee9f06-7b8e-4a32-9f4a-e1120e188d8d) |
+| 2 | fail | 20 | 15 | 1.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/93929a75-b086-4309-b5bd-a20043a61549) |
 
 ## What was observed on a clean machine
 

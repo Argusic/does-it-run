@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/productflow
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.6 to 7.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 7.9 | 4 | 4 | [run](https://argusic.com/run/36e50c3f-aee6-4716-975c-f6707196557c) |
-| 2 | fail | 20 | n/a | 3.6 | 0 | 0 | [run](https://argusic.com/run/3aab3c78-b8ff-4293-9bf7-99718bbb4c31) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 7.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/36e50c3f-aee6-4716-975c-f6707196557c) |
+| 2 | fail | 20 | n/a | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3aab3c78-b8ff-4293-9bf7-99718bbb4c31) |
 
 ## What was observed on a clean machine
 

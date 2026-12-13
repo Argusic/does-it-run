@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/video-mover
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 14.2 to 26.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 26.1 | 4 | 4 | [run](https://argusic.com/run/78231cd7-66dd-4788-95c6-f398dc50966c) |
-| 2 | fail | 80 | 14 | 14.2 | 4 | 4 | [run](https://argusic.com/run/0f8953d3-9745-41c1-8238-7287a4385dcb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 26.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/78231cd7-66dd-4788-95c6-f398dc50966c) |
+| 2 | fail | 80 | 14 | 14.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0f8953d3-9745-41c1-8238-7287a4385dcb) |
 
 ## What was observed on a clean machine
 

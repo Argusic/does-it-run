@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tonbo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.6 to 8.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6.6 | 1 | 1 | [run](https://argusic.com/run/a41f7964-afe4-49d9-8e5a-7a9854499e17) |
-| 2 | pass | 100 | 9 | 8.8 | 0 | 0 | [run](https://argusic.com/run/a63a6602-4612-4aa4-8843-659e999f5d3d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a41f7964-afe4-49d9-8e5a-7a9854499e17) |
+| 2 | pass | 100 | 9 | 8.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a63a6602-4612-4aa4-8843-659e999f5d3d) |
 
 ## What was observed on a clean machine
 

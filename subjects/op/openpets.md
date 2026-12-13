@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openpets
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 37 to 58.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 40 | 58.2 | 4 | 4 | [run](https://argusic.com/run/c170ee32-669f-4c4b-a2f2-2bf1e7a38502) |
-| 2 | pass | 100 | 28 | 37 | 6 | 6 | [run](https://argusic.com/run/45da61a8-b832-482d-86a5-8e4380864feb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 40 | 58.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c170ee32-669f-4c4b-a2f2-2bf1e7a38502) |
+| 2 | pass | 100 | 28 | 37 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/45da61a8-b832-482d-86a5-8e4380864feb) |
 
 ## What was observed on a clean machine
 

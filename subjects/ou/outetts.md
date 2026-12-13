@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/outetts
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.4 to 14.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14 | 14.6 | 3 | 3 | [run](https://argusic.com/run/c307b157-15b9-4f35-8891-184c94a4dcb3) |
-| 2 | pass with mocks | 92 | 5.6 | 6.4 | 2 | 2 | [run](https://argusic.com/run/da253f15-6115-491b-88f0-6330f818da7d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 14 | 14.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c307b157-15b9-4f35-8891-184c94a4dcb3) |
+| 2 | pass with mocks | 92 | 5.6 | 6.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/da253f15-6115-491b-88f0-6330f818da7d) |
 
 ## What was observed on a clean machine
 

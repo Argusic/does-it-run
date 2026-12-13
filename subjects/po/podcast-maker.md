@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/podcast-maker
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 7.2 to 8.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 3 | 7.2 | 2 | 2 | [run](https://argusic.com/run/c5021fbc-a6d4-42d7-b1c3-162c3f85250d) |
-| 2 | pass with mocks | 92 | 10 | 8.9 | 6 | 6 | [run](https://argusic.com/run/4eabf21a-26d1-42a5-bd51-7f7c0c055054) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 3 | 7.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c5021fbc-a6d4-42d7-b1c3-162c3f85250d) |
+| 2 | pass with mocks | 92 | 10 | 8.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/4eabf21a-26d1-42a5-bd51-7f7c0c055054) |
 
 ## What was observed on a clean machine
 

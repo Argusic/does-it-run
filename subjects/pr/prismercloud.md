@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/prismercloud
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 20.5 to 41.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 41 | 41.1 | 4 | 4 | [run](https://argusic.com/run/c6d490ea-a21a-440d-9dbb-0612503e250e) |
-| 2 | pass with mocks | 92 | 20 | 20.5 | 7 | 7 | [run](https://argusic.com/run/c78b8c97-a02e-4c4a-929a-32c44121a678) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 41 | 41.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c6d490ea-a21a-440d-9dbb-0612503e250e) |
+| 2 | pass with mocks | 92 | 20 | 20.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/c78b8c97-a02e-4c4a-929a-32c44121a678) |
 
 ## What was observed on a clean machine
 

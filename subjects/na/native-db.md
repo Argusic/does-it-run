@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/native-db
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3 to 5.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.15 | 5.2 | 0 | 0 | [run](https://argusic.com/run/1856d76b-3687-414b-8e0c-45308b65cf2e) |
-| 2 | pass | 100 | 12 | 3 | 1 | 1 | [run](https://argusic.com/run/30537abb-b591-4082-bcb4-0add7280fd97) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.15 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1856d76b-3687-414b-8e0c-45308b65cf2e) |
+| 2 | pass | 100 | 12 | 3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/30537abb-b591-4082-bcb4-0add7280fd97) |
 
 ## What was observed on a clean machine
 

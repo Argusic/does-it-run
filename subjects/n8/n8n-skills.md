@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/n8n-skills
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 6.1 to 8.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 5 | 6.1 | 1 | 1 | [run](https://argusic.com/run/ebf74e51-2f2d-4e5c-a78e-d04f8565586c) |
-| 2 | pass with mocks | 92 | 4.5 | 8.3 | 4 | 4 | [run](https://argusic.com/run/a4c7069c-61ee-44e2-9b4e-2c2107f33690) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 5 | 6.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ebf74e51-2f2d-4e5c-a78e-d04f8565586c) |
+| 2 | pass with mocks | 92 | 4.5 | 8.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a4c7069c-61ee-44e2-9b4e-2c2107f33690) |
 
 ## What was observed on a clean machine
 

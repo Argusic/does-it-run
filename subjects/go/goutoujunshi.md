@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/goutoujunshi
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.3 to 5.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.01 | 5.1 | 0 | 0 | [run](https://argusic.com/run/35852230-95e6-4947-b07d-e8a632793b44) |
-| 2 | pass | 100 | 3 | 3.3 | 0 | 0 | [run](https://argusic.com/run/42560ac5-1a54-4c80-b291-4a510ee10d6d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.01 | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/35852230-95e6-4947-b07d-e8a632793b44) |
+| 2 | pass | 100 | 3 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/42560ac5-1a54-4c80-b291-4a510ee10d6d) |
 
 ## What was observed on a clean machine
 

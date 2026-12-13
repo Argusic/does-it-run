@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pipe-rename
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 1.9 to 2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 2 | 0 | 0 | [run](https://argusic.com/run/9735cf8a-7b2e-4cc9-bab4-77a9f4f8912a) |
-| 2 | fail | 20 | n/a | 1.9 | 0 | 0 | [run](https://argusic.com/run/e526d4dc-72c5-43bf-9ebf-4555da53c292) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9735cf8a-7b2e-4cc9-bab4-77a9f4f8912a) |
+| 2 | fail | 20 | n/a | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e526d4dc-72c5-43bf-9ebf-4555da53c292) |
 
 ## What was observed on a clean machine
 

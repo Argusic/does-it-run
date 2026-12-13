@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kindling
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 16.9 to 66.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 47 | 66.2 | 8 | 8 | [run](https://argusic.com/run/e244f150-dc19-4354-b90f-f8ec36ca3c0c) |
-| 2 | pass with mocks | 92 | 14 | 16.9 | 4 | 4 | [run](https://argusic.com/run/c5094d44-9674-4e3e-ad06-de4fc1255d62) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 47 | 66.2 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/e244f150-dc19-4354-b90f-f8ec36ca3c0c) |
+| 2 | pass with mocks | 92 | 14 | 16.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c5094d44-9674-4e3e-ad06-de4fc1255d62) |
 
 ## What was observed on a clean machine
 

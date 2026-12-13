@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/koito
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 36.9 to 55.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 35 | 36.9 | 4 | 4 | [run](https://argusic.com/run/180a99a5-f0bd-483a-9448-ae125a0c27f1) |
-| 2 | pass | 100 | 57 | 55.7 | 4 | 4 | [run](https://argusic.com/run/2bac8618-27fa-47c8-84a0-9a802a640751) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 35 | 36.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/180a99a5-f0bd-483a-9448-ae125a0c27f1) |
+| 2 | pass | 100 | 57 | 55.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2bac8618-27fa-47c8-84a0-9a802a640751) |
 
 ## What was observed on a clean machine
 

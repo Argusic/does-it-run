@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rbfx
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 80.2 to 80.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 87 | 80 | 80.5 | 4 | 3 | [run](https://argusic.com/run/cf86f3c3-9153-480a-8418-65e6605e97e5) |
-| 2 | fail | 20 | n/a | 80.2 | 0 | 0 | [run](https://argusic.com/run/c17db511-e062-49c7-a65e-923bd5273e49) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 87 | 80 | 80.5 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cf86f3c3-9153-480a-8418-65e6605e97e5) |
+| 2 | fail | 20 | n/a | 80.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c17db511-e062-49c7-a65e-923bd5273e49) |
 
 ## What was observed on a clean machine
 

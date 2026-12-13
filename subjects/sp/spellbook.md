@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spellbook
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11.8 to 13 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 11.8 | 0 | 0 | [run](https://argusic.com/run/c70609b4-8e58-4574-b282-1a00b5ea58ce) |
-| 2 | pass | 100 | 35 | 13 | 3 | 3 | [run](https://argusic.com/run/228cdee5-aef1-4303-aa5e-62e21138f8e3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 11.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c70609b4-8e58-4574-b282-1a00b5ea58ce) |
+| 2 | pass | 100 | 35 | 13 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/228cdee5-aef1-4303-aa5e-62e21138f8e3) |
 
 ## What was observed on a clean machine
 

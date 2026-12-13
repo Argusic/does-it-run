@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lattice
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.5 to 15 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 45 | 15 | 1 | 0 | [run](https://argusic.com/run/0a85a31b-7856-4d94-b13d-217c849d05e8) |
-| 2 | pass with mocks | 92 | 0.02 | 1.5 | 0 | 0 | [run](https://argusic.com/run/27498be4-e38b-442f-a562-68b1f51da6a6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 45 | 15 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0a85a31b-7856-4d94-b13d-217c849d05e8) |
+| 2 | pass with mocks | 92 | 0.02 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/27498be4-e38b-442f-a562-68b1f51da6a6) |
 
 ## What was observed on a clean machine
 

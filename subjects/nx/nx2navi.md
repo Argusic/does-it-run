@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nx2navi
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 11.9 to 12.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 11 | 11.9 | 0 | 0 | [run](https://argusic.com/run/655c0810-3923-417d-b8d5-d3da4a1b2203) |
-| 2 | fail | 50 | 14 | 12.5 | 6 | 6 | [run](https://argusic.com/run/c309a6c6-d321-4d4b-ae3a-18a6f9176152) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 11 | 11.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/655c0810-3923-417d-b8d5-d3da4a1b2203) |
+| 2 | fail | 50 | 14 | 12.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c309a6c6-d321-4d4b-ae3a-18a6f9176152) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/lazygit
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 8.3 to 12.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 12.7 | 1 | 1 | [run](https://argusic.com/run/ccc865a3-3f4b-4319-aa32-c923ec417a1c) |
-| 2 | pass | 100 | 5 | 8.3 | 3 | 3 | [run](https://argusic.com/run/e4dd445e-3cb8-49d6-a507-780750dad0e6) |
-| 3 | pass | 100 | 3 | 11.5 | 1 | 1 | [run](https://argusic.com/run/2a2771e2-62a9-4826-b443-e8408ac15120) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 12.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ccc865a3-3f4b-4319-aa32-c923ec417a1c) |
+| 2 | pass | 100 | 5 | 8.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e4dd445e-3cb8-49d6-a507-780750dad0e6) |
+| 3 | pass | 100 | 3 | 11.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2a2771e2-62a9-4826-b443-e8408ac15120) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/tabby
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 3; wall time 13.5 to 17.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 12.2 | 13.5 | 4 | 4 | [run](https://argusic.com/run/774123b4-5aae-4009-aa90-9edeecc55d11) |
-| 2 | fail | 80 | 17 | 16.8 | 3 | 3 | [run](https://argusic.com/run/39889781-4cd2-4b0e-a17d-4b7ddce1a9bf) |
-| 3 | fail | 80 | 12 | 17.3 | 8 | 8 | [run](https://argusic.com/run/703a7227-35dc-4807-be7f-ad68ae457928) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 12.2 | 13.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/774123b4-5aae-4009-aa90-9edeecc55d11) |
+| 2 | fail | 80 | 17 | 16.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/39889781-4cd2-4b0e-a17d-4b7ddce1a9bf) |
+| 3 | fail | 80 | 12 | 17.3 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/703a7227-35dc-4807-be7f-ad68ae457928) |
 
 ## What was observed on a clean machine
 

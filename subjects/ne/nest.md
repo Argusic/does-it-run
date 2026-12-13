@@ -14,18 +14,18 @@ Evidence and recordings: https://argusic.com/subject/nest
 - Worker type: cpu
 - Test depth: real run, run with mocked services, no run possible
 - Valid runs: 6; wall time 5.4 to 59.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 5.4 | 3 | 3 | [run](https://argusic.com/run/4d06304d-d94a-4ac0-968a-b653bd3a5de7) |
-| 1 | pass | 100 | 34 | 43.7 | 8 | 8 | [run](https://argusic.com/run/52d91431-3e3c-4130-bcef-d58aeda8b7f7) |
-| 2 | pass with mocks | 82 | 5 | 12.8 | 2 | 1 | [run](https://argusic.com/run/f2cee4f8-647e-4d77-a651-fd05aaaf7e4c) |
-| 2 | pass | 100 | 15 | 14.7 | 3 | 3 | [run](https://argusic.com/run/d39c014f-fde0-4e7a-82c2-1839e12cc2b5) |
-| 3 | fail | 36.67 | 5 | 14.5 | 3 | 1 | [run](https://argusic.com/run/fd666c30-7ea3-422a-9269-98550c4160f2) |
-| 3 | pass | 100 | 2 | 59.9 | 4 | 4 | [run](https://argusic.com/run/bb82de0b-5dfb-4749-8dbf-61ae13dc2b03) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 5.4 | 3 | 3 | calibration | not yet reviewed | [run](https://argusic.com/run/4d06304d-d94a-4ac0-968a-b653bd3a5de7) |
+| 1 | pass | 100 | 34 | 43.7 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/52d91431-3e3c-4130-bcef-d58aeda8b7f7) |
+| 2 | pass with mocks | 82 | 5 | 12.8 | 2 | 1 | calibration | not yet reviewed | [run](https://argusic.com/run/f2cee4f8-647e-4d77-a651-fd05aaaf7e4c) |
+| 2 | pass | 100 | 15 | 14.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d39c014f-fde0-4e7a-82c2-1839e12cc2b5) |
+| 3 | fail | 36.67 | 5 | 14.5 | 3 | 1 | calibration | not yet reviewed | [run](https://argusic.com/run/fd666c30-7ea3-422a-9269-98550c4160f2) |
+| 3 | pass | 100 | 2 | 59.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/bb82de0b-5dfb-4749-8dbf-61ae13dc2b03) |
 
 ## What was observed on a clean machine
 

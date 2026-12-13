@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/browserskill
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 17.1 to 34.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 17.1 | 3 | 3 | [run](https://argusic.com/run/f51d542e-eb9f-4be1-b73a-3b4a97c81ec0) |
-| 2 | pass with mocks | 78.67 | 33 | 34.1 | 3 | 1 | [run](https://argusic.com/run/bf12eb1a-47bb-4211-b274-09546381e48d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 17.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f51d542e-eb9f-4be1-b73a-3b4a97c81ec0) |
+| 2 | pass with mocks | 78.67 | 33 | 34.1 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bf12eb1a-47bb-4211-b274-09546381e48d) |
 
 ## What was observed on a clean machine
 

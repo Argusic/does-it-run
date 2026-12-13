@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-spreadsheet
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.8 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 3.8 | 1 | 1 | [run](https://argusic.com/run/b537a46a-e122-4871-951f-eaa5c06cf412) |
-| 2 | pass | 100 | 2 | 4.1 | 3 | 3 | [run](https://argusic.com/run/49c03772-c72c-49de-94b2-39513fede199) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 3.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b537a46a-e122-4871-951f-eaa5c06cf412) |
+| 2 | pass | 100 | 2 | 4.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/49c03772-c72c-49de-94b2-39513fede199) |
 
 ## What was observed on a clean machine
 

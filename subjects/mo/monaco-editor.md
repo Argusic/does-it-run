@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/monaco-editor
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.1 to 17.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10.5 | 17.8 | 5 | 5 | [run](https://argusic.com/run/f756eb61-6034-4710-b2a5-5297a99c1f66) |
-| 2 | pass | 100 | 17 | 11.1 | 5 | 5 | [run](https://argusic.com/run/bf416c13-8a51-4ef4-9caf-1e94d18e0f94) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10.5 | 17.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f756eb61-6034-4710-b2a5-5297a99c1f66) |
+| 2 | pass | 100 | 17 | 11.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/bf416c13-8a51-4ef4-9caf-1e94d18e0f94) |
 
 ## What was observed on a clean machine
 

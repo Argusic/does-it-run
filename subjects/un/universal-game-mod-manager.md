@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/universal-game-mod-manager
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 10.6 to 13.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 18 | 10.6 | 4 | 4 | [run](https://argusic.com/run/e1d0ea24-7411-4233-b413-4d063c424da2) |
-| 2 | pass | 100 | 12 | 13.1 | 4 | 4 | [run](https://argusic.com/run/64e9e92d-600e-4c5e-83cb-805fa4b73aac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 18 | 10.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e1d0ea24-7411-4233-b413-4d063c424da2) |
+| 2 | pass | 100 | 12 | 13.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/64e9e92d-600e-4c5e-83cb-805fa4b73aac) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cc-gateway
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.4 to 5.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 5.2 | 0 | 0 | [run](https://argusic.com/run/3a24e428-a584-4cc8-9e1a-7ecd6e284f5f) |
-| 2 | pass with mocks | 92 | 2 | 3.4 | 2 | 2 | [run](https://argusic.com/run/6bc2ee95-6420-4ed9-bc08-10555fab1ac6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3a24e428-a584-4cc8-9e1a-7ecd6e284f5f) |
+| 2 | pass with mocks | 92 | 2 | 3.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6bc2ee95-6420-4ed9-bc08-10555fab1ac6) |
 
 ## What was observed on a clean machine
 

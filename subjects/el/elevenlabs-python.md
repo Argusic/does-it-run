@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/elevenlabs-python
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.1 to 15.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9 | 15.2 | 4 | 4 | [run](https://argusic.com/run/4cf7048d-f995-432a-b42f-eeed28b8995a) |
-| 2 | pass with mocks | 92 | 0.32 | 3.1 | 2 | 2 | [run](https://argusic.com/run/7f0d29ac-17c8-450d-bee4-9a84a1deff63) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 9 | 15.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4cf7048d-f995-432a-b42f-eeed28b8995a) |
+| 2 | pass with mocks | 92 | 0.32 | 3.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7f0d29ac-17c8-450d-bee4-9a84a1deff63) |
 
 ## What was observed on a clean machine
 

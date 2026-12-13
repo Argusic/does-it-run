@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/automem
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 15 to 22 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 15 | 2 | 2 | [run](https://argusic.com/run/37a5633d-b225-436e-acc7-4c5e5b83f019) |
-| 2 | fail | 20 | n/a | 22 | 0 | 0 | [run](https://argusic.com/run/098793cf-d0a2-4470-a9da-0191b0725b2c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 15 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/37a5633d-b225-436e-acc7-4c5e5b83f019) |
+| 2 | fail | 20 | n/a | 22 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/098793cf-d0a2-4470-a9da-0191b0725b2c) |
 
 ## What was observed on a clean machine
 

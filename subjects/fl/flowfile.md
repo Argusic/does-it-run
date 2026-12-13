@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flowfile
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 31 to 32.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 31 | 1 | 1 | [run](https://argusic.com/run/cc853f51-48f7-497b-83ac-ce80dd924e6f) |
-| 2 | pass | 100 | 1 | 32.7 | 1 | 1 | [run](https://argusic.com/run/d1beb966-7647-4253-abe8-43036058b724) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 30 | 31 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cc853f51-48f7-497b-83ac-ce80dd924e6f) |
+| 2 | pass | 100 | 1 | 32.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d1beb966-7647-4253-abe8-43036058b724) |
 
 ## What was observed on a clean machine
 

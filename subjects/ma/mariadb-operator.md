@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mariadb-operator
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.4 to 38.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 38.6 | 4 | 4 | [run](https://argusic.com/run/c01715d9-ed58-4820-8db3-d05d7e6ad713) |
-| 2 | pass | 100 | 4 | 6.4 | 3 | 3 | [run](https://argusic.com/run/3c964c04-ed0a-420d-b67d-2e52ab6a006c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 38.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c01715d9-ed58-4820-8db3-d05d7e6ad713) |
+| 2 | pass | 100 | 4 | 6.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3c964c04-ed0a-420d-b67d-2e52ab6a006c) |
 
 ## What was observed on a clean machine
 

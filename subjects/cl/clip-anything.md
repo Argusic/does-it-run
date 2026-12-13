@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/clip-anything
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.3 to 7.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7.4 | 7.5 | 6 | 6 | [run](https://argusic.com/run/754ec920-1fe2-4b35-a17c-a6dd0b80e529) |
-| 2 | pass with mocks | 92 | 2 | 6.3 | 3 | 3 | [run](https://argusic.com/run/60c3220f-a2e5-4fa5-935f-cfdd80ed92fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7.4 | 7.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/754ec920-1fe2-4b35-a17c-a6dd0b80e529) |
+| 2 | pass with mocks | 92 | 2 | 6.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/60c3220f-a2e5-4fa5-935f-cfdd80ed92fe) |
 
 ## What was observed on a clean machine
 

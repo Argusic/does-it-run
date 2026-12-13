@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/code-sync
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 2 | 4 | 0 | 0 | [run](https://argusic.com/run/192aa7b9-2d07-4366-8041-491493a1f519) |
-| 2 | pass | 100 | 4.5 | 5.3 | 0 | 0 | [run](https://argusic.com/run/ef4deb9c-0688-4067-ad37-e4965bbc27d5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 2 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/192aa7b9-2d07-4366-8041-491493a1f519) |
+| 2 | pass | 100 | 4.5 | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ef4deb9c-0688-4067-ad37-e4965bbc27d5) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/python-office
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 15.3 to 26 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 26 | 12 | 12 | [run](https://argusic.com/run/246b8867-ff2b-4576-9f56-e0a07ff37a4b) |
-| 2 | pass | 100 | 35 | 15.3 | 6 | 6 | [run](https://argusic.com/run/7b715607-4948-4a08-b319-df43f5d6a403) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 26 | 12 | 12 | standard | not yet reviewed | [run](https://argusic.com/run/246b8867-ff2b-4576-9f56-e0a07ff37a4b) |
+| 2 | pass | 100 | 35 | 15.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7b715607-4948-4a08-b319-df43f5d6a403) |
 
 ## What was observed on a clean machine
 

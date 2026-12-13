@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kuku
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8.2 to 24 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 23 | 24 | 7 | 7 | [run](https://argusic.com/run/af374870-3d1c-4580-9888-d3cf121d44f7) |
-| 2 | pass | 100 | 8 | 8.2 | 5 | 5 | [run](https://argusic.com/run/c2c95ddb-105b-4b6a-a3e7-1dde44574246) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 23 | 24 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/af374870-3d1c-4580-9888-d3cf121d44f7) |
+| 2 | pass | 100 | 8 | 8.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c2c95ddb-105b-4b6a-a3e7-1dde44574246) |
 
 ## What was observed on a clean machine
 

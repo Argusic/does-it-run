@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agents-aea
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13.9 to 31.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 13.9 | 8 | 8 | [run](https://argusic.com/run/1e9dd210-60ee-4e79-8408-d92bdcd2c44e) |
-| 2 | pass with mocks | 92 | 18 | 31.8 | 10 | 10 | [run](https://argusic.com/run/90de5d47-14b5-49eb-9800-23039c972f17) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 13.9 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/1e9dd210-60ee-4e79-8408-d92bdcd2c44e) |
+| 2 | pass with mocks | 92 | 18 | 31.8 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/90de5d47-14b5-49eb-9800-23039c972f17) |
 
 ## What was observed on a clean machine
 

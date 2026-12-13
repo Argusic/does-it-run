@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/openttd
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 27.5 to 117 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 26 | 27.5 | 2 | 2 | [run](https://argusic.com/run/b22d537b-9471-4647-a903-983b3cf9d03f) |
-| 2 | pass | 100 | 35 | 35.1 | 2 | 2 | [run](https://argusic.com/run/b42a41da-a758-4ece-85ee-7974a5820659) |
-| 3 | timeout | none | n/a | 117 | 0 | 0 | [run](https://argusic.com/run/cc14ff73-c329-467e-9e2d-1227a596c24c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 26 | 27.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b22d537b-9471-4647-a903-983b3cf9d03f) |
+| 2 | pass | 100 | 35 | 35.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b42a41da-a758-4ece-85ee-7974a5820659) |
+| 3 | timeout | none | n/a | 117 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cc14ff73-c329-467e-9e2d-1227a596c24c) |
 
 ## What was observed on a clean machine
 

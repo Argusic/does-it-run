@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/graphlit-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 5.1 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 10 | 0 | 0 | [run](https://argusic.com/run/6283f7c7-ff52-49a2-b618-8e4ecb0df167) |
-| 2 | fail | 80 | 0.7 | 5.1 | 2 | 2 | [run](https://argusic.com/run/df4fd36e-9d5f-4fba-b116-cf1c441e1b53) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 10 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6283f7c7-ff52-49a2-b618-8e4ecb0df167) |
+| 2 | fail | 80 | 0.7 | 5.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/df4fd36e-9d5f-4fba-b116-cf1c441e1b53) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/odmantic
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 0.4 to 12.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 12.5 | 5 | 5 | [run](https://argusic.com/run/a0ca31a1-564d-473a-83b3-eeae254ad279) |
-| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | [run](https://argusic.com/run/27fd8caf-e242-420c-8a7a-909c7fc3a089) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 12.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a0ca31a1-564d-473a-83b3-eeae254ad279) |
+| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/27fd8caf-e242-420c-8a7a-909c7fc3a089) |
 
 ## What was observed on a clean machine
 

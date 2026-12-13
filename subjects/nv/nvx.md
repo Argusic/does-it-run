@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nvx
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 6.8 to 77.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 70 | 77.6 | 7 | 7 | [run](https://argusic.com/run/7d2aa450-b1ee-4a7c-acb0-9fa7191f6015) |
-| 2 | fail | 80 | 0.17 | 6.8 | 0 | 0 | [run](https://argusic.com/run/c47f365c-813a-43e7-9f22-ecf01bc781e9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 70 | 77.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/7d2aa450-b1ee-4a7c-acb0-9fa7191f6015) |
+| 2 | fail | 80 | 0.17 | 6.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c47f365c-813a-43e7-9f22-ecf01bc781e9) |
 
 ## What was observed on a clean machine
 

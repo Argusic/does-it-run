@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agnix
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 20 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/ad7c5a53-e2da-4a25-9355-d6d69c2b1390) |
-| 2 | pass | 100 | 22.8 | 20 | 4 | 4 | [run](https://argusic.com/run/666f100e-cd99-4ed7-881b-cbbfce5a6335) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ad7c5a53-e2da-4a25-9355-d6d69c2b1390) |
+| 2 | pass | 100 | 22.8 | 20 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/666f100e-cd99-4ed7-881b-cbbfce5a6335) |
 
 ## What was observed on a clean machine
 

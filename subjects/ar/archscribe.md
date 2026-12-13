@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/archscribe
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.8 to 4.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 4.5 | 2 | 2 | [run](https://argusic.com/run/c354c482-83fb-48c0-b2ad-e772f4295457) |
-| 2 | pass | 100 | 2.1 | 2.8 | 0 | 0 | [run](https://argusic.com/run/953b0423-e864-4a62-bbfd-ababa217dbdc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 4.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c354c482-83fb-48c0-b2ad-e772f4295457) |
+| 2 | pass | 100 | 2.1 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/953b0423-e864-4a62-bbfd-ababa217dbdc) |
 
 ## What was observed on a clean machine
 

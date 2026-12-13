@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/buildawesome
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.8 to 20.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 20.4 | 4 | 4 | [run](https://argusic.com/run/cdd087e3-5e2b-4311-849b-a1451930aaf3) |
-| 2 | pass | 100 | 0.5 | 3.8 | 4 | 4 | [run](https://argusic.com/run/51d963ac-b694-43cd-9794-f881e3c6612e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 20.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/cdd087e3-5e2b-4311-849b-a1451930aaf3) |
+| 2 | pass | 100 | 0.5 | 3.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/51d963ac-b694-43cd-9794-f881e3c6612e) |
 
 ## What was observed on a clean machine
 

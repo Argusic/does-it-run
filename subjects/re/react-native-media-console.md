@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-native-media-console
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.9 to 17.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 17.8 | 5 | 5 | [run](https://argusic.com/run/d5e0e3ff-238e-4e03-8152-657928f39152) |
-| 2 | pass | 100 | 3.2 | 2.9 | 3 | 3 | [run](https://argusic.com/run/d29e9d9c-bfe8-4005-945a-f5412ea7069d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 17.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d5e0e3ff-238e-4e03-8152-657928f39152) |
+| 2 | pass | 100 | 3.2 | 2.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d29e9d9c-bfe8-4005-945a-f5412ea7069d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shigureader
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 4.3 to 6.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 86.67 | 2 | 4.3 | 3 | 1 | [run](https://argusic.com/run/7d83d5f8-b0bf-4f9d-a667-c7af76960ca7) |
-| 2 | fail | 20 | n/a | 6.3 | 0 | 0 | [run](https://argusic.com/run/e14fd71d-7c4b-4736-8e4b-dce3e7a6e771) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 86.67 | 2 | 4.3 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7d83d5f8-b0bf-4f9d-a667-c7af76960ca7) |
+| 2 | fail | 20 | n/a | 6.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e14fd71d-7c4b-4736-8e4b-dce3e7a6e771) |
 
 ## What was observed on a clean machine
 

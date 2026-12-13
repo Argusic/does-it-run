@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sequential-workflow-designe
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.1 to 12.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96.67 | 25 | 12.9 | 6 | 5 | [run](https://argusic.com/run/390d701e-b9ee-4cdb-ab82-ed3e3e9c7df1) |
-| 2 | pass | 100 | 11.3 | 12.1 | 5 | 5 | [run](https://argusic.com/run/c7b7a769-5024-44a2-b945-f7d543203cb2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96.67 | 25 | 12.9 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/390d701e-b9ee-4cdb-ab82-ed3e3e9c7df1) |
+| 2 | pass | 100 | 11.3 | 12.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c7b7a769-5024-44a2-b945-f7d543203cb2) |
 
 ## What was observed on a clean machine
 

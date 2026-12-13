@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/redmatic
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 3.6 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 6.1 | 0 | 0 | [run](https://argusic.com/run/88ba3624-946a-4d3e-90cb-2d7e5f23acc9) |
-| 2 | pass | 100 | 0.5 | 3.6 | 2 | 2 | [run](https://argusic.com/run/cbdc7c6d-4159-42ec-b173-4ba3c3cf03c0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/88ba3624-946a-4d3e-90cb-2d7e5f23acc9) |
+| 2 | pass | 100 | 0.5 | 3.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cbdc7c6d-4159-42ec-b173-4ba3c3cf03c0) |
 
 ## What was observed on a clean machine
 

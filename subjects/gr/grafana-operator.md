@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/grafana-operator
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.3 to 12.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 85.33 | 12 | 12.9 | 3 | 2 | [run](https://argusic.com/run/40709473-5e33-46ca-a8e5-0927243919b0) |
-| 2 | pass | 100 | 5 | 5.3 | 0 | 0 | [run](https://argusic.com/run/fdecf5f3-a580-408d-a095-c69d65122572) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 85.33 | 12 | 12.9 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/40709473-5e33-46ca-a8e5-0927243919b0) |
+| 2 | pass | 100 | 5 | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fdecf5f3-a580-408d-a095-c69d65122572) |
 
 ## What was observed on a clean machine
 

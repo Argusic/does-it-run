@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/riko
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 25.9 to 67.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 25.9 | 7 | 7 | [run](https://argusic.com/run/801e4c53-fe78-4e67-88c6-3a69d015b31a) |
-| 2 | pass | 100 | 25.5 | 67.9 | 6 | 6 | [run](https://argusic.com/run/07f800de-bb37-4517-95e8-b692494d7062) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 25.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/801e4c53-fe78-4e67-88c6-3a69d015b31a) |
+| 2 | pass | 100 | 25.5 | 67.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/07f800de-bb37-4517-95e8-b692494d7062) |
 
 ## What was observed on a clean machine
 

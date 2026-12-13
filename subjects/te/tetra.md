@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tetra
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 8.1 to 13.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 6 | 8.1 | 2 | 2 | [run](https://argusic.com/run/3c8ce733-16d2-4155-9f5f-e68fae161c45) |
-| 2 | pass | 100 | 8 | 13.2 | 3 | 3 | [run](https://argusic.com/run/4af7e545-05cd-4ee2-9ec2-7f06df397d5c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 6 | 8.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3c8ce733-16d2-4155-9f5f-e68fae161c45) |
+| 2 | pass | 100 | 8 | 13.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4af7e545-05cd-4ee2-9ec2-7f06df397d5c) |
 
 ## What was observed on a clean machine
 

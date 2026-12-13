@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/cyberstrikeai
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 16.6 to 16.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 16.6 | 1 | 1 | [run](https://argusic.com/run/066aaad7-60b5-41e7-a676-705d85f122fc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 16.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/066aaad7-60b5-41e7-a676-705d85f122fc) |
 
 ## What was observed on a clean machine
 

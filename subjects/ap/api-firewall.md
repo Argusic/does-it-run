@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/api-firewall
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.1 to 14.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 14.3 | 3 | 3 | [run](https://argusic.com/run/bdfeeafd-583b-44c9-8c68-36800ce7c730) |
-| 2 | pass | 100 | 11 | 11.1 | 0 | 0 | [run](https://argusic.com/run/f7f6127b-2fc2-4837-ab53-7d15916125c0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 14.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bdfeeafd-583b-44c9-8c68-36800ce7c730) |
+| 2 | pass | 100 | 11 | 11.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f7f6127b-2fc2-4837-ab53-7d15916125c0) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/github-automated-repos
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.9 to 6.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 6.8 | 0 | 0 | [run](https://argusic.com/run/9b744247-a2b1-442c-a9bf-a2c6f0e846ce) |
-| 2 | pass with mocks | 92 | 2 | 2.9 | 0 | 0 | [run](https://argusic.com/run/f36e79aa-eca3-411e-8986-6da119824c3a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 6.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9b744247-a2b1-442c-a9bf-a2c6f0e846ce) |
+| 2 | pass with mocks | 92 | 2 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f36e79aa-eca3-411e-8986-6da119824c3a) |
 
 ## What was observed on a clean machine
 

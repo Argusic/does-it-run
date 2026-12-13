@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/xcodebuildmcp
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 3; wall time 14 to 42 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.17 | 32.6 | 7 | 7 | [run](https://argusic.com/run/7579f437-0c18-4c3f-95ba-e631e1991dfb) |
-| 2 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/9a9f82f8-4403-4b2e-8afc-d39a8f08bd43) |
-| 3 | pass with mocks | 92 | 7.75 | 14 | 5 | 5 | [run](https://argusic.com/run/8b7a3ef9-dbeb-47b4-ab1b-fd6cc2fe9a3b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.17 | 32.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/7579f437-0c18-4c3f-95ba-e631e1991dfb) |
+| 2 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9a9f82f8-4403-4b2e-8afc-d39a8f08bd43) |
+| 3 | pass with mocks | 92 | 7.75 | 14 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/8b7a3ef9-dbeb-47b4-ab1b-fd6cc2fe9a3b) |
 
 ## What was observed on a clean machine
 

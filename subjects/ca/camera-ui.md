@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/camera-ui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.1 to 15.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 45 | 13.1 | 3 | 3 | [run](https://argusic.com/run/1b9dcc9b-4ec8-46b7-b150-9b3bd09dc15b) |
-| 2 | pass | 100 | 15.2 | 15.7 | 5 | 5 | [run](https://argusic.com/run/ad6387d2-703b-470c-b88c-bcfa274b441a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 45 | 13.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1b9dcc9b-4ec8-46b7-b150-9b3bd09dc15b) |
+| 2 | pass | 100 | 15.2 | 15.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ad6387d2-703b-470c-b88c-bcfa274b441a) |
 
 ## What was observed on a clean machine
 

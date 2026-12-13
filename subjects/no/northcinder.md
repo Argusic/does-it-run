@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/northcinder
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.2 to 18.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 18.7 | 4 | 4 | [run](https://argusic.com/run/720a2d66-b537-4195-b879-68e3329ad9d1) |
-| 2 | pass with mocks | 92 | 5 | 5.2 | 4 | 4 | [run](https://argusic.com/run/87245180-4849-4588-9b4a-8b359c681155) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 18.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/720a2d66-b537-4195-b879-68e3329ad9d1) |
+| 2 | pass with mocks | 92 | 5 | 5.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/87245180-4849-4588-9b4a-8b359c681155) |
 
 ## What was observed on a clean machine
 

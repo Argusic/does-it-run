@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/monstermusic
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.2 to 1.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 1.3 | 0 | 0 | [run](https://argusic.com/run/e47ef579-de60-473b-ac97-e42a06cd611a) |
-| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/bad64ea4-ccbb-49c4-bfa5-a59a613eaf7b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e47ef579-de60-473b-ac97-e42a06cd611a) |
+| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bad64ea4-ccbb-49c4-bfa5-a59a613eaf7b) |
 
 ## What was observed on a clean machine
 

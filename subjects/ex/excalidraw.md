@@ -14,18 +14,18 @@ Evidence and recordings: https://argusic.com/subject/excalidraw
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 6; wall time 5.6 to 33.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 22.4 | 4 | 4 | [run](https://argusic.com/run/663ee5f3-d834-4bc2-9283-a853fb00523b) |
-| 1 | pass | 100 | 0.5 | 24.3 | 1 | 1 | [run](https://argusic.com/run/624cff53-04eb-4844-aac7-c984010ae599) |
-| 2 | pass | 100 | 3.5 | 17.6 | 3 | 3 | [run](https://argusic.com/run/8e319e6b-462a-4bb7-aa72-1f5ab39414bb) |
-| 2 | pass | 100 | 0.2 | 5.6 | 2 | 2 | [run](https://argusic.com/run/829ca649-59cc-42a5-967f-c3a4d00e4af6) |
-| 3 | pass | 100 | 2 | 13.8 | 5 | 5 | [run](https://argusic.com/run/3392e83b-d79b-4efc-a22a-d805e8126214) |
-| 3 | pass | 100 | 3 | 33.5 | 2 | 2 | [run](https://argusic.com/run/e477c9df-3639-4a3f-b4dd-2bdc4d3b2887) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 22.4 | 4 | 4 | calibration | not yet reviewed | [run](https://argusic.com/run/663ee5f3-d834-4bc2-9283-a853fb00523b) |
+| 1 | pass | 100 | 0.5 | 24.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/624cff53-04eb-4844-aac7-c984010ae599) |
+| 2 | pass | 100 | 3.5 | 17.6 | 3 | 3 | calibration | not yet reviewed | [run](https://argusic.com/run/8e319e6b-462a-4bb7-aa72-1f5ab39414bb) |
+| 2 | pass | 100 | 0.2 | 5.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/829ca649-59cc-42a5-967f-c3a4d00e4af6) |
+| 3 | pass | 100 | 2 | 13.8 | 5 | 5 | calibration | not yet reviewed | [run](https://argusic.com/run/3392e83b-d79b-4efc-a22a-d805e8126214) |
+| 3 | pass | 100 | 3 | 33.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e477c9df-3639-4a3f-b4dd-2bdc4d3b2887) |
 
 ## What was observed on a clean machine
 

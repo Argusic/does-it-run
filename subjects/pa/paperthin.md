@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/paperthin
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.7 to 16.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 16.2 | 3 | 3 | [run](https://argusic.com/run/2985c3d9-97ac-4de2-a6d8-9b27474785cb) |
-| 2 | pass | 92 | 0.3 | 11.7 | 5 | 3 | [run](https://argusic.com/run/1f5cf382-74b4-483c-8b61-ce5e5817c2ca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 16.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2985c3d9-97ac-4de2-a6d8-9b27474785cb) |
+| 2 | pass | 92 | 0.3 | 11.7 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1f5cf382-74b4-483c-8b61-ce5e5817c2ca) |
 
 ## What was observed on a clean machine
 

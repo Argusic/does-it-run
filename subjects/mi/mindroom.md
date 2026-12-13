@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/mindroom
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 89.8 to 89.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 0.5 | 89.8 | 1 | 1 | [run](https://argusic.com/run/d415979d-691b-4fbf-be90-2698f75ef64c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 0.5 | 89.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d415979d-691b-4fbf-be90-2698f75ef64c) |
 
 ## What was observed on a clean machine
 

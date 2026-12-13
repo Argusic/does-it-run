@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chrome-agent
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.9 to 12.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 12.2 | 4 | 4 | [run](https://argusic.com/run/fb9986a8-f188-4d46-baea-23743b2ae03f) |
-| 2 | fail | 20 | n/a | 2.9 | 0 | 0 | [run](https://argusic.com/run/afe0f8e8-6707-4fc4-9e17-84577bbfecde) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 12.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/fb9986a8-f188-4d46-baea-23743b2ae03f) |
+| 2 | fail | 20 | n/a | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/afe0f8e8-6707-4fc4-9e17-84577bbfecde) |
 
 ## What was observed on a clean machine
 

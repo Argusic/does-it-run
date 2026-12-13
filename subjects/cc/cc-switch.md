@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cc-switch
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 36.1 to 41.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 41 | 41.5 | 1 | 1 | [run](https://argusic.com/run/a1022047-f25a-4d40-b433-443a3c061285) |
-| 2 | fail | 50 | 35 | 36.1 | 6 | 6 | [run](https://argusic.com/run/a301cdb3-abe0-4078-89ea-d8795e30c545) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 41 | 41.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a1022047-f25a-4d40-b433-443a3c061285) |
+| 2 | fail | 50 | 35 | 36.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/a301cdb3-abe0-4078-89ea-d8795e30c545) |
 
 ## What was observed on a clean machine
 

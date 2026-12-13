@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gemini-web2api-go
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5 to 7.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 7.5 | 0 | 0 | [run](https://argusic.com/run/b9ec5532-78a2-4031-9b21-4a5e0c5c2ae6) |
-| 2 | pass | 100 | 9 | 5 | 0 | 0 | [run](https://argusic.com/run/47053aef-762c-4ca2-89de-67e4cb027201) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 7.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b9ec5532-78a2-4031-9b21-4a5e0c5c2ae6) |
+| 2 | pass | 100 | 9 | 5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/47053aef-762c-4ca2-89de-67e4cb027201) |
 
 ## What was observed on a clean machine
 

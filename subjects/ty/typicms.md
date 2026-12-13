@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/typicms
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.4 to 24.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 24.2 | 5 | 5 | [run](https://argusic.com/run/60a0e268-1fdc-4959-be32-a7b7ecbf61e5) |
-| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | [run](https://argusic.com/run/8e731204-53b4-4f1e-9306-745dd48eeab9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 24.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/60a0e268-1fdc-4959-be32-a7b7ecbf61e5) |
+| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8e731204-53b4-4f1e-9306-745dd48eeab9) |
 
 ## What was observed on a clean machine
 

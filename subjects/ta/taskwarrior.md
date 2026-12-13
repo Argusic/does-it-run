@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/taskwarrior
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.6 to 17.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 19 | 10.6 | 3 | 3 | [run](https://argusic.com/run/4b7bd71f-59c8-4eaa-869e-e83e53c5e507) |
-| 2 | pass | 100 | 18 | 17.1 | 4 | 4 | [run](https://argusic.com/run/a3bd4271-0566-4550-b8ef-2ae7fb3cc9ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 19 | 10.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4b7bd71f-59c8-4eaa-869e-e83e53c5e507) |
+| 2 | pass | 100 | 18 | 17.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a3bd4271-0566-4550-b8ef-2ae7fb3cc9ea) |
 
 ## What was observed on a clean machine
 

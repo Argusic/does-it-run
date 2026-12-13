@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hermes-webui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 32.9 to 38.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 3 | 32.9 | 5 | 0 | [run](https://argusic.com/run/7deb98ea-170a-4463-94ae-b688b5fd5f7d) |
-| 2 | pass | 100 | 7 | 38.3 | 4 | 4 | [run](https://argusic.com/run/d8c4b92a-1c35-467a-a730-46e3ac686a8b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 3 | 32.9 | 5 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7deb98ea-170a-4463-94ae-b688b5fd5f7d) |
+| 2 | pass | 100 | 7 | 38.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d8c4b92a-1c35-467a-a730-46e3ac686a8b) |
 
 ## What was observed on a clean machine
 

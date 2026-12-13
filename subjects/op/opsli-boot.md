@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opsli-boot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.6 to 34.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 18.6 | 5 | 5 | [run](https://argusic.com/run/406270a6-cf5e-4a6d-b078-6490cb207929) |
-| 2 | pass | 100 | 33 | 34.6 | 3 | 3 | [run](https://argusic.com/run/6dd9dd98-965b-400e-a535-7fd2e6528d3c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 18.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/406270a6-cf5e-4a6d-b078-6490cb207929) |
+| 2 | pass | 100 | 33 | 34.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6dd9dd98-965b-400e-a535-7fd2e6528d3c) |
 
 ## What was observed on a clean machine
 

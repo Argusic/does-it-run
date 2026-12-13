@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/2fa
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.4 to 13 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 12 | 13 | 1 | 0 | [run](https://argusic.com/run/db3afea5-6210-4ddd-8230-a4cab1f62053) |
-| 2 | pass | 80 | 0.1 | 1.4 | 1 | 0 | [run](https://argusic.com/run/9ef9304e-20bd-4681-957c-285c828a3201) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 12 | 13 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/db3afea5-6210-4ddd-8230-a4cab1f62053) |
+| 2 | pass | 80 | 0.1 | 1.4 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9ef9304e-20bd-4681-957c-285c828a3201) |
 
 ## What was observed on a clean machine
 

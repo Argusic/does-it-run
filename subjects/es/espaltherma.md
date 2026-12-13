@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/espaltherma
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2 to 2.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 2.3 | 2 | 2 | [run](https://argusic.com/run/77d1a202-e692-46d9-8caf-f6257857a4e2) |
-| 2 | pass | 100 | 1.04 | 2 | 0 | 0 | [run](https://argusic.com/run/b0319a03-643c-42c4-a273-b02d47e8bbf8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 2.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/77d1a202-e692-46d9-8caf-f6257857a4e2) |
+| 2 | pass | 100 | 1.04 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b0319a03-643c-42c4-a273-b02d47e8bbf8) |
 
 ## What was observed on a clean machine
 

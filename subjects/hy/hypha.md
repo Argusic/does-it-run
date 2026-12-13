@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hypha
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.3 to 36.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23 | 36.5 | 4 | 4 | [run](https://argusic.com/run/4877b3a1-20d0-4669-8d4b-ca8b11167855) |
-| 2 | pass | 100 | 32 | 17.3 | 0 | 0 | [run](https://argusic.com/run/f08d5fc9-12fa-4a0d-8481-a1ccd0b60028) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 23 | 36.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4877b3a1-20d0-4669-8d4b-ca8b11167855) |
+| 2 | pass | 100 | 32 | 17.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f08d5fc9-12fa-4a0d-8481-a1ccd0b60028) |
 
 ## What was observed on a clean machine
 

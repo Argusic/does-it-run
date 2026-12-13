@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/duckle
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.1 to 0.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/c3cc949f-2a71-4f16-89dd-174863739aeb) |
-| 2 | fail | 20 | n/a | 0.1 | 0 | 0 | [run](https://argusic.com/run/3d898161-ab1c-46ba-83e0-3ef2790ada0e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c3cc949f-2a71-4f16-89dd-174863739aeb) |
+| 2 | fail | 20 | n/a | 0.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3d898161-ab1c-46ba-83e0-3ef2790ada0e) |
 
 ## What was observed on a clean machine
 

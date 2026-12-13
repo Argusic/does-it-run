@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/drawnix
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.9 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.2 | 1 | 1 | [run](https://argusic.com/run/f787f735-9e61-4e3b-9986-5011a0bb2150) |
-| 2 | pass | 100 | 0.5 | 3.9 | 1 | 1 | [run](https://argusic.com/run/68fd1ee5-595a-4c4b-842b-1f62023aca92) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f787f735-9e61-4e3b-9986-5011a0bb2150) |
+| 2 | pass | 100 | 0.5 | 3.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/68fd1ee5-595a-4c4b-842b-1f62023aca92) |
 
 ## What was observed on a clean machine
 

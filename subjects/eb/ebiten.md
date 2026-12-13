@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ebiten
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.4 to 25 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 11.4 | 2 | 2 | [run](https://argusic.com/run/a308f074-5147-47f1-8741-4026c70ddd10) |
-| 2 | pass | 100 | 0.5 | 25 | 2 | 2 | [run](https://argusic.com/run/4fe921fc-1e03-44f6-a0b4-e073734cb20f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11 | 11.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a308f074-5147-47f1-8741-4026c70ddd10) |
+| 2 | pass | 100 | 0.5 | 25 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4fe921fc-1e03-44f6-a0b4-e073734cb20f) |
 
 ## What was observed on a clean machine
 

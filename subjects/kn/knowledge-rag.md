@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/knowledge-rag
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.9 to 15.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.9 | 2 | 2 | [run](https://argusic.com/run/3f71b019-8d59-4d72-8651-af3e4250565d) |
-| 2 | pass | 100 | 7 | 15.6 | 0 | 0 | [run](https://argusic.com/run/80e180fc-7270-4299-a745-120799ddd8f5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3f71b019-8d59-4d72-8651-af3e4250565d) |
+| 2 | pass | 100 | 7 | 15.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/80e180fc-7270-4299-a745-120799ddd8f5) |
 
 ## What was observed on a clean machine
 

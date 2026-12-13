@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/alpaca-java
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 7.5 to 14 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 13 | 14 | 0 | 0 | [run](https://argusic.com/run/f9e27dd1-b9a8-4e97-95b5-8c118c4eda6c) |
-| 2 | fail | 80 | 3 | 7.5 | 1 | 1 | [run](https://argusic.com/run/b466b6a3-2ad1-4a1b-9833-136a619b387d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 13 | 14 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f9e27dd1-b9a8-4e97-95b5-8c118c4eda6c) |
+| 2 | fail | 80 | 3 | 7.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b466b6a3-2ad1-4a1b-9833-136a619b387d) |
 
 ## What was observed on a clean machine
 

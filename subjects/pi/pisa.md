@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pisa
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 19 to 20.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 19 | 2 | 2 | [run](https://argusic.com/run/5c4f3b0b-a86a-428d-8ef9-cec2de0494ab) |
-| 2 | pass | 100 | 14 | 20.6 | 2 | 2 | [run](https://argusic.com/run/bf4f0713-9809-48aa-a00a-81d0379f777e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 19 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5c4f3b0b-a86a-428d-8ef9-cec2de0494ab) |
+| 2 | pass | 100 | 14 | 20.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bf4f0713-9809-48aa-a00a-81d0379f777e) |
 
 ## What was observed on a clean machine
 

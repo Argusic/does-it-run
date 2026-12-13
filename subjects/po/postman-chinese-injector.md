@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/postman-chinese-injector
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.8 to 4.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 1.8 | 1 | 1 | [run](https://argusic.com/run/b4bdd608-39c1-4495-881e-c88d03ea601e) |
-| 2 | pass with mocks | 92 | 3 | 4.3 | 1 | 1 | [run](https://argusic.com/run/e153d80b-a399-4b91-9ba1-833bd7cda13f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 1.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b4bdd608-39c1-4495-881e-c88d03ea601e) |
+| 2 | pass with mocks | 92 | 3 | 4.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e153d80b-a399-4b91-9ba1-833bd7cda13f) |
 
 ## What was observed on a clean machine
 

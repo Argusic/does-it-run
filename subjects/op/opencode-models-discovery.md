@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opencode-models-discovery
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.6 to 16.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 16.9 | 6 | 6 | [run](https://argusic.com/run/fa1c3a28-001e-45c7-849e-1155415c5936) |
-| 2 | pass | 100 | 2 | 3.6 | 2 | 2 | [run](https://argusic.com/run/5811982a-2c3c-476c-b59f-8554e71ea4c1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 16.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/fa1c3a28-001e-45c7-849e-1155415c5936) |
+| 2 | pass | 100 | 2 | 3.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5811982a-2c3c-476c-b59f-8554e71ea4c1) |
 
 ## What was observed on a clean machine
 

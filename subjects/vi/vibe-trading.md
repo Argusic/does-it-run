@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/vibe-trading
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 18.9 to 62.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 18.9 | 3 | 3 | [run](https://argusic.com/run/ce56967a-b12a-48ff-aeb4-35240bd2fd40) |
-| 2 | pass | 100 | 2.5 | 23.8 | 2 | 2 | [run](https://argusic.com/run/8b14f0ac-9b21-4c38-bbbb-9b4b608c0dc9) |
-| 3 | pass with mocks | 92 | 0.5 | 62.3 | 1 | 1 | [run](https://argusic.com/run/709988ad-c91f-4cd7-9f90-790b9325bd4b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 13 | 18.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ce56967a-b12a-48ff-aeb4-35240bd2fd40) |
+| 2 | pass | 100 | 2.5 | 23.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8b14f0ac-9b21-4c38-bbbb-9b4b608c0dc9) |
+| 3 | pass with mocks | 92 | 0.5 | 62.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/709988ad-c91f-4cd7-9f90-790b9325bd4b) |
 
 ## What was observed on a clean machine
 

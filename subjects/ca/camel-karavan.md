@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/camel-karavan
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 9.8 to 26.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 29 | 26.4 | 3 | 3 | [run](https://argusic.com/run/db5dd4c9-2e8c-4795-a5ac-625dede7d1ac) |
-| 2 | fail | 20 | n/a | 9.8 | 0 | 0 | [run](https://argusic.com/run/9c7d9802-9c40-42ff-81d2-0623acd2aa11) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 29 | 26.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/db5dd4c9-2e8c-4795-a5ac-625dede7d1ac) |
+| 2 | fail | 20 | n/a | 9.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9c7d9802-9c40-42ff-81d2-0623acd2aa11) |
 
 ## What was observed on a clean machine
 

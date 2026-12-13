@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/microsoft-office-ultimate-d
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 3.3 to 3.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3.3 | 3 | 3 | [run](https://argusic.com/run/36d577a4-a413-4baf-8227-c083ef02a6f0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 3.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/36d577a4-a413-4baf-8227-c083ef02a6f0) |
 
 ## What was observed on a clean machine
 

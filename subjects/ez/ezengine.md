@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ezengine
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15 to 62.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 98 | 60 | 62.1 | 10 | 9 | [run](https://argusic.com/run/45065d08-0ef4-43b8-8a25-cbf4af7adc01) |
-| 2 | pass | 100 | 28 | 15 | 4 | 4 | [run](https://argusic.com/run/3c06e3d6-eaed-46c7-82d7-2f2b2ba62b16) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 98 | 60 | 62.1 | 10 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/45065d08-0ef4-43b8-8a25-cbf4af7adc01) |
+| 2 | pass | 100 | 28 | 15 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3c06e3d6-eaed-46c7-82d7-2f2b2ba62b16) |
 
 ## What was observed on a clean machine
 

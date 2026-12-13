@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jeddict-modeler
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 33.8 to 51.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 21 | 33.8 | 4 | 4 | [run](https://argusic.com/run/d6052402-4107-4fc4-bf95-7ec024feab03) |
-| 2 | fail | 50 | 13.2 | 51.2 | 5 | 5 | [run](https://argusic.com/run/5685593f-c39b-4ffb-87ff-4e6bd1b36ea1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 21 | 33.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d6052402-4107-4fc4-bf95-7ec024feab03) |
+| 2 | fail | 50 | 13.2 | 51.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/5685593f-c39b-4ffb-87ff-4e6bd1b36ea1) |
 
 ## What was observed on a clean machine
 

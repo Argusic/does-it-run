@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/dbx
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 3; wall time 42.1 to 85.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/c162c095-ff09-4672-879a-162a823d2eb3) |
-| 1 | fail | 20 | n/a | 85.9 | 0 | 0 | [run](https://argusic.com/run/71c9ef0d-60ca-44d5-ae4e-b4acef9fb53f) |
-| 2 | fail | 20 | n/a | 69.8 | 0 | 0 | [run](https://argusic.com/run/93361d18-988a-4491-877a-526a1e01656a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c162c095-ff09-4672-879a-162a823d2eb3) |
+| 1 | fail | 20 | n/a | 85.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/71c9ef0d-60ca-44d5-ae4e-b4acef9fb53f) |
+| 2 | fail | 20 | n/a | 69.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/93361d18-988a-4491-877a-526a1e01656a) |
 
 ## What was observed on a clean machine
 

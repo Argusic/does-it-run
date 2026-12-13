@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/weworker
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3 to 16.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 16.1 | 3 | 3 | [run](https://argusic.com/run/41eb8ca0-7d95-4935-b8c5-9099e2366297) |
-| 2 | pass | 100 | 4 | 3 | 2 | 2 | [run](https://argusic.com/run/41bb3feb-d575-4cb4-b05b-1b2238e8b382) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 16.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/41eb8ca0-7d95-4935-b8c5-9099e2366297) |
+| 2 | pass | 100 | 4 | 3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/41bb3feb-d575-4cb4-b05b-1b2238e8b382) |
 
 ## What was observed on a clean machine
 

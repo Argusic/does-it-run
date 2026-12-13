@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/illa-builder
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 6.4 to 13.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 6 | 6.4 | 3 | 3 | [run](https://argusic.com/run/ed9ed259-3aac-4403-8170-2ceac708ff42) |
-| 2 | fail | 80 | 3 | 13.3 | 7 | 7 | [run](https://argusic.com/run/1dd1515c-6eaf-4199-aa12-d16880937121) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 6 | 6.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ed9ed259-3aac-4403-8170-2ceac708ff42) |
+| 2 | fail | 80 | 3 | 13.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/1dd1515c-6eaf-4199-aa12-d16880937121) |
 
 ## What was observed on a clean machine
 

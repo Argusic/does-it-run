@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aliyunpan
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.8 to 10.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 10.9 | 4 | 4 | [run](https://argusic.com/run/2fe6e3ff-8a36-4cc9-8221-4f09940015de) |
-| 2 | pass with mocks | 92 | 2 | 8.8 | 6 | 6 | [run](https://argusic.com/run/fe336253-e72b-4452-9484-d53b737756ae) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 10.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2fe6e3ff-8a36-4cc9-8221-4f09940015de) |
+| 2 | pass with mocks | 92 | 2 | 8.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/fe336253-e72b-4452-9484-d53b737756ae) |
 
 ## What was observed on a clean machine
 

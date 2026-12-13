@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mastodon-py
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.3 to 11 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 11 | 2 | 2 | [run](https://argusic.com/run/29ea093b-753b-4ae5-84db-f2a0eb9ca5bb) |
-| 2 | pass with mocks | 92 | 0.3 | 7.3 | 0 | 0 | [run](https://argusic.com/run/ad6aa69c-6364-4068-926d-f53e7f200baa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 11 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/29ea093b-753b-4ae5-84db-f2a0eb9ca5bb) |
+| 2 | pass with mocks | 92 | 0.3 | 7.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ad6aa69c-6364-4068-926d-f53e7f200baa) |
 
 ## What was observed on a clean machine
 

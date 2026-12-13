@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codanna
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 22.4 to 27.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.2 | 27.1 | 1 | 1 | [run](https://argusic.com/run/82c9e24c-12e4-4db8-a739-f0105f7dcd49) |
-| 2 | pass | 100 | 27 | 22.4 | 0 | 0 | [run](https://argusic.com/run/a01c1ada-5135-437b-8855-741c52e7e2d5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.2 | 27.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/82c9e24c-12e4-4db8-a739-f0105f7dcd49) |
+| 2 | pass | 100 | 27 | 22.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a01c1ada-5135-437b-8855-741c52e7e2d5) |
 
 ## What was observed on a clean machine
 

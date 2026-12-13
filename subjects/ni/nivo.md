@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/nivo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 8.4 to 52.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 2.1 | 16.1 | 3 | 0 | [run](https://argusic.com/run/22b4b56d-882a-4104-b627-3c8db4b0eaf2) |
-| 1 | pass | 100 | 52 | 52.3 | 1 | 1 | [run](https://argusic.com/run/05fc13e6-5e50-45a0-90db-fe77d25a0f8f) |
-| 2 | pass | 100 | 3.5 | 10.8 | 1 | 1 | [run](https://argusic.com/run/71cea70e-ebc0-49f7-9591-692049bea27c) |
-| 3 | pass | 100 | 2 | 8.4 | 0 | 0 | [run](https://argusic.com/run/b0d9af98-e52a-424f-8b63-7f14ac129306) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 2.1 | 16.1 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/22b4b56d-882a-4104-b627-3c8db4b0eaf2) |
+| 1 | pass | 100 | 52 | 52.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/05fc13e6-5e50-45a0-90db-fe77d25a0f8f) |
+| 2 | pass | 100 | 3.5 | 10.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/71cea70e-ebc0-49f7-9591-692049bea27c) |
+| 3 | pass | 100 | 2 | 8.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b0d9af98-e52a-424f-8b63-7f14ac129306) |
 
 ## What was observed on a clean machine
 

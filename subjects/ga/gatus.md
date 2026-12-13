@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/gatus
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 5.7 to 11.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 11.3 | 2 | 2 | [run](https://argusic.com/run/62546d4e-8c01-44eb-8721-ce4c700ba41e) |
-| 2 | pass | 100 | 4.2 | 5.7 | 4 | 4 | [run](https://argusic.com/run/213c12ce-28b5-4739-a10d-32a918a63cfc) |
-| 3 | pass | 100 | 45 | 6.5 | 3 | 3 | [run](https://argusic.com/run/20f0f666-d028-452e-804e-496f953c8cf8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 11.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/62546d4e-8c01-44eb-8721-ce4c700ba41e) |
+| 2 | pass | 100 | 4.2 | 5.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/213c12ce-28b5-4739-a10d-32a918a63cfc) |
+| 3 | pass | 100 | 45 | 6.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/20f0f666-d028-452e-804e-496f953c8cf8) |
 
 ## What was observed on a clean machine
 

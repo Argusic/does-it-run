@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/besser
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 12.6 to 23 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 23 | 1 | 1 | [run](https://argusic.com/run/c3f8a532-9b0b-4acb-a14f-79a909057562) |
-| 2 | fail | 20 | n/a | 12.6 | 0 | 0 | [run](https://argusic.com/run/07cc7704-c418-4d3a-82e3-c80f317c99e3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 23 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c3f8a532-9b0b-4acb-a14f-79a909057562) |
+| 2 | fail | 20 | n/a | 12.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/07cc7704-c418-4d3a-82e3-c80f317c99e3) |
 
 ## What was observed on a clean machine
 

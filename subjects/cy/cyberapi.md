@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cyberapi
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 35.8 to 66.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 38 | 66.6 | 5 | 5 | [run](https://argusic.com/run/2be3f97c-6977-4812-b548-c187c7cf4e80) |
-| 2 | pass | 100 | 35 | 35.8 | 1 | 1 | [run](https://argusic.com/run/561cf372-0d13-4d8e-9cbf-ef3b9d946a8e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 38 | 66.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2be3f97c-6977-4812-b548-c187c7cf4e80) |
+| 2 | pass | 100 | 35 | 35.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/561cf372-0d13-4d8e-9cbf-ef3b9d946a8e) |
 
 ## What was observed on a clean machine
 

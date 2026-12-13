@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spinner
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 5.6 to 8.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 5.6 | 0 | 0 | [run](https://argusic.com/run/c15dc077-e047-4144-bc53-76d4fd691f76) |
-| 2 | pass | 100 | 4 | 8.2 | 2 | 2 | [run](https://argusic.com/run/1fc477ec-acfa-43b2-b65e-47b3d129853e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 5.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c15dc077-e047-4144-bc53-76d4fd691f76) |
+| 2 | pass | 100 | 4 | 8.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1fc477ec-acfa-43b2-b65e-47b3d129853e) |
 
 ## What was observed on a clean machine
 

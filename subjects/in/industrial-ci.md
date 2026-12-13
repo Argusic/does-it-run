@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/industrial-ci
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 7.6 to 9.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 3.5 | 7.6 | 0 | 0 | [run](https://argusic.com/run/0faeb578-d8fb-448a-a710-b9f4dc76cd29) |
-| 2 | pass with mocks | 72 | 9 | 9.9 | 3 | 0 | [run](https://argusic.com/run/e5be7e00-19b2-443e-8cad-90bd42efd965) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 3.5 | 7.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0faeb578-d8fb-448a-a710-b9f4dc76cd29) |
+| 2 | pass with mocks | 72 | 9 | 9.9 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e5be7e00-19b2-443e-8cad-90bd42efd965) |
 
 ## What was observed on a clean machine
 

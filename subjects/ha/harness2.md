@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/harness2
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.2 to 0.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/060292fb-4aa5-493a-9ab5-618a9440cd82) |
-| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/ce245ff3-cd1c-42c2-9f1d-b6f7ba5998eb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/060292fb-4aa5-493a-9ab5-618a9440cd82) |
+| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ce245ff3-cd1c-42c2-9f1d-b6f7ba5998eb) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hass-entso-e
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 10.2 to 40.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 45 | 40.4 | 4 | 4 | [run](https://argusic.com/run/74b0af70-5fb6-4d1c-a542-17f267467994) |
-| 2 | pass with mocks | 92 | 10 | 10.2 | 1 | 1 | [run](https://argusic.com/run/6883862e-d715-461d-8732-b8392be1e45e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 45 | 40.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/74b0af70-5fb6-4d1c-a542-17f267467994) |
+| 2 | pass with mocks | 92 | 10 | 10.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6883862e-d715-461d-8732-b8392be1e45e) |
 
 ## What was observed on a clean machine
 

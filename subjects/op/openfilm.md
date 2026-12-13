@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/openfilm/openfilm, licensed MIT, written in TypeScript.
+Project: https://github.com/openfilm/openfilm, licensed MIT, written in JavaScript.
 
 Evidence and recordings: https://argusic.com/subject/openfilm
 
@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openfilm
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.3 to 20.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 20.9 | 5 | 5 | [run](https://argusic.com/run/020d6225-0dcc-484c-b98f-92515133a554) |
-| 2 | pass | 100 | 3 | 6.3 | 3 | 3 | [run](https://argusic.com/run/021239b4-03ca-4d06-aebb-078bc9a207bc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 20.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/020d6225-0dcc-484c-b98f-92515133a554) |
+| 2 | pass | 100 | 3 | 6.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/021239b4-03ca-4d06-aebb-078bc9a207bc) |
 
 ## What was observed on a clean machine
 

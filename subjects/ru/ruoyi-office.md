@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/ruoyi-office
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 41.2 to 41.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 36 | 41.2 | 5 | 5 | [run](https://argusic.com/run/3916bd36-41ad-4a30-b3de-3e9030535581) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 36 | 41.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3916bd36-41ad-4a30-b3de-3e9030535581) |
 
 ## What was observed on a clean machine
 

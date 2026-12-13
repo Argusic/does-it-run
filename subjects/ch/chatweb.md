@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chatweb
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.9 to 15.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 20 | 15.1 | 5 | 5 | [run](https://argusic.com/run/ff5cee78-3058-4480-8466-955acd82bf92) |
-| 2 | pass with mocks | 92 | 5 | 8.9 | 8 | 8 | [run](https://argusic.com/run/601372dd-d2e9-4faf-9995-254677f7693a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 20 | 15.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ff5cee78-3058-4480-8466-955acd82bf92) |
+| 2 | pass with mocks | 92 | 5 | 8.9 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/601372dd-d2e9-4faf-9995-254677f7693a) |
 
 ## What was observed on a clean machine
 

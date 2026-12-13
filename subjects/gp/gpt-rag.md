@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gpt-rag
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.2 to 6.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 6.3 | 3 | 3 | [run](https://argusic.com/run/587e8582-a0e6-4078-afe5-6516c5d7fe44) |
-| 2 | pass with mocks | 92 | 8 | 3.2 | 1 | 1 | [run](https://argusic.com/run/bb61ac09-d37c-4051-8a8a-0d0049621dbf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 6.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/587e8582-a0e6-4078-afe5-6516c5d7fe44) |
+| 2 | pass with mocks | 92 | 8 | 3.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bb61ac09-d37c-4051-8a8a-0d0049621dbf) |
 
 ## What was observed on a clean machine
 

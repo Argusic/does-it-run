@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chat-on-steroids
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 23 to 47.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.3 | 23 | 1 | 1 | [run](https://argusic.com/run/e6c43d23-491f-4be7-8389-a02971f37a3e) |
-| 2 | pass | 100 | 2.5 | 47.9 | 3 | 3 | [run](https://argusic.com/run/48986d1f-e5b2-4d9d-91ab-8f71c5f8db6a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.3 | 23 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e6c43d23-491f-4be7-8389-a02971f37a3e) |
+| 2 | pass | 100 | 2.5 | 47.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/48986d1f-e5b2-4d9d-91ab-8f71c5f8db6a) |
 
 ## What was observed on a clean machine
 

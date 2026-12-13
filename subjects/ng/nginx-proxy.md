@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nginx-proxy
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 23.4 to 31.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 23.4 | 0 | 0 | [run](https://argusic.com/run/b0fca97e-9a2c-4c1e-93c4-2e70fca88cc9) |
-| 2 | fail | 20 | n/a | 31.6 | 0 | 0 | [run](https://argusic.com/run/c1ca79d7-ea55-40f1-872c-94c720cab839) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 23.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b0fca97e-9a2c-4c1e-93c4-2e70fca88cc9) |
+| 2 | fail | 20 | n/a | 31.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c1ca79d7-ea55-40f1-872c-94c720cab839) |
 
 ## What was observed on a clean machine
 

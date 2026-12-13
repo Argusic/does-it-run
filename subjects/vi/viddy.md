@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/viddy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.6 to 10.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 10.2 | 2 | 2 | [run](https://argusic.com/run/f9b2269e-909a-49c6-84d9-f187e25254a1) |
-| 2 | pass | 100 | 2 | 8.6 | 1 | 1 | [run](https://argusic.com/run/7e2da669-ead6-45fa-baed-345dda5bd93b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 10.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f9b2269e-909a-49c6-84d9-f187e25254a1) |
+| 2 | pass | 100 | 2 | 8.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7e2da669-ead6-45fa-baed-345dda5bd93b) |
 
 ## What was observed on a clean machine
 

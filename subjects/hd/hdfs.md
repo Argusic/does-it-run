@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hdfs
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.4 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 1 | 2.4 | 1 | 0 | [run](https://argusic.com/run/1d491a9e-d8e9-4132-b8f2-69eb7735a163) |
-| 2 | pass with mocks | 92 | 4 | 2.5 | 3 | 3 | [run](https://argusic.com/run/2e7c1306-51f0-4646-8e90-9be08c88ad38) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 1 | 2.4 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1d491a9e-d8e9-4132-b8f2-69eb7735a163) |
+| 2 | pass with mocks | 92 | 4 | 2.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2e7c1306-51f0-4646-8e90-9be08c88ad38) |
 
 ## What was observed on a clean machine
 

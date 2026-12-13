@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/innodb-java-reader
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.9 to 5.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 5.7 | 3 | 3 | [run](https://argusic.com/run/ed850660-b358-4042-ae7d-91315ba01fc8) |
-| 2 | pass | 100 | 4 | 3.9 | 2 | 2 | [run](https://argusic.com/run/5832fc96-c4a3-40dd-8491-184d29aaed06) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 5.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ed850660-b358-4042-ae7d-91315ba01fc8) |
+| 2 | pass | 100 | 4 | 3.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5832fc96-c4a3-40dd-8491-184d29aaed06) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cyberclaw
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.5 to 3.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 3.6 | 1 | 1 | [run](https://argusic.com/run/280f9375-30d3-4e94-8830-01b3437a747e) |
-| 2 | pass | 100 | 2.5 | 1.5 | 0 | 0 | [run](https://argusic.com/run/7e16e53e-d9d5-4b11-9af5-c07bce55c307) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 3.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/280f9375-30d3-4e94-8830-01b3437a747e) |
+| 2 | pass | 100 | 2.5 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7e16e53e-d9d5-4b11-9af5-c07bce55c307) |
 
 ## What was observed on a clean machine
 

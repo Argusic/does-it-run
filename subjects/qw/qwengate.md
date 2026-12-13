@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qwengate
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.4 to 20 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 45 | 20 | 3 | 3 | [run](https://argusic.com/run/e0cf29ff-73cf-440a-9c40-17c7353d2302) |
-| 2 | pass | 100 | 3.5 | 4.4 | 2 | 2 | [run](https://argusic.com/run/8d46ae93-780c-4aed-b46d-1a629bd29f29) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 45 | 20 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e0cf29ff-73cf-440a-9c40-17c7353d2302) |
+| 2 | pass | 100 | 3.5 | 4.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8d46ae93-780c-4aed-b46d-1a629bd29f29) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/moby
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 65.8 to 76.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 75 | 76.4 | 8 | 0 | [run](https://argusic.com/run/120021f2-c069-467b-b541-33c96c79dfd3) |
-| 2 | pass with mocks | 80.89 | 20 | 65.8 | 9 | 4 | [run](https://argusic.com/run/0ead9e29-cbed-4be0-b80a-c086f9904b30) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 75 | 76.4 | 8 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/120021f2-c069-467b-b541-33c96c79dfd3) |
+| 2 | pass with mocks | 80.89 | 20 | 65.8 | 9 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0ead9e29-cbed-4be0-b80a-c086f9904b30) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fastapi-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.4 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 5.4 | 3 | 3 | [run](https://argusic.com/run/b9a5638d-7fa5-4d2e-a8b2-3272c098c43c) |
-| 2 | pass | 100 | 12 | 9.7 | 1 | 1 | [run](https://argusic.com/run/5812ed51-cebb-4017-8671-171c170927cb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 5.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b9a5638d-7fa5-4d2e-a8b2-3272c098c43c) |
+| 2 | pass | 100 | 12 | 9.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5812ed51-cebb-4017-8671-171c170927cb) |
 
 ## What was observed on a clean machine
 

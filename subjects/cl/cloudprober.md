@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cloudprober
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.6 to 22.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 16.6 | 4 | 4 | [run](https://argusic.com/run/25fb3473-8220-4cd9-85ca-595f42965271) |
-| 2 | pass | 100 | 19 | 22.5 | 3 | 3 | [run](https://argusic.com/run/ec25b771-ce04-4584-98a4-81f5626df864) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 16.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/25fb3473-8220-4cd9-85ca-595f42965271) |
+| 2 | pass | 100 | 19 | 22.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ec25b771-ce04-4584-98a4-81f5626df864) |
 
 ## What was observed on a clean machine
 

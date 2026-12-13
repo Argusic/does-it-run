@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-workspace-linux
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.3 to 49.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 14.3 | 3 | 3 | [run](https://argusic.com/run/7d5cf000-8368-4ce0-b964-8bb3f66db304) |
-| 2 | pass | 100 | 38 | 49.5 | 5 | 5 | [run](https://argusic.com/run/8d89b7bb-c942-43cf-b672-02e48943a083) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 14.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7d5cf000-8368-4ce0-b964-8bb3f66db304) |
+| 2 | pass | 100 | 38 | 49.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/8d89b7bb-c942-43cf-b672-02e48943a083) |
 
 ## What was observed on a clean machine
 

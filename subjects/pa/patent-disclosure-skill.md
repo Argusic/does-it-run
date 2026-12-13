@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/patent-disclosure-skill
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5 to 14.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4 | 5 | 3 | 3 | [run](https://argusic.com/run/5b8bf8f7-1a26-4834-b01b-b7437816b29b) |
-| 2 | pass | 100 | 53 | 14.5 | 4 | 4 | [run](https://argusic.com/run/23c689a4-e776-4876-ac80-be494ba2ecc6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4 | 5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5b8bf8f7-1a26-4834-b01b-b7437816b29b) |
+| 2 | pass | 100 | 53 | 14.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/23c689a4-e776-4876-ac80-be494ba2ecc6) |
 
 ## What was observed on a clean machine
 

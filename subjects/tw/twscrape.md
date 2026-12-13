@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/twscrape
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1 to 2.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 1 | 0 | 0 | [run](https://argusic.com/run/0c756b39-23d6-44c8-bf9e-8ac02e92e9e9) |
-| 2 | pass with mocks | 92 | 2 | 2.1 | 1 | 1 | [run](https://argusic.com/run/179e3fdc-27cb-40c3-af95-a5604f1b9448) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0c756b39-23d6-44c8-bf9e-8ac02e92e9e9) |
+| 2 | pass with mocks | 92 | 2 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/179e3fdc-27cb-40c3-af95-a5604f1b9448) |
 
 ## What was observed on a clean machine
 

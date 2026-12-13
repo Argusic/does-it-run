@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/litefin
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.1 to 15.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.2 | 15.6 | 2 | 2 | [run](https://argusic.com/run/632d682c-a383-44bb-b769-628d5ce5d2f2) |
-| 2 | pass with mocks | 92 | 2 | 5.1 | 2 | 2 | [run](https://argusic.com/run/c7a2b8d0-ab27-4876-9acf-add273fe7df6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.2 | 15.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/632d682c-a383-44bb-b769-628d5ce5d2f2) |
+| 2 | pass with mocks | 92 | 2 | 5.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c7a2b8d0-ab27-4876-9acf-add273fe7df6) |
 
 ## What was observed on a clean machine
 

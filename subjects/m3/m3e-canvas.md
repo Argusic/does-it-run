@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/m3e-canvas
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 7.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 7.7 | 3 | 3 | [run](https://argusic.com/run/d7de60dd-4af5-4075-a011-c95dcd2aa207) |
-| 2 | pass | 100 | 0.3 | 1.8 | 0 | 0 | [run](https://argusic.com/run/afdbfdcc-67b9-4a3f-b80e-a256a5243038) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 7.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d7de60dd-4af5-4075-a011-c95dcd2aa207) |
+| 2 | pass | 100 | 0.3 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/afdbfdcc-67b9-4a3f-b80e-a256a5243038) |
 
 ## What was observed on a clean machine
 

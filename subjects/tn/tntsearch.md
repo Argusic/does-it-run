@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tntsearch
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.6 to 21.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 21.2 | 2 | 2 | [run](https://argusic.com/run/7554714b-5e19-4004-a38a-70b4d099a16b) |
-| 2 | pass | 100 | 4 | 5.6 | 2 | 2 | [run](https://argusic.com/run/22f68de4-8d3c-418e-8ed7-769a37d2d92f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 21.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7554714b-5e19-4004-a38a-70b4d099a16b) |
+| 2 | pass | 100 | 4 | 5.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/22f68de4-8d3c-418e-8ed7-769a37d2d92f) |
 
 ## What was observed on a clean machine
 

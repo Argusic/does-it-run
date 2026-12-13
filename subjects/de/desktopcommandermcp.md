@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/desktopcommandermcp
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 9.2 to 42.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 6 | 42.2 | 4 | 4 | [run](https://argusic.com/run/916bc93d-f5de-4932-926a-0184e796e292) |
-| 2 | pass | 100 | 5 | 9.2 | 0 | 0 | [run](https://argusic.com/run/b81e4b98-615b-4ae4-a282-8dce8b83e204) |
-| 3 | fail | 20 | n/a | 19.6 | 0 | 0 | [run](https://argusic.com/run/d9efaee4-b683-4c9f-b4c0-9492b3e0ce98) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 6 | 42.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/916bc93d-f5de-4932-926a-0184e796e292) |
+| 2 | pass | 100 | 5 | 9.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b81e4b98-615b-4ae4-a282-8dce8b83e204) |
+| 3 | fail | 20 | n/a | 19.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d9efaee4-b683-4c9f-b4c0-9492b3e0ce98) |
 
 ## What was observed on a clean machine
 

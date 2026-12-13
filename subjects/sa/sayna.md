@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sayna
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 15.5 to 19.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 19.1 | 6 | 6 | [run](https://argusic.com/run/5f425f59-40a3-4d0a-9b72-7ed9599c6503) |
-| 2 | pass | 100 | 9 | 15.5 | 4 | 4 | [run](https://argusic.com/run/7a8b3c55-122e-41e9-8194-a01b18288b54) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 19.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/5f425f59-40a3-4d0a-9b72-7ed9599c6503) |
+| 2 | pass | 100 | 9 | 15.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7a8b3c55-122e-41e9-8194-a01b18288b54) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tantivy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.9 to 10.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.7 | 5.9 | 0 | 0 | [run](https://argusic.com/run/d70aa51a-fe6f-423a-907c-c609bb062add) |
-| 2 | pass | 100 | 10 | 10.7 | 1 | 1 | [run](https://argusic.com/run/659c0d09-b800-404d-ab82-b1edf1d2874a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.7 | 5.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d70aa51a-fe6f-423a-907c-c609bb062add) |
+| 2 | pass | 100 | 10 | 10.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/659c0d09-b800-404d-ab82-b1edf1d2874a) |
 
 ## What was observed on a clean machine
 

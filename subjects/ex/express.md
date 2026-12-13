@@ -14,18 +14,18 @@ Evidence and recordings: https://argusic.com/subject/express
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 6; wall time 1 to 12.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.2 | 6.5 | 1 | 1 | [run](https://argusic.com/run/f4517677-af69-4e15-9676-0ff2ed7a32e9) |
-| 1 | pass | 100 | 0.23 | 1 | 0 | 0 | [run](https://argusic.com/run/5f0ccee6-f6d6-4bd8-8e7e-d9987d125a90) |
-| 2 | pass | 100 | 0.15 | 12.4 | 6 | 6 | [run](https://argusic.com/run/4e43cf30-bc87-4838-8e48-9bc64db2f542) |
-| 2 | pass | 100 | 0.13 | 1 | 0 | 0 | [run](https://argusic.com/run/860d1bec-8cd2-48d9-9f94-73ff11e6e4d5) |
-| 3 | pass | 100 | 0.2 | 4.6 | 3 | 3 | [run](https://argusic.com/run/82a83c45-fcaa-4e48-ad23-1faeed532c0e) |
-| 3 | pass | 100 | 0.14 | 1.4 | 0 | 0 | [run](https://argusic.com/run/c3390442-368b-451a-94b3-015054cec319) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.2 | 6.5 | 1 | 1 | calibration | not yet reviewed | [run](https://argusic.com/run/f4517677-af69-4e15-9676-0ff2ed7a32e9) |
+| 1 | pass | 100 | 0.23 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5f0ccee6-f6d6-4bd8-8e7e-d9987d125a90) |
+| 2 | pass | 100 | 0.15 | 12.4 | 6 | 6 | calibration | not yet reviewed | [run](https://argusic.com/run/4e43cf30-bc87-4838-8e48-9bc64db2f542) |
+| 2 | pass | 100 | 0.13 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/860d1bec-8cd2-48d9-9f94-73ff11e6e4d5) |
+| 3 | pass | 100 | 0.2 | 4.6 | 3 | 3 | calibration | not yet reviewed | [run](https://argusic.com/run/82a83c45-fcaa-4e48-ad23-1faeed532c0e) |
+| 3 | pass | 100 | 0.14 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c3390442-368b-451a-94b3-015054cec319) |
 
 ## What was observed on a clean machine
 

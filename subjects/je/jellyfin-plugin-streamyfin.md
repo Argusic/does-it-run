@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jellyfin-plugin-streamyfin
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 1.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 1.5 | 0 | 0 | [run](https://argusic.com/run/ce4d35eb-97dd-487f-a783-bbba5e7501b2) |
-| 2 | pass | 100 | 0.4 | 1.7 | 0 | 0 | [run](https://argusic.com/run/3acbc13f-f1ea-446b-a562-d1145a3eccaf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ce4d35eb-97dd-487f-a783-bbba5e7501b2) |
+| 2 | pass | 100 | 0.4 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3acbc13f-f1ea-446b-a562-d1145a3eccaf) |
 
 ## What was observed on a clean machine
 

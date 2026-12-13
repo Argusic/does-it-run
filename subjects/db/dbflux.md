@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dbflux
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 31.1 to 93.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 93.4 | 0 | 0 | [run](https://argusic.com/run/abe1869b-8d1d-4cc2-873e-98d7e379eddc) |
-| 2 | fail | 20 | n/a | 31.1 | 0 | 0 | [run](https://argusic.com/run/1e9092ec-bfa9-439d-be00-e12c8afe21c3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 93.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/abe1869b-8d1d-4cc2-873e-98d7e379eddc) |
+| 2 | fail | 20 | n/a | 31.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1e9092ec-bfa9-439d-be00-e12c8afe21c3) |
 
 ## What was observed on a clean machine
 

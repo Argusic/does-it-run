@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/django-helpdesk
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.1 to 2.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 2.1 | 1 | 1 | [run](https://argusic.com/run/62f24388-f0a7-411b-8e23-4928e9a4f5ae) |
-| 2 | pass | 100 | 3 | 2.4 | 3 | 3 | [run](https://argusic.com/run/029f0990-ceee-427f-b6fd-80b0d4b9ae31) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/62f24388-f0a7-411b-8e23-4928e9a4f5ae) |
+| 2 | pass | 100 | 3 | 2.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/029f0990-ceee-427f-b6fd-80b0d4b9ae31) |
 
 ## What was observed on a clean machine
 

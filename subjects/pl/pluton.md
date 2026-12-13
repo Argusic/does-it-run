@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pluton
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 9.8 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 9.8 | 0 | 0 | [run](https://argusic.com/run/895a5442-220d-4676-a229-ccb5ed8f685c) |
-| 2 | fail | 20 | n/a | 13.6 | 0 | 0 | [run](https://argusic.com/run/764b44da-ffb6-4ae8-9cd0-7e6b7f08a738) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 9.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/895a5442-220d-4676-a229-ccb5ed8f685c) |
+| 2 | fail | 20 | n/a | 13.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/764b44da-ffb6-4ae8-9cd0-7e6b7f08a738) |
 
 ## What was observed on a clean machine
 

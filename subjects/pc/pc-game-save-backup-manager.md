@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pc-game-save-backup-manager
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.9 to 39 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 39 | 5 | 5 | [run](https://argusic.com/run/093b4088-8e6a-43bc-81fe-d98782541a7f) |
-| 2 | pass | 100 | 35 | 7.9 | 3 | 3 | [run](https://argusic.com/run/5085e530-849b-4df4-b18f-f6c9c3aa9d30) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 39 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/093b4088-8e6a-43bc-81fe-d98782541a7f) |
+| 2 | pass | 100 | 35 | 7.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5085e530-849b-4df4-b18f-f6c9c3aa9d30) |
 
 ## What was observed on a clean machine
 

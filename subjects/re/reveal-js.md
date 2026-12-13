@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/reveal-js
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.4 to 3.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 3.4 | 5 | 5 | [run](https://argusic.com/run/7c1eb47b-e5fa-447a-8077-287dd4295b03) |
-| 2 | pass | 100 | 3 | 3.9 | 3 | 3 | [run](https://argusic.com/run/978648e4-ee83-4c0c-ae23-79b7e552cd26) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 3.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7c1eb47b-e5fa-447a-8077-287dd4295b03) |
+| 2 | pass | 100 | 3 | 3.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/978648e4-ee83-4c0c-ae23-79b7e552cd26) |
 
 ## What was observed on a clean machine
 

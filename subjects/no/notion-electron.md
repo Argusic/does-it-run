@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/notion-electron
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7.2 to 8.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 23 | 8.7 | 4 | 4 | [run](https://argusic.com/run/6306dc53-6212-4b5d-ba14-3b8f157369c1) |
-| 2 | pass | 100 | 7 | 7.2 | 3 | 3 | [run](https://argusic.com/run/0de2e3c5-7511-41c4-99de-27c46d19ba61) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 23 | 8.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6306dc53-6212-4b5d-ba14-3b8f157369c1) |
+| 2 | pass | 100 | 7 | 7.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0de2e3c5-7511-41c4-99de-27c46d19ba61) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/squadra
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 22.5 to 50.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 0 | 50.2 | 7 | 7 | [run](https://argusic.com/run/5b888bce-b92e-40fb-89c4-47a3ea60bafd) |
-| 2 | fail | 20 | n/a | 22.5 | 0 | 0 | [run](https://argusic.com/run/c949e4d3-c358-4284-be3a-bcd6a06c37b4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 0 | 50.2 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/5b888bce-b92e-40fb-89c4-47a3ea60bafd) |
+| 2 | fail | 20 | n/a | 22.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c949e4d3-c358-4284-be3a-bcd6a06c37b4) |
 
 ## What was observed on a clean machine
 

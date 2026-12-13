@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/remocn
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.4 to 3.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 3.4 | 0 | 0 | [run](https://argusic.com/run/1df7fa6a-7316-446f-8754-1c72ed8fb68e) |
-| 2 | fail | 20 | n/a | 3.6 | 0 | 0 | [run](https://argusic.com/run/ab0d381f-051d-4e68-bd0d-849d0cb5ead5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1df7fa6a-7316-446f-8754-1c72ed8fb68e) |
+| 2 | fail | 20 | n/a | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ab0d381f-051d-4e68-bd0d-849d0cb5ead5) |
 
 ## What was observed on a clean machine
 

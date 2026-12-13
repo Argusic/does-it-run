@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/telescope
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 19.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 3.3 | 1 | 1 | [run](https://argusic.com/run/6100ff60-9e35-413a-a271-fd2841d70ec5) |
-| 2 | pass | 100 | 27 | 19.5 | 1 | 1 | [run](https://argusic.com/run/7e2c9c93-9173-4d73-ad3b-2be083bd522f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 3.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6100ff60-9e35-413a-a271-fd2841d70ec5) |
+| 2 | pass | 100 | 27 | 19.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7e2c9c93-9173-4d73-ad3b-2be083bd522f) |
 
 ## What was observed on a clean machine
 

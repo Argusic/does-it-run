@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sealeap-amazon-skills
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.9 to 4.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 4.7 | 1 | 1 | [run](https://argusic.com/run/245cbb67-141f-4a99-98f3-88b4c69fe7ae) |
-| 2 | pass | 100 | 0 | 2.9 | 0 | 0 | [run](https://argusic.com/run/9df7e07c-2c3d-43a4-b1fd-69351c7c75dd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/245cbb67-141f-4a99-98f3-88b4c69fe7ae) |
+| 2 | pass | 100 | 0 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9df7e07c-2c3d-43a4-b1fd-69351c7c75dd) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xiadown
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 11.2 to 46.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 22 | 46.5 | 6 | 6 | [run](https://argusic.com/run/38fd2d8c-1ff5-4b14-b7eb-44fb192b9c23) |
-| 2 | pass with mocks | 92 | 18 | 11.2 | 4 | 4 | [run](https://argusic.com/run/2d640884-6af0-4089-b585-aabd7e9f68d1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 22 | 46.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/38fd2d8c-1ff5-4b14-b7eb-44fb192b9c23) |
+| 2 | pass with mocks | 92 | 18 | 11.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2d640884-6af0-4089-b585-aabd7e9f68d1) |
 
 ## What was observed on a clean machine
 

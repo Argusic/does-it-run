@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kurento
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 7.5 to 16.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 15 | 16.3 | 4 | 4 | [run](https://argusic.com/run/be925357-2c0e-41e1-abfb-001d7cd3c68f) |
-| 2 | fail | 20 | n/a | 7.5 | 0 | 0 | [run](https://argusic.com/run/568bff5a-e34b-4c11-ab1a-f8b6a968e51a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 15 | 16.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/be925357-2c0e-41e1-abfb-001d7cd3c68f) |
+| 2 | fail | 20 | n/a | 7.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/568bff5a-e34b-4c11-ab1a-f8b6a968e51a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/infernux
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 15.9 to 25.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 15.9 | 0 | 0 | [run](https://argusic.com/run/2d301366-b83c-473e-8aa2-b75a04ad4a2b) |
-| 2 | pass with mocks | 92 | 28 | 25.1 | 3 | 3 | [run](https://argusic.com/run/95271e47-ed6e-471d-9c4c-2f62f062df6f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 15.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2d301366-b83c-473e-8aa2-b75a04ad4a2b) |
+| 2 | pass with mocks | 92 | 28 | 25.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/95271e47-ed6e-471d-9c4c-2f62f062df6f) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/autoprompt-skill
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 15.6 to 31 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 31 | 4 | 4 | [run](https://argusic.com/run/09fbec39-3c69-4edc-8bf4-3193f79a3adb) |
-| 2 | pass with mocks | 84.5 | 36 | 15.6 | 8 | 5 | [run](https://argusic.com/run/f031e7fd-157a-416c-ba79-3246ed354066) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 31 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/09fbec39-3c69-4edc-8bf4-3193f79a3adb) |
+| 2 | pass with mocks | 84.5 | 36 | 15.6 | 8 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f031e7fd-157a-416c-ba79-3246ed354066) |
 
 ## What was observed on a clean machine
 

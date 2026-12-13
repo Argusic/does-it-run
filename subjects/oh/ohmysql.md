@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ohmysql
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 28.5 to 70.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 30 | 28.5 | 9 | 9 | [run](https://argusic.com/run/af4dd86b-6384-45f1-b91d-f1cce0fe91d5) |
-| 2 | pass | 100 | 58 | 70.5 | 7 | 7 | [run](https://argusic.com/run/6dc2c564-9e66-43c3-9882-f8ced559d1ac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 30 | 28.5 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/af4dd86b-6384-45f1-b91d-f1cce0fe91d5) |
+| 2 | pass | 100 | 58 | 70.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/6dc2c564-9e66-43c3-9882-f8ced559d1ac) |
 
 ## What was observed on a clean machine
 

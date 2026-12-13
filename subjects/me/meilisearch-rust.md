@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/meilisearch-rust
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.9 to 12.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 7.9 | 0 | 0 | [run](https://argusic.com/run/9714e188-f541-44eb-aabe-8fa6371b1721) |
-| 2 | pass | 100 | 12 | 12.8 | 1 | 1 | [run](https://argusic.com/run/a5fbb0e9-8f86-472d-b3ba-e112d64a4913) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 7.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9714e188-f541-44eb-aabe-8fa6371b1721) |
+| 2 | pass | 100 | 12 | 12.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a5fbb0e9-8f86-472d-b3ba-e112d64a4913) |
 
 ## What was observed on a clean machine
 

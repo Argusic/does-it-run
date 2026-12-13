@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aimeos
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 22.4 to 68 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 38 | 68 | 9 | 9 | [run](https://argusic.com/run/8e93e50a-7bc9-4131-9dfd-3f43f0c07f2e) |
-| 2 | pass with mocks | 92 | 16 | 22.4 | 7 | 7 | [run](https://argusic.com/run/b04a684e-4c5d-481e-824b-a12d9087aa3b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 38 | 68 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/8e93e50a-7bc9-4131-9dfd-3f43f0c07f2e) |
+| 2 | pass with mocks | 92 | 16 | 22.4 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/b04a684e-4c5d-481e-824b-a12d9087aa3b) |
 
 ## What was observed on a clean machine
 

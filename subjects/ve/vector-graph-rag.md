@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vector-graph-rag
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8.1 to 11.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.3 | 11.6 | 0 | 0 | [run](https://argusic.com/run/06a6b7c6-a7ac-4a07-847a-a0e24f51e8db) |
-| 2 | pass | 100 | 2 | 8.1 | 0 | 0 | [run](https://argusic.com/run/774b5859-f3ed-4d58-85dd-3736c1482cf3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.3 | 11.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/06a6b7c6-a7ac-4a07-847a-a0e24f51e8db) |
+| 2 | pass | 100 | 2 | 8.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/774b5859-f3ed-4d58-85dd-3736c1482cf3) |
 
 ## What was observed on a clean machine
 

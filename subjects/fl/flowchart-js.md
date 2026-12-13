@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flowchart-js
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.4 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 8.5 | 0 | 0 | [run](https://argusic.com/run/bb114392-ff24-463e-a266-1cec28764b60) |
-| 2 | pass | 100 | 1.5 | 4.4 | 3 | 3 | [run](https://argusic.com/run/15fe0c8e-20f2-44d7-8395-ed9d12aa318e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 8.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bb114392-ff24-463e-a266-1cec28764b60) |
+| 2 | pass | 100 | 1.5 | 4.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/15fe0c8e-20f2-44d7-8395-ed9d12aa318e) |
 
 ## What was observed on a clean machine
 

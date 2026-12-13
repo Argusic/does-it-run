@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/memento-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2 to 5.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 5.9 | 1 | 1 | [run](https://argusic.com/run/3fc12326-99e1-4e15-8d99-d3093f82afb3) |
-| 2 | pass with mocks | 92 | 0.13 | 2 | 1 | 1 | [run](https://argusic.com/run/79378c70-3a42-4d6c-8f94-a55bfe6cc8a1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 5.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3fc12326-99e1-4e15-8d99-d3093f82afb3) |
+| 2 | pass with mocks | 92 | 0.13 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/79378c70-3a42-4d6c-8f94-a55bfe6cc8a1) |
 
 ## What was observed on a clean machine
 

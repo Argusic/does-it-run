@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/clipy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.7 to 2.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.4 | 1 | 1 | [run](https://argusic.com/run/a141b75c-c011-41b0-b5f3-d9f0724781fa) |
-| 2 | pass | 100 | 1 | 1.7 | 1 | 1 | [run](https://argusic.com/run/09c04935-68f2-4a73-bd00-6bc9abb8a304) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a141b75c-c011-41b0-b5f3-d9f0724781fa) |
+| 2 | pass | 100 | 1 | 1.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/09c04935-68f2-4a73-bd00-6bc9abb8a304) |
 
 ## What was observed on a clean machine
 

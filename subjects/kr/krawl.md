@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/krawl
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 35.6 to 92.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 40 | 35.6 | 5 | 5 | [run](https://argusic.com/run/c7dbdcd7-f777-470c-adaa-af6454afe976) |
-| 2 | timeout | none | 28 | 92.2 | 4 | 4 | [run](https://argusic.com/run/3c358ec8-3974-4766-a13a-4e36ef5884c2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 40 | 35.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c7dbdcd7-f777-470c-adaa-af6454afe976) |
+| 2 | timeout | none | 28 | 92.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3c358ec8-3974-4766-a13a-4e36ef5884c2) |
 
 ## What was observed on a clean machine
 

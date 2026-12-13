@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ui-builder
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2 to 5.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.4 | 5.7 | 1 | 1 | [run](https://argusic.com/run/01cbe695-d678-49af-83a5-e9f8d0c6ba2f) |
-| 2 | pass | 80 | 0.26 | 2 | 1 | 0 | [run](https://argusic.com/run/7289cce3-87a1-4471-88e4-4dd9db35a755) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.4 | 5.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/01cbe695-d678-49af-83a5-e9f8d0c6ba2f) |
+| 2 | pass | 80 | 0.26 | 2 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7289cce3-87a1-4471-88e4-4dd9db35a755) |
 
 ## What was observed on a clean machine
 

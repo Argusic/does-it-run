@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/trippy
 - Worker type: cpu
 - Test depth: real run, run with mocked services, no run possible
 - Valid runs: 3; wall time 5.9 to 33.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 33.1 | 2 | 2 | [run](https://argusic.com/run/11be9f23-5c3b-41cf-a348-2a4379523b85) |
-| 2 | pass with mocks | 92 | 2 | 5.9 | 0 | 0 | [run](https://argusic.com/run/df5b9cd5-1315-41eb-bf6d-f0fd6d5532df) |
-| 3 | fail | 20 | n/a | 9.6 | 0 | 0 | [run](https://argusic.com/run/d1d34257-d1e6-4a89-859d-cd0e2960e404) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 33.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/11be9f23-5c3b-41cf-a348-2a4379523b85) |
+| 2 | pass with mocks | 92 | 2 | 5.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/df5b9cd5-1315-41eb-bf6d-f0fd6d5532df) |
+| 3 | fail | 20 | n/a | 9.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d1d34257-d1e6-4a89-859d-cd0e2960e404) |
 
 ## What was observed on a clean machine
 

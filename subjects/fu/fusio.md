@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fusio
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7.4 to 17.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 7.4 | 0 | 0 | [run](https://argusic.com/run/ea77d7ff-32c9-4cab-8b32-a9ed690847aa) |
-| 2 | pass | 100 | 18 | 17.5 | 5 | 5 | [run](https://argusic.com/run/0407be27-701d-4add-8a52-4a43d2bf4ef9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 7.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ea77d7ff-32c9-4cab-8b32-a9ed690847aa) |
+| 2 | pass | 100 | 18 | 17.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0407be27-701d-4add-8a52-4a43d2bf4ef9) |
 
 ## What was observed on a clean machine
 

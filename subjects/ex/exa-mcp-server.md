@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/exa-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 2.6 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4 | 7 | 1 | 1 | [run](https://argusic.com/run/feeb42ed-20a4-455f-9e5d-4dc39f6e4392) |
-| 2 | pass with mocks | 92 | 0.5 | 5 | 1 | 1 | [run](https://argusic.com/run/5f47b249-09e3-4eb4-8852-50629cc97469) |
-| 3 | pass with mocks | 92 | 0.12 | 2.6 | 1 | 1 | [run](https://argusic.com/run/b2d078b0-36a7-4fbd-8f38-c6081b5f3225) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4 | 7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/feeb42ed-20a4-455f-9e5d-4dc39f6e4392) |
+| 2 | pass with mocks | 92 | 0.5 | 5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5f47b249-09e3-4eb4-8852-50629cc97469) |
+| 3 | pass with mocks | 92 | 0.12 | 2.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b2d078b0-36a7-4fbd-8f38-c6081b5f3225) |
 
 ## What was observed on a clean machine
 

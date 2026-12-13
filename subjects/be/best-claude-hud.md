@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/best-claude-hud
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.5 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 3.5 | 2 | 2 | [run](https://argusic.com/run/bc1eb873-5638-4d82-ae62-ab665982c47a) |
-| 2 | pass | 100 | 0 | 4.1 | 0 | 0 | [run](https://argusic.com/run/a3f09b09-4341-401f-8b6c-f35a7666993a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 3.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bc1eb873-5638-4d82-ae62-ab665982c47a) |
+| 2 | pass | 100 | 0 | 4.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a3f09b09-4341-401f-8b6c-f35a7666993a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/thclaws
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 15.5 to 20.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 15.5 | 3 | 3 | [run](https://argusic.com/run/df864522-f676-478c-bcae-e8a86c6f5744) |
-| 2 | pass | 100 | 18 | 20.5 | 5 | 5 | [run](https://argusic.com/run/fd5598bc-a800-4737-918f-927eefbaa00b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 13 | 15.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/df864522-f676-478c-bcae-e8a86c6f5744) |
+| 2 | pass | 100 | 18 | 20.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/fd5598bc-a800-4737-918f-927eefbaa00b) |
 
 ## What was observed on a clean machine
 

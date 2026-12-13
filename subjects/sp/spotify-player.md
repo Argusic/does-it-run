@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/spotify-player
 - Worker type: cpu
 - Test depth: real run, no run possible, run with mocked services
 - Valid runs: 3; wall time 9.9 to 15.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 15.4 | 2 | 2 | [run](https://argusic.com/run/52e7b6a7-1ff8-427e-ab24-9c02360db83c) |
-| 2 | fail | 66.67 | 14 | 9.9 | 3 | 1 | [run](https://argusic.com/run/df70f038-c298-4ebd-aadb-0528a0e637f7) |
-| 3 | pass with mocks | 92 | 18 | 12.2 | 4 | 4 | [run](https://argusic.com/run/421961a3-b64f-4b12-871b-920192f5871f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 15.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/52e7b6a7-1ff8-427e-ab24-9c02360db83c) |
+| 2 | fail | 66.67 | 14 | 9.9 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/df70f038-c298-4ebd-aadb-0528a0e637f7) |
+| 3 | pass with mocks | 92 | 18 | 12.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/421961a3-b64f-4b12-871b-920192f5871f) |
 
 ## What was observed on a clean machine
 

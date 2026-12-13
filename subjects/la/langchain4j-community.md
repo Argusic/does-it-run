@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/langchain4j-community
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 27.2 to 30.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 26 | 27.2 | 2 | 1 | [run](https://argusic.com/run/88959d42-0e08-4120-bd19-36d3347c2498) |
-| 2 | pass with mocks | 92 | 30 | 30.1 | 3 | 3 | [run](https://argusic.com/run/ca5dc511-24fa-4d5c-aa79-86b77544187e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 26 | 27.2 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/88959d42-0e08-4120-bd19-36d3347c2498) |
+| 2 | pass with mocks | 92 | 30 | 30.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ca5dc511-24fa-4d5c-aa79-86b77544187e) |
 
 ## What was observed on a clean machine
 

@@ -14,18 +14,18 @@ Evidence and recordings: https://argusic.com/subject/deepseek-harness
 - Worker type: cpu
 - Test depth: run with mocked services, real run, no run possible
 - Valid runs: 6; wall time 6.2 to 90.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 13.2 | 3 | 3 | [run](https://argusic.com/run/7c2eeae8-15ca-4456-b9df-463e90b7a112) |
-| 1 | pass with mocks | 88 | 2.5 | 16.6 | 5 | 4 | [run](https://argusic.com/run/0f93e09d-1454-49aa-91dd-1cb4e4c4b428) |
-| 1 | pass | 100 | 1 | 54.1 | 4 | 4 | [run](https://argusic.com/run/2b8e9826-79e4-438b-8ad3-f768408f78ed) |
-| 2 | fail | 20 | 5 | 6.2 | 1 | 1 | [run](https://argusic.com/run/6f0ff226-9f66-4205-a513-27ef23880f2f) |
-| 2 | timeout | none | 10 | 90.8 | 3 | 3 | [run](https://argusic.com/run/6d4c37f8-6631-467a-b61c-3c0cd3906134) |
-| 3 | pass | 100 | 3 | 48 | 3 | 3 | [run](https://argusic.com/run/29f3b4a3-27d7-48f7-b904-a589383a5dc9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 13.2 | 3 | 3 | calibration | not yet reviewed | [run](https://argusic.com/run/7c2eeae8-15ca-4456-b9df-463e90b7a112) |
+| 1 | pass with mocks | 88 | 2.5 | 16.6 | 5 | 4 | calibration | not yet reviewed | [run](https://argusic.com/run/0f93e09d-1454-49aa-91dd-1cb4e4c4b428) |
+| 1 | pass | 100 | 1 | 54.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2b8e9826-79e4-438b-8ad3-f768408f78ed) |
+| 2 | fail | 20 | 5 | 6.2 | 1 | 1 | calibration | not yet reviewed | [run](https://argusic.com/run/6f0ff226-9f66-4205-a513-27ef23880f2f) |
+| 2 | timeout | none | 10 | 90.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6d4c37f8-6631-467a-b61c-3c0cd3906134) |
+| 3 | pass | 100 | 3 | 48 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/29f3b4a3-27d7-48f7-b904-a589383a5dc9) |
 
 ## What was observed on a clean machine
 

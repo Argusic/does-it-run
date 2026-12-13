@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/drone-cli
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.9 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 7 | 4.6 | 4 | 2 | [run](https://argusic.com/run/86dc0ff3-1a83-4698-a432-5952edb8de64) |
-| 2 | pass with mocks | 92 | 4 | 1.9 | 0 | 0 | [run](https://argusic.com/run/c5c315e5-9e59-49df-ad45-14f673a30bb5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 7 | 4.6 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/86dc0ff3-1a83-4698-a432-5952edb8de64) |
+| 2 | pass with mocks | 92 | 4 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c5c315e5-9e59-49df-ad45-14f673a30bb5) |
 
 ## What was observed on a clean machine
 

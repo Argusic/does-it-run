@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/switchfin
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 30.1 to 33.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 30 | 33.6 | 7 | 7 | [run](https://argusic.com/run/1f3be69a-faf5-401a-8e36-541b333f0e57) |
-| 2 | pass | 100 | 25 | 30.1 | 6 | 6 | [run](https://argusic.com/run/7596f2fd-36df-4612-b163-34b4a8983ac8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 30 | 33.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/1f3be69a-faf5-401a-8e36-541b333f0e57) |
+| 2 | pass | 100 | 25 | 30.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7596f2fd-36df-4612-b163-34b4a8983ac8) |
 
 ## What was observed on a clean machine
 

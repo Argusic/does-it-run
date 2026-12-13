@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kubeshark
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 4.9 to 10.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 8 | 4.9 | 0 | 0 | [run](https://argusic.com/run/16a08efd-0a01-4ad9-9595-bbe555b13ce5) |
-| 2 | pass with mocks | 92 | 3 | 10.2 | 0 | 0 | [run](https://argusic.com/run/ee9acea7-ffe2-4912-b794-eb506586a5d9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 8 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/16a08efd-0a01-4ad9-9595-bbe555b13ce5) |
+| 2 | pass with mocks | 92 | 3 | 10.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ee9acea7-ffe2-4912-b794-eb506586a5d9) |
 
 ## What was observed on a clean machine
 

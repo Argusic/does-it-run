@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wcap
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 18 to 19.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 15 | 18 | 3 | 0 | [run](https://argusic.com/run/921f0404-4a46-4b51-91f3-ca4d6c3071a4) |
-| 2 | fail | 0 | 15 | 19.3 | 2 | 0 | [run](https://argusic.com/run/ab2940d0-6613-463a-9438-90ed4b2e6aac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 15 | 18 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/921f0404-4a46-4b51-91f3-ca4d6c3071a4) |
+| 2 | fail | 0 | 15 | 19.3 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ab2940d0-6613-463a-9438-90ed4b2e6aac) |
 
 ## What was observed on a clean machine
 

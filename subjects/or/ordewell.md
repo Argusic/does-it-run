@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ordewell
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 46.5 to 73.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 73.7 | 3 | 3 | [run](https://argusic.com/run/1e44c453-6695-42af-96ac-20a8ef0bcfbd) |
-| 2 | pass with mocks | 92 | 42 | 46.5 | 2 | 2 | [run](https://argusic.com/run/c38bd18a-ae79-4e57-bd4e-dd055f4e70d5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 73.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1e44c453-6695-42af-96ac-20a8ef0bcfbd) |
+| 2 | pass with mocks | 92 | 42 | 46.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c38bd18a-ae79-4e57-bd4e-dd055f4e70d5) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/tesseract
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 25 to 38.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 34 | 34.9 | 6 | 6 | [run](https://argusic.com/run/e9ecb6fa-2423-434d-a664-1570645b33ae) |
-| 2 | pass | 100 | 19 | 25 | 3 | 3 | [run](https://argusic.com/run/f6832bb4-4c65-4f06-a9b6-95be7108fbb1) |
-| 3 | pass | 100 | 36 | 38.5 | 7 | 7 | [run](https://argusic.com/run/a5d5be93-7dd6-42f3-a67a-359d6a113f68) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 34 | 34.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e9ecb6fa-2423-434d-a664-1570645b33ae) |
+| 2 | pass | 100 | 19 | 25 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f6832bb4-4c65-4f06-a9b6-95be7108fbb1) |
+| 3 | pass | 100 | 36 | 38.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/a5d5be93-7dd6-42f3-a67a-359d6a113f68) |
 
 ## What was observed on a clean machine
 

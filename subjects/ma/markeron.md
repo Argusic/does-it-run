@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/markeron
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6 to 20.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 30 | 5 | 6 | 1 | 0 | [run](https://argusic.com/run/2e9bce22-9cf8-49c0-a74d-1d546ba50305) |
-| 2 | fail | 43.33 | 24 | 20.2 | 3 | 2 | [run](https://argusic.com/run/3f5fa18d-ddb3-49bd-8b33-8f19fd45e134) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 30 | 5 | 6 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2e9bce22-9cf8-49c0-a74d-1d546ba50305) |
+| 2 | fail | 43.33 | 24 | 20.2 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3f5fa18d-ddb3-49bd-8b33-8f19fd45e134) |
 
 ## What was observed on a clean machine
 

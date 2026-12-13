@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/google-reviews-scraper-pro
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 9 to 16.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 9 | 0 | 0 | [run](https://argusic.com/run/a40693ce-9360-425b-bd49-288b5ca1fea9) |
-| 2 | pass with mocks | 92 | 16.2 | 16.8 | 2 | 2 | [run](https://argusic.com/run/771d856f-14ae-4f64-ac15-c5d900d1e128) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a40693ce-9360-425b-bd49-288b5ca1fea9) |
+| 2 | pass with mocks | 92 | 16.2 | 16.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/771d856f-14ae-4f64-ac15-c5d900d1e128) |
 
 ## What was observed on a clean machine
 

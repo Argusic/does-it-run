@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gamedesignos
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.7 to 5.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 5.5 | 3 | 3 | [run](https://argusic.com/run/9df4119b-b2cc-4e44-a574-39e9047755d7) |
-| 2 | pass | 100 | 0.5 | 1.7 | 0 | 0 | [run](https://argusic.com/run/3206f02b-b9b2-40df-9f56-891a48a07e02) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 5.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9df4119b-b2cc-4e44-a574-39e9047755d7) |
+| 2 | pass | 100 | 0.5 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3206f02b-b9b2-40df-9f56-891a48a07e02) |
 
 ## What was observed on a clean machine
 

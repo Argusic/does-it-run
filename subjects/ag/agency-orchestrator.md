@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agency-orchestrator
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 11.2 to 49.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 49.3 | 4 | 4 | [run](https://argusic.com/run/c581b920-ebd6-4cfb-902a-0872bdb359bd) |
-| 2 | pass with mocks | 72 | 8 | 11.2 | 3 | 0 | [run](https://argusic.com/run/b33a3b41-64c9-45a3-b509-8f93d3f3e824) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 49.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c581b920-ebd6-4cfb-902a-0872bdb359bd) |
+| 2 | pass with mocks | 72 | 8 | 11.2 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b33a3b41-64c9-45a3-b509-8f93d3f3e824) |
 
 ## What was observed on a clean machine
 

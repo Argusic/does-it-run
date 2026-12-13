@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/levelrail
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 2.1 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/12c8a4a9-2111-4a40-a83d-894dc7f1d645) |
-| 2 | fail | 20 | n/a | 2.1 | 0 | 0 | [run](https://argusic.com/run/ff147aca-f053-4c05-8cdc-8e863515a47e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/12c8a4a9-2111-4a40-a83d-894dc7f1d645) |
+| 2 | fail | 20 | n/a | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ff147aca-f053-4c05-8cdc-8e863515a47e) |
 
 ## What was observed on a clean machine
 

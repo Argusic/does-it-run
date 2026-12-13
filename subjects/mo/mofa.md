@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mofa
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 12.7 to 46.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 46.6 | 0 | 0 | [run](https://argusic.com/run/bbf95a08-14fd-41dd-8e59-c3305d632345) |
-| 2 | pass | 100 | 2.5 | 12.7 | 0 | 0 | [run](https://argusic.com/run/9d376277-d53e-42de-b0ed-8bcf69ca9dd4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 46.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bbf95a08-14fd-41dd-8e59-c3305d632345) |
+| 2 | pass | 100 | 2.5 | 12.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9d376277-d53e-42de-b0ed-8bcf69ca9dd4) |
 
 ## What was observed on a clean machine
 

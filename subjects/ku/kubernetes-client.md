@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kubernetes-client
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 7.2 to 11.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 11.4 | 0 | 0 | [run](https://argusic.com/run/7ecabc50-9a78-4fc9-9f17-a5ae5a4df12a) |
-| 2 | pass with mocks | 92 | 6 | 7.2 | 2 | 2 | [run](https://argusic.com/run/efcdba2d-c8e4-4d8b-8b88-f2c38bf4a4ad) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 11.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7ecabc50-9a78-4fc9-9f17-a5ae5a4df12a) |
+| 2 | pass with mocks | 92 | 6 | 7.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/efcdba2d-c8e4-4d8b-8b88-f2c38bf4a4ad) |
 
 ## What was observed on a clean machine
 

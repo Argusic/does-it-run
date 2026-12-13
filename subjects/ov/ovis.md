@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ovis
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 4.1 to 7.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 4.1 | 3 | 3 | [run](https://argusic.com/run/5d17e711-05e5-4f80-9778-e1a792dcc5a7) |
-| 2 | fail | 20 | n/a | 7.4 | 0 | 0 | [run](https://argusic.com/run/930edaf3-f08b-4609-9e5c-a95743412d77) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 4.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5d17e711-05e5-4f80-9778-e1a792dcc5a7) |
+| 2 | fail | 20 | n/a | 7.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/930edaf3-f08b-4609-9e5c-a95743412d77) |
 
 ## What was observed on a clean machine
 

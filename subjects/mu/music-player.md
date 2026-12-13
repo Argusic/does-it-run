@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/music-player
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 45.9 to 46.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 97.5 | 14.5 | 45.9 | 8 | 7 | [run](https://argusic.com/run/cd2a2e6a-583b-42e7-adb6-799b50cc7e8a) |
-| 2 | pass | 100 | 18 | 46.5 | 3 | 3 | [run](https://argusic.com/run/d596eeda-45c3-41e3-8bf7-80320082877e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 97.5 | 14.5 | 45.9 | 8 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/cd2a2e6a-583b-42e7-adb6-799b50cc7e8a) |
+| 2 | pass | 100 | 18 | 46.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d596eeda-45c3-41e3-8bf7-80320082877e) |
 
 ## What was observed on a clean machine
 

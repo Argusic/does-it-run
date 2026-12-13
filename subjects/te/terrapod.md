@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/terrapod
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 41.9 to 95.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 5 | 95.5 | 2 | 2 | [run](https://argusic.com/run/776851f6-e40b-4847-8346-17e970fc68dc) |
-| 2 | pass with mocks | 92 | 62 | 41.9 | 3 | 3 | [run](https://argusic.com/run/4ea84d7d-1482-4114-9804-5f80e8c9d406) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 5 | 95.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/776851f6-e40b-4847-8346-17e970fc68dc) |
+| 2 | pass with mocks | 92 | 62 | 41.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4ea84d7d-1482-4114-9804-5f80e8c9d406) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pagesift
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 17.5 to 28.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 17.5 | 0 | 0 | [run](https://argusic.com/run/293bbecb-7fd5-481f-bb07-75415a4f2894) |
-| 2 | fail | 20 | n/a | 28.7 | 0 | 0 | [run](https://argusic.com/run/ff76de9e-f463-4942-8b60-4d47a298e0d5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 17.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/293bbecb-7fd5-481f-bb07-75415a4f2894) |
+| 2 | fail | 20 | n/a | 28.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ff76de9e-f463-4942-8b60-4d47a298e0d5) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gpt-promo-scanner
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 11.9 to 43.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 43 | 43.2 | 2 | 2 | [run](https://argusic.com/run/486fd97c-6f90-4c15-9eeb-cfe932307b12) |
-| 2 | fail | 20 | n/a | 11.9 | 0 | 0 | [run](https://argusic.com/run/f1f30fbf-12f7-468a-b487-f19fb70ee4fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 43 | 43.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/486fd97c-6f90-4c15-9eeb-cfe932307b12) |
+| 2 | fail | 20 | n/a | 11.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f1f30fbf-12f7-468a-b487-f19fb70ee4fe) |
 
 ## What was observed on a clean machine
 

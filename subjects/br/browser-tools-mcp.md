@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/browser-tools-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.2 to 11.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.7 | 11.9 | 1 | 1 | [run](https://argusic.com/run/ae7bec8c-4552-4e81-84c1-6ba031cf4021) |
-| 2 | pass | 100 | 15 | 3.2 | 2 | 2 | [run](https://argusic.com/run/d19f22c4-96ca-490d-a343-8e08f33ab3c7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.7 | 11.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ae7bec8c-4552-4e81-84c1-6ba031cf4021) |
+| 2 | pass | 100 | 15 | 3.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d19f22c4-96ca-490d-a343-8e08f33ab3c7) |
 
 ## What was observed on a clean machine
 

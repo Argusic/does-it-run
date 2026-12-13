@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/run/ffbfa502-96c3-4440-b43c-0539d5b
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 40.9 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/ffbfa502-96c3-4440-b43c-0539d5b6f758) |
-| 1 | pass with mocks | 92 | 3 | 40.9 | 5 | 5 | [run](https://argusic.com/run/3255003d-8bff-4bbd-9b5a-395dd1081ee4) |
-| 2 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/fcd62e74-d95e-4559-b48a-1fe1d5320ba3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ffbfa502-96c3-4440-b43c-0539d5b6f758) |
+| 1 | pass with mocks | 92 | 3 | 40.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3255003d-8bff-4bbd-9b5a-395dd1081ee4) |
+| 2 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fcd62e74-d95e-4559-b48a-1fe1d5320ba3) |
 
 ## What was observed on a clean machine
 

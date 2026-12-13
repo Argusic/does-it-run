@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/comfyui-omnivoice-tts
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4.9 to 14.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 6 | 14.2 | 3 | 3 | [run](https://argusic.com/run/e5424003-5c97-4829-a868-6742f6557f28) |
-| 2 | pass | 100 | 5 | 4.9 | 7 | 7 | [run](https://argusic.com/run/d9b3f42a-c9b0-46af-bfef-2cd4ccfdce51) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 6 | 14.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e5424003-5c97-4829-a868-6742f6557f28) |
+| 2 | pass | 100 | 5 | 4.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/d9b3f42a-c9b0-46af-bfef-2cd4ccfdce51) |
 
 ## What was observed on a clean machine
 

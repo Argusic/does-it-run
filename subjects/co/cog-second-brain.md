@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cog-second-brain
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.3 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 4.6 | 5 | 5 | [run](https://argusic.com/run/ab3bc3af-a247-4849-a3de-90259e1379f1) |
-| 2 | pass | 100 | 9 | 1.3 | 0 | 0 | [run](https://argusic.com/run/aa34154f-0880-41b1-b07a-96ba4d7d889d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 4.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ab3bc3af-a247-4849-a3de-90259e1379f1) |
+| 2 | pass | 100 | 9 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/aa34154f-0880-41b1-b07a-96ba4d7d889d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/libtmux
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.2 to 7.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 7.3 | 3 | 3 | [run](https://argusic.com/run/b2337803-8197-4a89-93c6-50d560be7aed) |
-| 2 | pass | 100 | 5 | 6.2 | 3 | 3 | [run](https://argusic.com/run/586c7cff-a164-4841-9f1a-45ab9d568764) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 7.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b2337803-8197-4a89-93c6-50d560be7aed) |
+| 2 | pass | 100 | 5 | 6.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/586c7cff-a164-4841-9f1a-45ab9d568764) |
 
 ## What was observed on a clean machine
 

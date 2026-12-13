@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-scan
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13 to 34.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 34.2 | 1 | 1 | [run](https://argusic.com/run/49f30766-040f-4153-9f53-70d186bc9a48) |
-| 2 | pass with mocks | 92 | 5 | 13 | 2 | 2 | [run](https://argusic.com/run/1cdeee6a-d527-4773-8aea-693559d9ade2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 34.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/49f30766-040f-4153-9f53-70d186bc9a48) |
+| 2 | pass with mocks | 92 | 5 | 13 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1cdeee6a-d527-4773-8aea-693559d9ade2) |
 
 ## What was observed on a clean machine
 

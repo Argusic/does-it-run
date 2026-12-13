@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pipecd
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 3 to 49.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 37 | 49.6 | 6 | 6 | [run](https://argusic.com/run/79af11af-1038-494d-b4ca-aac8e79a7b89) |
-| 2 | fail | 20 | n/a | 3 | 0 | 0 | [run](https://argusic.com/run/bb127fea-6685-4e55-b0ca-0e29879097fa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 37 | 49.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/79af11af-1038-494d-b4ca-aac8e79a7b89) |
+| 2 | fail | 20 | n/a | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bb127fea-6685-4e55-b0ca-0e29879097fa) |
 
 ## What was observed on a clean machine
 

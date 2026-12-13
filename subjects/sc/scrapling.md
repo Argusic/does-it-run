@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scrapling
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8 to 10.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 10.8 | 1 | 1 | [run](https://argusic.com/run/d1e1ac2b-1c14-423e-b465-047999886cf4) |
-| 2 | pass | 100 | 10 | 8 | 2 | 2 | [run](https://argusic.com/run/4357a498-4f14-4228-9007-1ec7cdf00a49) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 10.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d1e1ac2b-1c14-423e-b465-047999886cf4) |
+| 2 | pass | 100 | 10 | 8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4357a498-4f14-4228-9007-1ec7cdf00a49) |
 
 ## What was observed on a clean machine
 

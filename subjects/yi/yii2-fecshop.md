@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/yii2-fecshop
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 15.4 to 25 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 8 | 15.4 | 6 | 6 | [run](https://argusic.com/run/7319c95f-7688-4912-81c4-3a074f406cb4) |
-| 2 | fail | 20 | n/a | 25 | 0 | 0 | [run](https://argusic.com/run/e0c8e862-6710-4464-b39d-ad87d2bbde0a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 8 | 15.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7319c95f-7688-4912-81c4-3a074f406cb4) |
+| 2 | fail | 20 | n/a | 25 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e0c8e862-6710-4464-b39d-ad87d2bbde0a) |
 
 ## What was observed on a clean machine
 

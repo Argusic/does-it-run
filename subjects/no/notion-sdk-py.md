@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/notion-sdk-py
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.4 to 1.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 1.4 | 0 | 0 | [run](https://argusic.com/run/ffe183d3-2db4-428f-ba48-8492f43ec7b2) |
-| 2 | pass with mocks | 92 | 0.25 | 1.8 | 0 | 0 | [run](https://argusic.com/run/b8d2c423-5392-48c0-9230-b9f41404e3e6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ffe183d3-2db4-428f-ba48-8492f43ec7b2) |
+| 2 | pass with mocks | 92 | 0.25 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b8d2c423-5392-48c0-9230-b9f41404e3e6) |
 
 ## What was observed on a clean machine
 

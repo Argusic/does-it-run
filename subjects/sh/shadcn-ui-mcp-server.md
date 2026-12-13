@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shadcn-ui-mcp-server
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 5.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 4.6 | 0 | 0 | [run](https://argusic.com/run/d5142dd9-a883-4ae6-a864-3175d7fdcbb0) |
-| 2 | pass | 100 | 5 | 5.4 | 0 | 0 | [run](https://argusic.com/run/c9cfd304-ed29-4957-800d-90a3a7366b42) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d5142dd9-a883-4ae6-a864-3175d7fdcbb0) |
+| 2 | pass | 100 | 5 | 5.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c9cfd304-ed29-4957-800d-90a3a7366b42) |
 
 ## What was observed on a clean machine
 

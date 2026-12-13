@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fojin
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 3.2 to 5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 5 | 1 | 1 | [run](https://argusic.com/run/e5d5ebb9-4365-4758-a172-e985abff475e) |
-| 2 | fail | 80 | 2.6 | 3.2 | 0 | 0 | [run](https://argusic.com/run/d1088cc7-233d-4844-8392-1b745eb3e741) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e5d5ebb9-4365-4758-a172-e985abff475e) |
+| 2 | fail | 80 | 2.6 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d1088cc7-233d-4844-8392-1b745eb3e741) |
 
 ## What was observed on a clean machine
 

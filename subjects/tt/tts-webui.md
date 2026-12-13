@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tts-webui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.9 to 7.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.2 | 5.9 | 2 | 2 | [run](https://argusic.com/run/30eb5dbc-1657-4b9b-9400-3f8f2903c059) |
-| 2 | pass | 100 | 7 | 7.1 | 1 | 1 | [run](https://argusic.com/run/296d4183-51cb-495d-b371-b4cff7ed2a3d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.2 | 5.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/30eb5dbc-1657-4b9b-9400-3f8f2903c059) |
+| 2 | pass | 100 | 7 | 7.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/296d4183-51cb-495d-b371-b4cff7ed2a3d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ocpp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 55 to 65 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 55 | 55 | 6 | 6 | [run](https://argusic.com/run/e4fdf178-778f-4fea-bc5d-f11f4b221744) |
-| 2 | pass | 100 | 12 | 65 | 5 | 5 | [run](https://argusic.com/run/d004e97e-6b93-4825-9a3b-3818a6b7c45d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 55 | 55 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e4fdf178-778f-4fea-bc5d-f11f4b221744) |
+| 2 | pass | 100 | 12 | 65 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d004e97e-6b93-4825-9a3b-3818a6b7c45d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gptportal
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.2 to 7.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 7.4 | 2 | 2 | [run](https://argusic.com/run/93e78292-eee4-4416-8b78-3e38248da289) |
-| 2 | pass with mocks | 92 | 0.5 | 3.2 | 1 | 1 | [run](https://argusic.com/run/7886f230-bc3d-40c7-b9ee-51ef378f9c5e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 7.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/93e78292-eee4-4416-8b78-3e38248da289) |
+| 2 | pass with mocks | 92 | 0.5 | 3.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7886f230-bc3d-40c7-b9ee-51ef378f9c5e) |
 
 ## What was observed on a clean machine
 

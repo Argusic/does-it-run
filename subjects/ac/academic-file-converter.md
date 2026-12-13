@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/academic-file-converter
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 6.1 | 0 | 0 | [run](https://argusic.com/run/a2594ceb-6572-4288-b29f-85315be8e4f3) |
-| 2 | pass | 100 | 2 | 2 | 0 | 0 | [run](https://argusic.com/run/5c59c9a7-8477-4ea4-81c6-4d4fa0a023f3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a2594ceb-6572-4288-b29f-85315be8e4f3) |
+| 2 | pass | 100 | 2 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5c59c9a7-8477-4ea4-81c6-4d4fa0a023f3) |
 
 ## What was observed on a clean machine
 

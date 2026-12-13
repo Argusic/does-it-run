@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/personal-management-system
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 16.4 to 25.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 25.2 | 5 | 5 | [run](https://argusic.com/run/3673d1cd-492a-48ec-807e-4c9859b0c481) |
-| 2 | pass with mocks | 92 | 15 | 16.4 | 6 | 6 | [run](https://argusic.com/run/fe81fef2-6677-4a77-bb63-5118e24a9bbe) |
-| 3 | pass | 100 | 18 | 17.5 | 9 | 9 | [run](https://argusic.com/run/bc71863b-b4ca-4bfd-a9c5-7b0e5ac3205f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 25.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3673d1cd-492a-48ec-807e-4c9859b0c481) |
+| 2 | pass with mocks | 92 | 15 | 16.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/fe81fef2-6677-4a77-bb63-5118e24a9bbe) |
+| 3 | pass | 100 | 18 | 17.5 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/bc71863b-b4ca-4bfd-a9c5-7b0e5ac3205f) |
 
 ## What was observed on a clean machine
 

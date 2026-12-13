@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/security-audit-skill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.2 to 1.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 1.2 | 0 | 0 | [run](https://argusic.com/run/189cb7a5-4433-409e-94b2-877e77d87a7c) |
-| 2 | pass | 100 | 0 | 1.3 | 0 | 0 | [run](https://argusic.com/run/62ab86f6-b2ac-4d6f-853a-d95b97743319) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/189cb7a5-4433-409e-94b2-877e77d87a7c) |
+| 2 | pass | 100 | 0 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/62ab86f6-b2ac-4d6f-853a-d95b97743319) |
 
 ## What was observed on a clean machine
 

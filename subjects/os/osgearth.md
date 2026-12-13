@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/osgearth
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 73 to 117 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 76 | 73 | 7 | 7 | [run](https://argusic.com/run/60593fda-7b3f-4dfa-90d8-c99b1ce04be0) |
-| 2 | timeout | none | n/a | 117 | 0 | 0 | [run](https://argusic.com/run/79dfc1ff-331e-4bc1-a12a-c130c6faaf59) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 76 | 73 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/60593fda-7b3f-4dfa-90d8-c99b1ce04be0) |
+| 2 | timeout | none | n/a | 117 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/79dfc1ff-331e-4bc1-a12a-c130c6faaf59) |
 
 ## What was observed on a clean machine
 

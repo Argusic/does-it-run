@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/tick-stock-panel
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 9.9 to 24 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 9.9 | 0 | 0 | [run](https://argusic.com/run/357b2b12-a42f-4867-8504-5e2552ee74af) |
-| 2 | pass | 100 | 10 | 10.7 | 1 | 1 | [run](https://argusic.com/run/45f0228b-84ba-4fb2-82c3-2208db45e503) |
-| 3 | pass | 100 | 3 | 24 | 3 | 3 | [run](https://argusic.com/run/a00f2e50-88ea-4083-910f-b0ec4306c816) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 9.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/357b2b12-a42f-4867-8504-5e2552ee74af) |
+| 2 | pass | 100 | 10 | 10.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/45f0228b-84ba-4fb2-82c3-2208db45e503) |
+| 3 | pass | 100 | 3 | 24 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a00f2e50-88ea-4083-910f-b0ec4306c816) |
 
 ## What was observed on a clean machine
 

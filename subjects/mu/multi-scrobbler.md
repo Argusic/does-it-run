@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/multi-scrobbler
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.2 to 8.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 4.2 | 1 | 1 | [run](https://argusic.com/run/e712b067-ee70-4361-b14a-15e294e54b5d) |
-| 2 | pass | 100 | 2.5 | 8.8 | 1 | 1 | [run](https://argusic.com/run/8570103e-8540-4b23-8651-0500dca2fed6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e712b067-ee70-4361-b14a-15e294e54b5d) |
+| 2 | pass | 100 | 2.5 | 8.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8570103e-8540-4b23-8651-0500dca2fed6) |
 
 ## What was observed on a clean machine
 

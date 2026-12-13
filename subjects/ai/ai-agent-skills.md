@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-agent-skills
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.8 to 19.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 13.8 | 3 | 3 | [run](https://argusic.com/run/a710de88-fae9-4927-a72f-dd9f84fc04cd) |
-| 2 | pass | 100 | 20 | 19.9 | 3 | 3 | [run](https://argusic.com/run/23a8a920-3118-4edf-978d-31e367af1b59) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 13.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a710de88-fae9-4927-a72f-dd9f84fc04cd) |
+| 2 | pass | 100 | 20 | 19.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/23a8a920-3118-4edf-978d-31e367af1b59) |
 
 ## What was observed on a clean machine
 

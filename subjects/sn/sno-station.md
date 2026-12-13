@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sno-station
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 12.1 to 15.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 28 | 15.1 | 6 | 6 | [run](https://argusic.com/run/98441262-1814-4b76-b289-5385f7023247) |
-| 2 | pass | 100 | 11 | 12.1 | 7 | 7 | [run](https://argusic.com/run/d57a3dc5-9517-45d0-b52d-d00a2fe4aac0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 28 | 15.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/98441262-1814-4b76-b289-5385f7023247) |
+| 2 | pass | 100 | 11 | 12.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/d57a3dc5-9517-45d0-b52d-d00a2fe4aac0) |
 
 ## What was observed on a clean machine
 

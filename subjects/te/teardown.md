@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/teardown
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.6 to 83.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 0.5 | 18.6 | 1 | 0 | [run](https://argusic.com/run/18aabdda-76b8-453b-afb3-3721d19965ae) |
-| 2 | pass | 100 | 3 | 83.9 | 2 | 2 | [run](https://argusic.com/run/552b595a-aaf7-4f70-aad8-5f8029e0cb49) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 0.5 | 18.6 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/18aabdda-76b8-453b-afb3-3721d19965ae) |
+| 2 | pass | 100 | 3 | 83.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/552b595a-aaf7-4f70-aad8-5f8029e0cb49) |
 
 ## What was observed on a clean machine
 

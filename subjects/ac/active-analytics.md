@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/active-analytics
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 18.9 to 18.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 19 | 18.9 | 5 | 5 | [run](https://argusic.com/run/80cc7df1-7756-4cde-ae0f-83e27880ec0c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 19 | 18.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/80cc7df1-7756-4cde-ae0f-83e27880ec0c) |
 
 ## What was observed on a clean machine
 

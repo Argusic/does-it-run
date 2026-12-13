@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lnxlink
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 2.2 to 6.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 6.9 | 3 | 3 | [run](https://argusic.com/run/1ead04c9-e02e-473b-9327-4c3e71aed0e7) |
-| 2 | fail | 20 | n/a | 2.2 | 0 | 0 | [run](https://argusic.com/run/29c681eb-3221-4b48-96e3-56a1511a4272) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 6.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1ead04c9-e02e-473b-9327-4c3e71aed0e7) |
+| 2 | fail | 20 | n/a | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/29c681eb-3221-4b48-96e3-56a1511a4272) |
 
 ## What was observed on a clean machine
 

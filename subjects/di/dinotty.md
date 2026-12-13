@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dinotty
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 12.4 to 13.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 13.5 | 0 | 0 | [run](https://argusic.com/run/7499f418-5dfd-48d7-b7a5-4a522f0d066f) |
-| 2 | pass | 100 | 7 | 12.4 | 3 | 3 | [run](https://argusic.com/run/2457a9c9-b5e8-4f27-a9c6-bd535e4b14d3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 13.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7499f418-5dfd-48d7-b7a5-4a522f0d066f) |
+| 2 | pass | 100 | 7 | 12.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2457a9c9-b5e8-4f27-a9c6-bd535e4b14d3) |
 
 ## What was observed on a clean machine
 

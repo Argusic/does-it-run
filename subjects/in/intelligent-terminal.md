@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/intelligent-terminal
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 17.5 to 32.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 28 | 17.5 | 4 | 0 | [run](https://argusic.com/run/5b0d2963-7fff-4bd5-b3c0-e77226a20098) |
-| 2 | fail | 50 | 38 | 32.2 | 7 | 7 | [run](https://argusic.com/run/1b7ea431-9b5c-41df-8225-913507ab57ca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 28 | 17.5 | 4 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5b0d2963-7fff-4bd5-b3c0-e77226a20098) |
+| 2 | fail | 50 | 38 | 32.2 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/1b7ea431-9b5c-41df-8225-913507ab57ca) |
 
 ## What was observed on a clean machine
 

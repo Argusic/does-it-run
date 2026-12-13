@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vim-anywhere
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.1 to 33.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.5 | 33.8 | 0 | 0 | [run](https://argusic.com/run/e41c649f-6c75-40e7-add2-8aa3839616b8) |
-| 2 | pass with mocks | 92 | 0.5 | 2.1 | 1 | 1 | [run](https://argusic.com/run/6778834c-4b7c-4d2d-89c4-880538730c7b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.5 | 33.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e41c649f-6c75-40e7-add2-8aa3839616b8) |
+| 2 | pass with mocks | 92 | 0.5 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6778834c-4b7c-4d2d-89c4-880538730c7b) |
 
 ## What was observed on a clean machine
 

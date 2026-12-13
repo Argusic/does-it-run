@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gemini-skill
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.1 to 8.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 8.9 | 1 | 1 | [run](https://argusic.com/run/00533f2a-3ba6-4975-80c8-3366305425f1) |
-| 2 | pass with mocks | 92 | 0.5 | 4.1 | 1 | 1 | [run](https://argusic.com/run/2bf02c02-21ee-4cb0-a849-f279932a0043) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 8.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/00533f2a-3ba6-4975-80c8-3366305425f1) |
+| 2 | pass with mocks | 92 | 0.5 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2bf02c02-21ee-4cb0-a849-f279932a0043) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-textarea-code-editor
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2 to 2.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 2 | 0 | 0 | [run](https://argusic.com/run/167172f9-29f2-4169-afd2-ecff4152ead4) |
-| 2 | pass | 100 | 1 | 2.4 | 0 | 0 | [run](https://argusic.com/run/fa1addd7-c960-4a8f-8728-074e0c46010f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/167172f9-29f2-4169-afd2-ecff4152ead4) |
+| 2 | pass | 100 | 1 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fa1addd7-c960-4a8f-8728-074e0c46010f) |
 
 ## What was observed on a clean machine
 

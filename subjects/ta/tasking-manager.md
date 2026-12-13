@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tasking-manager
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 19.3 to 26.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 60 | 26.1 | 3 | 3 | [run](https://argusic.com/run/08fd4ac3-1a34-4eec-90ac-0a78555cd9d5) |
-| 2 | pass | 100 | 25 | 19.3 | 7 | 7 | [run](https://argusic.com/run/9d5fb653-ea34-406e-af35-f0086b686b71) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 60 | 26.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/08fd4ac3-1a34-4eec-90ac-0a78555cd9d5) |
+| 2 | pass | 100 | 25 | 19.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/9d5fb653-ea34-406e-af35-f0086b686b71) |
 
 ## What was observed on a clean machine
 

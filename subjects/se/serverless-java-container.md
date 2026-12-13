@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/serverless-java-container
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.1 to 13.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.5 | 13.1 | 0 | 0 | [run](https://argusic.com/run/da6e0207-b65d-4e47-9702-cd3e173fd517) |
-| 2 | pass | 100 | 26 | 13.8 | 2 | 2 | [run](https://argusic.com/run/8d6b2eb7-6e75-4ac7-b4eb-7bdd2506920d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.5 | 13.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/da6e0207-b65d-4e47-9702-cd3e173fd517) |
+| 2 | pass | 100 | 26 | 13.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8d6b2eb7-6e75-4ac7-b4eb-7bdd2506920d) |
 
 ## What was observed on a clean machine
 

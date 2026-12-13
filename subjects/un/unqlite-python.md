@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/unqlite-python
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.6 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.25 | 2.6 | 1 | 1 | [run](https://argusic.com/run/e30bb5f1-f4ba-45af-be3b-6b9515cbcc19) |
-| 2 | pass | 100 | 2.5 | 7 | 3 | 3 | [run](https://argusic.com/run/fce5d3d9-adef-4a3f-bc11-85636b1aaeb9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.25 | 2.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e30bb5f1-f4ba-45af-be3b-6b9515cbcc19) |
+| 2 | pass | 100 | 2.5 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fce5d3d9-adef-4a3f-bc11-85636b1aaeb9) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pinky
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13.3 to 13.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 13.3 | 1 | 1 | [run](https://argusic.com/run/089cd609-cf0f-4e0c-82cb-eddc437ff353) |
-| 2 | pass with mocks | 92 | 13 | 13.3 | 1 | 1 | [run](https://argusic.com/run/977cfd1e-f81f-4188-9abd-20224eef72f7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.5 | 13.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/089cd609-cf0f-4e0c-82cb-eddc437ff353) |
+| 2 | pass with mocks | 92 | 13 | 13.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/977cfd1e-f81f-4188-9abd-20224eef72f7) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/solomd
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 13.7 to 16.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 88 | 11 | 16.2 | 5 | 4 | [run](https://argusic.com/run/f046e893-8c0b-4d4c-be7d-6d8dca889462) |
-| 2 | pass | 96 | 8 | 13.7 | 5 | 4 | [run](https://argusic.com/run/e50a22f1-068e-46b6-9661-0cad3de1087a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 88 | 11 | 16.2 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f046e893-8c0b-4d4c-be7d-6d8dca889462) |
+| 2 | pass | 96 | 8 | 13.7 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e50a22f1-068e-46b6-9661-0cad3de1087a) |
 
 ## What was observed on a clean machine
 

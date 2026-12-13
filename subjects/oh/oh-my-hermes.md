@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/oh-my-hermes
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 26 to 59.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 26 | 1 | 1 | [run](https://argusic.com/run/8858cf3d-fe99-41bd-9f84-18a327410264) |
-| 2 | pass with mocks | 92 | 2.5 | 59.3 | 1 | 1 | [run](https://argusic.com/run/a1ce756a-52a3-40fb-94fe-0c468ab4ba74) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 26 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8858cf3d-fe99-41bd-9f84-18a327410264) |
+| 2 | pass with mocks | 92 | 2.5 | 59.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a1ce756a-52a3-40fb-94fe-0c468ab4ba74) |
 
 ## What was observed on a clean machine
 

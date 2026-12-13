@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/radian
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 29.5 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/dd3014f5-f748-4dfa-970e-c4fa84d588d8) |
-| 2 | pass with mocks | 92 | 28 | 29.5 | 5 | 5 | [run](https://argusic.com/run/4e59d8a0-22a1-4bca-ac6a-b1b4f6f005ce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/dd3014f5-f748-4dfa-970e-c4fa84d588d8) |
+| 2 | pass with mocks | 92 | 28 | 29.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/4e59d8a0-22a1-4bca-ac6a-b1b4f6f005ce) |
 
 ## What was observed on a clean machine
 

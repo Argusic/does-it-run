@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-youtube-editor
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.8 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 6.1 | 0 | 0 | [run](https://argusic.com/run/753aad5c-1bb8-419d-bb7b-eed1158d2af6) |
-| 2 | pass | 100 | 12 | 2.8 | 0 | 0 | [run](https://argusic.com/run/5f2b9fe9-1979-4d75-b83b-b88e12d78556) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.5 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/753aad5c-1bb8-419d-bb7b-eed1158d2af6) |
+| 2 | pass | 100 | 12 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5f2b9fe9-1979-4d75-b83b-b88e12d78556) |
 
 ## What was observed on a clean machine
 

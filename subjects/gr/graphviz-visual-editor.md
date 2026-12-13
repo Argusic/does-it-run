@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/graphviz-visual-editor
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.5 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.5 | 0 | 0 | [run](https://argusic.com/run/ee9fc61d-d477-4138-ba0b-3d4c4b8c9895) |
-| 2 | pass | 100 | 1 | 8.1 | 0 | 0 | [run](https://argusic.com/run/d231ed35-bbfd-4134-bf56-0e650e0782c5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ee9fc61d-d477-4138-ba0b-3d4c4b8c9895) |
+| 2 | pass | 100 | 1 | 8.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d231ed35-bbfd-4134-bf56-0e650e0782c5) |
 
 ## What was observed on a clean machine
 

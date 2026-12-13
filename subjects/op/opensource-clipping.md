@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opensource-clipping
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.3 to 21 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 21 | 3 | 3 | [run](https://argusic.com/run/3d1988c6-5969-4209-9c92-f5977fc4fdb6) |
-| 2 | pass | 100 | 15 | 5.3 | 0 | 0 | [run](https://argusic.com/run/6ffeb5e2-b321-40cd-8ef7-5a48974528a8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 21 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3d1988c6-5969-4209-9c92-f5977fc4fdb6) |
+| 2 | pass | 100 | 15 | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ffeb5e2-b321-40cd-8ef7-5a48974528a8) |
 
 ## What was observed on a clean machine
 

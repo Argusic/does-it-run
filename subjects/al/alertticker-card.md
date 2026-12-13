@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/alertticker-card
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 5.8 to 6.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 30 | 5 | 6.2 | 1 | 0 | [run](https://argusic.com/run/9a21d5a2-37e4-46a4-8030-8e60dc877f77) |
-| 2 | pass with mocks | 92 | 1 | 5.8 | 0 | 0 | [run](https://argusic.com/run/a3da118e-d3c5-4ca1-b4c7-2b4e5c484610) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 30 | 5 | 6.2 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9a21d5a2-37e4-46a4-8030-8e60dc877f77) |
+| 2 | pass with mocks | 92 | 1 | 5.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a3da118e-d3c5-4ca1-b4c7-2b4e5c484610) |
 
 ## What was observed on a clean machine
 

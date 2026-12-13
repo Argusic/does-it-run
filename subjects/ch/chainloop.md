@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chainloop
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 14.8 to 16.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 60 | 7.6 | 14.8 | 1 | 0 | [run](https://argusic.com/run/9e422173-8b9a-48bd-b0cf-a16d0b107de1) |
-| 2 | pass with mocks | 82 | 17 | 16.4 | 2 | 1 | [run](https://argusic.com/run/64ce8656-d0f4-43b4-82ee-5aa0f32ce71e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 60 | 7.6 | 14.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9e422173-8b9a-48bd-b0cf-a16d0b107de1) |
+| 2 | pass with mocks | 82 | 17 | 16.4 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/64ce8656-d0f4-43b4-82ee-5aa0f32ce71e) |
 
 ## What was observed on a clean machine
 

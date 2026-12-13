@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pi-agent-browser-native
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 38.5 to 84.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3.5 | 84.2 | 1 | 1 | [run](https://argusic.com/run/bc12e461-044c-4701-acd4-2b7b7d1ae4cc) |
-| 2 | pass with mocks | 92 | 3 | 38.5 | 2 | 2 | [run](https://argusic.com/run/f1b85f29-18c4-480c-b9ff-d44c8240e543) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3.5 | 84.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bc12e461-044c-4701-acd4-2b7b7d1ae4cc) |
+| 2 | pass with mocks | 92 | 3 | 38.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f1b85f29-18c4-480c-b9ff-d44c8240e543) |
 
 ## What was observed on a clean machine
 

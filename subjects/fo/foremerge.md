@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/foremerge
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2.6 to 3.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 3.5 | 0 | 0 | [run](https://argusic.com/run/913aa6c8-7dbf-4591-b3e0-4307c172eb01) |
-| 2 | pass | 100 | 6 | 2.6 | 0 | 0 | [run](https://argusic.com/run/57141c2f-d61a-4e48-ad25-aeeccc9d65e0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/913aa6c8-7dbf-4591-b3e0-4307c172eb01) |
+| 2 | pass | 100 | 6 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/57141c2f-d61a-4e48-ad25-aeeccc9d65e0) |
 
 ## What was observed on a clean machine
 

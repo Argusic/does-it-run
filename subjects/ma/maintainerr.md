@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/maintainerr
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 12.4 to 82.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 82.7 | 4 | 4 | [run](https://argusic.com/run/13ea4ae7-fcb9-4ff0-944d-ef17a66b033a) |
-| 2 | pass | 100 | 12 | 12.4 | 3 | 3 | [run](https://argusic.com/run/6a0116ba-555f-41e4-a857-3a069922bd0c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 82.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/13ea4ae7-fcb9-4ff0-944d-ef17a66b033a) |
+| 2 | pass | 100 | 12 | 12.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6a0116ba-555f-41e4-a857-3a069922bd0c) |
 
 ## What was observed on a clean machine
 

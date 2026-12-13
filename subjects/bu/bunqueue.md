@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bunqueue
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 36.7 to 51.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 36.7 | 0 | 0 | [run](https://argusic.com/run/51bdc038-7ba0-4f88-ba32-3690e77c3905) |
-| 2 | pass | 100 | 3 | 51.1 | 2 | 2 | [run](https://argusic.com/run/b7374eef-8cc7-4e4c-b012-94e140406751) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 36.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/51bdc038-7ba0-4f88-ba32-3690e77c3905) |
+| 2 | pass | 100 | 3 | 51.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b7374eef-8cc7-4e4c-b012-94e140406751) |
 
 ## What was observed on a clean machine
 

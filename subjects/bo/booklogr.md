@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/booklogr
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.4 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 10.6 | 3 | 3 | [run](https://argusic.com/run/69e284c6-2934-461e-8d6a-45337699077f) |
-| 2 | pass | 100 | 9 | 10.4 | 3 | 3 | [run](https://argusic.com/run/ad3a4fed-dfe2-4d63-90b0-8461d390dc6d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 10.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/69e284c6-2934-461e-8d6a-45337699077f) |
+| 2 | pass | 100 | 9 | 10.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ad3a4fed-dfe2-4d63-90b0-8461d390dc6d) |
 
 ## What was observed on a clean machine
 

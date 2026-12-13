@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/songloft
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.4 to 15.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 13.4 | 3 | 3 | [run](https://argusic.com/run/911ad28a-73f2-4f45-a9c8-7a048e763ef0) |
-| 2 | pass | 100 | 12 | 15.7 | 1 | 1 | [run](https://argusic.com/run/a57bf5b1-ad0d-4257-be3f-cc41bd122741) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 13.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/911ad28a-73f2-4f45-a9c8-7a048e763ef0) |
+| 2 | pass | 100 | 12 | 15.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a57bf5b1-ad0d-4257-be3f-cc41bd122741) |
 
 ## What was observed on a clean machine
 

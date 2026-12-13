@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spring-cloud-stream
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 26.9 to 61.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 61 | 61.9 | 4 | 4 | [run](https://argusic.com/run/6e68a156-d82c-4dbe-bf84-d389af0965cd) |
-| 2 | pass with mocks | 92 | 3 | 26.9 | 2 | 2 | [run](https://argusic.com/run/d0afb13b-8f44-4e86-900c-2935d8d56fb2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 61 | 61.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6e68a156-d82c-4dbe-bf84-d389af0965cd) |
+| 2 | pass with mocks | 92 | 3 | 26.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d0afb13b-8f44-4e86-900c-2935d8d56fb2) |
 
 ## What was observed on a clean machine
 

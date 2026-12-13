@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/celerity-panel
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.8 to 10.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 10.8 | 0 | 0 | [run](https://argusic.com/run/6ae54c05-32dc-4f86-b23d-a421a345d6d9) |
-| 2 | pass with mocks | 92 | 7 | 6.8 | 3 | 3 | [run](https://argusic.com/run/8121b606-bcea-444e-a139-d12ef52cec2b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 10.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ae54c05-32dc-4f86-b23d-a421a345d6d9) |
+| 2 | pass with mocks | 92 | 7 | 6.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8121b606-bcea-444e-a139-d12ef52cec2b) |
 
 ## What was observed on a clean machine
 

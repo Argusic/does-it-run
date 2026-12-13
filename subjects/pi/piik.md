@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/TNTcraftHIM/Piik, licensed MIT, written in TypeScript.
+Project: https://github.com/TNTcraftHIM/Piik, licensed MIT, written in Rust.
 
 Evidence and recordings: https://argusic.com/subject/piik
 
@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/piik
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.2 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 7.2 | 3 | 3 | [run](https://argusic.com/run/55cbde01-1432-4d89-8e2e-41348217ad4d) |
-| 2 | pass | 100 | 8 | 12.3 | 3 | 3 | [run](https://argusic.com/run/02aea0ba-d96f-48fa-bde1-91ca1fe18338) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 7.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/55cbde01-1432-4d89-8e2e-41348217ad4d) |
+| 2 | pass | 100 | 8 | 12.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/02aea0ba-d96f-48fa-bde1-91ca1fe18338) |
 
 ## What was observed on a clean machine
 

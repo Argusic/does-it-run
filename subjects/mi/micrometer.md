@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/micrometer
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 29.9 to 83.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 83.7 | 0 | 0 | [run](https://argusic.com/run/2d5eba56-cbaa-469a-8f60-785af52a01fb) |
-| 2 | pass | 88 | 32 | 29.9 | 5 | 2 | [run](https://argusic.com/run/be9b6d85-f61e-414b-ad33-5337b1eabbef) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 83.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2d5eba56-cbaa-469a-8f60-785af52a01fb) |
+| 2 | pass | 88 | 32 | 29.9 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/be9b6d85-f61e-414b-ad33-5337b1eabbef) |
 
 ## What was observed on a clean machine
 

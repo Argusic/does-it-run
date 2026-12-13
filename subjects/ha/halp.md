@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/halp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 10 | 2 | 2 | [run](https://argusic.com/run/bec57fc3-bb2e-40b9-a45d-a62e27edd19e) |
-| 2 | pass | 100 | 10 | 10.6 | 1 | 1 | [run](https://argusic.com/run/bc2b8897-1ae0-4b8c-bd9b-1fd77c740fa7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 10 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bec57fc3-bb2e-40b9-a45d-a62e27edd19e) |
+| 2 | pass | 100 | 10 | 10.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bc2b8897-1ae0-4b8c-bd9b-1fd77c740fa7) |
 
 ## What was observed on a clean machine
 

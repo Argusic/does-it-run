@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/voxcity
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 15.2 to 19.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 15.2 | 0 | 0 | [run](https://argusic.com/run/62929487-aa0b-4296-ad6c-c2909e7f519f) |
-| 2 | pass | 100 | 6 | 19.2 | 3 | 3 | [run](https://argusic.com/run/84a7dbad-c172-4c24-863e-7e06e0196bcc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 15.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/62929487-aa0b-4296-ad6c-c2909e7f519f) |
+| 2 | pass | 100 | 6 | 19.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/84a7dbad-c172-4c24-863e-7e06e0196bcc) |
 
 ## What was observed on a clean machine
 

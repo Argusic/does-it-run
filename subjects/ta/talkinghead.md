@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/talkinghead
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 0.7 to 13.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 13.8 | 4 | 4 | [run](https://argusic.com/run/4d5be63d-53d6-4765-96b1-10e025e5c9b6) |
-| 2 | fail | 20 | n/a | 0.7 | 0 | 0 | [run](https://argusic.com/run/89aac994-f717-466e-8c57-28f98681ee00) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 13.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4d5be63d-53d6-4765-96b1-10e025e5c9b6) |
+| 2 | fail | 20 | n/a | 0.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/89aac994-f717-466e-8c57-28f98681ee00) |
 
 ## What was observed on a clean machine
 

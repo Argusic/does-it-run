@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ecommerce-codeigniter-boots
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 18.2 to 18.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 18.2 | 6 | 6 | [run](https://argusic.com/run/5f5aa31e-bd26-4e6e-b4a0-3a86a01a8bc4) |
-| 2 | pass with mocks | 92 | 7 | 18.6 | 2 | 2 | [run](https://argusic.com/run/c73f57a2-c804-4a0b-bb29-815112f37b92) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 18.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/5f5aa31e-bd26-4e6e-b4a0-3a86a01a8bc4) |
+| 2 | pass with mocks | 92 | 7 | 18.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c73f57a2-c804-4a0b-bb29-815112f37b92) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/music-dl
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 26.7 to 36.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 6 | 36.3 | 3 | 3 | [run](https://argusic.com/run/aa6f6687-2f8c-4257-8b43-826eaa6e9c33) |
-| 2 | pass | 100 | 62 | 26.7 | 5 | 5 | [run](https://argusic.com/run/42e5344e-16e2-402e-a08a-36a784b1ddaf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 6 | 36.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/aa6f6687-2f8c-4257-8b43-826eaa6e9c33) |
+| 2 | pass | 100 | 62 | 26.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/42e5344e-16e2-402e-a08a-36a784b1ddaf) |
 
 ## What was observed on a clean machine
 

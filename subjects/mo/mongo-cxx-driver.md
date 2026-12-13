@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mongo-cxx-driver
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.7 to 16.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 40 | 16.1 | 1 | 1 | [run](https://argusic.com/run/3d598788-817f-4c31-b4ae-ca7ed466e1d7) |
-| 2 | pass | 100 | 12 | 8.7 | 1 | 1 | [run](https://argusic.com/run/99e902c3-01fc-4a1e-8198-ca2b16300b9b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 40 | 16.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3d598788-817f-4c31-b4ae-ca7ed466e1d7) |
+| 2 | pass | 100 | 12 | 8.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/99e902c3-01fc-4a1e-8198-ca2b16300b9b) |
 
 ## What was observed on a clean machine
 

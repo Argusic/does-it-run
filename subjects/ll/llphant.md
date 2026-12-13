@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/llphant
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.5 to 6.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6.3 | 2 | 2 | [run](https://argusic.com/run/890d74b8-79dd-47bd-8e2e-c0266be43244) |
-| 2 | pass | 100 | 2.5 | 4.5 | 4 | 4 | [run](https://argusic.com/run/9ce69c9c-4af6-45dc-bbcd-58ea90f9de1a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 6.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/890d74b8-79dd-47bd-8e2e-c0266be43244) |
+| 2 | pass | 100 | 2.5 | 4.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9ce69c9c-4af6-45dc-bbcd-58ea90f9de1a) |
 
 ## What was observed on a clean machine
 

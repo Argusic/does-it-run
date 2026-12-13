@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cubrid
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 8.7 to 73.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 72 | 73.3 | 11 | 11 | [run](https://argusic.com/run/ec60745d-5320-4ac0-9dc9-e37ffb3e7f4b) |
-| 2 | fail | 20 | n/a | 8.7 | 0 | 0 | [run](https://argusic.com/run/a65fbbb4-c5b4-4e7b-ac0f-b631cdd61070) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 72 | 73.3 | 11 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/ec60745d-5320-4ac0-9dc9-e37ffb3e7f4b) |
+| 2 | fail | 20 | n/a | 8.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a65fbbb4-c5b4-4e7b-ac0f-b631cdd61070) |
 
 ## What was observed on a clean machine
 

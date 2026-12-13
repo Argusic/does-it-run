@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/melonjs
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 28.7 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/1e0f17fe-6fe3-40ac-a436-0d79e63ad242) |
-| 2 | fail | 35.71 | 3 | 28.7 | 7 | 2 | [run](https://argusic.com/run/3f185778-0859-4add-a337-ed0abee71e83) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1e0f17fe-6fe3-40ac-a436-0d79e63ad242) |
+| 2 | fail | 35.71 | 3 | 28.7 | 7 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3f185778-0859-4add-a337-ed0abee71e83) |
 
 ## What was observed on a clean machine
 

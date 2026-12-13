@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/orcareplay
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.3 to 22.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 16.3 | 2 | 2 | [run](https://argusic.com/run/e8b019f5-c0cb-49cc-bfc9-f7b321812253) |
-| 2 | pass | 100 | 2 | 22.5 | 1 | 1 | [run](https://argusic.com/run/42d74e87-29a6-4313-a582-1c53122a13ff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 16.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e8b019f5-c0cb-49cc-bfc9-f7b321812253) |
+| 2 | pass | 100 | 2 | 22.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/42d74e87-29a6-4313-a582-1c53122a13ff) |
 
 ## What was observed on a clean machine
 

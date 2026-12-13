@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/imdb-scout-mod
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 16.9 to 47 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 88.67 | 30 | 47 | 6 | 5 | [run](https://argusic.com/run/ffac102d-5c5e-4b08-9350-95fa3d4a6848) |
-| 2 | pass with mocks | 92 | 4 | 16.9 | 4 | 4 | [run](https://argusic.com/run/72a95c17-d81e-467a-95e3-3e7cfa5d6fa8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 88.67 | 30 | 47 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ffac102d-5c5e-4b08-9350-95fa3d4a6848) |
+| 2 | pass with mocks | 92 | 4 | 16.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/72a95c17-d81e-467a-95e3-3e7cfa5d6fa8) |
 
 ## What was observed on a clean machine
 

@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/go-git
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 27.6 to 27.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 31 | 27.6 | 6 | 6 | [run](https://argusic.com/run/b450fb48-0822-409b-b2fb-f4ff9b59df54) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 31 | 27.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/b450fb48-0822-409b-b2fb-f4ff9b59df54) |
 
 ## What was observed on a clean machine
 

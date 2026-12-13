@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/comfyui-custom-nodes-alekpe
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 7.5 to 34.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8.5 | 34.3 | 0 | 0 | [run](https://argusic.com/run/51eda285-d42d-4707-9e0b-fb322fd6625a) |
-| 2 | fail | 20 | n/a | 7.5 | 0 | 0 | [run](https://argusic.com/run/7fb42ada-2fa4-48ad-9756-16c8cd57daf5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8.5 | 34.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/51eda285-d42d-4707-9e0b-fb322fd6625a) |
+| 2 | fail | 20 | n/a | 7.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7fb42ada-2fa4-48ad-9756-16c8cd57daf5) |
 
 ## What was observed on a clean machine
 

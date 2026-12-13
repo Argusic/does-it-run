@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/thinkrail
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 17.7 to 17.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 17.9 | 0 | 0 | [run](https://argusic.com/run/03f79cb3-e366-4ae1-a42e-4259416ec981) |
-| 2 | pass | 100 | 17 | 17.7 | 2 | 2 | [run](https://argusic.com/run/486d1b8b-d006-4fe9-809d-63828aefdbcc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 17.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/03f79cb3-e366-4ae1-a42e-4259416ec981) |
+| 2 | pass | 100 | 17 | 17.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/486d1b8b-d006-4fe9-809d-63828aefdbcc) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/olla
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 5.9 to 7.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 5.9 | 1 | 1 | [run](https://argusic.com/run/43473baf-2355-4452-ba8f-48aaa5cfd719) |
-| 2 | pass with mocks | 92 | 6 | 7.9 | 2 | 2 | [run](https://argusic.com/run/d8778fbd-191c-46b9-840d-5c805eabef19) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 5.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/43473baf-2355-4452-ba8f-48aaa5cfd719) |
+| 2 | pass with mocks | 92 | 6 | 7.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d8778fbd-191c-46b9-840d-5c805eabef19) |
 
 ## What was observed on a clean machine
 

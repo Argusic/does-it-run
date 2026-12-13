@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vibevoice-comfyui
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.6 to 21.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.12 | 21.9 | 0 | 0 | [run](https://argusic.com/run/d17e1bcf-54a0-43bf-a82b-84ce506f93a4) |
-| 2 | pass with mocks | 92 | 5 | 7.6 | 2 | 2 | [run](https://argusic.com/run/1130017c-8f12-4b56-90e0-d60773085a14) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.12 | 21.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d17e1bcf-54a0-43bf-a82b-84ce506f93a4) |
+| 2 | pass with mocks | 92 | 5 | 7.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1130017c-8f12-4b56-90e0-d60773085a14) |
 
 ## What was observed on a clean machine
 

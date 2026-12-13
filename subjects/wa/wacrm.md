@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wacrm
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5 to 26.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 84 | 4.5 | 26.2 | 5 | 3 | [run](https://argusic.com/run/5626b65d-305f-4013-9887-ba6db8e1c725) |
-| 2 | pass | 100 | 5 | 5 | 4 | 4 | [run](https://argusic.com/run/87c57ccb-2fa0-4f01-8b83-08d35b66f751) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 84 | 4.5 | 26.2 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5626b65d-305f-4013-9887-ba6db8e1c725) |
+| 2 | pass | 100 | 5 | 5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/87c57ccb-2fa0-4f01-8b83-08d35b66f751) |
 
 ## What was observed on a clean machine
 

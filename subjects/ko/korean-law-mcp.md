@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/korean-law-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.6 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 2.6 | 0 | 0 | [run](https://argusic.com/run/76b01a92-b369-45f3-ba60-47f776acefb2) |
-| 2 | pass | 100 | 3 | 2.9 | 0 | 0 | [run](https://argusic.com/run/6bd835f5-94ed-4f5d-9456-b42acc277b7f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/76b01a92-b369-45f3-ba60-47f776acefb2) |
+| 2 | pass | 100 | 3 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6bd835f5-94ed-4f5d-9456-b42acc277b7f) |
 
 ## What was observed on a clean machine
 

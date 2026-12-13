@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ecommerce-template
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 12.8 to 13.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.25 | 13.8 | 1 | 1 | [run](https://argusic.com/run/a5775c28-d9ea-4a25-9c28-fc7640550c5f) |
-| 2 | pass with mocks | 92 | 12 | 12.8 | 2 | 2 | [run](https://argusic.com/run/1902eb20-d9fa-4569-8b30-c3d448562672) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.25 | 13.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a5775c28-d9ea-4a25-9c28-fc7640550c5f) |
+| 2 | pass with mocks | 92 | 12 | 12.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1902eb20-d9fa-4569-8b30-c3d448562672) |
 
 ## What was observed on a clean machine
 

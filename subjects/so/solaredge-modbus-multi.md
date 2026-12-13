@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/solaredge-modbus-multi
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 8.7 to 9.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 8.7 | 4 | 4 | [run](https://argusic.com/run/8c945cf8-9e18-48ef-9f7c-4d2b72cc08e7) |
-| 2 | fail | 20 | n/a | 9.9 | 0 | 0 | [run](https://argusic.com/run/e131959b-ec28-429b-a2a1-822238354c49) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 8.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8c945cf8-9e18-48ef-9f7c-4d2b72cc08e7) |
+| 2 | fail | 20 | n/a | 9.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e131959b-ec28-429b-a2a1-822238354c49) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/solidus
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 40.6 to 42.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 28 | 42.3 | 7 | 7 | [run](https://argusic.com/run/f99edfd9-8716-4ad6-9975-f91a1f661bd4) |
-| 2 | pass | 100 | 37 | 40.6 | 4 | 4 | [run](https://argusic.com/run/7d03409d-70da-4582-9a33-069158414f60) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 28 | 42.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/f99edfd9-8716-4ad6-9975-f91a1f661bd4) |
+| 2 | pass | 100 | 37 | 40.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7d03409d-70da-4582-9a33-069158414f60) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ruia
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.2 to 22 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 37 | 22 | 7 | 7 | [run](https://argusic.com/run/497caf06-acdd-484e-9689-fa826c3308ee) |
-| 2 | pass | 100 | 8 | 12.2 | 4 | 4 | [run](https://argusic.com/run/02927233-db41-4c19-a73d-d7555303effa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 37 | 22 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/497caf06-acdd-484e-9689-fa826c3308ee) |
+| 2 | pass | 100 | 8 | 12.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/02927233-db41-4c19-a73d-d7555303effa) |
 
 ## What was observed on a clean machine
 

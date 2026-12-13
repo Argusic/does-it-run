@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/onenote
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.8 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 0.4 | 3.8 | 2 | 1 | [run](https://argusic.com/run/d9eea3b7-f2c5-41d5-8450-7f280f516020) |
-| 2 | pass with mocks | 92 | 7 | 7 | 3 | 3 | [run](https://argusic.com/run/a8fdd1c4-556c-4663-9bb9-8d2a30bbd079) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 0.4 | 3.8 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d9eea3b7-f2c5-41d5-8450-7f280f516020) |
+| 2 | pass with mocks | 92 | 7 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a8fdd1c4-556c-4663-9bb9-8d2a30bbd079) |
 
 ## What was observed on a clean machine
 

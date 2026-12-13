@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/node-vault
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.1 to 3.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 3.6 | 0 | 0 | [run](https://argusic.com/run/c327fefd-49a1-4b27-875e-205e3cc18c6f) |
-| 2 | pass with mocks | 92 | 0.08 | 1.1 | 1 | 1 | [run](https://argusic.com/run/489beb08-9296-41b1-b22b-297afd320244) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c327fefd-49a1-4b27-875e-205e3cc18c6f) |
+| 2 | pass with mocks | 92 | 0.08 | 1.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/489beb08-9296-41b1-b22b-297afd320244) |
 
 ## What was observed on a clean machine
 

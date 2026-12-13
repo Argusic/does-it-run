@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openfic
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11 to 11.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 11 | 3 | 3 | [run](https://argusic.com/run/93519279-259e-464d-a9d3-95dcb47dd1ee) |
-| 2 | pass | 100 | 5 | 11.6 | 2 | 2 | [run](https://argusic.com/run/2930bbd7-b895-4c4c-802b-6936aa32dec5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 11 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/93519279-259e-464d-a9d3-95dcb47dd1ee) |
+| 2 | pass | 100 | 5 | 11.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2930bbd7-b895-4c4c-802b-6936aa32dec5) |
 
 ## What was observed on a clean machine
 

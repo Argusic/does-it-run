@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ranobe
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 6.9 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 6 | 6.9 | 1 | 1 | [run](https://argusic.com/run/99dc860e-e29d-4784-8e35-4ba5a3d8ffe6) |
-| 2 | fail | 80 | 7 | 8.5 | 2 | 2 | [run](https://argusic.com/run/5ec8e8d2-44f8-470e-b8c4-c7c0d5447583) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 6 | 6.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/99dc860e-e29d-4784-8e35-4ba5a3d8ffe6) |
+| 2 | fail | 80 | 7 | 8.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5ec8e8d2-44f8-470e-b8c4-c7c0d5447583) |
 
 ## What was observed on a clean machine
 

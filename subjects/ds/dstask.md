@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dstask
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 3.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 3.8 | 0 | 0 | [run](https://argusic.com/run/7a8d92b8-c05b-461c-931f-4a8ee41622dd) |
-| 2 | pass | 100 | 4.5 | 1.8 | 1 | 1 | [run](https://argusic.com/run/f074c53b-d85b-48bf-86d5-59d755833353) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7a8d92b8-c05b-461c-931f-4a8ee41622dd) |
+| 2 | pass | 100 | 4.5 | 1.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f074c53b-d85b-48bf-86d5-59d755833353) |
 
 ## What was observed on a clean machine
 

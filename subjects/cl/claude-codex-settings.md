@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-codex-settings
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 3 | 3 | 3 | [run](https://argusic.com/run/b648739b-1df7-4085-973b-093f0c08acdb) |
-| 2 | pass | 100 | 24 | 4.6 | 4 | 4 | [run](https://argusic.com/run/c24701a0-e9b1-4a6f-b475-ccf103478a33) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b648739b-1df7-4085-973b-093f0c08acdb) |
+| 2 | pass | 100 | 24 | 4.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c24701a0-e9b1-4a6f-b475-ccf103478a33) |
 
 ## What was observed on a clean machine
 

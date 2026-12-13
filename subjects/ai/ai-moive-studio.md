@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-moive-studio
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 15.2 to 21.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.8 | 21.9 | 5 | 5 | [run](https://argusic.com/run/3b920d5a-07fe-4be4-b8bd-ac56965ab347) |
-| 2 | pass with mocks | 92 | 63 | 15.2 | 3 | 3 | [run](https://argusic.com/run/cdbfdb84-4d6d-4cac-9703-32f997390497) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.8 | 21.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3b920d5a-07fe-4be4-b8bd-ac56965ab347) |
+| 2 | pass with mocks | 92 | 63 | 15.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cdbfdb84-4d6d-4cac-9703-32f997390497) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/textbringer
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 13.4 to 55.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 57 | 55.4 | 3 | 3 | [run](https://argusic.com/run/770f9827-f2d8-4a85-9dcd-cfe2f109102a) |
-| 2 | fail | 20 | n/a | 13.4 | 0 | 0 | [run](https://argusic.com/run/003fc81b-dbc5-410d-bd21-015adf2a3077) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 57 | 55.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/770f9827-f2d8-4a85-9dcd-cfe2f109102a) |
+| 2 | fail | 20 | n/a | 13.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/003fc81b-dbc5-410d-bd21-015adf2a3077) |
 
 ## What was observed on a clean machine
 

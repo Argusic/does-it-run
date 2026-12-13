@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/learn-claude-code
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 5.1 to 5.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 5 | 5.8 | 3 | 3 | [run](https://argusic.com/run/f4f4cfec-0771-4852-a578-3f3031cb628f) |
-| 2 | pass | 100 | 3 | 5.9 | 1 | 1 | [run](https://argusic.com/run/a29c0c6f-0e75-435f-9236-4418de14980d) |
-| 3 | pass with mocks | 92 | 0 | 5.1 | 0 | 0 | [run](https://argusic.com/run/26e4e234-ea63-445a-bcc7-e5b58b1172fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 5 | 5.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f4f4cfec-0771-4852-a578-3f3031cb628f) |
+| 2 | pass | 100 | 3 | 5.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a29c0c6f-0e75-435f-9236-4418de14980d) |
+| 3 | pass with mocks | 92 | 0 | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/26e4e234-ea63-445a-bcc7-e5b58b1172fe) |
 
 ## What was observed on a clean machine
 

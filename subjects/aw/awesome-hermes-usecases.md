@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/awesome-hermes-usecases
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.9 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 12.3 | 4 | 4 | [run](https://argusic.com/run/6e328073-e346-43f4-9b9e-ab750739c18f) |
-| 2 | pass | 100 | 2.3 | 8.9 | 2 | 2 | [run](https://argusic.com/run/9cf35812-6229-4d8a-9cf8-ad0cd15481dc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 12.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6e328073-e346-43f4-9b9e-ab750739c18f) |
+| 2 | pass | 100 | 2.3 | 8.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9cf35812-6229-4d8a-9cf8-ad0cd15481dc) |
 
 ## What was observed on a clean machine
 

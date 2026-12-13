@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/theia-ide
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.4 to 15.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 15.3 | 3 | 3 | [run](https://argusic.com/run/0c76578a-f98a-4c95-84ad-1af32ad54f7b) |
-| 2 | pass with mocks | 92 | 8 | 8.4 | 5 | 5 | [run](https://argusic.com/run/6118e028-60db-4028-a820-a9f9eb8dd937) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 15.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0c76578a-f98a-4c95-84ad-1af32ad54f7b) |
+| 2 | pass with mocks | 92 | 8 | 8.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6118e028-60db-4028-a820-a9f9eb8dd937) |
 
 ## What was observed on a clean machine
 

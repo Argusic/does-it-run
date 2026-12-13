@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scrapegraph-ai
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 8.5 to 45.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 8.5 | 0 | 0 | [run](https://argusic.com/run/b63c13c7-8cf6-44a7-9961-32be88d6ccad) |
-| 2 | pass with mocks | 92 | 2 | 45.9 | 13 | 13 | [run](https://argusic.com/run/b808bfad-a5f7-4364-971e-8731813d4fac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 8.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b63c13c7-8cf6-44a7-9961-32be88d6ccad) |
+| 2 | pass with mocks | 92 | 2 | 45.9 | 13 | 13 | standard | not yet reviewed | [run](https://argusic.com/run/b808bfad-a5f7-4364-971e-8731813d4fac) |
 
 ## What was observed on a clean machine
 

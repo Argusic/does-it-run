@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/mopidy
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 21.6 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 32.6 | 0 | 0 | [run](https://argusic.com/run/225ca8bc-5348-4f6f-852b-14db39d25712) |
-| 2 | fail | 20 | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/c44bd5d7-4cf8-44e5-92f5-ffbb4b7688b6) |
-| 3 | pass | 100 | 34 | 21.6 | 5 | 5 | [run](https://argusic.com/run/06c9f72d-86b5-4c7e-a772-898c52c56585) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 32.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/225ca8bc-5348-4f6f-852b-14db39d25712) |
+| 2 | fail | 20 | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c44bd5d7-4cf8-44e5-92f5-ffbb4b7688b6) |
+| 3 | pass | 100 | 34 | 21.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/06c9f72d-86b5-4c7e-a772-898c52c56585) |
 
 ## What was observed on a clean machine
 

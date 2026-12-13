@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/skillsgate
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 1.9 to 12.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 12.4 | 4 | 4 | [run](https://argusic.com/run/ba1ff1a1-1c8a-4863-9385-0b7f712ba7a1) |
-| 2 | fail | 80 | 1.2 | 1.9 | 1 | 1 | [run](https://argusic.com/run/30210599-06d1-4694-9269-88b4c95788ee) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 12.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ba1ff1a1-1c8a-4863-9385-0b7f712ba7a1) |
+| 2 | fail | 80 | 1.2 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/30210599-06d1-4694-9269-88b4c95788ee) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/openmaic
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 26.4 to 43.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 43.3 | 0 | 0 | [run](https://argusic.com/run/20ef70c1-82b9-461d-90a6-df977a469276) |
-| 1 | pass | 100 | 25 | 35 | 3 | 3 | [run](https://argusic.com/run/2a07f8e5-d7b0-4bab-a298-e59e8fbde681) |
-| 3 | pass | 100 | 21 | 26.4 | 3 | 3 | [run](https://argusic.com/run/b1813ede-dd3b-4ffe-9f13-920cd3c5847e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 43.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/20ef70c1-82b9-461d-90a6-df977a469276) |
+| 1 | pass | 100 | 25 | 35 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2a07f8e5-d7b0-4bab-a298-e59e8fbde681) |
+| 3 | pass | 100 | 21 | 26.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b1813ede-dd3b-4ffe-9f13-920cd3c5847e) |
 
 ## What was observed on a clean machine
 

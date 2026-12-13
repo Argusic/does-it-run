@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-remote
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.3 to 40.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 40.4 | 1 | 1 | [run](https://argusic.com/run/ca3f7fa2-5c4d-42e0-95ac-2551349d8418) |
-| 2 | pass | 100 | 8 | 8.3 | 1 | 1 | [run](https://argusic.com/run/c4ef35be-7e72-4099-a6c2-b82f464dbbda) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 40.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ca3f7fa2-5c4d-42e0-95ac-2551349d8418) |
+| 2 | pass | 100 | 8 | 8.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c4ef35be-7e72-4099-a6c2-b82f464dbbda) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-server-kubernetes
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 14.2 to 55.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 14.2 | 2 | 2 | [run](https://argusic.com/run/8b4e6a25-e4fe-4c8f-ad5a-409488945023) |
-| 2 | pass with mocks | 92 | 1 | 55.1 | 3 | 3 | [run](https://argusic.com/run/28d9cb29-bb92-45b2-bfe9-87dd90e8971f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 14.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8b4e6a25-e4fe-4c8f-ad5a-409488945023) |
+| 2 | pass with mocks | 92 | 1 | 55.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/28d9cb29-bb92-45b2-bfe9-87dd90e8971f) |
 
 ## What was observed on a clean machine
 

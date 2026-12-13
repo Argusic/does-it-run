@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-editext
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 2.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 2.1 | 0 | 0 | [run](https://argusic.com/run/f569d61a-d78c-4d82-874a-25c39382b737) |
-| 2 | pass | 100 | 0.5 | 1.8 | 0 | 0 | [run](https://argusic.com/run/384e3038-1bff-4e9e-a284-5934ea95fcdd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f569d61a-d78c-4d82-874a-25c39382b737) |
+| 2 | pass | 100 | 0.5 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/384e3038-1bff-4e9e-a284-5934ea95fcdd) |
 
 ## What was observed on a clean machine
 

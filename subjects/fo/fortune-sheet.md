@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/fortune-sheet
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 5.3 to 6.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.3 | 6.5 | 0 | 0 | [run](https://argusic.com/run/f8f4e006-815c-4737-8715-7de2b9b8f6f7) |
-| 2 | pass | 100 | 6 | 6.2 | 1 | 1 | [run](https://argusic.com/run/6b153e87-e4db-4a9c-8f55-aa8f9b56922f) |
-| 3 | pass | 100 | 7 | 5.3 | 2 | 2 | [run](https://argusic.com/run/4ad6cf81-cfbd-4b24-9558-0a7a8518a94b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.3 | 6.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f8f4e006-815c-4737-8715-7de2b9b8f6f7) |
+| 2 | pass | 100 | 6 | 6.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6b153e87-e4db-4a9c-8f55-aa8f9b56922f) |
+| 3 | pass | 100 | 7 | 5.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4ad6cf81-cfbd-4b24-9558-0a7a8518a94b) |
 
 ## What was observed on a clean machine
 

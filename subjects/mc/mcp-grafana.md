@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-grafana
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7.4 to 8.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1 | 8.8 | 1 | 1 | [run](https://argusic.com/run/884127c2-499a-4822-a817-a66fd8e2ad7e) |
-| 2 | pass | 100 | 7 | 7.4 | 0 | 0 | [run](https://argusic.com/run/a32e5599-bfb0-4df0-b93f-439581d66863) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1 | 8.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/884127c2-499a-4822-a817-a66fd8e2ad7e) |
+| 2 | pass | 100 | 7 | 7.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a32e5599-bfb0-4df0-b93f-439581d66863) |
 
 ## What was observed on a clean machine
 

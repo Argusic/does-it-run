@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cadence
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.1 to 22.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 22.8 | 2 | 2 | [run](https://argusic.com/run/23f05625-5eeb-4533-9088-eb65366a1efc) |
-| 2 | pass | 100 | 13 | 17.1 | 3 | 3 | [run](https://argusic.com/run/04dd79c3-5aba-4c73-be23-9ad51133b97e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.5 | 22.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/23f05625-5eeb-4533-9088-eb65366a1efc) |
+| 2 | pass | 100 | 13 | 17.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/04dd79c3-5aba-4c73-be23-9ad51133b97e) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/starlight
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4.4 to 8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 8 | 0 | 0 | [run](https://argusic.com/run/ee0556b9-4374-4c3c-b18a-b12c99e483df) |
-| 2 | pass | 100 | 0.5 | 4.4 | 0 | 0 | [run](https://argusic.com/run/c0e5181c-7f2a-4b83-8d77-0e1751b0e56f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ee0556b9-4374-4c3c-b18a-b12c99e483df) |
+| 2 | pass | 100 | 0.5 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c0e5181c-7f2a-4b83-8d77-0e1751b0e56f) |
 
 ## What was observed on a clean machine
 

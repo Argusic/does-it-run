@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/screencapturekit-rs
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.9 to 8.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 4 | 8.2 | 4 | 0 | [run](https://argusic.com/run/b127fea2-8a9f-42ca-9bf2-579914025d3d) |
-| 2 | fail | 20 | 25 | 5.9 | 3 | 3 | [run](https://argusic.com/run/797d7e6c-55a7-4fe3-96e7-0affcd162b3d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 4 | 8.2 | 4 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b127fea2-8a9f-42ca-9bf2-579914025d3d) |
+| 2 | fail | 20 | 25 | 5.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/797d7e6c-55a7-4fe3-96e7-0affcd162b3d) |
 
 ## What was observed on a clean machine
 

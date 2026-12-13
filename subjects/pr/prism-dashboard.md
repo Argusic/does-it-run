@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/prism-dashboard
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.9 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 4 | 3.9 | 1 | 1 | [run](https://argusic.com/run/8df666e5-5ff5-4f62-a207-21516f44f946) |
-| 2 | pass with mocks | 92 | 2 | 6.1 | 3 | 3 | [run](https://argusic.com/run/f7447620-cb74-47ac-914b-c4778d825307) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 4 | 3.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8df666e5-5ff5-4f62-a207-21516f44f946) |
+| 2 | pass with mocks | 92 | 2 | 6.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f7447620-cb74-47ac-914b-c4778d825307) |
 
 ## What was observed on a clean machine
 

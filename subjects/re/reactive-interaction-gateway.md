@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/reactive-interaction-gatewa
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 24.3 to 39.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 65 | 24.3 | 7 | 7 | [run](https://argusic.com/run/cd117e8f-4a60-47be-8a77-be98f1487056) |
-| 2 | pass with mocks | 92 | 42 | 39.9 | 7 | 7 | [run](https://argusic.com/run/b4110305-5ce2-4d0f-a959-1afddfc825f5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 65 | 24.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/cd117e8f-4a60-47be-8a77-be98f1487056) |
+| 2 | pass with mocks | 92 | 42 | 39.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/b4110305-5ce2-4d0f-a959-1afddfc825f5) |
 
 ## What was observed on a clean machine
 

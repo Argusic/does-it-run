@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/voltagent
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 25.9 to 29.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 24 | 25.9 | 8 | 8 | [run](https://argusic.com/run/861b5159-08ac-40c5-b2b0-5d4139e26135) |
-| 2 | pass with mocks | 92 | 1.6 | 29.6 | 7 | 7 | [run](https://argusic.com/run/931ba15e-a355-4186-8b76-5a3f1156259e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 24 | 25.9 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/861b5159-08ac-40c5-b2b0-5d4139e26135) |
+| 2 | pass with mocks | 92 | 1.6 | 29.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/931ba15e-a355-4186-8b76-5a3f1156259e) |
 
 ## What was observed on a clean machine
 

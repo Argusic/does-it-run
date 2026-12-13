@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/yazi
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 15.9 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 15.9 | 2 | 2 | [run](https://argusic.com/run/ff1bc876-d295-4213-a284-74c109e7da22) |
-| 2 | pass | 100 | 15 | 22.4 | 1 | 1 | [run](https://argusic.com/run/7782b1a4-c3a5-4646-a9ce-beb8f5a7ec80) |
-| 3 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/d39dbef9-043c-41e5-9f89-e2ddbf384c9e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 15.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ff1bc876-d295-4213-a284-74c109e7da22) |
+| 2 | pass | 100 | 15 | 22.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7782b1a4-c3a5-4646-a9ce-beb8f5a7ec80) |
+| 3 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d39dbef9-043c-41e5-9f89-e2ddbf384c9e) |
 
 ## What was observed on a clean machine
 

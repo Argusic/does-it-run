@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/router
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 3; wall time 6.3 to 38.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 8 | 6.3 | 2 | 2 | [run](https://argusic.com/run/968e0248-87d5-49d2-999a-048dbf218857) |
-| 2 | fail | 50 | 34 | 38.9 | 5 | 5 | [run](https://argusic.com/run/9d2b1fbd-f5ae-452e-9274-934c61a092d0) |
-| 3 | fail | 20 | n/a | 13.9 | 0 | 0 | [run](https://argusic.com/run/4cf668b9-7ca3-4d1f-8af0-9c6907be032e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 8 | 6.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/968e0248-87d5-49d2-999a-048dbf218857) |
+| 2 | fail | 50 | 34 | 38.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/9d2b1fbd-f5ae-452e-9274-934c61a092d0) |
+| 3 | fail | 20 | n/a | 13.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4cf668b9-7ca3-4d1f-8af0-9c6907be032e) |
 
 ## What was observed on a clean machine
 

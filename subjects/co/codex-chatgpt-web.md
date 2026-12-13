@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codex-chatgpt-web
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 7.5 to 9.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.5 | 7.5 | 2 | 2 | [run](https://argusic.com/run/d8af7afe-e1d7-48a7-b8cc-69692248efbd) |
-| 2 | pass | 100 | 3.2 | 9.2 | 3 | 3 | [run](https://argusic.com/run/67dde98d-5f5a-4152-b6a7-9f86d566f0b3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.5 | 7.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d8af7afe-e1d7-48a7-b8cc-69692248efbd) |
+| 2 | pass | 100 | 3.2 | 9.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/67dde98d-5f5a-4152-b6a7-9f86d566f0b3) |
 
 ## What was observed on a clean machine
 

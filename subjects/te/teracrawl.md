@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/teracrawl
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11.3 to 15.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 15.3 | 2 | 2 | [run](https://argusic.com/run/1941d381-b088-4538-aaa0-4587e3596bee) |
-| 2 | pass with mocks | 92 | 0.5 | 11.3 | 2 | 2 | [run](https://argusic.com/run/bf53fcc5-81bc-42aa-a7b8-837c017ed769) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 15.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1941d381-b088-4538-aaa0-4587e3596bee) |
+| 2 | pass with mocks | 92 | 0.5 | 11.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bf53fcc5-81bc-42aa-a7b8-837c017ed769) |
 
 ## What was observed on a clean machine
 

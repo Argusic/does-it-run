@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/comics-downloader
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.1 to 74.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 76 | 74.4 | 5 | 5 | [run](https://argusic.com/run/f32fe1e1-9785-409a-b91c-b74880a000c6) |
-| 2 | pass | 100 | 20 | 8.1 | 4 | 4 | [run](https://argusic.com/run/6b615f35-bb19-4704-95a5-aa8c722b9649) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 76 | 74.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f32fe1e1-9785-409a-b91c-b74880a000c6) |
+| 2 | pass | 100 | 20 | 8.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6b615f35-bb19-4704-95a5-aa8c722b9649) |
 
 ## What was observed on a clean machine
 

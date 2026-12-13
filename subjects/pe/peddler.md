@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/peddler
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 6.5 to 19.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 6.5 | 4 | 4 | [run](https://argusic.com/run/b9425002-50cc-4601-8899-ef2de4344ed4) |
-| 2 | fail | 80 | 19 | 19.7 | 3 | 3 | [run](https://argusic.com/run/3a7b2179-3603-4ade-8d1b-8d01b7b708be) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 6.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b9425002-50cc-4601-8899-ef2de4344ed4) |
+| 2 | fail | 80 | 19 | 19.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3a7b2179-3603-4ade-8d1b-8d01b7b708be) |
 
 ## What was observed on a clean machine
 

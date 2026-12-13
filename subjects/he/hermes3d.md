@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hermes3d
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 5.9 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 5.9 | 3 | 3 | [run](https://argusic.com/run/0d2107ce-eccc-4413-9467-d4bb074fdd84) |
-| 2 | pass with mocks | 92 | 9 | 6 | 1 | 1 | [run](https://argusic.com/run/67b8842a-b5e4-4824-8be1-17959df162e0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 5.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0d2107ce-eccc-4413-9467-d4bb074fdd84) |
+| 2 | pass with mocks | 92 | 9 | 6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/67b8842a-b5e4-4824-8be1-17959df162e0) |
 
 ## What was observed on a clean machine
 

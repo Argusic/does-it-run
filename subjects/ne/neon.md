@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/neon
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 64.9 to 92.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 91 | 92.6 | 15 | 15 | [run](https://argusic.com/run/59b24a30-586e-4cbe-a843-cfe27b3d3500) |
-| 2 | fail | 20 | n/a | 64.9 | 0 | 0 | [run](https://argusic.com/run/3873d80d-cb70-42fe-90b3-1295bd8a80a0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 91 | 92.6 | 15 | 15 | standard | not yet reviewed | [run](https://argusic.com/run/59b24a30-586e-4cbe-a843-cfe27b3d3500) |
+| 2 | fail | 20 | n/a | 64.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3873d80d-cb70-42fe-90b3-1295bd8a80a0) |
 
 ## What was observed on a clean machine
 

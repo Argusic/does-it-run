@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/semantix
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.2 to 25.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 17.2 | 1 | 1 | [run](https://argusic.com/run/1e23a2b3-a739-4529-969b-130e26cdb503) |
-| 2 | pass | 100 | 15 | 25.6 | 2 | 2 | [run](https://argusic.com/run/7282163a-cf4c-4875-9aac-82e1f83e2e1d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 17.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1e23a2b3-a739-4529-969b-130e26cdb503) |
+| 2 | pass | 100 | 15 | 25.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7282163a-cf4c-4875-9aac-82e1f83e2e1d) |
 
 ## What was observed on a clean machine
 

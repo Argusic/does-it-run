@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/azure-devops-cli-extension
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 4.9 to 67.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 8 | 4.9 | 0 | 0 | [run](https://argusic.com/run/40da9812-5b30-4707-8d56-f9ea7ec7a142) |
-| 2 | pass with mocks | 88.67 | 30 | 67.7 | 6 | 5 | [run](https://argusic.com/run/391f8a70-ee20-4847-a943-44cab75ee3b0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 8 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/40da9812-5b30-4707-8d56-f9ea7ec7a142) |
+| 2 | pass with mocks | 88.67 | 30 | 67.7 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/391f8a70-ee20-4847-a943-44cab75ee3b0) |
 
 ## What was observed on a clean machine
 

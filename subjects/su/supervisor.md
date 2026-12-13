@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/supervisor
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 87 to 99.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/ca098c1d-8d7f-45f5-a3bf-7ecb201f05b3) |
-| 2 | timeout | none | 43 | 99.7 | 6 | 3 | [run](https://argusic.com/run/e1ab02ff-9af1-49b9-aa46-4a74d8a3e87d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ca098c1d-8d7f-45f5-a3bf-7ecb201f05b3) |
+| 2 | timeout | none | 43 | 99.7 | 6 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e1ab02ff-9af1-49b9-aa46-4a74d8a3e87d) |
 
 ## What was observed on a clean machine
 

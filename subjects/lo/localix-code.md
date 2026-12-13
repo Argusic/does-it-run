@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/localix-code
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 24.3 to 35.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 43 | 35.5 | 5 | 5 | [run](https://argusic.com/run/1dd4e451-0696-49f3-a813-b2e75d3cae19) |
-| 2 | pass | 100 | 12 | 24.3 | 7 | 7 | [run](https://argusic.com/run/b24c219d-4d95-45de-ae01-2615f95678e2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 43 | 35.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1dd4e451-0696-49f3-a813-b2e75d3cae19) |
+| 2 | pass | 100 | 12 | 24.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/b24c219d-4d95-45de-ae01-2615f95678e2) |
 
 ## What was observed on a clean machine
 

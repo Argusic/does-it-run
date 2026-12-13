@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-of-empires
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 1.7 to 12.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 12.9 | 0 | 0 | [run](https://argusic.com/run/ca490b30-0bc6-457a-acfb-5ef514f493be) |
-| 2 | fail | 20 | n/a | 1.7 | 0 | 0 | [run](https://argusic.com/run/b5c86e2f-be8d-478b-a735-406f3a4d0906) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 12.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ca490b30-0bc6-457a-acfb-5ef514f493be) |
+| 2 | fail | 20 | n/a | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b5c86e2f-be8d-478b-a735-406f3a4d0906) |
 
 ## What was observed on a clean machine
 

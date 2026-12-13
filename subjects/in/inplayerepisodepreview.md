@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/inplayerepisodepreview
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 4 to 6.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 4 | 4 | 0 | 0 | [run](https://argusic.com/run/1a096903-72d4-4d5f-b263-6edbcba3e8f7) |
-| 2 | fail | 80 | 6.5 | 6.3 | 0 | 0 | [run](https://argusic.com/run/bebdba6b-a414-4593-8f87-c9df92da067d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 4 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1a096903-72d4-4d5f-b263-6edbcba3e8f7) |
+| 2 | fail | 80 | 6.5 | 6.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bebdba6b-a414-4593-8f87-c9df92da067d) |
 
 ## What was observed on a clean machine
 

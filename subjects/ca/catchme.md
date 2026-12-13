@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/catchme
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.2 to 0.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/21ab18fe-d8fa-4dfe-bd9d-fcaa966c6dc9) |
-| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/a79734bf-fbe6-4770-a70f-4329ede9dd25) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/21ab18fe-d8fa-4dfe-bd9d-fcaa966c6dc9) |
+| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a79734bf-fbe6-4770-a70f-4329ede9dd25) |
 
 ## What was observed on a clean machine
 

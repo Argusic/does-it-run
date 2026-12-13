@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fossflow
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5 to 18.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 18.3 | 3 | 3 | [run](https://argusic.com/run/fbe52773-621e-47d3-ae73-373dc12f8671) |
-| 2 | pass | 100 | 5 | 5 | 1 | 1 | [run](https://argusic.com/run/f077b41b-6e02-47a9-8113-713276aae578) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 18.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fbe52773-621e-47d3-ae73-373dc12f8671) |
+| 2 | pass | 100 | 5 | 5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f077b41b-6e02-47a9-8113-713276aae578) |
 
 ## What was observed on a clean machine
 

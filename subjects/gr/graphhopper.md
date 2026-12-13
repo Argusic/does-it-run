@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/graphhopper
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.9 to 37.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 37 | 37.1 | 3 | 3 | [run](https://argusic.com/run/0bc6cf38-cdf2-42c7-a9e4-01d93c7a990a) |
-| 2 | pass | 100 | 8 | 12.9 | 0 | 0 | [run](https://argusic.com/run/7193cb33-ae04-4a0b-807c-204905312b16) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 37 | 37.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0bc6cf38-cdf2-42c7-a9e4-01d93c7a990a) |
+| 2 | pass | 100 | 8 | 12.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7193cb33-ae04-4a0b-807c-204905312b16) |
 
 ## What was observed on a clean machine
 

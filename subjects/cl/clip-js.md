@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/clip-js
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3 to 4.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1 | 4.3 | 0 | 0 | [run](https://argusic.com/run/73c88374-bea2-4932-babc-05b2b2f768e9) |
-| 2 | fail | 80 | 0.4 | 3 | 0 | 0 | [run](https://argusic.com/run/0422096a-01e5-4c07-985e-91374766a6ec) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1 | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/73c88374-bea2-4932-babc-05b2b2f768e9) |
+| 2 | fail | 80 | 0.4 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0422096a-01e5-4c07-985e-91374766a6ec) |
 
 ## What was observed on a clean machine
 

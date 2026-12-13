@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codemap
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.5 to 10.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 10.7 | 6 | 6 | [run](https://argusic.com/run/e53ffbbf-ff0b-43ba-94fe-e597a7dbec8f) |
-| 2 | pass with mocks | 92 | 2 | 4.5 | 3 | 3 | [run](https://argusic.com/run/7e5b069a-96a3-4bd0-8f37-5e1d00a325e4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 10.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e53ffbbf-ff0b-43ba-94fe-e597a7dbec8f) |
+| 2 | pass with mocks | 92 | 2 | 4.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7e5b069a-96a3-4bd0-8f37-5e1d00a325e4) |
 
 ## What was observed on a clean machine
 

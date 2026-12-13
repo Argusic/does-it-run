@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wireguard-docs
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 23.6 to 30.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 35 | 23.6 | 3 | 3 | [run](https://argusic.com/run/5978e6f1-2380-4ca4-927e-3523dd1a349b) |
-| 2 | pass | 100 | 45 | 30.3 | 6 | 6 | [run](https://argusic.com/run/f2386d32-f400-40cb-bd94-8410b3188473) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 35 | 23.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5978e6f1-2380-4ca4-927e-3523dd1a349b) |
+| 2 | pass | 100 | 45 | 30.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/f2386d32-f400-40cb-bd94-8410b3188473) |
 
 ## What was observed on a clean machine
 

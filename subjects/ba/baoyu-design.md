@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/baoyu-design
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.5 to 5.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 5.5 | 1 | 1 | [run](https://argusic.com/run/9069b45a-6140-414e-bf77-dca7df0fe360) |
-| 2 | pass | 100 | 2 | 2.5 | 1 | 1 | [run](https://argusic.com/run/b53d6708-fb7d-4f6a-8b59-fecc1fbadaaa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 5.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9069b45a-6140-414e-bf77-dca7df0fe360) |
+| 2 | pass | 100 | 2 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b53d6708-fb7d-4f6a-8b59-fecc1fbadaaa) |
 
 ## What was observed on a clean machine
 

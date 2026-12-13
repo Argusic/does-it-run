@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rsmq
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4.3 to 6.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 4.3 | 0 | 0 | [run](https://argusic.com/run/aa07f6b5-abb1-436d-a633-0a430f351de1) |
-| 2 | pass | 100 | 6 | 6.2 | 2 | 2 | [run](https://argusic.com/run/2d98461b-28f0-4ea8-b102-58c6d39facf7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/aa07f6b5-abb1-436d-a633-0a430f351de1) |
+| 2 | pass | 100 | 6 | 6.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2d98461b-28f0-4ea8-b102-58c6d39facf7) |
 
 ## What was observed on a clean machine
 

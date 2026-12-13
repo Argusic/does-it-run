@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vue-konva
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.1 to 5.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 5.2 | 3 | 3 | [run](https://argusic.com/run/87f207f4-837e-4403-8b20-fe97a591a065) |
-| 2 | pass | 100 | 4 | 3.1 | 3 | 3 | [run](https://argusic.com/run/b75b5cb9-9c50-45f3-8b8d-429c61f32626) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 13 | 5.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/87f207f4-837e-4403-8b20-fe97a591a065) |
+| 2 | pass | 100 | 4 | 3.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b75b5cb9-9c50-45f3-8b8d-429c61f32626) |
 
 ## What was observed on a clean machine
 

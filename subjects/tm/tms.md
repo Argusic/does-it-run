@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tms
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 13 to 15.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 97.14 | 17 | 15.6 | 7 | 6 | [run](https://argusic.com/run/8561d2b8-6d41-4fe0-9508-53560870744a) |
-| 2 | pass with mocks | 92 | 12 | 13 | 5 | 5 | [run](https://argusic.com/run/5c34eaa8-714b-425a-ac7a-ab72b37e7ede) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 97.14 | 17 | 15.6 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/8561d2b8-6d41-4fe0-9508-53560870744a) |
+| 2 | pass with mocks | 92 | 12 | 13 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/5c34eaa8-714b-425a-ac7a-ab72b37e7ede) |
 
 ## What was observed on a clean machine
 

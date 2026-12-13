@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dnote
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.1 to 12.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 12.2 | 0 | 0 | [run](https://argusic.com/run/b73c3bf7-d62b-4867-a95f-5e5c3d105a91) |
-| 2 | pass | 100 | 5 | 5.1 | 1 | 1 | [run](https://argusic.com/run/e126bb8d-a363-4d1e-9373-05d3044b31c5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 12.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b73c3bf7-d62b-4867-a95f-5e5c3d105a91) |
+| 2 | pass | 100 | 5 | 5.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e126bb8d-a363-4d1e-9373-05d3044b31c5) |
 
 ## What was observed on a clean machine
 

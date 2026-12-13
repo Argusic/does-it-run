@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/domainstack-io
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 4; wall time 14.4 to 87.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6.5 | 27.9 | 4 | 4 | [run](https://argusic.com/run/e1378a2f-0f7a-41a0-b679-ca65cf64ee4f) |
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/36c13084-fbfd-4768-94fa-da2af186b4e3) |
-| 2 | pass | 86.67 | 2 | 14.4 | 3 | 1 | [run](https://argusic.com/run/8270eaa0-cd5a-4501-af35-8dc9269f2ce5) |
-| 3 | timeout | none | n/a | 87.2 | 0 | 0 | [run](https://argusic.com/run/e021d2b1-d34f-4538-9892-423a691a069e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6.5 | 27.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e1378a2f-0f7a-41a0-b679-ca65cf64ee4f) |
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/36c13084-fbfd-4768-94fa-da2af186b4e3) |
+| 2 | pass | 86.67 | 2 | 14.4 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8270eaa0-cd5a-4501-af35-8dc9269f2ce5) |
+| 3 | timeout | none | n/a | 87.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e021d2b1-d34f-4538-9892-423a691a069e) |
 
 ## What was observed on a clean machine
 

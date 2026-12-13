@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/cutcli-cookbook
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 1.7 to 1.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 1.7 | 3 | 3 | [run](https://argusic.com/run/f5ce0f44-948d-4e43-affc-0c1d91221959) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 1.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f5ce0f44-948d-4e43-affc-0c1d91221959) |
 
 ## What was observed on a clean machine
 

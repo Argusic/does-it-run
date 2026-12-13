@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/node-red
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.2 to 17.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 43.2 | 6.2 | 2 | 1 | [run](https://argusic.com/run/9b0613c8-00a6-48d5-8e08-b45451f15681) |
-| 2 | pass | 100 | 16 | 17.1 | 2 | 2 | [run](https://argusic.com/run/dd56d4c6-550b-48c3-9e08-9eb84fe142e4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 43.2 | 6.2 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9b0613c8-00a6-48d5-8e08-b45451f15681) |
+| 2 | pass | 100 | 16 | 17.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dd56d4c6-550b-48c3-9e08-9eb84fe142e4) |
 
 ## What was observed on a clean machine
 

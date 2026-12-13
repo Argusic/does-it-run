@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/memfree
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 16.9 to 20.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 20.4 | 0 | 0 | [run](https://argusic.com/run/82c6105b-cfd3-4396-a851-844ccc667fdf) |
-| 2 | pass with mocks | 92 | 8 | 16.9 | 4 | 4 | [run](https://argusic.com/run/74084bc7-e7cc-4566-bc48-f50681c9fbd8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 20.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/82c6105b-cfd3-4396-a851-844ccc667fdf) |
+| 2 | pass with mocks | 92 | 8 | 16.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/74084bc7-e7cc-4566-bc48-f50681c9fbd8) |
 
 ## What was observed on a clean machine
 

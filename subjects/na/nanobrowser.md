@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/nanobrowser
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services, real run
 - Valid runs: 3; wall time 14.7 to 17 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 26 | 14.7 | 4 | 4 | [run](https://argusic.com/run/1249f04b-a84a-4050-936c-efc41d15e3f6) |
-| 2 | pass with mocks | 92 | 8 | 17 | 4 | 4 | [run](https://argusic.com/run/c3e3be4a-a46c-4f75-b088-918a4caca7fc) |
-| 3 | pass | 100 | 14.8 | 15.4 | 2 | 2 | [run](https://argusic.com/run/6465782d-837f-45fb-8b05-dfef2d99ecfb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 26 | 14.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1249f04b-a84a-4050-936c-efc41d15e3f6) |
+| 2 | pass with mocks | 92 | 8 | 17 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c3e3be4a-a46c-4f75-b088-918a4caca7fc) |
+| 3 | pass | 100 | 14.8 | 15.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6465782d-837f-45fb-8b05-dfef2d99ecfb) |
 
 ## What was observed on a clean machine
 

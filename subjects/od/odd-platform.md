@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/odd-platform
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.3 to 23.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23 | 23.9 | 8 | 8 | [run](https://argusic.com/run/25bc748b-151f-407d-a65f-92ec96f9e203) |
-| 2 | pass | 100 | 8 | 8.3 | 0 | 0 | [run](https://argusic.com/run/edfd66f7-26b3-4d80-9ae3-4834bdfb398d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 23 | 23.9 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/25bc748b-151f-407d-a65f-92ec96f9e203) |
+| 2 | pass | 100 | 8 | 8.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/edfd66f7-26b3-4d80-9ae3-4834bdfb398d) |
 
 ## What was observed on a clean machine
 

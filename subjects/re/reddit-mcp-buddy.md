@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/reddit-mcp-buddy
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13.1 to 21.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 16 | 21.8 | 3 | 3 | [run](https://argusic.com/run/c21d7a98-5f0e-4b99-9c7b-d1aa6112738c) |
-| 2 | pass with mocks | 92 | 13 | 13.1 | 0 | 0 | [run](https://argusic.com/run/4c6b2235-dd93-44d7-93d6-aca87ce67ed9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 16 | 21.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c21d7a98-5f0e-4b99-9c7b-d1aa6112738c) |
+| 2 | pass with mocks | 92 | 13 | 13.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4c6b2235-dd93-44d7-93d6-aca87ce67ed9) |
 
 ## What was observed on a clean machine
 

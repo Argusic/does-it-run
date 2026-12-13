@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openvlharness
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.5 to 5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 5 | 0 | 0 | [run](https://argusic.com/run/24a5aa74-bc12-4198-b8cc-5e68dd737de3) |
-| 2 | fail | 80 | 0.5 | 2.5 | 0 | 0 | [run](https://argusic.com/run/1329d9e7-5ae3-4eb6-a602-16a9d625a558) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/24a5aa74-bc12-4198-b8cc-5e68dd737de3) |
+| 2 | fail | 80 | 0.5 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1329d9e7-5ae3-4eb6-a602-16a9d625a558) |
 
 ## What was observed on a clean machine
 

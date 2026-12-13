@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aurelio-finance
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4.5 to 4.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 4.5 | 0 | 0 | [run](https://argusic.com/run/3306f93a-f30a-40f0-b2b8-8e0baad52ee0) |
-| 2 | pass | 100 | 6 | 4.7 | 3 | 3 | [run](https://argusic.com/run/63d97e65-0a92-4496-b9d4-d305d49c5f6a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 4.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3306f93a-f30a-40f0-b2b8-8e0baad52ee0) |
+| 2 | pass | 100 | 6 | 4.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/63d97e65-0a92-4496-b9d4-d305d49c5f6a) |
 
 ## What was observed on a clean machine
 

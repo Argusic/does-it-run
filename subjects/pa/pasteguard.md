@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pasteguard
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6 to 38.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 85.33 | 37 | 38.2 | 3 | 2 | [run](https://argusic.com/run/668741dd-fca5-4f8b-9536-8a279cd478b5) |
-| 2 | pass with mocks | 92 | 25 | 6 | 3 | 3 | [run](https://argusic.com/run/bd58ca0f-3125-456b-9067-002e46568be4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 85.33 | 37 | 38.2 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/668741dd-fca5-4f8b-9536-8a279cd478b5) |
+| 2 | pass with mocks | 92 | 25 | 6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bd58ca0f-3125-456b-9067-002e46568be4) |
 
 ## What was observed on a clean machine
 

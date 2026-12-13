@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openlogi
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 12.3 to 32.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 32.5 | 0 | 0 | [run](https://argusic.com/run/20c29462-cccd-46d5-ad1d-fd5dc3e59030) |
-| 2 | pass | 93.33 | 18 | 12.3 | 3 | 2 | [run](https://argusic.com/run/46f778a7-badc-4034-b679-9edfc2f7f370) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 13 | 32.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/20c29462-cccd-46d5-ad1d-fd5dc3e59030) |
+| 2 | pass | 93.33 | 18 | 12.3 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/46f778a7-badc-4034-b679-9edfc2f7f370) |
 
 ## What was observed on a clean machine
 

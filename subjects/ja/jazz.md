@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jazz
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 82.3 to 83.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96.67 | 82 | 82.3 | 6 | 5 | [run](https://argusic.com/run/7927ad8e-15f0-49e7-9eed-0dd81bc17d1b) |
-| 2 | pass | 97.14 | 83 | 83.8 | 7 | 6 | [run](https://argusic.com/run/9aba5938-9916-4ac6-aadc-b2f0561a5626) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96.67 | 82 | 82.3 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7927ad8e-15f0-49e7-9eed-0dd81bc17d1b) |
+| 2 | pass | 97.14 | 83 | 83.8 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/9aba5938-9916-4ac6-aadc-b2f0561a5626) |
 
 ## What was observed on a clean machine
 

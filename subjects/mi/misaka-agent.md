@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/misaka-agent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 22.1 to 27 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 1 | 22.1 | 3 | 2 | [run](https://argusic.com/run/754ad23c-60fe-483b-8d46-c83e70f9f8d4) |
-| 2 | pass | 100 | 1 | 27 | 2 | 2 | [run](https://argusic.com/run/89dbcf79-a954-4b53-8611-c852019346c4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 1 | 22.1 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/754ad23c-60fe-483b-8d46-c83e70f9f8d4) |
+| 2 | pass | 100 | 1 | 27 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/89dbcf79-a954-4b53-8611-c852019346c4) |
 
 ## What was observed on a clean machine
 

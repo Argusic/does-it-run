@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flowtrace
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 7.8 | 1 | 1 | [run](https://argusic.com/run/eb1c344d-a9d2-44de-8d37-d1843f4e6616) |
-| 2 | pass | 100 | 36 | 4.6 | 2 | 2 | [run](https://argusic.com/run/9770ae47-454e-44f6-b0c4-ea094a85c146) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 7.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/eb1c344d-a9d2-44de-8d37-d1843f4e6616) |
+| 2 | pass | 100 | 36 | 4.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9770ae47-454e-44f6-b0c4-ea094a85c146) |
 
 ## What was observed on a clean machine
 

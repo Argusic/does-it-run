@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/beachpatrol
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.2 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.8 | 6.1 | 3 | 3 | [run](https://argusic.com/run/82f9ab6f-ce73-4e5a-b932-c04015685d51) |
-| 2 | pass | 100 | 5 | 4.2 | 3 | 3 | [run](https://argusic.com/run/42acb2ed-9e54-4575-b9cd-84be4da668ac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.8 | 6.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/82f9ab6f-ce73-4e5a-b932-c04015685d51) |
+| 2 | pass | 100 | 5 | 4.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/42acb2ed-9e54-4575-b9cd-84be4da668ac) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/radar
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 21.5 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/f8f8a726-ef11-4c5d-b136-1cd6f8098b8e) |
-| 1 | pass with mocks | 92 | 21 | 21.5 | 3 | 3 | [run](https://argusic.com/run/26a7cfe5-d114-40b2-b485-98c3410f817d) |
-| 2 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/bbd9802a-4475-459c-880c-99330e790338) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f8f8a726-ef11-4c5d-b136-1cd6f8098b8e) |
+| 1 | pass with mocks | 92 | 21 | 21.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/26a7cfe5-d114-40b2-b485-98c3410f817d) |
+| 2 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bbd9802a-4475-459c-880c-99330e790338) |
 
 ## What was observed on a clean machine
 

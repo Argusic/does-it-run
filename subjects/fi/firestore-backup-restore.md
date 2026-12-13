@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/firestore-backup-restore
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 11.9 to 13.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 11.9 | 3 | 3 | [run](https://argusic.com/run/90db5c44-c4ec-46c0-a8c0-d065e2533aff) |
-| 2 | pass with mocks | 92 | 10 | 13.5 | 4 | 4 | [run](https://argusic.com/run/935bafca-af87-4ac3-9c77-4320d169d397) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 11.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/90db5c44-c4ec-46c0-a8c0-d065e2533aff) |
+| 2 | pass with mocks | 92 | 10 | 13.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/935bafca-af87-4ac3-9c77-4320d169d397) |
 
 ## What was observed on a clean machine
 

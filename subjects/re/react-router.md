@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-router
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.8 to 84.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 44 | 84.7 | 2 | 2 | [run](https://argusic.com/run/0c9cbc8e-b613-4fe2-9f32-cc8ee3ff3745) |
-| 2 | pass | 100 | 15 | 8.8 | 2 | 2 | [run](https://argusic.com/run/eb005541-8658-4fab-8397-d0288bb5a60a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 44 | 84.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0c9cbc8e-b613-4fe2-9f32-cc8ee3ff3745) |
+| 2 | pass | 100 | 15 | 8.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/eb005541-8658-4fab-8397-d0288bb5a60a) |
 
 ## What was observed on a clean machine
 

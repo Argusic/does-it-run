@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/go-micro
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 25.7 to 31.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 25 | 31.1 | 2 | 0 | [run](https://argusic.com/run/21a8a449-e013-4a89-bf69-9c8f1f51ce30) |
-| 2 | pass with mocks | 92 | 2 | 25.7 | 2 | 2 | [run](https://argusic.com/run/236a4cdb-210b-4d55-ae79-463fc723111e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 25 | 31.1 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/21a8a449-e013-4a89-bf69-9c8f1f51ce30) |
+| 2 | pass with mocks | 92 | 2 | 25.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/236a4cdb-210b-4d55-ae79-463fc723111e) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/catgpt-gateway
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.2 to 5.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 5.7 | 3 | 3 | [run](https://argusic.com/run/6b8ab138-a269-4a1f-8350-42f3baa1d31b) |
-| 2 | pass with mocks | 92 | 2 | 4.2 | 5 | 5 | [run](https://argusic.com/run/ac08d6f8-fad8-48e8-a66c-9eee2898226d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 5.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6b8ab138-a269-4a1f-8350-42f3baa1d31b) |
+| 2 | pass with mocks | 92 | 2 | 4.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ac08d6f8-fad8-48e8-a66c-9eee2898226d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homebridge-config-ui-x
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.1 to 20.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 10.1 | 2 | 2 | [run](https://argusic.com/run/ab000f6a-999f-45bd-9b2d-acebd9543c84) |
-| 2 | pass | 100 | 16.5 | 20.2 | 3 | 3 | [run](https://argusic.com/run/4bab08d5-ab21-489c-bed6-0484e710a195) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 10.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ab000f6a-999f-45bd-9b2d-acebd9543c84) |
+| 2 | pass | 100 | 16.5 | 20.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4bab08d5-ab21-489c-bed6-0484e710a195) |
 
 ## What was observed on a clean machine
 

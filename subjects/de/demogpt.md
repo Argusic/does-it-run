@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/demogpt
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 32.7 to 54.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3.5 | 32.7 | 5 | 5 | [run](https://argusic.com/run/74cf14ca-8311-490f-9d1e-f7e9b207ef6a) |
-| 2 | pass with mocks | 92 | 5 | 54.7 | 7 | 7 | [run](https://argusic.com/run/f36776f9-ddc0-4b87-8a9a-f70fce362ff0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3.5 | 32.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/74cf14ca-8311-490f-9d1e-f7e9b207ef6a) |
+| 2 | pass with mocks | 92 | 5 | 54.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/f36776f9-ddc0-4b87-8a9a-f70fce362ff0) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/zeppelin
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 36.9 to 72.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 37 | 36.9 | 3 | 3 | [run](https://argusic.com/run/af8db605-c262-461a-8dd3-94ea42c8fee8) |
-| 2 | pass with mocks | 92 | 33 | 72.7 | 3 | 3 | [run](https://argusic.com/run/016fbedf-163c-4469-82d9-34daf30a4fa3) |
-| 3 | pass | 100 | 54 | 55.1 | 5 | 5 | [run](https://argusic.com/run/75056288-e545-494a-9e83-60af2c57d4b5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 37 | 36.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/af8db605-c262-461a-8dd3-94ea42c8fee8) |
+| 2 | pass with mocks | 92 | 33 | 72.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/016fbedf-163c-4469-82d9-34daf30a4fa3) |
+| 3 | pass | 100 | 54 | 55.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/75056288-e545-494a-9e83-60af2c57d4b5) |
 
 ## What was observed on a clean machine
 

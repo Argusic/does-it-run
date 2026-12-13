@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sharelint
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 1.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 1.5 | 1 | 1 | [run](https://argusic.com/run/a23ae4a4-dac9-4207-8ba8-2ebbf7b82d5d) |
-| 2 | pass | 100 | 0.25 | 1.6 | 0 | 0 | [run](https://argusic.com/run/2aa90139-8891-419d-bf5d-5086ba962a9c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 1.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a23ae4a4-dac9-4207-8ba8-2ebbf7b82d5d) |
+| 2 | pass | 100 | 0.25 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2aa90139-8891-419d-bf5d-5086ba962a9c) |
 
 ## What was observed on a clean machine
 

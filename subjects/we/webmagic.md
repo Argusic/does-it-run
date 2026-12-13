@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/webmagic
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.5 to 41.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 41.1 | 2 | 2 | [run](https://argusic.com/run/9da5e8a3-dcee-4aa2-a139-e315a89274d6) |
-| 2 | pass | 100 | 11 | 13.5 | 1 | 1 | [run](https://argusic.com/run/922f65c6-0988-45a5-a283-b9ebb6d4ddf4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 41.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9da5e8a3-dcee-4aa2-a139-e315a89274d6) |
+| 2 | pass | 100 | 11 | 13.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/922f65c6-0988-45a5-a283-b9ebb6d4ddf4) |
 
 ## What was observed on a clean machine
 

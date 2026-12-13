@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scweet
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 9 to 11.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 9 | 0 | 0 | [run](https://argusic.com/run/5fc1dadc-43ca-4087-90c3-41e9122266fe) |
-| 2 | pass with mocks | 92 | 0.25 | 11.7 | 0 | 0 | [run](https://argusic.com/run/e9745050-f190-4979-ae2b-c1271897854a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5fc1dadc-43ca-4087-90c3-41e9122266fe) |
+| 2 | pass with mocks | 92 | 0.25 | 11.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e9745050-f190-4979-ae2b-c1271897854a) |
 
 ## What was observed on a clean machine
 

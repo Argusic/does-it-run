@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aurral
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.6 to 43.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 43.3 | 4 | 4 | [run](https://argusic.com/run/17ef885f-d5ee-4f80-b622-31f7e863426d) |
-| 2 | pass | 100 | 5 | 5.6 | 4 | 4 | [run](https://argusic.com/run/6245deb2-4244-42fe-b705-d0df5067257e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 43.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/17ef885f-d5ee-4f80-b622-31f7e863426d) |
+| 2 | pass | 100 | 5 | 5.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6245deb2-4244-42fe-b705-d0df5067257e) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/discountify
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 1.9 to 5.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 5.9 | 0 | 0 | [run](https://argusic.com/run/31518bf5-9b60-4a1a-ad85-c7d2912ae47a) |
-| 2 | fail | 20 | n/a | 1.9 | 0 | 0 | [run](https://argusic.com/run/9f63e5da-eaff-4c4e-bbe4-b899d951aed9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 5.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/31518bf5-9b60-4a1a-ad85-c7d2912ae47a) |
+| 2 | fail | 20 | n/a | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9f63e5da-eaff-4c4e-bbe4-b899d951aed9) |
 
 ## What was observed on a clean machine
 

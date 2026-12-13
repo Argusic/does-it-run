@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kraken-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.9 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.5 | 9.1 | 0 | 0 | [run](https://argusic.com/run/51efd390-33b9-430e-ae9a-db94c7f51f79) |
-| 2 | pass | 100 | 2 | 7.9 | 2 | 2 | [run](https://argusic.com/run/ede4eed1-b6f9-40ea-9797-e614dab23215) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.5 | 9.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/51efd390-33b9-430e-ae9a-db94c7f51f79) |
+| 2 | pass | 100 | 2 | 7.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ede4eed1-b6f9-40ea-9797-e614dab23215) |
 
 ## What was observed on a clean machine
 

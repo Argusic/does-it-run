@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/streampipes
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 45 to 70.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 70.9 | 0 | 0 | [run](https://argusic.com/run/b020be4b-659b-4fa2-b39b-1e4d098e81d9) |
-| 2 | pass | 100 | 43 | 45 | 5 | 5 | [run](https://argusic.com/run/d6c187a7-641b-446b-ba68-a0a2daa8b988) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 70.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b020be4b-659b-4fa2-b39b-1e4d098e81d9) |
+| 2 | pass | 100 | 43 | 45 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d6c187a7-641b-446b-ba68-a0a2daa8b988) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cersei
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 5.8 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/e653015b-d454-4ab8-a98f-0aa3953d336b) |
-| 2 | pass | 100 | 7 | 5.8 | 0 | 0 | [run](https://argusic.com/run/402e09c9-3ab7-43b7-ae6b-45cb816c5ff9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e653015b-d454-4ab8-a98f-0aa3953d336b) |
+| 2 | pass | 100 | 7 | 5.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/402e09c9-3ab7-43b7-ae6b-45cb816c5ff9) |
 
 ## What was observed on a clean machine
 

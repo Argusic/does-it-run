@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/grist-core
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 31.8 to 47.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 32 | 47.8 | 5 | 5 | [run](https://argusic.com/run/bdd31497-e69a-4ef3-8139-7e84b8b8619f) |
-| 2 | pass | 100 | 10 | 31.8 | 5 | 5 | [run](https://argusic.com/run/bfbe0673-cb66-4f0a-a400-2e3e2c11f339) |
-| 3 | pass | 100 | 37 | 38.2 | 1 | 1 | [run](https://argusic.com/run/1ac14b6a-467f-41f4-9a6f-a10e03d6130c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 32 | 47.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/bdd31497-e69a-4ef3-8139-7e84b8b8619f) |
+| 2 | pass | 100 | 10 | 31.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/bfbe0673-cb66-4f0a-a400-2e3e2c11f339) |
+| 3 | pass | 100 | 37 | 38.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1ac14b6a-467f-41f4-9a6f-a10e03d6130c) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/client-js
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.1 to 7.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 7.5 | 3 | 3 | [run](https://argusic.com/run/cf047a68-4c0b-451e-9bd7-54182892aa18) |
-| 2 | pass with mocks | 92 | 3 | 4.1 | 2 | 2 | [run](https://argusic.com/run/c31aacd5-4d22-4e40-85aa-b9faa046ae51) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 7.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cf047a68-4c0b-451e-9bd7-54182892aa18) |
+| 2 | pass with mocks | 92 | 3 | 4.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c31aacd5-4d22-4e40-85aa-b9faa046ae51) |
 
 ## What was observed on a clean machine
 

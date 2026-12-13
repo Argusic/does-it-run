@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lumixengine
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1.7 to 77.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 1.7 | 0 | 0 | [run](https://argusic.com/run/adb24309-982b-457b-9469-21ec1f4c6fd3) |
-| 2 | pass | 100 | 0 | 77.4 | 3 | 3 | [run](https://argusic.com/run/4bd4e8d0-266e-4d69-b880-182bce79e3e9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/adb24309-982b-457b-9469-21ec1f4c6fd3) |
+| 2 | pass | 100 | 0 | 77.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4bd4e8d0-266e-4d69-b880-182bce79e3e9) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/morsel
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 1 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 6 | 6.1 | 5 | 4 | [run](https://argusic.com/run/c903a645-f37e-41f0-9239-be688dd31afa) |
-| 2 | fail | 20 | n/a | 1 | 0 | 0 | [run](https://argusic.com/run/57f49fb2-f7a2-4e49-87ae-1b3b84c0819e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 6 | 6.1 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c903a645-f37e-41f0-9239-be688dd31afa) |
+| 2 | fail | 20 | n/a | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/57f49fb2-f7a2-4e49-87ae-1b3b84c0819e) |
 
 ## What was observed on a clean machine
 

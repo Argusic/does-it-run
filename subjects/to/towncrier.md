@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/towncrier
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 1.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.3 | 1.8 | 0 | 0 | [run](https://argusic.com/run/27aa3292-a138-45be-9f3a-468ada18d1c9) |
-| 2 | pass | 100 | 1 | 1.5 | 0 | 0 | [run](https://argusic.com/run/3af8d22f-4689-4b01-8e80-d84d691f36f1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.3 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/27aa3292-a138-45be-9f3a-468ada18d1c9) |
+| 2 | pass | 100 | 1 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3af8d22f-4689-4b01-8e80-d84d691f36f1) |
 
 ## What was observed on a clean machine
 

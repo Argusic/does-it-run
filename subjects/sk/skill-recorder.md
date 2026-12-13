@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/skill-recorder
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.9 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.9 | 2 | 2 | [run](https://argusic.com/run/370b164d-2058-48a4-86a4-59febb4e1a40) |
-| 2 | pass | 100 | 1.5 | 4.8 | 1 | 1 | [run](https://argusic.com/run/230ef19e-ceba-46a9-ac40-e1040811da2c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/370b164d-2058-48a4-86a4-59febb4e1a40) |
+| 2 | pass | 100 | 1.5 | 4.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/230ef19e-ceba-46a9-ac40-e1040811da2c) |
 
 ## What was observed on a clean machine
 

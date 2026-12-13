@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/claw-code
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 4; wall time 4.9 to 9.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 9.9 | 1 | 1 | [run](https://argusic.com/run/28be8f91-6439-4633-9fb1-344e57922875) |
-| 1 | pass | 100 | 2 | 4.9 | 0 | 0 | [run](https://argusic.com/run/e4339676-58f1-4783-bf4b-8341b4854738) |
-| 2 | pass with mocks | 92 | 15 | 6.7 | 0 | 0 | [run](https://argusic.com/run/fb0a2cd4-89b7-4c1d-a895-bf88d7bf44d5) |
-| 3 | pass with mocks | 92 | 2 | 5.9 | 0 | 0 | [run](https://argusic.com/run/f3036bd5-7183-464f-a215-e4457faee41b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 9.9 | 1 | 1 | calibration | not yet reviewed | [run](https://argusic.com/run/28be8f91-6439-4633-9fb1-344e57922875) |
+| 1 | pass | 100 | 2 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e4339676-58f1-4783-bf4b-8341b4854738) |
+| 2 | pass with mocks | 92 | 15 | 6.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fb0a2cd4-89b7-4c1d-a895-bf88d7bf44d5) |
+| 3 | pass with mocks | 92 | 2 | 5.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f3036bd5-7183-464f-a215-e4457faee41b) |
 
 ## What was observed on a clean machine
 

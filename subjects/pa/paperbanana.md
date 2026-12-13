@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/paperbanana
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 3.7 to 16 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.5 | 3.7 | 0 | 0 | [run](https://argusic.com/run/72639ef2-b8ca-4e61-b574-2fe197371625) |
-| 2 | pass | 100 | 8 | 16 | 0 | 0 | [run](https://argusic.com/run/738eb914-7eb3-4d9b-9c5c-b9dcd414109e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.5 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/72639ef2-b8ca-4e61-b574-2fe197371625) |
+| 2 | pass | 100 | 8 | 16 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/738eb914-7eb3-4d9b-9c5c-b9dcd414109e) |
 
 ## What was observed on a clean machine
 

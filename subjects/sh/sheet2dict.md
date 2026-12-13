@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sheet2dict
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 0.9 to 1.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.17 | 1.1 | 0 | 0 | [run](https://argusic.com/run/1cc03f02-165a-439e-bd8e-d4ed6e5c980d) |
-| 2 | pass | 100 | 0.17 | 0.9 | 0 | 0 | [run](https://argusic.com/run/4ec01b6f-c9ca-4582-9f63-20462632ef8c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.17 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1cc03f02-165a-439e-bd8e-d4ed6e5c980d) |
+| 2 | pass | 100 | 0.17 | 0.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4ec01b6f-c9ca-4582-9f63-20462632ef8c) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opengatellm
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 10.5 to 30.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 89.14 | 12 | 30.2 | 7 | 6 | [run](https://argusic.com/run/c0b96fda-9b38-4e6e-91d0-83575f33f4a3) |
-| 2 | pass | 100 | 35 | 10.5 | 7 | 7 | [run](https://argusic.com/run/2ef52fdc-0d1e-403f-ada9-7850d99f791f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 89.14 | 12 | 30.2 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c0b96fda-9b38-4e6e-91d0-83575f33f4a3) |
+| 2 | pass | 100 | 35 | 10.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/2ef52fdc-0d1e-403f-ada9-7850d99f791f) |
 
 ## What was observed on a clean machine
 

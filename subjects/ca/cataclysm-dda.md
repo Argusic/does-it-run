@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/cataclysm-dda
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 27.1 to 126.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 117 | 0 | 0 | [run](https://argusic.com/run/f44463f6-03e6-40a7-8413-1e93c7860791) |
-| 1 | pass | 100 | 27 | 27.1 | 1 | 1 | [run](https://argusic.com/run/1a3b21ba-13c9-4540-b8ac-40b039ae7b3a) |
-| 2 | timeout | none | 120 | 126.6 | 4 | 4 | [run](https://argusic.com/run/c6f8acb9-3e27-488e-9a94-20c8ff674f87) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 117 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f44463f6-03e6-40a7-8413-1e93c7860791) |
+| 1 | pass | 100 | 27 | 27.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1a3b21ba-13c9-4540-b8ac-40b039ae7b3a) |
+| 2 | timeout | none | 120 | 126.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c6f8acb9-3e27-488e-9a94-20c8ff674f87) |
 
 ## What was observed on a clean machine
 

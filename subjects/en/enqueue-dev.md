@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/enqueue-dev
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 13 to 17.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 13 | 0 | 0 | [run](https://argusic.com/run/5ca25079-4a43-4835-81c2-65f31264527a) |
-| 2 | pass with mocks | 92 | 18 | 17.4 | 4 | 4 | [run](https://argusic.com/run/6ca900e4-3474-468c-8ad2-002ce4866841) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 13 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5ca25079-4a43-4835-81c2-65f31264527a) |
+| 2 | pass with mocks | 92 | 18 | 17.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6ca900e4-3474-468c-8ad2-002ce4866841) |
 
 ## What was observed on a clean machine
 

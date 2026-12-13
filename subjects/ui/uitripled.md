@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/uitripled
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 8.5 to 23 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23 | 23 | 3 | 3 | [run](https://argusic.com/run/3217c6aa-8089-48c8-bd4f-64322d1036d9) |
-| 1 | pass | 100 | 7 | 8.5 | 3 | 3 | [run](https://argusic.com/run/642b88b2-c1b4-47b3-9cb8-b0680c47e89b) |
-| 2 | pass | 100 | 0.1 | 14 | 2 | 2 | [run](https://argusic.com/run/e09951d6-378f-43bc-9f69-28e98c682ab4) |
-| 3 | pass | 100 | 1.5 | 16.4 | 2 | 2 | [run](https://argusic.com/run/3d24e6ea-2fa7-44f8-9644-40de7077b75f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 23 | 23 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3217c6aa-8089-48c8-bd4f-64322d1036d9) |
+| 1 | pass | 100 | 7 | 8.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/642b88b2-c1b4-47b3-9cb8-b0680c47e89b) |
+| 2 | pass | 100 | 0.1 | 14 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e09951d6-378f-43bc-9f69-28e98c682ab4) |
+| 3 | pass | 100 | 1.5 | 16.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3d24e6ea-2fa7-44f8-9644-40de7077b75f) |
 
 ## What was observed on a clean machine
 

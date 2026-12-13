@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/kdenlive
 - Worker type: cpu
 - Test depth: no run possible, real run, run with mocked services
 - Valid runs: 3; wall time 12.8 to 90.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 8 | 98 | 90.9 | 5 | 2 | [run](https://argusic.com/run/880bf604-dcc1-40e1-a6e9-3b407281d5f2) |
-| 2 | fail | 0 | 0 | 12.8 | 1 | 0 | [run](https://argusic.com/run/cd0b5dd6-5577-414b-bb38-ee95f8921e02) |
-| 2 | pass with mocks | 92 | 85 | 46.1 | 5 | 5 | [run](https://argusic.com/run/fec0dff0-e2c1-4cc4-86e7-2262e219de5a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 8 | 98 | 90.9 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/880bf604-dcc1-40e1-a6e9-3b407281d5f2) |
+| 2 | fail | 0 | 0 | 12.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cd0b5dd6-5577-414b-bb38-ee95f8921e02) |
+| 2 | pass with mocks | 92 | 85 | 46.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/fec0dff0-e2c1-4cc4-86e7-2262e219de5a) |
 
 ## What was observed on a clean machine
 

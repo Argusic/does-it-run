@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/quackosm
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 42.2 to 69.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 1.5 | 69.5 | 2 | 1 | [run](https://argusic.com/run/ce704848-ee8f-4ff9-91c7-006880e782f8) |
-| 2 | pass | 100 | 0.5 | 42.2 | 2 | 2 | [run](https://argusic.com/run/dc7a80ac-81f2-4ba2-9347-ccf342a1b58e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 1.5 | 69.5 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ce704848-ee8f-4ff9-91c7-006880e782f8) |
+| 2 | pass | 100 | 0.5 | 42.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dc7a80ac-81f2-4ba2-9347-ccf342a1b58e) |
 
 ## What was observed on a clean machine
 

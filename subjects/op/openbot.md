@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openbot
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 48.9 to 93.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 93.2 | 0 | 0 | [run](https://argusic.com/run/b1100af3-7b7a-40c9-a7b2-c8608d9c0969) |
-| 2 | fail | 77.14 | 6 | 48.9 | 7 | 6 | [run](https://argusic.com/run/38f37d69-8f60-4ac9-b85f-28e8a15c79c8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 93.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b1100af3-7b7a-40c9-a7b2-c8608d9c0969) |
+| 2 | fail | 77.14 | 6 | 48.9 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/38f37d69-8f60-4ac9-b85f-28e8a15c79c8) |
 
 ## What was observed on a clean machine
 

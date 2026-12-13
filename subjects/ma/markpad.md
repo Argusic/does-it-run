@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/markpad
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 6.9 to 21.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 21 | 21.7 | 4 | 4 | [run](https://argusic.com/run/7215aa95-438e-4d31-98a5-00b4abd4d968) |
-| 2 | pass | 95 | 32 | 6.9 | 4 | 3 | [run](https://argusic.com/run/76ff5a0a-7f5f-4065-9407-d3242fba8493) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 21 | 21.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7215aa95-438e-4d31-98a5-00b4abd4d968) |
+| 2 | pass | 95 | 32 | 6.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/76ff5a0a-7f5f-4065-9407-d3242fba8493) |
 
 ## What was observed on a clean machine
 

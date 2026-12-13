@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vllm-mlx
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 18.7 to 23.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 23.4 | 1 | 1 | [run](https://argusic.com/run/c78577a7-1f77-4146-915a-d207194c5d93) |
-| 2 | pass with mocks | 92 | 30 | 18.7 | 2 | 2 | [run](https://argusic.com/run/23cae4d8-9fa1-42c5-a33e-d68403242c33) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 23.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c78577a7-1f77-4146-915a-d207194c5d93) |
+| 2 | pass with mocks | 92 | 30 | 18.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/23cae4d8-9fa1-42c5-a33e-d68403242c33) |
 
 ## What was observed on a clean machine
 

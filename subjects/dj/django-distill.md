@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/django-distill
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1.1 to 28.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 28.4 | 0 | 0 | [run](https://argusic.com/run/fbd0a30b-76d7-4380-b5c6-7ca866c832ce) |
-| 2 | pass | 100 | 0.5 | 1.1 | 0 | 0 | [run](https://argusic.com/run/f89ad849-aba2-4c56-906b-0946d1be4deb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 28.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fbd0a30b-76d7-4380-b5c6-7ca866c832ce) |
+| 2 | pass | 100 | 0.5 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f89ad849-aba2-4c56-906b-0946d1be4deb) |
 
 ## What was observed on a clean machine
 

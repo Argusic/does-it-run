@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/freyr-js
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 35.4 to 39.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 35.4 | 0 | 0 | [run](https://argusic.com/run/4507a0c8-7f49-4fa5-9691-d3ad19199551) |
-| 2 | fail | 20 | n/a | 39.4 | 0 | 0 | [run](https://argusic.com/run/44988579-16c2-49b0-80b7-a9defec36dd2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 35.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4507a0c8-7f49-4fa5-9691-d3ad19199551) |
+| 2 | fail | 20 | n/a | 39.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/44988579-16c2-49b0-80b7-a9defec36dd2) |
 
 ## What was observed on a clean machine
 

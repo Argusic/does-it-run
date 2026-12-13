@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gsd-core
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 35.2 to 86.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 35 | 35.2 | 1 | 1 | [run](https://argusic.com/run/72f296f8-28b5-4b08-945f-233ac5f70b10) |
-| 2 | pass | 100 | 53 | 86.6 | 0 | 0 | [run](https://argusic.com/run/efaeefeb-d57d-4265-a97a-2d96256e351f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 35 | 35.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/72f296f8-28b5-4b08-945f-233ac5f70b10) |
+| 2 | pass | 100 | 53 | 86.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/efaeefeb-d57d-4265-a97a-2d96256e351f) |
 
 ## What was observed on a clean machine
 

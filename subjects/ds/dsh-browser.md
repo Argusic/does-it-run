@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dsh-browser
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.7 to 27.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18.5 | 27.8 | 4 | 4 | [run](https://argusic.com/run/600f9549-b701-4b32-931b-8bb27329f582) |
-| 2 | pass | 100 | 3.9 | 7.7 | 4 | 4 | [run](https://argusic.com/run/27a6e2c5-d931-43f7-9848-22621bef6b55) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18.5 | 27.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/600f9549-b701-4b32-931b-8bb27329f582) |
+| 2 | pass | 100 | 3.9 | 7.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/27a6e2c5-d931-43f7-9848-22621bef6b55) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homebutler
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12 to 15.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 12 | 2 | 2 | [run](https://argusic.com/run/0fdfec80-5c7f-4907-a127-d9a86686f896) |
-| 2 | pass | 100 | 2 | 15.3 | 1 | 1 | [run](https://argusic.com/run/2c181a1a-56e7-42e5-a557-653f2787d3b6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 12 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0fdfec80-5c7f-4907-a127-d9a86686f896) |
+| 2 | pass | 100 | 2 | 15.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2c181a1a-56e7-42e5-a557-653f2787d3b6) |
 
 ## What was observed on a clean machine
 

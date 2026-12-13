@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/llmio
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.7 to 16.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10.2 | 16.3 | 5 | 5 | [run](https://argusic.com/run/242a78db-bb8c-43be-af52-386a8d413336) |
-| 2 | pass | 100 | 8 | 4.7 | 5 | 5 | [run](https://argusic.com/run/ed10ea13-1853-4c17-8a12-3119acb131cc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10.2 | 16.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/242a78db-bb8c-43be-af52-386a8d413336) |
+| 2 | pass | 100 | 8 | 4.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ed10ea13-1853-4c17-8a12-3119acb131cc) |
 
 ## What was observed on a clean machine
 

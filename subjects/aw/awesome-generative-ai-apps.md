@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/awesome-generative-ai-apps
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 15.1 to 15.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 15.1 | 3 | 3 | [run](https://argusic.com/run/958cd0a8-f24f-473a-9c6b-bcfcda21f2d0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 15.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/958cd0a8-f24f-473a-9c6b-bcfcda21f2d0) |
 
 ## What was observed on a clean machine
 

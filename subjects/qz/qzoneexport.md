@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qzoneexport
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.5 to 8.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 8.8 | 2 | 2 | [run](https://argusic.com/run/cc7f3c25-2d54-4d1f-a014-65f8905dc72d) |
-| 2 | pass with mocks | 92 | 5.6 | 3.5 | 2 | 2 | [run](https://argusic.com/run/561492e6-dc11-4a30-b46b-3662317de54e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 8.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cc7f3c25-2d54-4d1f-a014-65f8905dc72d) |
+| 2 | pass with mocks | 92 | 5.6 | 3.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/561492e6-dc11-4a30-b46b-3662317de54e) |
 
 ## What was observed on a clean machine
 

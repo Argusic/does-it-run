@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/arkit
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.8 to 27.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 27 | 27.3 | 2 | 2 | [run](https://argusic.com/run/57949b6d-8b99-450c-8fbe-356e8f6385b0) |
-| 2 | pass | 100 | 25 | 4.8 | 3 | 3 | [run](https://argusic.com/run/4fa162c8-f51b-4a18-9eee-7fccd38f2450) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 27 | 27.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/57949b6d-8b99-450c-8fbe-356e8f6385b0) |
+| 2 | pass | 100 | 25 | 4.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4fa162c8-f51b-4a18-9eee-7fccd38f2450) |
 
 ## What was observed on a clean machine
 

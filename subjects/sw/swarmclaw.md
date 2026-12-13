@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/swarmclaw
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.1 to 14.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 43 | 9.1 | 3 | 3 | [run](https://argusic.com/run/446981ee-11a2-41e2-bb6a-eacb837c4798) |
-| 2 | pass | 100 | 10.6 | 14.7 | 3 | 3 | [run](https://argusic.com/run/1d80f60e-d2d6-48f5-a875-d555e4642740) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 43 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/446981ee-11a2-41e2-bb6a-eacb837c4798) |
+| 2 | pass | 100 | 10.6 | 14.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1d80f60e-d2d6-48f5-a875-d555e4642740) |
 
 ## What was observed on a clean machine
 

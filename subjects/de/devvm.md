@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/devvm
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 35.1 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 3 | 35.1 | 5 | 0 | [run](https://argusic.com/run/50d856e8-c6bb-4c45-b6ac-856319bfee8d) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/315dbccd-66db-4edf-95af-cf72013f360c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 3 | 35.1 | 5 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/50d856e8-c6bb-4c45-b6ac-856319bfee8d) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/315dbccd-66db-4edf-95af-cf72013f360c) |
 
 ## What was observed on a clean machine
 

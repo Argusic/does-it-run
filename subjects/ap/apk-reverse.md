@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/apk-reverse
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 3.2 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.05 | 3.2 | 0 | 0 | [run](https://argusic.com/run/7658dc62-8181-4b08-b8ae-1e84e9cb2fea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.05 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7658dc62-8181-4b08-b8ae-1e84e9cb2fea) |
 
 ## What was observed on a clean machine
 

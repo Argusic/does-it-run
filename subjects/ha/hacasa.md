@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hacasa
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.9 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 4.9 | 0 | 0 | [run](https://argusic.com/run/57bf8a5c-d043-4405-9814-9ac5a194ed50) |
-| 2 | pass with mocks | 92 | 0.5 | 5.8 | 0 | 0 | [run](https://argusic.com/run/f59a9779-52f8-44e0-8893-302901a4c512) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/57bf8a5c-d043-4405-9814-9ac5a194ed50) |
+| 2 | pass with mocks | 92 | 0.5 | 5.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f59a9779-52f8-44e0-8893-302901a4c512) |
 
 ## What was observed on a clean machine
 

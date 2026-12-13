@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wikipedia-semantic-search
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 14.7 to 30 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 30 | 30 | 5 | 5 | [run](https://argusic.com/run/36a9fddb-a2cc-461e-90e9-24137fb71426) |
-| 2 | fail | 20 | n/a | 14.7 | 0 | 0 | [run](https://argusic.com/run/36276945-f183-4bc5-b353-92e683d8a108) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 30 | 30 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/36a9fddb-a2cc-461e-90e9-24137fb71426) |
+| 2 | fail | 20 | n/a | 14.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/36276945-f183-4bc5-b353-92e683d8a108) |
 
 ## What was observed on a clean machine
 

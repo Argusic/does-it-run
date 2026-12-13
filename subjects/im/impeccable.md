@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/impeccable
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11.1 to 22.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 22.9 | 0 | 0 | [run](https://argusic.com/run/56f04504-d5e3-4ea5-b8d1-19ac89673e95) |
-| 2 | pass | 100 | 32 | 11.1 | 5 | 5 | [run](https://argusic.com/run/3854d9b9-a4f4-4bd0-bc31-d824d709dc13) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 22.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/56f04504-d5e3-4ea5-b8d1-19ac89673e95) |
+| 2 | pass | 100 | 32 | 11.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3854d9b9-a4f4-4bd0-bc31-d824d709dc13) |
 
 ## What was observed on a clean machine
 

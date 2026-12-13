@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scalecube-services
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.8 to 20.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 10.1 | 10.8 | 1 | 0 | [run](https://argusic.com/run/29e0a387-8c84-4774-b5f0-5566c7a4cc85) |
-| 2 | pass | 80 | 19 | 20.2 | 1 | 0 | [run](https://argusic.com/run/451e1ca1-aeb1-47ab-8a65-bc13392e8e7a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 10.1 | 10.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/29e0a387-8c84-4774-b5f0-5566c7a4cc85) |
+| 2 | pass | 80 | 19 | 20.2 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/451e1ca1-aeb1-47ab-8a65-bc13392e8e7a) |
 
 ## What was observed on a clean machine
 

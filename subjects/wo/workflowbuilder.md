@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/workflowbuilder
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.3 to 21.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 21.6 | 3 | 3 | [run](https://argusic.com/run/5a9b8d24-fe6c-41f0-8327-20079c900b9d) |
-| 2 | pass | 100 | 2 | 13.3 | 3 | 3 | [run](https://argusic.com/run/a09d87a5-7cc0-4086-a71e-d18879e34be1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 21.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5a9b8d24-fe6c-41f0-8327-20079c900b9d) |
+| 2 | pass | 100 | 2 | 13.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a09d87a5-7cc0-4086-a71e-d18879e34be1) |
 
 ## What was observed on a clean machine
 

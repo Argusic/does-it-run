@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/xiaohongshu-mcp
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services, real run
 - Valid runs: 3; wall time 12.4 to 18.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 10 | 12.4 | 0 | 0 | [run](https://argusic.com/run/2d4077d1-3a7e-4cf1-bbc5-203751df6e91) |
-| 2 | pass with mocks | 92 | 13 | 17 | 1 | 1 | [run](https://argusic.com/run/dba4f8f7-e842-4425-9f36-63acc92d87f8) |
-| 3 | pass | 100 | 5 | 18.3 | 2 | 2 | [run](https://argusic.com/run/70fd9d01-7117-4b68-9841-421298625544) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 10 | 12.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2d4077d1-3a7e-4cf1-bbc5-203751df6e91) |
+| 2 | pass with mocks | 92 | 13 | 17 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/dba4f8f7-e842-4425-9f36-63acc92d87f8) |
+| 3 | pass | 100 | 5 | 18.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/70fd9d01-7117-4b68-9841-421298625544) |
 
 ## What was observed on a clean machine
 

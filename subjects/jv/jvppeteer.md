@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jvppeteer
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 21.1 to 25.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 21.1 | 0 | 0 | [run](https://argusic.com/run/3f9e0ba6-3760-4825-b9d3-0c6bf364656c) |
-| 2 | pass | 100 | 24 | 25.5 | 3 | 3 | [run](https://argusic.com/run/2211f816-568b-4dd4-8100-f2f6e2070e03) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 21.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3f9e0ba6-3760-4825-b9d3-0c6bf364656c) |
+| 2 | pass | 100 | 24 | 25.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2211f816-568b-4dd4-8100-f2f6e2070e03) |
 
 ## What was observed on a clean machine
 

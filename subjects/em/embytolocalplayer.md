@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/embytolocalplayer
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 7.2 to 11.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 7.2 | 3 | 3 | [run](https://argusic.com/run/16ac0d63-668b-4029-8298-ba6210076b15) |
-| 2 | fail | 20 | n/a | 11.2 | 0 | 0 | [run](https://argusic.com/run/2a871c85-a75d-4758-a62f-00304c7d1d7f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 7.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/16ac0d63-668b-4029-8298-ba6210076b15) |
+| 2 | fail | 20 | n/a | 11.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2a871c85-a75d-4758-a62f-00304c7d1d7f) |
 
 ## What was observed on a clean machine
 

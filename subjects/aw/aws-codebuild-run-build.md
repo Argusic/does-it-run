@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aws-codebuild-run-build
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.1 to 1.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 1.1 | 1 | 1 | [run](https://argusic.com/run/68289e51-2f3f-4b85-a493-c8b31427e70d) |
-| 2 | pass with mocks | 92 | 0.5 | 1.7 | 1 | 1 | [run](https://argusic.com/run/578b6530-377d-43a9-92e4-09942dbc04ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 1.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/68289e51-2f3f-4b85-a493-c8b31427e70d) |
+| 2 | pass with mocks | 92 | 0.5 | 1.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/578b6530-377d-43a9-92e4-09942dbc04ea) |
 
 ## What was observed on a clean machine
 

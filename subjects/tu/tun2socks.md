@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tun2socks
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.9 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 2.7 | 0 | 0 | [run](https://argusic.com/run/6f70f9f4-8814-4fc8-a31b-6249d5c63822) |
-| 2 | pass | 100 | 1 | 1.9 | 0 | 0 | [run](https://argusic.com/run/cec6cac2-ac58-4adf-a71e-b17b3d717faf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6f70f9f4-8814-4fc8-a31b-6249d5c63822) |
+| 2 | pass | 100 | 1 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cec6cac2-ac58-4adf-a71e-b17b3d717faf) |
 
 ## What was observed on a clean machine
 

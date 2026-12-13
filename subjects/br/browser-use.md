@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/browser-use
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 32.3 to 74.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 0.5 | 44.2 | 2 | 2 | [run](https://argusic.com/run/e7c7f86c-7663-40da-bacc-dee0e3f0b243) |
-| 1 | pass | 100 | 33 | 32.3 | 1 | 1 | [run](https://argusic.com/run/c4ce8f2d-d47f-433b-aa3e-93be2625c0b4) |
-| 1 | pass | 100 | 0.15 | 74.7 | 2 | 2 | [run](https://argusic.com/run/f3775baf-a1b3-46f7-a3f3-79104dc23079) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 0.5 | 44.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e7c7f86c-7663-40da-bacc-dee0e3f0b243) |
+| 1 | pass | 100 | 33 | 32.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c4ce8f2d-d47f-433b-aa3e-93be2625c0b4) |
+| 1 | pass | 100 | 0.15 | 74.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f3775baf-a1b3-46f7-a3f3-79104dc23079) |
 
 ## What was observed on a clean machine
 

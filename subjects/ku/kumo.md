@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kumo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.2 to 57.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 46.5 | 57.5 | 2 | 2 | [run](https://argusic.com/run/a4f091cf-25f6-44b6-9172-853aa8dae149) |
-| 2 | pass | 100 | 15 | 9.2 | 0 | 0 | [run](https://argusic.com/run/c703c6cc-5631-4564-945d-e73883433861) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 46.5 | 57.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a4f091cf-25f6-44b6-9172-853aa8dae149) |
+| 2 | pass | 100 | 15 | 9.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c703c6cc-5631-4564-945d-e73883433861) |
 
 ## What was observed on a clean machine
 

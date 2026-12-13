@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/quantum
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.9 to 10.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 95 | 5.5 | 5.9 | 4 | 3 | [run](https://argusic.com/run/1269f841-6cce-4570-8f21-37d303fd9c79) |
-| 2 | pass | 96.67 | 11 | 10.9 | 6 | 5 | [run](https://argusic.com/run/a474ddbf-323c-47c2-a655-e704f776934f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 95 | 5.5 | 5.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1269f841-6cce-4570-8f21-37d303fd9c79) |
+| 2 | pass | 96.67 | 11 | 10.9 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a474ddbf-323c-47c2-a655-e704f776934f) |
 
 ## What was observed on a clean machine
 

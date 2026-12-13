@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/framescript
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10 to 15 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 10 | 3 | 3 | [run](https://argusic.com/run/48c9ba11-569b-444b-8113-4c739dd04842) |
-| 2 | pass | 100 | 15 | 15 | 6 | 6 | [run](https://argusic.com/run/27b820eb-081f-4d3f-a8a2-28c6a5d1add6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 10 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/48c9ba11-569b-444b-8113-4c739dd04842) |
+| 2 | pass | 100 | 15 | 15 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/27b820eb-081f-4d3f-a8a2-28c6a5d1add6) |
 
 ## What was observed on a clean machine
 

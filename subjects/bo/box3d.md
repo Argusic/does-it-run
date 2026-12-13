@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/box3d
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 3.2 | 1 | 1 | [run](https://argusic.com/run/64501cc9-e3fe-4740-817c-b5b5a05c717d) |
-| 2 | pass | 100 | 18 | 2 | 1 | 1 | [run](https://argusic.com/run/74fc65c9-6240-411b-8bb1-3e81086b05ca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 3.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/64501cc9-e3fe-4740-817c-b5b5a05c717d) |
+| 2 | pass | 100 | 18 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/74fc65c9-6240-411b-8bb1-3e81086b05ca) |
 
 ## What was observed on a clean machine
 

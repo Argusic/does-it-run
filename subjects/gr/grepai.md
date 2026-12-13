@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/grepai
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.5 to 7.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 5.5 | 1 | 1 | [run](https://argusic.com/run/caa2ece7-ee42-45be-a8d7-a402f4c26231) |
-| 2 | pass with mocks | 92 | 3 | 7.9 | 0 | 0 | [run](https://argusic.com/run/214aab7d-bc97-4cb1-84f5-7e93d494885d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 5.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/caa2ece7-ee42-45be-a8d7-a402f4c26231) |
+| 2 | pass with mocks | 92 | 3 | 7.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/214aab7d-bc97-4cb1-84f5-7e93d494885d) |
 
 ## What was observed on a clean machine
 

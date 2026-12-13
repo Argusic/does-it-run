@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/corona
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 37.5 to 48 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 45 | 48 | 9 | 9 | [run](https://argusic.com/run/ec20d2a4-5c1e-4195-a17d-aca2640442c0) |
-| 2 | pass | 100 | 35 | 37.5 | 3 | 3 | [run](https://argusic.com/run/caa13292-250f-4991-b8f7-9823decf3317) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 45 | 48 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/ec20d2a4-5c1e-4195-a17d-aca2640442c0) |
+| 2 | pass | 100 | 35 | 37.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/caa13292-250f-4991-b8f7-9823decf3317) |
 
 ## What was observed on a clean machine
 

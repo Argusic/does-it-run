@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wechatsogou
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.9 to 12.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 4 | 5.9 | 6 | 6 | [run](https://argusic.com/run/678b31c7-2190-47d5-9596-cf4388c99fc6) |
-| 2 | fail | 80 | 12 | 12.6 | 5 | 5 | [run](https://argusic.com/run/0673a8ba-36ee-44dc-b630-e3d13f56205c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 4 | 5.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/678b31c7-2190-47d5-9596-cf4388c99fc6) |
+| 2 | fail | 80 | 12 | 12.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0673a8ba-36ee-44dc-b630-e3d13f56205c) |
 
 ## What was observed on a clean machine
 

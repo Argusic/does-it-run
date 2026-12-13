@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/boschshc-hass
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 15.2 to 24.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 24.2 | 4 | 4 | [run](https://argusic.com/run/4be2fac9-ffc5-452b-921d-7fdfd28232eb) |
-| 2 | pass | 100 | 8 | 15.2 | 3 | 3 | [run](https://argusic.com/run/6abcae84-e30b-4a98-8e8d-afee407fc721) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 24.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4be2fac9-ffc5-452b-921d-7fdfd28232eb) |
+| 2 | pass | 100 | 8 | 15.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6abcae84-e30b-4a98-8e8d-afee407fc721) |
 
 ## What was observed on a clean machine
 

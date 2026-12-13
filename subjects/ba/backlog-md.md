@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/backlog-md
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 31.9 to 58 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 58 | 3 | 3 | [run](https://argusic.com/run/c1e7973d-6540-406e-bb23-a4eca794c36e) |
-| 2 | pass | 100 | 25 | 31.9 | 2 | 2 | [run](https://argusic.com/run/a29cf491-9463-4a60-ba83-8843add6aa47) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 58 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c1e7973d-6540-406e-bb23-a4eca794c36e) |
+| 2 | pass | 100 | 25 | 31.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a29cf491-9463-4a60-ba83-8843add6aa47) |
 
 ## What was observed on a clean machine
 

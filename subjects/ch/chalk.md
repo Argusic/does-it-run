@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/chalk
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 3.7 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 6.6 | 6 | 6 | [run](https://argusic.com/run/2bd66fe5-54c7-4536-87da-eb9502474bda) |
-| 2 | pass | 100 | 6 | 8.5 | 3 | 3 | [run](https://argusic.com/run/75f22737-662e-44b9-8390-80b76560d912) |
-| 3 | pass | 100 | 7 | 3.7 | 2 | 2 | [run](https://argusic.com/run/8d78b3e1-9508-402f-8d96-c34ce5d6013c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 6.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/2bd66fe5-54c7-4536-87da-eb9502474bda) |
+| 2 | pass | 100 | 6 | 8.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/75f22737-662e-44b9-8390-80b76560d912) |
+| 3 | pass | 100 | 7 | 3.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8d78b3e1-9508-402f-8d96-c34ce5d6013c) |
 
 ## What was observed on a clean machine
 

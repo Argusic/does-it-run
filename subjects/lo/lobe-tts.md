@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lobe-tts
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 10 to 17.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 17.5 | 5 | 5 | [run](https://argusic.com/run/306b930f-a48c-4999-8ef3-adb5cc1e5a4b) |
-| 2 | pass with mocks | 92 | 9.2 | 10 | 3 | 3 | [run](https://argusic.com/run/425acaa9-3a21-45c9-b765-14ea2e82fb1e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 13 | 17.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/306b930f-a48c-4999-8ef3-adb5cc1e5a4b) |
+| 2 | pass with mocks | 92 | 9.2 | 10 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/425acaa9-3a21-45c9-b765-14ea2e82fb1e) |
 
 ## What was observed on a clean machine
 

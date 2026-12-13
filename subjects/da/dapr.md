@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dapr
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.3 to 39.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 39.4 | 1 | 1 | [run](https://argusic.com/run/7a5a3c18-5ebd-4056-9c6a-7a2c312596a1) |
-| 2 | pass | 100 | 11 | 15.3 | 2 | 2 | [run](https://argusic.com/run/c2bfb647-7949-464e-8cfe-ef6b89e57c0f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 39.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7a5a3c18-5ebd-4056-9c6a-7a2c312596a1) |
+| 2 | pass | 100 | 11 | 15.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c2bfb647-7949-464e-8cfe-ef6b89e57c0f) |
 
 ## What was observed on a clean machine
 

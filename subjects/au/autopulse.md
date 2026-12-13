@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/autopulse
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.3 to 11.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.5 | 11.5 | 0 | 0 | [run](https://argusic.com/run/ba1fb488-90ce-4d3b-a964-52168bfe8cf4) |
-| 2 | pass | 100 | 16 | 7.3 | 1 | 1 | [run](https://argusic.com/run/93751aea-782a-40c0-b042-ca9a6de2e20e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.5 | 11.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ba1fb488-90ce-4d3b-a964-52168bfe8cf4) |
+| 2 | pass | 100 | 16 | 7.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/93751aea-782a-40c0-b042-ca9a6de2e20e) |
 
 ## What was observed on a clean machine
 

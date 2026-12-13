@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vibe-seller
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 22.5 to 60.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 28 | 60.5 | 6 | 6 | [run](https://argusic.com/run/69fc7eab-22cb-470c-8157-9688e09c2f67) |
-| 2 | pass | 100 | 18 | 22.5 | 4 | 4 | [run](https://argusic.com/run/c40185ac-decc-468d-afd9-f8a009dd4b28) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 28 | 60.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/69fc7eab-22cb-470c-8157-9688e09c2f67) |
+| 2 | pass | 100 | 18 | 22.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c40185ac-decc-468d-afd9-f8a009dd4b28) |
 
 ## What was observed on a clean machine
 

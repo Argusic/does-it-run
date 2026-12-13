@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vue-chartjs
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2.4 to 60.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 60.8 | 0 | 0 | [run](https://argusic.com/run/a507e6da-1ed8-485e-8012-eac946b36378) |
-| 2 | pass | 100 | 2 | 2.4 | 0 | 0 | [run](https://argusic.com/run/7c378721-c490-41f2-8a40-7265898ad1b5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 60.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a507e6da-1ed8-485e-8012-eac946b36378) |
+| 2 | pass | 100 | 2 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7c378721-c490-41f2-8a40-7265898ad1b5) |
 
 ## What was observed on a clean machine
 

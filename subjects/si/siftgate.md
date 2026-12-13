@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/siftgate
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 39.3 to 39.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 39.3 | 0 | 0 | [run](https://argusic.com/run/0e005db5-28f0-4873-9a18-44b19324dbe6) |
-| 2 | pass | 100 | 40 | 39.9 | 2 | 2 | [run](https://argusic.com/run/565a06d3-e602-4ea9-9f7f-ddaf6d34fcb0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 39.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0e005db5-28f0-4873-9a18-44b19324dbe6) |
+| 2 | pass | 100 | 40 | 39.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/565a06d3-e602-4ea9-9f7f-ddaf6d34fcb0) |
 
 ## What was observed on a clean machine
 

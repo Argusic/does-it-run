@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/coroot
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 11.6 to 13.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 11.6 | 5 | 5 | [run](https://argusic.com/run/4b24e8dd-661f-432e-bcd6-64e6895212b1) |
-| 2 | fail | 80 | 14 | 13.9 | 3 | 3 | [run](https://argusic.com/run/4b6e0905-67b9-48ab-8ddf-463006a15502) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 11.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/4b24e8dd-661f-432e-bcd6-64e6895212b1) |
+| 2 | fail | 80 | 14 | 13.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4b6e0905-67b9-48ab-8ddf-463006a15502) |
 
 ## What was observed on a clean machine
 

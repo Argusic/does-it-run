@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tach
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8 to 11.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12.5 | 8 | 3 | 3 | [run](https://argusic.com/run/6d5fdb4f-52f9-4222-b0f6-543ee3ea49a1) |
-| 2 | pass | 100 | 9 | 11.6 | 1 | 1 | [run](https://argusic.com/run/44590157-b3d6-4d2e-b511-c566b15c25f7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12.5 | 8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6d5fdb4f-52f9-4222-b0f6-543ee3ea49a1) |
+| 2 | pass | 100 | 9 | 11.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/44590157-b3d6-4d2e-b511-c566b15c25f7) |
 
 ## What was observed on a clean machine
 

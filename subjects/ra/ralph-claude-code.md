@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ralph-claude-code
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11 to 13 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 0.5 | 13 | 2 | 1 | [run](https://argusic.com/run/4833fe3c-670e-4d06-8aaa-e0ccc6b2db4f) |
-| 2 | pass with mocks | 92 | 1.5 | 11 | 0 | 0 | [run](https://argusic.com/run/2e0a5f47-0389-4a65-86d3-a645deb3ae77) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 0.5 | 13 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4833fe3c-670e-4d06-8aaa-e0ccc6b2db4f) |
+| 2 | pass with mocks | 92 | 1.5 | 11 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2e0a5f47-0389-4a65-86d3-a645deb3ae77) |
 
 ## What was observed on a clean machine
 

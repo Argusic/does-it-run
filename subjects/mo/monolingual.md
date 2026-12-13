@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/monolingual
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 1.9 to 70.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 60 | 70.9 | 10 | 10 | [run](https://argusic.com/run/7abf4bd8-ec75-4a21-8118-1ef9aad904b3) |
-| 2 | fail | 20 | n/a | 1.9 | 0 | 0 | [run](https://argusic.com/run/942085ae-85f7-47a4-9a45-aca9ec7ba879) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 60 | 70.9 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/7abf4bd8-ec75-4a21-8118-1ef9aad904b3) |
+| 2 | fail | 20 | n/a | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/942085ae-85f7-47a4-9a45-aca9ec7ba879) |
 
 ## What was observed on a clean machine
 

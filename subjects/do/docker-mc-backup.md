@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/docker-mc-backup
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 7 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 10.6 | 0 | 0 | [run](https://argusic.com/run/4a6cb2db-2640-4ddc-acec-10622a0cf306) |
-| 2 | fail | 20 | n/a | 7 | 0 | 0 | [run](https://argusic.com/run/8f24fecc-6c7e-4f6e-a13f-6267aea8331d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 10.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4a6cb2db-2640-4ddc-acec-10622a0cf306) |
+| 2 | fail | 20 | n/a | 7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8f24fecc-6c7e-4f6e-a13f-6267aea8331d) |
 
 ## What was observed on a clean machine
 

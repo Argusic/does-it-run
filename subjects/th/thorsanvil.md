@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/thorsanvil
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 35.8 to 44.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 44.9 | 8 | 8 | [run](https://argusic.com/run/d6fd180d-f55b-4586-8e4b-b95971722793) |
-| 2 | pass with mocks | 90.18 | 36 | 35.8 | 11 | 10 | [run](https://argusic.com/run/16787571-d874-4302-8803-cf20710be489) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 30 | 44.9 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/d6fd180d-f55b-4586-8e4b-b95971722793) |
+| 2 | pass with mocks | 90.18 | 36 | 35.8 | 11 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/16787571-d874-4302-8803-cf20710be489) |
 
 ## What was observed on a clean machine
 

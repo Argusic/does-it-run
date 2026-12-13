@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/nature-skills
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 9.7 to 22 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 22 | 5 | 5 | [run](https://argusic.com/run/7477d157-4cb1-420c-a45e-a109a75ff727) |
-| 2 | pass | 100 | 8 | 9.7 | 3 | 3 | [run](https://argusic.com/run/f93fdf14-296e-4b37-b66e-e7c698088632) |
-| 3 | pass | 100 | 2.3 | 13 | 3 | 3 | [run](https://argusic.com/run/e2388c2d-10fc-4b30-a495-182c00003723) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 22 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7477d157-4cb1-420c-a45e-a109a75ff727) |
+| 2 | pass | 100 | 8 | 9.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f93fdf14-296e-4b37-b66e-e7c698088632) |
+| 3 | pass | 100 | 2.3 | 13 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e2388c2d-10fc-4b30-a495-182c00003723) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/windsurfapi
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 7.6 to 35.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 35.6 | 4 | 4 | [run](https://argusic.com/run/5e1aea6d-3eee-4e25-b7a8-74d4b8ac8f76) |
-| 2 | fail | 20 | n/a | 7.6 | 0 | 0 | [run](https://argusic.com/run/4d670e38-6d86-405d-a1e3-d1b324fb7072) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10 | 35.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5e1aea6d-3eee-4e25-b7a8-74d4b8ac8f76) |
+| 2 | fail | 20 | n/a | 7.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4d670e38-6d86-405d-a1e3-d1b324fb7072) |
 
 ## What was observed on a clean machine
 

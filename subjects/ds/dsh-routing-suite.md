@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dsh-routing-suite
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.9 to 11.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6.2 | 8.9 | 2 | 2 | [run](https://argusic.com/run/feff23a9-5155-43ba-bdc5-4879eba94c32) |
-| 2 | fail | 50 | 30 | 11.7 | 6 | 6 | [run](https://argusic.com/run/bd0bf2b9-2a88-4221-bfe1-61dc55d33613) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6.2 | 8.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/feff23a9-5155-43ba-bdc5-4879eba94c32) |
+| 2 | fail | 50 | 30 | 11.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/bd0bf2b9-2a88-4221-bfe1-61dc55d33613) |
 
 ## What was observed on a clean machine
 

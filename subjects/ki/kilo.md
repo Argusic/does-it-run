@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kilo
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 7.9 to 30.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 24 | 30.7 | 1 | 1 | [run](https://argusic.com/run/7abc9f4d-0676-4fd7-96e5-02acd5ace6ed) |
-| 2 | pass | 100 | 7 | 7.9 | 1 | 1 | [run](https://argusic.com/run/bea3548c-db6e-41cc-b30d-32fb9c411d03) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 24 | 30.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7abc9f4d-0676-4fd7-96e5-02acd5ace6ed) |
+| 2 | pass | 100 | 7 | 7.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bea3548c-db6e-41cc-b30d-32fb9c411d03) |
 
 ## What was observed on a clean machine
 

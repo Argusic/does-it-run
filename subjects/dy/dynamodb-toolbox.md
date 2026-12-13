@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dynamodb-toolbox
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 13.1 to 14.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 13.1 | 1 | 1 | [run](https://argusic.com/run/cbe763ee-a545-492f-85b3-5eab4161eaaf) |
-| 2 | pass with mocks | 92 | 0.4 | 14.1 | 2 | 2 | [run](https://argusic.com/run/334051e1-7583-4ec3-b97b-90439cf3afff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 13.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cbe763ee-a545-492f-85b3-5eab4161eaaf) |
+| 2 | pass with mocks | 92 | 0.4 | 14.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/334051e1-7583-4ec3-b97b-90439cf3afff) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/soprano
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5 to 15.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 15.4 | 1 | 1 | [run](https://argusic.com/run/d21c3100-eba2-431f-8be0-ac56a26142db) |
-| 2 | pass | 100 | 2 | 5 | 0 | 0 | [run](https://argusic.com/run/48fed309-6a3e-45b5-9902-11b4bef1dfa3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 15.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d21c3100-eba2-431f-8be0-ac56a26142db) |
+| 2 | pass | 100 | 2 | 5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/48fed309-6a3e-45b5-9902-11b4bef1dfa3) |
 
 ## What was observed on a clean machine
 

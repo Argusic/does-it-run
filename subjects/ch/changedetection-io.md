@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/changedetection-io
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 47.7 to 76 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 47.7 | 0 | 0 | [run](https://argusic.com/run/b3bcb05c-353a-4bd8-ac42-de02be9ab529) |
-| 2 | pass | 100 | 5 | 76 | 3 | 3 | [run](https://argusic.com/run/77f54410-2db3-4d92-a877-9edcf5b472b7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 47.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b3bcb05c-353a-4bd8-ac42-de02be9ab529) |
+| 2 | pass | 100 | 5 | 76 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/77f54410-2db3-4d92-a877-9edcf5b472b7) |
 
 ## What was observed on a clean machine
 

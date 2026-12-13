@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nimbalyst
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 22.2 to 40.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 22.2 | 4 | 4 | [run](https://argusic.com/run/8b376c02-117e-4267-80d5-0340ac816615) |
-| 2 | pass | 100 | 41 | 40.6 | 6 | 6 | [run](https://argusic.com/run/35b9ec16-f690-4b9c-9455-77e76d2fed63) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 22.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8b376c02-117e-4267-80d5-0340ac816615) |
+| 2 | pass | 100 | 41 | 40.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/35b9ec16-f690-4b9c-9455-77e76d2fed63) |
 
 ## What was observed on a clean machine
 

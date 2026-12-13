@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/open-browser-use
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13.2 to 19.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14 | 13.2 | 3 | 3 | [run](https://argusic.com/run/4fe47b29-7695-452a-88e6-989cc6b170fa) |
-| 2 | fail | 20 | 28 | 19.2 | 3 | 3 | [run](https://argusic.com/run/a95d75cd-2950-4775-b4a3-f1bbde6d5a11) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 14 | 13.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4fe47b29-7695-452a-88e6-989cc6b170fa) |
+| 2 | fail | 20 | 28 | 19.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a95d75cd-2950-4775-b4a3-f1bbde6d5a11) |
 
 ## What was observed on a clean machine
 

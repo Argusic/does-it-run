@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/reframe
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.1 to 8.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 5.1 | 3 | 3 | [run](https://argusic.com/run/4be72dc2-8a76-4a0d-9571-0f903dae466c) |
-| 2 | pass with mocks | 92 | 10 | 8.7 | 0 | 0 | [run](https://argusic.com/run/abe576ac-d4fe-4bee-9f59-e0675b6e5ed7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 5.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4be72dc2-8a76-4a0d-9571-0f903dae466c) |
+| 2 | pass with mocks | 92 | 10 | 8.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/abe576ac-d4fe-4bee-9f59-e0675b6e5ed7) |
 
 ## What was observed on a clean machine
 

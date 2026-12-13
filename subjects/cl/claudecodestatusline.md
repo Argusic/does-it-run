@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claudecodestatusline
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.1 to 2.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 2.1 | 0 | 0 | [run](https://argusic.com/run/83a56aec-57c8-4713-8b82-e0f982139449) |
-| 2 | pass | 100 | 5 | 1.1 | 0 | 0 | [run](https://argusic.com/run/ef5357ae-09c3-4cb9-ba28-bdb530b48b60) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/83a56aec-57c8-4713-8b82-e0f982139449) |
+| 2 | pass | 100 | 5 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ef5357ae-09c3-4cb9-ba28-bdb530b48b60) |
 
 ## What was observed on a clean machine
 

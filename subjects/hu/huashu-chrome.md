@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/huashu-chrome
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.1 to 4.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 2.1 | 1 | 1 | [run](https://argusic.com/run/5d93efa9-e312-43c0-a849-84ed56d89d03) |
-| 2 | pass with mocks | 92 | 3.5 | 4.3 | 2 | 2 | [run](https://argusic.com/run/bd389aa9-20d0-498e-bb34-d3558f176a52) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5d93efa9-e312-43c0-a849-84ed56d89d03) |
+| 2 | pass with mocks | 92 | 3.5 | 4.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bd389aa9-20d0-498e-bb34-d3558f176a52) |
 
 ## What was observed on a clean machine
 

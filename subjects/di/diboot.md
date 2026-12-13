@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/diboot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 38.5 to 44.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 38 | 38.5 | 7 | 7 | [run](https://argusic.com/run/2c985b1c-f8b6-4840-a5dd-30a9b93201c8) |
-| 2 | pass | 100 | 12 | 44.7 | 4 | 4 | [run](https://argusic.com/run/e0201c94-702e-48eb-b8a1-a52052672dbb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 38 | 38.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/2c985b1c-f8b6-4840-a5dd-30a9b93201c8) |
+| 2 | pass | 100 | 12 | 44.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e0201c94-702e-48eb-b8a1-a52052672dbb) |
 
 ## What was observed on a clean machine
 

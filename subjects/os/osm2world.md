@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/osm2world
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.5 to 19.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 17 | 19.6 | 2 | 2 | [run](https://argusic.com/run/08797069-8e7e-4f2a-8e76-b4d5646e2c7f) |
-| 2 | pass | 100 | 14.9 | 14.5 | 2 | 2 | [run](https://argusic.com/run/dbfc1a73-d8af-4b01-bbe9-d3d274fc3e5b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 17 | 19.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/08797069-8e7e-4f2a-8e76-b4d5646e2c7f) |
+| 2 | pass | 100 | 14.9 | 14.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dbfc1a73-d8af-4b01-bbe9-d3d274fc3e5b) |
 
 ## What was observed on a clean machine
 

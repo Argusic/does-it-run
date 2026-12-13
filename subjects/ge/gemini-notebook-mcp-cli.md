@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gemini-notebook-mcp-cli
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.1 to 8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 8 | 2 | 2 | [run](https://argusic.com/run/beb42fc7-0526-485e-905b-1463dc9f559f) |
-| 2 | pass with mocks | 92 | 1 | 7.1 | 1 | 1 | [run](https://argusic.com/run/8b33073a-0bce-4147-bac0-64ea5e7ee4c1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/beb42fc7-0526-485e-905b-1463dc9f559f) |
+| 2 | pass with mocks | 92 | 1 | 7.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8b33073a-0bce-4147-bac0-64ea5e7ee4c1) |
 
 ## What was observed on a clean machine
 

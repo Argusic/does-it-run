@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bladebro
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.8 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 8.1 | 5 | 5 | [run](https://argusic.com/run/df9fcfe9-97bf-4b6e-9ce7-86e28ef1e613) |
-| 2 | pass | 100 | 14 | 6.8 | 1 | 1 | [run](https://argusic.com/run/d125de8f-0d23-4b28-b95c-bc6178e305a2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 8.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/df9fcfe9-97bf-4b6e-9ce7-86e28ef1e613) |
+| 2 | pass | 100 | 14 | 6.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d125de8f-0d23-4b28-b95c-bc6178e305a2) |
 
 ## What was observed on a clean machine
 

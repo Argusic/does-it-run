@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/primp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.6 to 20.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 22 | 14.6 | 5 | 4 | [run](https://argusic.com/run/945c5559-b4d9-46c7-a56d-870c60a4cde1) |
-| 2 | pass | 100 | 28 | 20.6 | 1 | 1 | [run](https://argusic.com/run/fb6c65f8-1def-40f8-ac72-0e69770a559c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 22 | 14.6 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/945c5559-b4d9-46c7-a56d-870c60a4cde1) |
+| 2 | pass | 100 | 28 | 20.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fb6c65f8-1def-40f8-ac72-0e69770a559c) |
 
 ## What was observed on a clean machine
 

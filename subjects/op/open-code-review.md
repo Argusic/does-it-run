@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/open-code-review
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 13.5 to 26.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 36.68 | 13.5 | 0 | 0 | [run](https://argusic.com/run/f6ea56c9-37cd-4e55-9a70-741a791e60dc) |
-| 2 | pass with mocks | 92 | 5 | 26.3 | 1 | 1 | [run](https://argusic.com/run/abe1d8fa-f329-4476-9e8b-1f70d44ed366) |
-| 3 | pass | 100 | 15 | 15.3 | 2 | 2 | [run](https://argusic.com/run/73cfe91b-7fe5-48d4-ad61-41f20c978648) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 36.68 | 13.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f6ea56c9-37cd-4e55-9a70-741a791e60dc) |
+| 2 | pass with mocks | 92 | 5 | 26.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/abe1d8fa-f329-4476-9e8b-1f70d44ed366) |
+| 3 | pass | 100 | 15 | 15.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/73cfe91b-7fe5-48d4-ad61-41f20c978648) |
 
 ## What was observed on a clean machine
 

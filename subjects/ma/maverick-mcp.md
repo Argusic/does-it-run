@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/maverick-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.8 to 11.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 3.8 | 0 | 0 | [run](https://argusic.com/run/a949e1ed-418f-472a-97a4-4cc6cf7b2eb1) |
-| 2 | pass | 100 | 8 | 11.4 | 0 | 0 | [run](https://argusic.com/run/6eb9b62c-e707-46ac-8540-27a3102414e0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a949e1ed-418f-472a-97a4-4cc6cf7b2eb1) |
+| 2 | pass | 100 | 8 | 11.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6eb9b62c-e707-46ac-8540-27a3102414e0) |
 
 ## What was observed on a clean machine
 

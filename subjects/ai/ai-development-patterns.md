@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-development-patterns
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.9 to 7.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 7.4 | 5 | 5 | [run](https://argusic.com/run/3e17abe0-ad2a-41b6-9321-e698f409a22a) |
-| 2 | pass | 100 | 2 | 2.9 | 1 | 1 | [run](https://argusic.com/run/377a3119-d2d0-4bca-b029-9ee25dd41544) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 7.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3e17abe0-ad2a-41b6-9321-e698f409a22a) |
+| 2 | pass | 100 | 2 | 2.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/377a3119-d2d0-4bca-b029-9ee25dd41544) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/iphone-use
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.4 to 7.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 6.4 | 0 | 0 | [run](https://argusic.com/run/cfc602b5-02fb-47fb-8fbd-032561613921) |
-| 2 | pass with mocks | 92 | 0 | 7.7 | 0 | 0 | [run](https://argusic.com/run/c8fe9ea3-141f-4f07-a1f6-b8f751aea6c1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 6.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cfc602b5-02fb-47fb-8fbd-032561613921) |
+| 2 | pass with mocks | 92 | 0 | 7.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c8fe9ea3-141f-4f07-a1f6-b8f751aea6c1) |
 
 ## What was observed on a clean machine
 

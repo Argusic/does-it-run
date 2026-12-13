@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mirage
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 16.4 to 30.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 16.4 | 0 | 0 | [run](https://argusic.com/run/3a04ae6c-ae08-4143-ad77-6bbf674ac9ae) |
-| 2 | fail | 20 | n/a | 30.8 | 0 | 0 | [run](https://argusic.com/run/1505ac2e-b784-43ad-aea6-0d24193ee9ae) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 16.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3a04ae6c-ae08-4143-ad77-6bbf674ac9ae) |
+| 2 | fail | 20 | n/a | 30.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1505ac2e-b784-43ad-aea6-0d24193ee9ae) |
 
 ## What was observed on a clean machine
 

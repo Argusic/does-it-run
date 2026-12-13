@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gemini
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.5 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 16 | 7 | 0 | 0 | [run](https://argusic.com/run/5d909fea-7464-41f0-8bb4-79dcd7a00173) |
-| 2 | pass | 100 | 2.5 | 2.5 | 1 | 1 | [run](https://argusic.com/run/1f835d1e-17d0-4238-a4fb-a4cc9220ed04) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 16 | 7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5d909fea-7464-41f0-8bb4-79dcd7a00173) |
+| 2 | pass | 100 | 2.5 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1f835d1e-17d0-4238-a4fb-a4cc9220ed04) |
 
 ## What was observed on a clean machine
 

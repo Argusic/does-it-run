@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/victoriametrics
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.6 to 16.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 8.6 | 0 | 0 | [run](https://argusic.com/run/874322fb-7993-4113-bbfe-80121e596b39) |
-| 2 | pass | 100 | 13 | 16.9 | 0 | 0 | [run](https://argusic.com/run/e4db74ac-46bf-4ce4-8133-c93a1549fa30) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 8.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/874322fb-7993-4113-bbfe-80121e596b39) |
+| 2 | pass | 100 | 13 | 16.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e4db74ac-46bf-4ce4-8133-c93a1549fa30) |
 
 ## What was observed on a clean machine
 

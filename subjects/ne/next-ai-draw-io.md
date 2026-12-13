@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/next-ai-draw-io
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 10.5 to 34.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 32 | 34.1 | 3 | 3 | [run](https://argusic.com/run/5fd7f518-b2f7-4f01-8fad-eefbbbc0807d) |
-| 2 | pass | 100 | 3 | 10.5 | 2 | 2 | [run](https://argusic.com/run/980ffb7f-17db-4931-b561-4cc8fcb7beb8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 32 | 34.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5fd7f518-b2f7-4f01-8fad-eefbbbc0807d) |
+| 2 | pass | 100 | 3 | 10.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/980ffb7f-17db-4931-b561-4cc8fcb7beb8) |
 
 ## What was observed on a clean machine
 

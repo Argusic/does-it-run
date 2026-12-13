@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pydantic-ai
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 18.6 to 51.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 1 | 51.2 | 3 | 0 | [run](https://argusic.com/run/074f8ae0-5540-42e4-8189-fd1c48e6c501) |
-| 2 | pass | 97.5 | 0.4 | 18.6 | 8 | 7 | [run](https://argusic.com/run/ade5a505-47fc-47bd-9512-debd9d06d9f4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 1 | 51.2 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/074f8ae0-5540-42e4-8189-fd1c48e6c501) |
+| 2 | pass | 97.5 | 0.4 | 18.6 | 8 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/ade5a505-47fc-47bd-9512-debd9d06d9f4) |
 
 ## What was observed on a clean machine
 

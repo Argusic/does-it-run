@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chatgpt-video-editing-skill
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 1.4 to 3.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 3.8 | 7 | 7 | [run](https://argusic.com/run/e2b195fe-0051-4772-81f0-bb6c5c259116) |
-| 2 | fail | 20 | 0 | 1.4 | 1 | 1 | [run](https://argusic.com/run/96b2c5e3-29c7-40ee-ae67-e108437e87e9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 3.8 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/e2b195fe-0051-4772-81f0-bb6c5c259116) |
+| 2 | fail | 20 | 0 | 1.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/96b2c5e3-29c7-40ee-ae67-e108437e87e9) |
 
 ## What was observed on a clean machine
 

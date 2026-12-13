@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/confluence-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 0.8 to 1.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 0.8 | 0 | 0 | [run](https://argusic.com/run/7ee56bcd-6306-477b-9d14-145c1a53ea8a) |
-| 2 | pass | 100 | 0.5 | 1.2 | 0 | 0 | [run](https://argusic.com/run/0f46ade5-2dba-4bcc-9014-ec12cf7435be) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 0.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7ee56bcd-6306-477b-9d14-145c1a53ea8a) |
+| 2 | pass | 100 | 0.5 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0f46ade5-2dba-4bcc-9014-ec12cf7435be) |
 
 ## What was observed on a clean machine
 

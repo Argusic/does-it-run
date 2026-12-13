@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/animal-island-ui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12 to 19.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 19.3 | 2 | 2 | [run](https://argusic.com/run/7ba07b93-9125-40b2-9dfc-bd7259a55abf) |
-| 2 | pass | 100 | 3.5 | 12 | 2 | 2 | [run](https://argusic.com/run/5337564c-752d-4530-a3b6-509cd7c891bf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 19.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7ba07b93-9125-40b2-9dfc-bd7259a55abf) |
+| 2 | pass | 100 | 3.5 | 12 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5337564c-752d-4530-a3b6-509cd7c891bf) |
 
 ## What was observed on a clean machine
 

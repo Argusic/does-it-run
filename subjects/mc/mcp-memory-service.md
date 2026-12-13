@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-memory-service
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.5 to 19.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 19.9 | 2 | 2 | [run](https://argusic.com/run/ccee5182-9475-42fd-9555-9dae6f5606e1) |
-| 2 | pass | 100 | 2.1 | 13.5 | 3 | 3 | [run](https://argusic.com/run/a720bd95-1bbd-43c4-8ef4-0a0bd44939c5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 19.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ccee5182-9475-42fd-9555-9dae6f5606e1) |
+| 2 | pass | 100 | 2.1 | 13.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a720bd95-1bbd-43c4-8ef4-0a0bd44939c5) |
 
 ## What was observed on a clean machine
 

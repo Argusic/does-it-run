@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/paper-age
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.7 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 8.5 | 3 | 3 | [run](https://argusic.com/run/32c38276-5bdd-4ac4-a49b-6ebf1d0b6709) |
-| 2 | pass | 100 | 2 | 4.7 | 1 | 1 | [run](https://argusic.com/run/4fa3a678-5b38-4f12-9b1b-fc274bc80fbf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 8.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/32c38276-5bdd-4ac4-a49b-6ebf1d0b6709) |
+| 2 | pass | 100 | 2 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4fa3a678-5b38-4f12-9b1b-fc274bc80fbf) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/unla
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/020d4687-aac2-4f84-844e-7f6dfe3daf82) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/900f9d44-887b-45ba-a79a-2ba1d4ca56b6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/020d4687-aac2-4f84-844e-7f6dfe3daf82) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/900f9d44-887b-45ba-a79a-2ba1d4ca56b6) |
 
 ## What was observed on a clean machine
 

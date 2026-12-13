@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/run/1562125f-6781-48c4-bcfb-f408eb4
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 69.7 to 69.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 48.2 to 69.7 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 69.7 | 0 | 0 | [run](https://argusic.com/run/1562125f-6781-48c4-bcfb-f408eb48e83f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 69.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1562125f-6781-48c4-bcfb-f408eb48e83f) |
+| 2 | pass | 100 | 0.17 | 48.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4acdfef0-dfb6-44c4-9d41-d42a6f39dc63) |
 
 ## What was observed on a clean machine
 

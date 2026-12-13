@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mnemo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 7.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.6 | 3.3 | 0 | 0 | [run](https://argusic.com/run/e5b76dc0-cb03-4177-baf2-337f4a9ec974) |
-| 2 | pass | 100 | 7 | 7.4 | 2 | 2 | [run](https://argusic.com/run/9bbed249-7aba-425f-b609-479a5fad1081) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.6 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e5b76dc0-cb03-4177-baf2-337f4a9ec974) |
+| 2 | pass | 100 | 7 | 7.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9bbed249-7aba-425f-b609-479a5fad1081) |
 
 ## What was observed on a clean machine
 

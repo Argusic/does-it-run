@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ecowitt2mqtt
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 5 | 2 | 2 | [run](https://argusic.com/run/ccc099a8-6dd8-4bca-85ae-d56791ce208d) |
-| 2 | pass | 100 | 8 | 5.3 | 1 | 1 | [run](https://argusic.com/run/f5415d9f-5339-447d-a729-fd53af60892e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ccc099a8-6dd8-4bca-85ae-d56791ce208d) |
+| 2 | pass | 100 | 8 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f5415d9f-5339-447d-a729-fd53af60892e) |
 
 ## What was observed on a clean machine
 

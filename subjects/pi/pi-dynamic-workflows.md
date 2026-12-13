@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pi-dynamic-workflows
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 5.8 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 0.1 | 7.8 | 2 | 2 | [run](https://argusic.com/run/e3315543-ae53-4661-aca7-6a4e885f3064) |
-| 2 | pass with mocks | 92 | 10 | 5.8 | 1 | 1 | [run](https://argusic.com/run/432378d1-bf2a-4e4e-8141-33648788923c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 0.1 | 7.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e3315543-ae53-4661-aca7-6a4e885f3064) |
+| 2 | pass with mocks | 92 | 10 | 5.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/432378d1-bf2a-4e4e-8141-33648788923c) |
 
 ## What was observed on a clean machine
 

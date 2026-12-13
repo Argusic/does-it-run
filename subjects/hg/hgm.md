@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hgm
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.5 to 31 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 40 | 31 | 7 | 7 | [run](https://argusic.com/run/2b965643-b34b-487b-9882-84470cb6707c) |
-| 2 | pass | 80 | 19 | 4.5 | 2 | 0 | [run](https://argusic.com/run/0ebd5742-8496-4b4a-bb0e-29b7c886ec94) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 40 | 31 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/2b965643-b34b-487b-9882-84470cb6707c) |
+| 2 | pass | 80 | 19 | 4.5 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0ebd5742-8496-4b4a-bb0e-29b7c886ec94) |
 
 ## What was observed on a clean machine
 

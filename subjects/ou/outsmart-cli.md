@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/outsmart-cli
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.5 to 21.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1.1 | 3.5 | 0 | 0 | [run](https://argusic.com/run/38262c0a-b49e-4c18-93dc-2aa86b8b744e) |
-| 2 | fail | 20 | n/a | 21.2 | 0 | 0 | [run](https://argusic.com/run/9c6e1c26-142a-4274-aa71-29fc0cafa55e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1.1 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/38262c0a-b49e-4c18-93dc-2aa86b8b744e) |
+| 2 | fail | 20 | n/a | 21.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9c6e1c26-142a-4274-aa71-29fc0cafa55e) |
 
 ## What was observed on a clean machine
 

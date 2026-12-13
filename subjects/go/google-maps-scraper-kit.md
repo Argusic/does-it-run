@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/google-maps-scraper-kit
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7.4 to 8.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 8.8 | 0 | 0 | [run](https://argusic.com/run/f823df4d-0491-45dc-84fc-befc25fb6a8f) |
-| 2 | pass | 100 | 20 | 7.4 | 0 | 0 | [run](https://argusic.com/run/c7ef2a85-90c4-4d9b-8084-cf5d38a40b51) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 8.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f823df4d-0491-45dc-84fc-befc25fb6a8f) |
+| 2 | pass | 100 | 20 | 7.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c7ef2a85-90c4-4d9b-8084-cf5d38a40b51) |
 
 ## What was observed on a clean machine
 

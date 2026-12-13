@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/intelli-shell
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7 to 8.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 7 | 3 | 3 | [run](https://argusic.com/run/66605059-fb1a-40b7-885b-f4f695737d4c) |
-| 2 | pass | 100 | 6.1 | 8.6 | 0 | 0 | [run](https://argusic.com/run/14518ff9-4773-4cc7-bb3a-7f9b2be95abc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 13 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/66605059-fb1a-40b7-885b-f4f695737d4c) |
+| 2 | pass | 100 | 6.1 | 8.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/14518ff9-4773-4cc7-bb3a-7f9b2be95abc) |
 
 ## What was observed on a clean machine
 

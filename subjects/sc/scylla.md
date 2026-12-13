@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scylla
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.1 to 9.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 9.6 | 5 | 5 | [run](https://argusic.com/run/3ad479c2-2aff-436a-84ea-394c942c0072) |
-| 2 | pass with mocks | 92 | 7 | 8.1 | 7 | 7 | [run](https://argusic.com/run/62271cbb-8012-4773-9cc0-974593649290) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.5 | 9.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3ad479c2-2aff-436a-84ea-394c942c0072) |
+| 2 | pass with mocks | 92 | 7 | 8.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/62271cbb-8012-4773-9cc0-974593649290) |
 
 ## What was observed on a clean machine
 

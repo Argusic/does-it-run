@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/biomcp
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 54.7 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 94.29 | 54 | 54.7 | 7 | 5 | [run](https://argusic.com/run/3ba3b749-8ecd-4232-842d-01f31c503ab6) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/f11886d4-1892-4735-bfaf-034beeb47d38) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 94.29 | 54 | 54.7 | 7 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3ba3b749-8ecd-4232-842d-01f31c503ab6) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f11886d4-1892-4735-bfaf-034beeb47d38) |
 
 ## What was observed on a clean machine
 

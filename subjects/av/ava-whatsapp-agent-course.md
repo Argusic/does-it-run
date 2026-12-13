@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ava-whatsapp-agent-course
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 14.4 to 18.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 17.4 | 18.7 | 6 | 6 | [run](https://argusic.com/run/30d1c276-fa70-488c-911e-b8cfcaff9815) |
-| 2 | pass with mocks | 92 | 3 | 14.4 | 5 | 5 | [run](https://argusic.com/run/15d879f0-fe3a-49b4-aada-1b33f965336a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 17.4 | 18.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/30d1c276-fa70-488c-911e-b8cfcaff9815) |
+| 2 | pass with mocks | 92 | 3 | 14.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/15d879f0-fe3a-49b4-aada-1b33f965336a) |
 
 ## What was observed on a clean machine
 

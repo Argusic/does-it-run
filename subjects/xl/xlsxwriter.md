@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/xlsxwriter
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 0.8 to 2.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 2 | 0 | 0 | [run](https://argusic.com/run/1b3019fb-0751-4ee2-b9cd-fb0e67593f1e) |
-| 2 | pass | 100 | 0.1 | 2.1 | 0 | 0 | [run](https://argusic.com/run/cca0b9e7-e064-4940-993e-db28b20e92d1) |
-| 3 | pass | 100 | 0.1 | 0.8 | 0 | 0 | [run](https://argusic.com/run/5a9f47eb-4abe-4c05-9192-af028472d008) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1b3019fb-0751-4ee2-b9cd-fb0e67593f1e) |
+| 2 | pass | 100 | 0.1 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cca0b9e7-e064-4940-993e-db28b20e92d1) |
+| 3 | pass | 100 | 0.1 | 0.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5a9f47eb-4abe-4c05-9192-af028472d008) |
 
 ## What was observed on a clean machine
 

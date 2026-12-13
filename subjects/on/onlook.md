@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/onlook
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 6.5 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 6.5 | 3 | 3 | [run](https://argusic.com/run/ba1f7564-48b2-4e82-ad7d-ea54ccd26cce) |
-| 2 | pass with mocks | 92 | 12 | 10 | 5 | 5 | [run](https://argusic.com/run/3ad422b0-a131-4bf7-a657-82f9fe9f5edf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 6.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ba1f7564-48b2-4e82-ad7d-ea54ccd26cce) |
+| 2 | pass with mocks | 92 | 12 | 10 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3ad422b0-a131-4bf7-a657-82f9fe9f5edf) |
 
 ## What was observed on a clean machine
 

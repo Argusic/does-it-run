@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/terasology
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 23.1 to 40.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 2 | 37.7 | 1 | 1 | [run](https://argusic.com/run/c6b15139-f5a9-45dc-93a1-21784af2707a) |
-| 2 | pass | 100 | 22 | 23.1 | 2 | 2 | [run](https://argusic.com/run/29bc8a10-2cf6-446a-bc95-362d7ab2fa54) |
-| 3 | pass | 100 | 39 | 40.5 | 2 | 2 | [run](https://argusic.com/run/d4eeea30-7bd5-4406-9e06-56da1595ddb9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 2 | 37.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c6b15139-f5a9-45dc-93a1-21784af2707a) |
+| 2 | pass | 100 | 22 | 23.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/29bc8a10-2cf6-446a-bc95-362d7ab2fa54) |
+| 3 | pass | 100 | 39 | 40.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d4eeea30-7bd5-4406-9e06-56da1595ddb9) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ytm-player
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 6.1 to 14 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 14 | 3 | 3 | [run](https://argusic.com/run/156272fc-43f6-4b83-a663-3f04e57209bc) |
-| 2 | pass | 100 | 0.3 | 6.1 | 2 | 2 | [run](https://argusic.com/run/a47ec759-7b5b-4595-a5ec-039a1772ddd4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 14 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/156272fc-43f6-4b83-a663-3f04e57209bc) |
+| 2 | pass | 100 | 0.3 | 6.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a47ec759-7b5b-4595-a5ec-039a1772ddd4) |
 
 ## What was observed on a clean machine
 

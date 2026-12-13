@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/orbiton
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 6.5 to 13.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 6.5 | 3 | 3 | [run](https://argusic.com/run/0201c027-d129-4fee-8839-ea005653611f) |
-| 2 | fail | 20 | n/a | 13.4 | 0 | 0 | [run](https://argusic.com/run/f55c33a8-1da0-4adc-a3c7-92a77923dc88) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 6.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0201c027-d129-4fee-8839-ea005653611f) |
+| 2 | fail | 20 | n/a | 13.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f55c33a8-1da0-4adc-a3c7-92a77923dc88) |
 
 ## What was observed on a clean machine
 

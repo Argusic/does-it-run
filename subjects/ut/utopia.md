@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/utopia
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 16.9 to 28 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23 | 28 | 4 | 4 | [run](https://argusic.com/run/63f75f48-da68-4b2c-8031-37ed9fb924fd) |
-| 2 | pass | 100 | 23 | 16.9 | 0 | 0 | [run](https://argusic.com/run/efe6ebbe-b16f-4c7d-ad15-74a1602a1413) |
-| 3 | pass | 100 | 24 | 26.3 | 6 | 6 | [run](https://argusic.com/run/422d27ec-0a39-45f7-8db5-fdcc20c3f8fc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 23 | 28 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/63f75f48-da68-4b2c-8031-37ed9fb924fd) |
+| 2 | pass | 100 | 23 | 16.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/efe6ebbe-b16f-4c7d-ad15-74a1602a1413) |
+| 3 | pass | 100 | 24 | 26.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/422d27ec-0a39-45f7-8db5-fdcc20c3f8fc) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ung220z-tool
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.6 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.9 | 5.8 | 1 | 1 | [run](https://argusic.com/run/ba122a3e-86f5-4df3-a393-ed6fc96f324f) |
-| 2 | pass with mocks | 92 | 3 | 2.6 | 1 | 1 | [run](https://argusic.com/run/5b7fa5db-25e9-4c3b-88c1-f248b45f5dac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.9 | 5.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ba122a3e-86f5-4df3-a393-ed6fc96f324f) |
+| 2 | pass with mocks | 92 | 3 | 2.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5b7fa5db-25e9-4c3b-88c1-f248b45f5dac) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deckcraft
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 12.2 to 56.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 56.4 | 0 | 0 | [run](https://argusic.com/run/1d7ac880-b238-4f8d-b7ec-8538370f56bb) |
-| 2 | fail | 20 | n/a | 12.2 | 0 | 0 | [run](https://argusic.com/run/d7de7b4c-6683-4e34-9387-ae19996ff5c1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 56.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1d7ac880-b238-4f8d-b7ec-8538370f56bb) |
+| 2 | fail | 20 | n/a | 12.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d7de7b4c-6683-4e34-9387-ae19996ff5c1) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/duckduckgo-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.3 to 2.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.15 | 1.3 | 0 | 0 | [run](https://argusic.com/run/c13015b6-05a3-4413-bdd4-a8d36af2f7e5) |
-| 2 | pass | 100 | 8 | 2.3 | 0 | 0 | [run](https://argusic.com/run/7c9ee067-6758-4314-bf09-924b2846a0c4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.15 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c13015b6-05a3-4413-bdd4-a8d36af2f7e5) |
+| 2 | pass | 100 | 8 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7c9ee067-6758-4314-bf09-924b2846a0c4) |
 
 ## What was observed on a clean machine
 

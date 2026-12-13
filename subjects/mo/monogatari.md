@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/monogatari
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 12.3 to 27.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 27.5 | 4 | 4 | [run](https://argusic.com/run/8018f964-63c2-4aa6-bfad-2a83aa9fa55f) |
-| 2 | fail | 20 | n/a | 12.3 | 0 | 0 | [run](https://argusic.com/run/59fda487-7688-4610-b930-baae03cb91d7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 27 | 27.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8018f964-63c2-4aa6-bfad-2a83aa9fa55f) |
+| 2 | fail | 20 | n/a | 12.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/59fda487-7688-4610-b930-baae03cb91d7) |
 
 ## What was observed on a clean machine
 

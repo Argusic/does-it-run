@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vscode-front-matter
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 4.8 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 30 | 0.5 | 4.8 | 2 | 0 | [run](https://argusic.com/run/abd98619-bb91-496b-ad00-ee0b28db9b47) |
-| 2 | fail | 30 | 0.9 | 8.1 | 2 | 0 | [run](https://argusic.com/run/e464b2d8-6185-4a3d-b85d-6d459bf14cf0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 30 | 0.5 | 4.8 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/abd98619-bb91-496b-ad00-ee0b28db9b47) |
+| 2 | fail | 30 | 0.9 | 8.1 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e464b2d8-6185-4a3d-b85d-6d459bf14cf0) |
 
 ## What was observed on a clean machine
 

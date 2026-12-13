@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kubetail
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.5 to 16.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 16.5 | 5 | 5 | [run](https://argusic.com/run/c2a101e6-9fc8-45c1-8de1-95d290d997b3) |
-| 2 | pass | 100 | 17.5 | 16.8 | 7 | 7 | [run](https://argusic.com/run/5d5a756f-566c-4760-8f8d-cfe2b0a81181) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 16.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c2a101e6-9fc8-45c1-8de1-95d290d997b3) |
+| 2 | pass | 100 | 17.5 | 16.8 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/5d5a756f-566c-4760-8f8d-cfe2b0a81181) |
 
 ## What was observed on a clean machine
 

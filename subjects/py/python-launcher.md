@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/python-launcher
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.7 | 1 | 1 | [run](https://argusic.com/run/33aad2c2-2c0e-4487-8941-bdb2260b2545) |
-| 2 | pass | 100 | 1.2 | 1.8 | 0 | 0 | [run](https://argusic.com/run/b1f996a8-b059-4032-aeb1-c73af88b12cd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/33aad2c2-2c0e-4487-8941-bdb2260b2545) |
+| 2 | pass | 100 | 1.2 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b1f996a8-b059-4032-aeb1-c73af88b12cd) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cuga-agent
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 29.1 to 47.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.5 | 29.1 | 3 | 3 | [run](https://argusic.com/run/edad62f3-1928-4c73-a519-6fcf0e39cede) |
-| 2 | fail | 20 | n/a | 47.6 | 0 | 0 | [run](https://argusic.com/run/4b18b270-3276-4cd2-864e-306dbc119913) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.5 | 29.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/edad62f3-1928-4c73-a519-6fcf0e39cede) |
+| 2 | fail | 20 | n/a | 47.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4b18b270-3276-4cd2-864e-306dbc119913) |
 
 ## What was observed on a clean machine
 

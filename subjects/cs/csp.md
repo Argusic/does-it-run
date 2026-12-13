@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/csp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 37.9 to 39.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 2.5 | 37.9 | 6 | 4 | [run](https://argusic.com/run/29db2a1b-d40d-45f5-bae9-929d251a418f) |
-| 2 | pass | 100 | 14 | 39.7 | 7 | 7 | [run](https://argusic.com/run/63d2e0c0-4758-4a20-8370-6120be18e1e8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 2.5 | 37.9 | 6 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/29db2a1b-d40d-45f5-bae9-929d251a418f) |
+| 2 | pass | 100 | 14 | 39.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/63d2e0c0-4758-4a20-8370-6120be18e1e8) |
 
 ## What was observed on a clean machine
 

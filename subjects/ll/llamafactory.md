@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/llamafactory
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 13.6 to 39.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8.5 | 26.6 | 0 | 0 | [run](https://argusic.com/run/39fbf7c5-70e4-4832-bdfa-6d2ed3b7d399) |
-| 2 | pass | 100 | 30 | 13.6 | 0 | 0 | [run](https://argusic.com/run/1ef51cb2-b762-4ef2-b663-1ffebaf724d0) |
-| 3 | pass with mocks | 92 | 16 | 39.7 | 4 | 4 | [run](https://argusic.com/run/b54e9553-3795-4fa6-8493-96e26754d088) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8.5 | 26.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/39fbf7c5-70e4-4832-bdfa-6d2ed3b7d399) |
+| 2 | pass | 100 | 30 | 13.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1ef51cb2-b762-4ef2-b663-1ffebaf724d0) |
+| 3 | pass with mocks | 92 | 16 | 39.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b54e9553-3795-4fa6-8493-96e26754d088) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/google-search-results-pytho
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 6.3 to 11.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 6.3 | 0 | 0 | [run](https://argusic.com/run/94ed6cba-d9b6-4d72-8588-8643dfd86252) |
-| 2 | pass with mocks | 92 | 4 | 11.5 | 1 | 1 | [run](https://argusic.com/run/a256683e-42c9-474f-8924-dad9153cbd89) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 6.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/94ed6cba-d9b6-4d72-8588-8643dfd86252) |
+| 2 | pass with mocks | 92 | 4 | 11.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a256683e-42c9-474f-8924-dad9153cbd89) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gokey
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.25 | 3.3 | 0 | 0 | [run](https://argusic.com/run/a875f498-26e2-4ae1-933e-7860d3272a79) |
-| 2 | pass | 100 | 2.1 | 5.8 | 2 | 2 | [run](https://argusic.com/run/cd968379-3171-4438-a361-131135b24a83) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.25 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a875f498-26e2-4ae1-933e-7860d3272a79) |
+| 2 | pass | 100 | 2.1 | 5.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cd968379-3171-4438-a361-131135b24a83) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/arc-codes
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.8 to 4.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.15 | 4.5 | 0 | 0 | [run](https://argusic.com/run/29842cdf-2282-4a95-a566-be36bd35e679) |
-| 2 | pass | 100 | 1 | 2.8 | 1 | 1 | [run](https://argusic.com/run/3c3e5bd7-f9b6-489f-a190-e5523cc35845) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.15 | 4.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/29842cdf-2282-4a95-a566-be36bd35e679) |
+| 2 | pass | 100 | 1 | 2.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3c3e5bd7-f9b6-489f-a190-e5523cc35845) |
 
 ## What was observed on a clean machine
 

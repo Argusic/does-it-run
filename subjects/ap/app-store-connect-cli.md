@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/app-store-connect-cli
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 11.1 to 14 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4.5 | 14 | 1 | 1 | [run](https://argusic.com/run/e491db65-1c8f-4fbb-a71e-a7351a1025e6) |
-| 2 | pass with mocks | 92 | 15 | 11.8 | 0 | 0 | [run](https://argusic.com/run/c278ffcf-ace4-4a06-af8d-5550f5498446) |
-| 3 | pass with mocks | 92 | 8 | 11.1 | 0 | 0 | [run](https://argusic.com/run/ee7e7508-7000-4199-b4b1-f9759fb1bc9b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4.5 | 14 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e491db65-1c8f-4fbb-a71e-a7351a1025e6) |
+| 2 | pass with mocks | 92 | 15 | 11.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c278ffcf-ace4-4a06-af8d-5550f5498446) |
+| 3 | pass with mocks | 92 | 8 | 11.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ee7e7508-7000-4199-b4b1-f9759fb1bc9b) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opentelemetry-collector
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.8 to 10.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 10.3 | 1 | 1 | [run](https://argusic.com/run/6985d1a8-6dc8-430b-9791-98ac14f5921e) |
-| 2 | pass | 90 | 2 | 9.8 | 2 | 1 | [run](https://argusic.com/run/585078e8-72b9-4598-be14-eeaa5a3f6b91) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 10.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6985d1a8-6dc8-430b-9791-98ac14f5921e) |
+| 2 | pass | 90 | 2 | 9.8 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/585078e8-72b9-4598-be14-eeaa5a3f6b91) |
 
 ## What was observed on a clean machine
 

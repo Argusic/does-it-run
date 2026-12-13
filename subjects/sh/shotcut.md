@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/shotcut
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 44.3 to 54.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 49.3 | 0 | 0 | [run](https://argusic.com/run/c5aa8d28-37c9-4ca2-aeb3-72fba727dc42) |
-| 2 | timeout | none | 49 | 54.9 | 10 | 10 | [run](https://argusic.com/run/c2a1dcd4-6534-4dea-9b8e-356e4769b0ba) |
-| 2 | pass | 100 | 61 | 44.3 | 11 | 11 | [run](https://argusic.com/run/e9869f6b-190b-4e29-887f-76faf9dd29f2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 49.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c5aa8d28-37c9-4ca2-aeb3-72fba727dc42) |
+| 2 | timeout | none | 49 | 54.9 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/c2a1dcd4-6534-4dea-9b8e-356e4769b0ba) |
+| 2 | pass | 100 | 61 | 44.3 | 11 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/e9869f6b-190b-4e29-887f-76faf9dd29f2) |
 
 ## What was observed on a clean machine
 

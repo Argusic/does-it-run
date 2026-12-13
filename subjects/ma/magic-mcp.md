@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/magic-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 3 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.05 | 4.2 | 0 | 0 | [run](https://argusic.com/run/68d8064e-d734-43aa-8c1d-058ce5742c27) |
-| 2 | pass with mocks | 92 | 3 | 3.5 | 0 | 0 | [run](https://argusic.com/run/86619535-3308-486f-acc7-32f859db4e83) |
-| 3 | pass with mocks | 92 | 1.5 | 3 | 0 | 0 | [run](https://argusic.com/run/5557a98b-17f0-456f-96ef-35f3393bbc88) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.05 | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/68d8064e-d734-43aa-8c1d-058ce5742c27) |
+| 2 | pass with mocks | 92 | 3 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/86619535-3308-486f-acc7-32f859db4e83) |
+| 3 | pass with mocks | 92 | 1.5 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5557a98b-17f0-456f-96ef-35f3393bbc88) |
 
 ## What was observed on a clean machine
 

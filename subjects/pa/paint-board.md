@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/paint-board
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 1.4 to 22 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 29 | 22 | 4 | 4 | [run](https://argusic.com/run/c97467ec-7538-4d72-b60c-29fdc799a085) |
-| 2 | fail | 20 | n/a | 1.4 | 0 | 0 | [run](https://argusic.com/run/7af4dfb8-d402-4713-b458-7fc2c73930ed) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 29 | 22 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c97467ec-7538-4d72-b60c-29fdc799a085) |
+| 2 | fail | 20 | n/a | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7af4dfb8-d402-4713-b458-7fc2c73930ed) |
 
 ## What was observed on a clean machine
 

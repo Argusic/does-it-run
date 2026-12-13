@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/invisible-dots
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 21.8 to 48.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 48.6 | 1 | 1 | [run](https://argusic.com/run/219d5513-db53-4f1c-8d92-5a3bdbdc7d38) |
-| 2 | pass | 96 | 22 | 21.8 | 5 | 4 | [run](https://argusic.com/run/2156d4a8-a9ae-4cb0-8414-ce58268bb699) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 48.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/219d5513-db53-4f1c-8d92-5a3bdbdc7d38) |
+| 2 | pass | 96 | 22 | 21.8 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2156d4a8-a9ae-4cb0-8414-ce58268bb699) |
 
 ## What was observed on a clean machine
 

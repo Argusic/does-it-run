@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/semble
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 1.7 to 18.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 18.5 | 0 | 0 | [run](https://argusic.com/run/72890596-c188-4d8a-9375-fb089d9b1dc0) |
-| 2 | pass | 100 | 9 | 2.3 | 0 | 0 | [run](https://argusic.com/run/f5c309ef-2554-41bc-8765-10437e77a237) |
-| 3 | pass | 100 | 1 | 1.7 | 0 | 0 | [run](https://argusic.com/run/8d33eaae-d300-4fa2-a36b-feb971946f8f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 18.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/72890596-c188-4d8a-9375-fb089d9b1dc0) |
+| 2 | pass | 100 | 9 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f5c309ef-2554-41bc-8765-10437e77a237) |
+| 3 | pass | 100 | 1 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8d33eaae-d300-4fa2-a36b-feb971946f8f) |
 
 ## What was observed on a clean machine
 

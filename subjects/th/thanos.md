@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/thanos
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.7 to 21.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 17.7 | 3 | 3 | [run](https://argusic.com/run/07c5e08f-32b3-4818-b766-dfb24a9a5208) |
-| 2 | pass | 100 | 20 | 21.3 | 3 | 3 | [run](https://argusic.com/run/2e291359-7edc-48ef-b446-f75370f20003) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 17.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/07c5e08f-32b3-4818-b766-dfb24a9a5208) |
+| 2 | pass | 100 | 20 | 21.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2e291359-7edc-48ef-b446-f75370f20003) |
 
 ## What was observed on a clean machine
 

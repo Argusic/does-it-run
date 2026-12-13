@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/heard
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.9 to 7.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 86.67 | 3 | 2.9 | 3 | 1 | [run](https://argusic.com/run/372775af-a780-4ef1-8550-743c9bbf9679) |
-| 2 | pass with mocks | 92 | 12 | 7.3 | 4 | 4 | [run](https://argusic.com/run/f2da06d3-65d6-4480-a674-006fcb87dd26) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 86.67 | 3 | 2.9 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/372775af-a780-4ef1-8550-743c9bbf9679) |
+| 2 | pass with mocks | 92 | 12 | 7.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f2da06d3-65d6-4480-a674-006fcb87dd26) |
 
 ## What was observed on a clean machine
 

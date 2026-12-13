@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/casdoor
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 13.9 to 19.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 13.9 | 9 | 9 | [run](https://argusic.com/run/930bf01f-626c-4128-8b98-a6b4965c2012) |
-| 2 | pass with mocks | 92 | 20 | 19.4 | 3 | 3 | [run](https://argusic.com/run/4db64fa4-03f5-421a-9ad7-49a31dccd856) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 13.9 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/930bf01f-626c-4128-8b98-a6b4965c2012) |
+| 2 | pass with mocks | 92 | 20 | 19.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4db64fa4-03f5-421a-9ad7-49a31dccd856) |
 
 ## What was observed on a clean machine
 

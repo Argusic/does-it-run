@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/toydb
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.3 to 16.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 16.4 | 2 | 2 | [run](https://argusic.com/run/ef8543b9-fa20-4f12-b257-929d415680a5) |
-| 2 | pass | 100 | 2.5 | 6.3 | 1 | 1 | [run](https://argusic.com/run/f6494abc-2340-45df-88ce-e87ab3c88aa5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 16.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ef8543b9-fa20-4f12-b257-929d415680a5) |
+| 2 | pass | 100 | 2.5 | 6.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f6494abc-2340-45df-88ce-e87ab3c88aa5) |
 
 ## What was observed on a clean machine
 

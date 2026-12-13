@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/antirion
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.5 to 20.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.6 | 16.5 | 0 | 0 | [run](https://argusic.com/run/b5ace79a-7e55-438f-80e9-8d24f2807ca4) |
-| 2 | pass | 100 | 6 | 20.6 | 0 | 0 | [run](https://argusic.com/run/09824908-da63-40f7-88d5-bd0bce58a35f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.6 | 16.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b5ace79a-7e55-438f-80e9-8d24f2807ca4) |
+| 2 | pass | 100 | 6 | 20.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/09824908-da63-40f7-88d5-bd0bce58a35f) |
 
 ## What was observed on a clean machine
 

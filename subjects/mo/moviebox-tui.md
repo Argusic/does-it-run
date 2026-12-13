@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/moviebox-tui
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 12.6 to 20.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 20.8 | 1 | 1 | [run](https://argusic.com/run/e3ec8969-91b0-4e98-9804-5bb046778d97) |
-| 2 | pass with mocks | 92 | 4 | 12.6 | 1 | 1 | [run](https://argusic.com/run/17e3d72c-e36c-4aae-9ab9-fd79b6862f71) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 20.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e3ec8969-91b0-4e98-9804-5bb046778d97) |
+| 2 | pass with mocks | 92 | 4 | 12.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/17e3d72c-e36c-4aae-9ab9-fd79b6862f71) |
 
 ## What was observed on a clean machine
 

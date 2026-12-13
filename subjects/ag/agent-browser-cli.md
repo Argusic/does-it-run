@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-browser-cli
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 7.7 to 34.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 34 | 34.6 | 6 | 6 | [run](https://argusic.com/run/7afa98a3-8241-4f21-8f69-ff5adcf2854f) |
-| 2 | pass | 100 | 1 | 7.7 | 3 | 3 | [run](https://argusic.com/run/0b302b46-caeb-4b3c-b412-3b3c9944a972) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 34 | 34.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7afa98a3-8241-4f21-8f69-ff5adcf2854f) |
+| 2 | pass | 100 | 1 | 7.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0b302b46-caeb-4b3c-b412-3b3c9944a972) |
 
 ## What was observed on a clean machine
 

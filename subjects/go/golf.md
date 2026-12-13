@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/golf
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.6 to 4.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 3.6 | 0 | 0 | [run](https://argusic.com/run/195fcc54-88db-4bfb-8050-caeb14434507) |
-| 2 | pass | 100 | 3 | 4.4 | 0 | 0 | [run](https://argusic.com/run/55c92108-dd74-4f57-a9e1-f58a39c5ff55) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.5 | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/195fcc54-88db-4bfb-8050-caeb14434507) |
+| 2 | pass | 100 | 3 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/55c92108-dd74-4f57-a9e1-f58a39c5ff55) |
 
 ## What was observed on a clean machine
 

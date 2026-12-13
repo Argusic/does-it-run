@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/doulorcloud
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 18.1 to 33.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.09 | 18.1 | 9 | 9 | [run](https://argusic.com/run/ef4c9d49-d12d-4a93-be82-c77ca13130e8) |
-| 2 | pass with mocks | 92 | 2 | 33.9 | 6 | 6 | [run](https://argusic.com/run/09eb7fff-950c-4239-9e13-d1d2e30f47fa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.09 | 18.1 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/ef4c9d49-d12d-4a93-be82-c77ca13130e8) |
+| 2 | pass with mocks | 92 | 2 | 33.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/09eb7fff-950c-4239-9e13-d1d2e30f47fa) |
 
 ## What was observed on a clean machine
 

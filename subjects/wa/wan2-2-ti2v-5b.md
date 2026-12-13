@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wan2-2-ti2v-5b
 - Worker type: gpu
 - Test depth: real run
 - Valid runs: 2; wall time 29.7 to 64.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 29.7 | 7 | 7 | [run](https://argusic.com/run/11528610-c7d1-4df3-9b9f-65cae61c4ac1) |
-| 1 | pass | 100 | 63 | 64.9 | 4 | 4 | [run](https://argusic.com/run/5ff50baf-abdf-41cb-800c-a7945fc35dcd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 29.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/11528610-c7d1-4df3-9b9f-65cae61c4ac1) |
+| 1 | pass | 100 | 63 | 64.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5ff50baf-abdf-41cb-800c-a7945fc35dcd) |
 
 ## What was observed on a clean machine
 

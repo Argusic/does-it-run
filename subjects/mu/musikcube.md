@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/musikcube
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 24.2 to 70.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 70.8 | 0 | 0 | [run](https://argusic.com/run/98048138-5681-48d7-88a9-6e691b08b579) |
-| 2 | pass | 100 | 25 | 26.3 | 5 | 5 | [run](https://argusic.com/run/0c7273fb-dd4c-4c1c-98e1-b517af1d3952) |
-| 3 | fail | 80 | 24 | 24.2 | 5 | 5 | [run](https://argusic.com/run/87b282d8-29e5-4b0c-9cff-5c8c25000239) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 70.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/98048138-5681-48d7-88a9-6e691b08b579) |
+| 2 | pass | 100 | 25 | 26.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0c7273fb-dd4c-4c1c-98e1-b517af1d3952) |
+| 3 | fail | 80 | 24 | 24.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/87b282d8-29e5-4b0c-9cff-5c8c25000239) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shirudo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.3 to 12.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 37 | 12.6 | 9 | 9 | [run](https://argusic.com/run/09565b68-2bed-448c-86ce-184c37a08054) |
-| 2 | pass | 97.5 | 25 | 11.3 | 8 | 7 | [run](https://argusic.com/run/08b64882-72d9-455c-80ab-894ac937bb5d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 37 | 12.6 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/09565b68-2bed-448c-86ce-184c37a08054) |
+| 2 | pass | 97.5 | 25 | 11.3 | 8 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/08b64882-72d9-455c-80ab-894ac937bb5d) |
 
 ## What was observed on a clean machine
 

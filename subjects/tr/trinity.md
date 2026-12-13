@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/trinity
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 28.7 to 42.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 42.2 | 0 | 0 | [run](https://argusic.com/run/35662996-1fc7-421b-9ac5-857f87359eb5) |
-| 2 | fail | 20 | n/a | 28.7 | 0 | 0 | [run](https://argusic.com/run/12630978-2ff3-4229-a3a5-a71d282892c3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 42.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/35662996-1fc7-421b-9ac5-857f87359eb5) |
+| 2 | fail | 20 | n/a | 28.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/12630978-2ff3-4229-a3a5-a71d282892c3) |
 
 ## What was observed on a clean machine
 

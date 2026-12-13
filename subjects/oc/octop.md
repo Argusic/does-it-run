@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/octop
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.9 to 44.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 37 | 44.7 | 2 | 2 | [run](https://argusic.com/run/ef3b9dc0-13a5-487e-a0b2-e2228ba66aa9) |
-| 2 | pass | 100 | 12 | 15.9 | 1 | 1 | [run](https://argusic.com/run/c9210ef6-004f-47da-811e-ffffb95b6012) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 37 | 44.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ef3b9dc0-13a5-487e-a0b2-e2228ba66aa9) |
+| 2 | pass | 100 | 12 | 15.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c9210ef6-004f-47da-811e-ffffb95b6012) |
 
 ## What was observed on a clean machine
 

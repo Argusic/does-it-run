@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tldx
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.1 to 32.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 32.3 | 2 | 2 | [run](https://argusic.com/run/8e0bb2bb-1c20-491c-8f20-5996fed2ed2d) |
-| 2 | pass with mocks | 92 | 2 | 2.1 | 0 | 0 | [run](https://argusic.com/run/7c17ee6d-508e-4164-b35b-80dc61f080b1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 32.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8e0bb2bb-1c20-491c-8f20-5996fed2ed2d) |
+| 2 | pass with mocks | 92 | 2 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7c17ee6d-508e-4164-b35b-80dc61f080b1) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-video-marker
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.3 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 4.6 | 2 | 2 | [run](https://argusic.com/run/2dc2458c-9a0e-42bc-8b47-7b48efcdc67a) |
-| 2 | pass | 86.67 | 6.4 | 2.3 | 3 | 1 | [run](https://argusic.com/run/92cf1bc6-d92a-48ab-a42d-cda4ba32c665) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 4.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2dc2458c-9a0e-42bc-8b47-7b48efcdc67a) |
+| 2 | pass | 86.67 | 6.4 | 2.3 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/92cf1bc6-d92a-48ab-a42d-cda4ba32c665) |
 
 ## What was observed on a clean machine
 

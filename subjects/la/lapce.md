@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lapce
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 20.8 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/9910d7ac-9a7d-42e5-9f5a-aa56c8e9f762) |
-| 2 | pass | 100 | 17 | 20.8 | 3 | 3 | [run](https://argusic.com/run/b38bdb49-5333-4801-a02b-21875fdb5e46) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9910d7ac-9a7d-42e5-9f5a-aa56c8e9f762) |
+| 2 | pass | 100 | 17 | 20.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b38bdb49-5333-4801-a02b-21875fdb5e46) |
 
 ## What was observed on a clean machine
 

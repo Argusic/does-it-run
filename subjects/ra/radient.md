@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/radient
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.5 to 24.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 24.8 | 7 | 7 | [run](https://argusic.com/run/a25ef300-90e7-47b2-a764-bc99edd7e3aa) |
-| 2 | pass | 100 | 1.5 | 7.5 | 3 | 3 | [run](https://argusic.com/run/98a64dc7-d644-43a0-aa5e-2051ccf935f0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 24.8 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/a25ef300-90e7-47b2-a764-bc99edd7e3aa) |
+| 2 | pass | 100 | 1.5 | 7.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/98a64dc7-d644-43a0-aa5e-2051ccf935f0) |
 
 ## What was observed on a clean machine
 

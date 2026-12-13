@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/cursor-talk-to-figma-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 3; wall time 8.1 to 26 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 8.1 | 0 | 0 | [run](https://argusic.com/run/b7784d65-a230-466e-86a2-7a459e6aab36) |
-| 2 | fail | 20 | n/a | 26 | 0 | 0 | [run](https://argusic.com/run/e003bc3b-b918-419a-b4e9-51fe73091a17) |
-| 3 | fail | 20 | n/a | 11.6 | 0 | 0 | [run](https://argusic.com/run/b628e649-d4a6-4019-bb66-9de93bf32437) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 8.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b7784d65-a230-466e-86a2-7a459e6aab36) |
+| 2 | fail | 20 | n/a | 26 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e003bc3b-b918-419a-b4e9-51fe73091a17) |
+| 3 | fail | 20 | n/a | 11.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b628e649-d4a6-4019-bb66-9de93bf32437) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/clickstack
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 15.6 to 27.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 15.6 | 2 | 2 | [run](https://argusic.com/run/49e9395b-bc9c-414b-a214-3d7ae9752c99) |
-| 2 | pass | 100 | 27 | 27.5 | 5 | 5 | [run](https://argusic.com/run/bfee310a-14f9-46fd-bc84-b55313d628ce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.5 | 15.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/49e9395b-bc9c-414b-a214-3d7ae9752c99) |
+| 2 | pass | 100 | 27 | 27.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/bfee310a-14f9-46fd-bc84-b55313d628ce) |
 
 ## What was observed on a clean machine
 

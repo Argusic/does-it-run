@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/uzi-skill
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 9 to 21.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 20 | 21.1 | 3 | 3 | [run](https://argusic.com/run/58e011f8-fd59-4adb-8400-7766d4212edf) |
-| 2 | pass | 100 | 2.5 | 9 | 3 | 3 | [run](https://argusic.com/run/8ce33be0-2fa9-4f17-86e9-79de92d402eb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 20 | 21.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/58e011f8-fd59-4adb-8400-7766d4212edf) |
+| 2 | pass | 100 | 2.5 | 9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8ce33be0-2fa9-4f17-86e9-79de92d402eb) |
 
 ## What was observed on a clean machine
 

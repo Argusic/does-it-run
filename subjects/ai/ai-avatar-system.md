@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-avatar-system
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.4 to 11.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 10.4 | 1 | 1 | [run](https://argusic.com/run/5ed04f2b-136b-4c2b-b7e5-23e9503b26db) |
-| 2 | pass | 100 | 4 | 11.2 | 2 | 2 | [run](https://argusic.com/run/0f02fd14-fffb-4b6b-942d-27870fdf4073) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 10.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5ed04f2b-136b-4c2b-b7e5-23e9503b26db) |
+| 2 | pass | 100 | 4 | 11.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0f02fd14-fffb-4b6b-942d-27870fdf4073) |
 
 ## What was observed on a clean machine
 

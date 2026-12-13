@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/100x-engineer-skill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.1 to 43.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 43.1 | 2 | 2 | [run](https://argusic.com/run/f7a0e9eb-f87b-4fff-b677-8934e2c3ceb6) |
-| 2 | pass | 100 | 1 | 6.1 | 1 | 1 | [run](https://argusic.com/run/fcf35f14-dbe0-4a69-b4b0-1e586e20bd45) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 43.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f7a0e9eb-f87b-4fff-b677-8934e2c3ceb6) |
+| 2 | pass | 100 | 1 | 6.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fcf35f14-dbe0-4a69-b4b0-1e586e20bd45) |
 
 ## What was observed on a clean machine
 

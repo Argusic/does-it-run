@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/castor
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 54.9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 88.89 | 35 | 54.9 | 9 | 4 | [run](https://argusic.com/run/c051443a-1d87-401f-bae0-c2e5b1951fb8) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/666663a7-4364-46b6-ab85-de57a8140cfb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 88.89 | 35 | 54.9 | 9 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c051443a-1d87-401f-bae0-c2e5b1951fb8) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/666663a7-4364-46b6-ab85-de57a8140cfb) |
 
 ## What was observed on a clean machine
 

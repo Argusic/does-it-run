@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fastschema
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 17.8 to 20.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 17.8 | 3 | 3 | [run](https://argusic.com/run/f239cafd-f1af-4983-8a08-75ed173f373e) |
-| 2 | fail | 20 | n/a | 20.3 | 0 | 0 | [run](https://argusic.com/run/39c3d45c-0dd9-4f63-aeea-aaddb4c25789) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 17.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f239cafd-f1af-4983-8a08-75ed173f373e) |
+| 2 | fail | 20 | n/a | 20.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/39c3d45c-0dd9-4f63-aeea-aaddb4c25789) |
 
 ## What was observed on a clean machine
 

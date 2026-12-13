@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/whirl
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 2.4 to 23.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 23.3 | 6 | 6 | [run](https://argusic.com/run/c4fff68a-1904-4fa2-9ba7-f7175634c968) |
-| 2 | fail | 20 | n/a | 2.4 | 0 | 0 | [run](https://argusic.com/run/1d88672c-94e0-4ebf-9ce2-e29a73c9d0d6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 23.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c4fff68a-1904-4fa2-9ba7-f7175634c968) |
+| 2 | fail | 20 | n/a | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1d88672c-94e0-4ebf-9ce2-e29a73c9d0d6) |
 
 ## What was observed on a clean machine
 

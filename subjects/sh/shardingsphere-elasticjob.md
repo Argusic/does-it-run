@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shardingsphere-elasticjob
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 19.6 to 26 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 19.6 | 3 | 3 | [run](https://argusic.com/run/5a47addd-bab6-45f4-84d1-e564b300d22b) |
-| 2 | pass | 100 | 12 | 26 | 2 | 2 | [run](https://argusic.com/run/b5b0d179-a780-440f-87db-002ea21bb505) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 19.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5a47addd-bab6-45f4-84d1-e564b300d22b) |
+| 2 | pass | 100 | 12 | 26 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b5b0d179-a780-440f-87db-002ea21bb505) |
 
 ## What was observed on a clean machine
 

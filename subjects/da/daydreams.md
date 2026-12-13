@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/daydreams
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.3 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 6.3 | 3 | 3 | [run](https://argusic.com/run/2e446b4a-f36f-4000-b5fe-f165fdb3e76d) |
-| 2 | pass | 100 | 2 | 7.8 | 1 | 1 | [run](https://argusic.com/run/ed24c5f0-fdf8-4b12-80cb-828d7805ede1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 6.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2e446b4a-f36f-4000-b5fe-f165fdb3e76d) |
+| 2 | pass | 100 | 2 | 7.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ed24c5f0-fdf8-4b12-80cb-828d7805ede1) |
 
 ## What was observed on a clean machine
 

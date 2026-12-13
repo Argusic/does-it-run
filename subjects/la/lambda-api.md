@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lambda-api
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 0.8 to 1.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.4 | 1.7 | 0 | 0 | [run](https://argusic.com/run/c414f5f0-6d5c-4904-a735-f6ce6e481d85) |
-| 2 | pass | 100 | 0.15 | 0.8 | 0 | 0 | [run](https://argusic.com/run/bd95c53d-9283-4a2b-983d-941777bcdb53) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.4 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c414f5f0-6d5c-4904-a735-f6ce6e481d85) |
+| 2 | pass | 100 | 0.15 | 0.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bd95c53d-9283-4a2b-983d-941777bcdb53) |
 
 ## What was observed on a clean machine
 

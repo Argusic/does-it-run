@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/geo-downloader
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 24.4 to 49.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 20 | 24.4 | 4 | 4 | [run](https://argusic.com/run/ea26a273-0ef7-4c34-9865-913ec5a832e7) |
-| 2 | pass | 100 | 47 | 49.6 | 5 | 5 | [run](https://argusic.com/run/e5d1abef-f103-42e8-a938-e382ceb19236) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 20 | 24.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ea26a273-0ef7-4c34-9865-913ec5a832e7) |
+| 2 | pass | 100 | 47 | 49.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/e5d1abef-f103-42e8-a938-e382ceb19236) |
 
 ## What was observed on a clean machine
 

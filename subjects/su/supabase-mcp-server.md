@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/supabase-mcp-server
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 13.8 to 66.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 66.3 | 0 | 0 | [run](https://argusic.com/run/1d347469-eaf0-46f1-b325-0c9695939135) |
-| 2 | pass | 100 | 3 | 13.8 | 3 | 3 | [run](https://argusic.com/run/89a26e9a-60b2-45f8-bd92-6410fc5db787) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 66.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1d347469-eaf0-46f1-b325-0c9695939135) |
+| 2 | pass | 100 | 3 | 13.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/89a26e9a-60b2-45f8-bd92-6410fc5db787) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homeassistant-tapo-control
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 8.7 to 11.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 9 | 8.7 | 5 | 5 | [run](https://argusic.com/run/44713155-8539-42c0-ab82-d6355a245a58) |
-| 2 | fail | 75 | 10.2 | 11.2 | 8 | 6 | [run](https://argusic.com/run/a5564864-22ae-4c27-a929-f495ce290ae6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 9 | 8.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/44713155-8539-42c0-ab82-d6355a245a58) |
+| 2 | fail | 75 | 10.2 | 11.2 | 8 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/a5564864-22ae-4c27-a929-f495ce290ae6) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/awesome-ai-persona-skills
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.1 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.17 | 1.1 | 2 | 2 | [run](https://argusic.com/run/99f548ba-b956-4267-bc73-ec3693417b21) |
-| 2 | pass with mocks | 92 | 4 | 4.6 | 4 | 4 | [run](https://argusic.com/run/99687201-3a3f-473f-8bea-82ba50dce77e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.17 | 1.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/99f548ba-b956-4267-bc73-ec3693417b21) |
+| 2 | pass with mocks | 92 | 4 | 4.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/99687201-3a3f-473f-8bea-82ba50dce77e) |
 
 ## What was observed on a clean machine
 

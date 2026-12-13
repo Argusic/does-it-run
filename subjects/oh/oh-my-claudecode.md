@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/oh-my-claudecode
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 30.5 to 59.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 59.2 | 4 | 4 | [run](https://argusic.com/run/71ee6a16-ccc2-472f-a117-024bcd891f18) |
-| 2 | pass | 100 | 3.2 | 51 | 3 | 3 | [run](https://argusic.com/run/54e3a542-fc3f-4828-bcd4-175c6534f654) |
-| 3 | pass | 100 | 3 | 30.5 | 4 | 4 | [run](https://argusic.com/run/dde4d076-a2b8-49cf-9637-c9db012c3e9e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 59.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/71ee6a16-ccc2-472f-a117-024bcd891f18) |
+| 2 | pass | 100 | 3.2 | 51 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/54e3a542-fc3f-4828-bcd4-175c6534f654) |
+| 3 | pass | 100 | 3 | 30.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/dde4d076-a2b8-49cf-9637-c9db012c3e9e) |
 
 ## What was observed on a clean machine
 

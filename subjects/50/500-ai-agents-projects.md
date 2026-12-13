@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/500-ai-agents-projects
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.7 to 12 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 12 | 6 | 6 | [run](https://argusic.com/run/230540eb-50de-4c61-ba6a-419e3094649b) |
-| 2 | pass with mocks | 92 | 12 | 3.7 | 3 | 3 | [run](https://argusic.com/run/a5a92008-4159-46b9-80ef-af7d3c129b9e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 12 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/230540eb-50de-4c61-ba6a-419e3094649b) |
+| 2 | pass with mocks | 92 | 12 | 3.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a5a92008-4159-46b9-80ef-af7d3c129b9e) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/silverbullet
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.5 to 30.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 20 | 18.5 | 2 | 0 | [run](https://argusic.com/run/071007b8-1182-4c90-8468-5b5a6d6844c1) |
-| 2 | pass | 100 | 23 | 30.1 | 4 | 4 | [run](https://argusic.com/run/25a9a176-bf97-4063-8188-2d4606b4b341) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 20 | 18.5 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/071007b8-1182-4c90-8468-5b5a6d6844c1) |
+| 2 | pass | 100 | 23 | 30.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/25a9a176-bf97-4063-8188-2d4606b4b341) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wrong-notebook
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.5 to 33.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 7.5 | 3 | 3 | [run](https://argusic.com/run/109129e3-06d5-4d39-9c1a-7d4f9392e801) |
-| 2 | pass | 100 | 33 | 33.2 | 3 | 3 | [run](https://argusic.com/run/9794799c-7131-4a74-8b23-f771b7fc7a24) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 7.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/109129e3-06d5-4d39-9c1a-7d4f9392e801) |
+| 2 | pass | 100 | 33 | 33.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9794799c-7131-4a74-8b23-f771b7fc7a24) |
 
 ## What was observed on a clean machine
 

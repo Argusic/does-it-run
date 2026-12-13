@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/microsoft-office-pro-deskto
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 1; wall time 2 to 2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1 | 2 | 1 | 1 | [run](https://argusic.com/run/a01b05e9-d56f-4a6e-9a69-8db378ba080c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a01b05e9-d56f-4a6e-9a69-8db378ba080c) |
 
 ## What was observed on a clean machine
 

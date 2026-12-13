@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/mirrord
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 30.2 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/14fb4027-c4a4-4199-a463-a33185d4cf62) |
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/4f1a05ae-c106-41c3-896a-49700de42deb) |
-| 2 | pass | 100 | 25 | 30.2 | 6 | 6 | [run](https://argusic.com/run/a7b4a227-e2cb-422f-80d6-2c134c51aa65) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/14fb4027-c4a4-4199-a463-a33185d4cf62) |
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4f1a05ae-c106-41c3-896a-49700de42deb) |
+| 2 | pass | 100 | 25 | 30.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/a7b4a227-e2cb-422f-80d6-2c134c51aa65) |
 
 ## What was observed on a clean machine
 

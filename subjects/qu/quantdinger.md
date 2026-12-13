@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/quantdinger
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.7 to 6.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 6.7 | 0 | 0 | [run](https://argusic.com/run/cb8a1928-6f90-427d-a8ea-7d6f5996dedd) |
-| 2 | pass with mocks | 92 | 2 | 4.7 | 0 | 0 | [run](https://argusic.com/run/a919bef4-ebb3-42fd-a172-55f651e2d4c0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 6.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cb8a1928-6f90-427d-a8ea-7d6f5996dedd) |
+| 2 | pass with mocks | 92 | 2 | 4.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a919bef4-ebb3-42fd-a172-55f651e2d4c0) |
 
 ## What was observed on a clean machine
 

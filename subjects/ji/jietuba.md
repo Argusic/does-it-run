@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jietuba
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 8.2 to 59.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 8.2 | 0 | 0 | [run](https://argusic.com/run/e1c7dd3b-f5b0-4b5d-80a2-62c27077aaa9) |
-| 2 | pass with mocks | 92 | 25 | 59.5 | 8 | 8 | [run](https://argusic.com/run/8d3582d4-b98f-4820-8c5a-f3624dd5d3d7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 8.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e1c7dd3b-f5b0-4b5d-80a2-62c27077aaa9) |
+| 2 | pass with mocks | 92 | 25 | 59.5 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/8d3582d4-b98f-4820-8c5a-f3624dd5d3d7) |
 
 ## What was observed on a clean machine
 

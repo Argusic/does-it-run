@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/arscontexta
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 5.7 to 15.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 15.1 | 1 | 1 | [run](https://argusic.com/run/38aee39c-5ff6-4ef6-8146-43f8746b6c5a) |
-| 2 | fail | 50 | 0 | 5.7 | 0 | 0 | [run](https://argusic.com/run/8a4a92ae-8865-4f47-8d76-f1b433507acc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 15.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/38aee39c-5ff6-4ef6-8146-43f8746b6c5a) |
+| 2 | fail | 50 | 0 | 5.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8a4a92ae-8865-4f47-8d76-f1b433507acc) |
 
 ## What was observed on a clean machine
 

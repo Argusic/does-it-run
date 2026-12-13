@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/easegress
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 18.1 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 19 | 18.1 | 1 | 1 | [run](https://argusic.com/run/a10b2b5c-3d8a-4414-a606-23a66a8b35dd) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/ae376922-2ac0-4b18-b0e8-e51a60901526) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 19 | 18.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a10b2b5c-3d8a-4414-a606-23a66a8b35dd) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ae376922-2ac0-4b18-b0e8-e51a60901526) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/trustgraph
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 11.4 to 18.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 18.5 | 3 | 3 | [run](https://argusic.com/run/f1a99526-65f8-4f19-bed0-c90b0cb4bf6d) |
-| 2 | pass with mocks | 92 | 15 | 11.4 | 3 | 3 | [run](https://argusic.com/run/406419fe-3b8e-4f5c-8a10-6c5f10be75f0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 18.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f1a99526-65f8-4f19-bed0-c90b0cb4bf6d) |
+| 2 | pass with mocks | 92 | 15 | 11.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/406419fe-3b8e-4f5c-8a10-6c5f10be75f0) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ppt-image-first
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 4 to 5.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1.2 | 5.5 | 0 | 0 | [run](https://argusic.com/run/2b3ab2a0-7640-4339-aebb-62ae9c6b1e14) |
-| 2 | fail | 80 | 15 | 4 | 0 | 0 | [run](https://argusic.com/run/aca91aff-2ab8-4a55-bb04-a41116aeb0a3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1.2 | 5.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2b3ab2a0-7640-4339-aebb-62ae9c6b1e14) |
+| 2 | fail | 80 | 15 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/aca91aff-2ab8-4a55-bb04-a41116aeb0a3) |
 
 ## What was observed on a clean machine
 

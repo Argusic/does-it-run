@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/moli
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 43.9 to 58.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 58.7 | 0 | 0 | [run](https://argusic.com/run/31119ef7-d534-472a-90c3-910080cbaa34) |
-| 2 | fail | 20 | n/a | 43.9 | 0 | 0 | [run](https://argusic.com/run/01da48b3-7ca9-463a-b68a-34b9330743ed) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 58.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/31119ef7-d534-472a-90c3-910080cbaa34) |
+| 2 | fail | 20 | n/a | 43.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01da48b3-7ca9-463a-b68a-34b9330743ed) |
 
 ## What was observed on a clean machine
 

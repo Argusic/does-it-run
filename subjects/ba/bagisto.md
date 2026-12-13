@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bagisto
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 16.1 to 31.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 27 | 31.6 | 4 | 4 | [run](https://argusic.com/run/ea64aca2-336b-4dbd-aa8e-944515cf072b) |
-| 2 | pass | 96.67 | 8 | 16.1 | 6 | 5 | [run](https://argusic.com/run/c6c95faa-04db-4b51-b214-6dc47b1b0a4d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 27 | 31.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ea64aca2-336b-4dbd-aa8e-944515cf072b) |
+| 2 | pass | 96.67 | 8 | 16.1 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c6c95faa-04db-4b51-b214-6dc47b1b0a4d) |
 
 ## What was observed on a clean machine
 

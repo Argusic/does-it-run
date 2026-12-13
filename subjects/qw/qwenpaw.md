@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qwenpaw
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 42.3 to 44.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 44.3 | 4 | 4 | [run](https://argusic.com/run/ea39da56-b35d-4e1d-9b2f-d287db541ab9) |
-| 2 | fail | 20 | n/a | 42.3 | 0 | 0 | [run](https://argusic.com/run/68c39526-04a1-4571-bb33-8b2b66c5bff3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 44.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ea39da56-b35d-4e1d-9b2f-d287db541ab9) |
+| 2 | fail | 20 | n/a | 42.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/68c39526-04a1-4571-bb33-8b2b66c5bff3) |
 
 ## What was observed on a clean machine
 

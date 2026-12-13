@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/postbot
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.1 to 0.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.1 | 0 | 0 | [run](https://argusic.com/run/40658402-c5d4-4dda-81ec-c2f505649b66) |
-| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/ecc00e29-8aca-4ba9-99da-cd01cc942efa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/40658402-c5d4-4dda-81ec-c2f505649b66) |
+| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ecc00e29-8aca-4ba9-99da-cd01cc942efa) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/werf
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 15.8 to 27.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 27.9 | 6 | 6 | [run](https://argusic.com/run/7d9aec18-62a8-45fd-8a11-552db09d540a) |
-| 2 | pass with mocks | 92 | 12 | 15.8 | 5 | 5 | [run](https://argusic.com/run/e34aed82-1c5b-4b35-8d20-7c306d9c5d5b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 27 | 27.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7d9aec18-62a8-45fd-8a11-552db09d540a) |
+| 2 | pass with mocks | 92 | 12 | 15.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/e34aed82-1c5b-4b35-8d20-7c306d9c5d5b) |
 
 ## What was observed on a clean machine
 

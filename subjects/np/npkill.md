@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/npkill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 2 to 3.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.98 | 2.6 | 0 | 0 | [run](https://argusic.com/run/5eab5165-4ac5-43c2-8af1-0af480725b01) |
-| 2 | pass | 100 | 2 | 3.7 | 1 | 1 | [run](https://argusic.com/run/0dcb13da-677f-49bc-8ddc-36fb3bb7c782) |
-| 3 | pass | 100 | 0.3 | 2 | 0 | 0 | [run](https://argusic.com/run/bf968784-5064-44d1-ab4b-ba98ea391415) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.98 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5eab5165-4ac5-43c2-8af1-0af480725b01) |
+| 2 | pass | 100 | 2 | 3.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0dcb13da-677f-49bc-8ddc-36fb3bb7c782) |
+| 3 | pass | 100 | 0.3 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bf968784-5064-44d1-ab4b-ba98ea391415) |
 
 ## What was observed on a clean machine
 

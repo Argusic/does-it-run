@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/hyperfine
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 1.9 to 7.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0 | 2.9 | 0 | 0 | [run](https://argusic.com/run/8dabdb2c-7b00-4870-998a-75bb0b83fed4) |
-| 2 | pass | 100 | 10 | 7.9 | 0 | 0 | [run](https://argusic.com/run/f310e0bb-74e7-4fbf-a341-331e9a255ca5) |
-| 3 | pass | 100 | 0.5 | 1.9 | 0 | 0 | [run](https://argusic.com/run/91d45aa8-a020-4a0d-b55c-d895f6837a4c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8dabdb2c-7b00-4870-998a-75bb0b83fed4) |
+| 2 | pass | 100 | 10 | 7.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f310e0bb-74e7-4fbf-a341-331e9a255ca5) |
+| 3 | pass | 100 | 0.5 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/91d45aa8-a020-4a0d-b55c-d895f6837a4c) |
 
 ## What was observed on a clean machine
 

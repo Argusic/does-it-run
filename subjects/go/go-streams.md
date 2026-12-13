@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/go-streams
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.8 to 19.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 19.7 | 2 | 2 | [run](https://argusic.com/run/089e20ed-eae0-4bc4-886a-2304ea6b132f) |
-| 2 | pass | 100 | 1.5 | 3.8 | 0 | 0 | [run](https://argusic.com/run/9250fdea-e050-487c-b23a-2fb025b0575f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 19.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/089e20ed-eae0-4bc4-886a-2304ea6b132f) |
+| 2 | pass | 100 | 1.5 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9250fdea-e050-487c-b23a-2fb025b0575f) |
 
 ## What was observed on a clean machine
 

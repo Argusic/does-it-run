@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/izwi
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 27.6 to 30.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 27.6 | 0 | 0 | [run](https://argusic.com/run/b584e39e-95ff-49e2-af09-e4e948b1b16c) |
-| 2 | pass with mocks | 85.33 | 10 | 30.3 | 3 | 2 | [run](https://argusic.com/run/6fbed49d-ccba-497a-ad14-aacacb2e1fd4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 27.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b584e39e-95ff-49e2-af09-e4e948b1b16c) |
+| 2 | pass with mocks | 85.33 | 10 | 30.3 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6fbed49d-ccba-497a-ad14-aacacb2e1fd4) |
 
 ## What was observed on a clean machine
 

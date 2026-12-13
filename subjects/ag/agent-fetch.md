@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-fetch
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.3 to 6.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 6.8 | 0 | 0 | [run](https://argusic.com/run/4759164b-c0c4-434d-ab1b-7ec5c4d5589b) |
-| 2 | pass | 100 | 3.5 | 6.3 | 1 | 1 | [run](https://argusic.com/run/4dfafb43-5182-4314-aacc-f3a2d904792d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 6.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4759164b-c0c4-434d-ab1b-7ec5c4d5589b) |
+| 2 | pass | 100 | 3.5 | 6.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4dfafb43-5182-4314-aacc-f3a2d904792d) |
 
 ## What was observed on a clean machine
 

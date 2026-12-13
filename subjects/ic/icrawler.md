@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/icrawler
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.4 to 20.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 20.8 | 3 | 3 | [run](https://argusic.com/run/75ba2a21-d833-4466-879f-30961e29f711) |
-| 2 | pass | 100 | 0.1 | 12.4 | 3 | 3 | [run](https://argusic.com/run/f0a19f91-61e7-4376-9b05-7f0054430469) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 20.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/75ba2a21-d833-4466-879f-30961e29f711) |
+| 2 | pass | 100 | 0.1 | 12.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f0a19f91-61e7-4376-9b05-7f0054430469) |
 
 ## What was observed on a clean machine
 

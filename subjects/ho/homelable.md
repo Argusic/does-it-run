@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homelable
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 49.8 to 57.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 49.8 | 0 | 0 | [run](https://argusic.com/run/8f0d5077-b225-4aa9-ab8d-c3082e952e17) |
-| 2 | pass | 100 | 1 | 57.6 | 1 | 1 | [run](https://argusic.com/run/d51c6e9e-6c85-41fe-8cba-7657ccbb9cdc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 49.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8f0d5077-b225-4aa9-ab8d-c3082e952e17) |
+| 2 | pass | 100 | 1 | 57.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d51c6e9e-6c85-41fe-8cba-7657ccbb9cdc) |
 
 ## What was observed on a clean machine
 

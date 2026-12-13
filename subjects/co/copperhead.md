@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/copperhead
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 31 to 38.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 68 | 31 | 3 | 3 | [run](https://argusic.com/run/de27ee7b-fed0-46e5-a7a8-7e070e61460d) |
-| 2 | pass with mocks | 92 | 4 | 38.2 | 3 | 3 | [run](https://argusic.com/run/5d25a56e-a33e-4ed4-bc06-03bf3f531120) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 68 | 31 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/de27ee7b-fed0-46e5-a7a8-7e070e61460d) |
+| 2 | pass with mocks | 92 | 4 | 38.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5d25a56e-a33e-4ed4-bc06-03bf3f531120) |
 
 ## What was observed on a clean machine
 

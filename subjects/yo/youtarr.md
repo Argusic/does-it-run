@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/youtarr
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.8 to 18.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 18.5 | 4 | 4 | [run](https://argusic.com/run/7240db6d-2a8f-4743-aacc-5e59efdb462e) |
-| 2 | pass | 100 | 11 | 14.8 | 6 | 6 | [run](https://argusic.com/run/1b241ef7-3b14-4d3f-a81c-c3755ad9bb5b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 30 | 18.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7240db6d-2a8f-4743-aacc-5e59efdb462e) |
+| 2 | pass | 100 | 11 | 14.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/1b241ef7-3b14-4d3f-a81c-c3755ad9bb5b) |
 
 ## What was observed on a clean machine
 

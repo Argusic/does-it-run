@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/capcut-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.7 to 5.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 5.7 | 0 | 0 | [run](https://argusic.com/run/bae6b849-bd7d-4ab4-9d36-e31c492a2f07) |
-| 2 | pass | 100 | 3 | 3.7 | 0 | 0 | [run](https://argusic.com/run/1b2bbe33-c9e4-405b-a6be-1675b11acaeb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 5.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bae6b849-bd7d-4ab4-9d36-e31c492a2f07) |
+| 2 | pass | 100 | 3 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1b2bbe33-c9e4-405b-a6be-1675b11acaeb) |
 
 ## What was observed on a clean machine
 

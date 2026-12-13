@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/auto-browser
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.7 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 5.7 | 1 | 1 | [run](https://argusic.com/run/e5e3545d-a7ef-4040-8f53-bf90d06d0f67) |
-| 2 | pass | 100 | 2 | 9.7 | 2 | 2 | [run](https://argusic.com/run/0c15911c-f800-47b9-9e86-07abdd7bd961) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 5.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e5e3545d-a7ef-4040-8f53-bf90d06d0f67) |
+| 2 | pass | 100 | 2 | 9.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0c15911c-f800-47b9-9e86-07abdd7bd961) |
 
 ## What was observed on a clean machine
 

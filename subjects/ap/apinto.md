@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/apinto
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.2 to 17.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 82.86 | 14 | 14.2 | 7 | 1 | [run](https://argusic.com/run/8ce71ec5-a50a-474a-a6c0-6ea7b87d8e9d) |
-| 2 | pass | 100 | 13 | 17.1 | 4 | 4 | [run](https://argusic.com/run/f4cd80f8-a319-4c04-861e-c6edb5b4b1ac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 82.86 | 14 | 14.2 | 7 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8ce71ec5-a50a-474a-a6c0-6ea7b87d8e9d) |
+| 2 | pass | 100 | 13 | 17.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f4cd80f8-a319-4c04-861e-c6edb5b4b1ac) |
 
 ## What was observed on a clean machine
 

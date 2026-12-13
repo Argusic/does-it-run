@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/olive
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 30.3 to 73.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 73 | 73.6 | 5 | 5 | [run](https://argusic.com/run/528b9707-6eed-4c6c-868d-3072da5412c3) |
-| 2 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/d70449e6-2d26-4955-af8b-3191251a78c8) |
-| 3 | pass | 100 | 23 | 30.3 | 6 | 6 | [run](https://argusic.com/run/6932d217-bd8c-4e70-a8f5-764f23cdf906) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 73 | 73.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/528b9707-6eed-4c6c-868d-3072da5412c3) |
+| 2 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d70449e6-2d26-4955-af8b-3191251a78c8) |
+| 3 | pass | 100 | 23 | 30.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/6932d217-bd8c-4e70-a8f5-764f23cdf906) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tradingagents-astock
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.2 to 12.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 12.6 | 3 | 3 | [run](https://argusic.com/run/6cfc7ee4-114e-4e76-94ab-491cad36943e) |
-| 2 | pass with mocks | 92 | 3 | 4.2 | 1 | 1 | [run](https://argusic.com/run/d15d7bba-5ffd-4a06-bb16-b5926f4fd82f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 12.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6cfc7ee4-114e-4e76-94ab-491cad36943e) |
+| 2 | pass with mocks | 92 | 3 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d15d7bba-5ffd-4a06-bb16-b5926f4fd82f) |
 
 ## What was observed on a clean machine
 

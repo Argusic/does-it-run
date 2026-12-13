@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qa-skills
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.2 to 16.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.6 | 3.2 | 2 | 2 | [run](https://argusic.com/run/ed712aee-7115-4fa1-8461-8bb153d6bcb3) |
-| 2 | pass | 100 | 3 | 16.2 | 3 | 3 | [run](https://argusic.com/run/32d40f93-0489-4995-a14a-ea5beab359fa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.6 | 3.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ed712aee-7115-4fa1-8461-8bb153d6bcb3) |
+| 2 | pass | 100 | 3 | 16.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/32d40f93-0489-4995-a14a-ea5beab359fa) |
 
 ## What was observed on a clean machine
 

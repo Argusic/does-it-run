@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/rootscripts/riff, licensed MIT, written in JavaScript.
+Project: https://github.com/rootscripts/riff, licensed AGPL-3.0, written in JavaScript.
 
 Evidence and recordings: https://argusic.com/subject/riff
 
@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/riff
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 7.5 to 21.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 21.3 | 7 | 7 | [run](https://argusic.com/run/67d74cb8-403c-47b6-a0c5-793ea057751c) |
-| 2 | pass | 100 | 0.4 | 7.5 | 5 | 5 | [run](https://argusic.com/run/4ef01fa8-a4a5-49f9-802b-1e500f2ecde4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 21.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/67d74cb8-403c-47b6-a0c5-793ea057751c) |
+| 2 | pass | 100 | 0.4 | 7.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/4ef01fa8-a4a5-49f9-802b-1e500f2ecde4) |
 
 ## What was observed on a clean machine
 

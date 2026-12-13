@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/workbuddy2api-panel
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.8 to 27.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 26 | 27.1 | 2 | 2 | [run](https://argusic.com/run/3727641b-48d7-45c1-a69b-78cd22c062b8) |
-| 2 | pass with mocks | 92 | 13 | 2.8 | 1 | 1 | [run](https://argusic.com/run/5050070b-edc1-4bf6-876c-48d92db47cb6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 26 | 27.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3727641b-48d7-45c1-a69b-78cd22c062b8) |
+| 2 | pass with mocks | 92 | 13 | 2.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5050070b-edc1-4bf6-876c-48d92db47cb6) |
 
 ## What was observed on a clean machine
 

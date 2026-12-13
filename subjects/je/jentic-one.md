@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jentic-one
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 24.3 to 34 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 34 | 6 | 6 | [run](https://argusic.com/run/d06e3887-6cfb-418e-963f-b296c08503db) |
-| 2 | pass | 100 | 0.5 | 24.3 | 0 | 0 | [run](https://argusic.com/run/805066d8-a655-486a-b39e-45e7519e2a8c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 34 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/d06e3887-6cfb-418e-963f-b296c08503db) |
+| 2 | pass | 100 | 0.5 | 24.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/805066d8-a655-486a-b39e-45e7519e2a8c) |
 
 ## What was observed on a clean machine
 

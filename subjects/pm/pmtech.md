@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pmtech
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.7 to 46.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 13 | 46.4 | 5 | 4 | [run](https://argusic.com/run/5dfb3a39-dcf2-41ee-aa3f-f9628a979346) |
-| 2 | pass | 100 | 13 | 15.7 | 3 | 3 | [run](https://argusic.com/run/78cce8f7-e576-4247-9435-ab260e3ff6a7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 13 | 46.4 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5dfb3a39-dcf2-41ee-aa3f-f9628a979346) |
+| 2 | pass | 100 | 13 | 15.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/78cce8f7-e576-4247-9435-ab260e3ff6a7) |
 
 ## What was observed on a clean machine
 

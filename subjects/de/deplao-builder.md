@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deplao-builder
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4.1 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 17.3 | 4.1 | 6 | 6 | [run](https://argusic.com/run/4d3af6fd-7bcb-45db-8fc0-0c8125e1976e) |
-| 2 | pass | 100 | 4.5 | 8.1 | 2 | 2 | [run](https://argusic.com/run/5b04f57b-a19f-41b5-9d8b-1445974944a7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 17.3 | 4.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/4d3af6fd-7bcb-45db-8fc0-0c8125e1976e) |
+| 2 | pass | 100 | 4.5 | 8.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5b04f57b-a19f-41b5-9d8b-1445974944a7) |
 
 ## What was observed on a clean machine
 

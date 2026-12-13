@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wechatpay-php
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 4.8 | 2 | 2 | [run](https://argusic.com/run/f97d7fd2-aa14-4dfe-9514-6f14e31ee3c5) |
-| 2 | pass | 100 | 4 | 2 | 2 | 2 | [run](https://argusic.com/run/9fd588fe-8bab-4e5d-9348-006b95d53d3a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 4.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f97d7fd2-aa14-4dfe-9514-6f14e31ee3c5) |
+| 2 | pass | 100 | 4 | 2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9fd588fe-8bab-4e5d-9348-006b95d53d3a) |
 
 ## What was observed on a clean machine
 

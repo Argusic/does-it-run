@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bili-sync
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.4 to 7.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 7.5 | 0 | 0 | [run](https://argusic.com/run/dbb8619c-12b4-4241-a18d-cc352b67054b) |
-| 2 | pass | 100 | 6 | 7.4 | 3 | 3 | [run](https://argusic.com/run/e47ea265-cb42-4328-9a23-ca3ebf0d3461) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 7.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/dbb8619c-12b4-4241-a18d-cc352b67054b) |
+| 2 | pass | 100 | 6 | 7.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e47ea265-cb42-4328-9a23-ca3ebf0d3461) |
 
 ## What was observed on a clean machine
 

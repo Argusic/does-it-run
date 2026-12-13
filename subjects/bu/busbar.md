@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/busbar
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.9 to 17.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7.5 | 13.9 | 0 | 0 | [run](https://argusic.com/run/1cef2b48-d270-487a-b01f-38a7bf7348ed) |
-| 2 | pass | 100 | 3 | 17.5 | 1 | 1 | [run](https://argusic.com/run/cade528b-7e0d-46d7-9a9b-a34c5da39275) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7.5 | 13.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1cef2b48-d270-487a-b01f-38a7bf7348ed) |
+| 2 | pass | 100 | 3 | 17.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cade528b-7e0d-46d7-9a9b-a34c5da39275) |
 
 ## What was observed on a clean machine
 

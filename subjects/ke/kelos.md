@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kelos
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.7 to 19.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9.8 | 10.7 | 0 | 0 | [run](https://argusic.com/run/9de2fa2d-773b-4dc6-83f8-6d64174d4400) |
-| 2 | pass | 100 | 12.5 | 19.6 | 4 | 4 | [run](https://argusic.com/run/480f4a9b-a731-4e96-b41e-0fe5e64cfc0a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9.8 | 10.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9de2fa2d-773b-4dc6-83f8-6d64174d4400) |
+| 2 | pass | 100 | 12.5 | 19.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/480f4a9b-a731-4e96-b41e-0fe5e64cfc0a) |
 
 ## What was observed on a clean machine
 

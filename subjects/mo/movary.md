@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/movary
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.7 to 36.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 36.7 | 3 | 3 | [run](https://argusic.com/run/6711761a-b859-4fe1-b7ac-552f3f3558a7) |
-| 2 | pass | 100 | 3 | 2.7 | 0 | 0 | [run](https://argusic.com/run/f7036cee-d4f4-452b-b307-ca5892d754fd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 36.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6711761a-b859-4fe1-b7ac-552f3f3558a7) |
+| 2 | pass | 100 | 3 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f7036cee-d4f4-452b-b307-ca5892d754fd) |
 
 ## What was observed on a clean machine
 

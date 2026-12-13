@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codflow
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 17.3 to 22.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 16 | 17.3 | 4 | 4 | [run](https://argusic.com/run/b0298ab1-0291-4dcf-9270-dab44e156cb8) |
-| 2 | pass | 100 | 44 | 22.5 | 3 | 3 | [run](https://argusic.com/run/980edb84-b8a6-49a3-9bc7-5ef15b78c74a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 16 | 17.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b0298ab1-0291-4dcf-9270-dab44e156cb8) |
+| 2 | pass | 100 | 44 | 22.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/980edb84-b8a6-49a3-9bc7-5ef15b78c74a) |
 
 ## What was observed on a clean machine
 

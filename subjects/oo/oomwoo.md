@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/oomwoo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 2.5 | 1 | 1 | [run](https://argusic.com/run/ee3ab72d-33c7-4434-961b-e9458f02f31e) |
-| 2 | pass | 100 | 6 | 1.8 | 1 | 1 | [run](https://argusic.com/run/90ec33bc-9846-4485-9615-68164d85eece) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ee3ab72d-33c7-4434-961b-e9458f02f31e) |
+| 2 | pass | 100 | 6 | 1.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/90ec33bc-9846-4485-9615-68164d85eece) |
 
 ## What was observed on a clean machine
 

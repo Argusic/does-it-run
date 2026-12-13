@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sensenova-skills
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.3 to 26.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 26 | 26.3 | 6 | 6 | [run](https://argusic.com/run/beee99fd-f9d0-4503-ab84-3231721d5cee) |
-| 2 | pass with mocks | 92 | 34 | 4.3 | 2 | 2 | [run](https://argusic.com/run/cb6ecdd2-5c7d-4174-9078-41af700e3846) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 26 | 26.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/beee99fd-f9d0-4503-ab84-3231721d5cee) |
+| 2 | pass with mocks | 92 | 34 | 4.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cb6ecdd2-5c7d-4174-9078-41af700e3846) |
 
 ## What was observed on a clean machine
 

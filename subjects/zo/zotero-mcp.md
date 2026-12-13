@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zotero-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 10.7 to 21.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 10.7 | 1 | 1 | [run](https://argusic.com/run/b12e7514-b031-456b-afe2-47f9c575753f) |
-| 2 | pass with mocks | 92 | 3 | 21.7 | 1 | 1 | [run](https://argusic.com/run/82302d40-a389-4535-9d22-65a69997bdd3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 10.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b12e7514-b031-456b-afe2-47f9c575753f) |
+| 2 | pass with mocks | 92 | 3 | 21.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/82302d40-a389-4535-9d22-65a69997bdd3) |
 
 ## What was observed on a clean machine
 

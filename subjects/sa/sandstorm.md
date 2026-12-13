@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sandstorm
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 11.4 to 11.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 11.6 | 3 | 3 | [run](https://argusic.com/run/f3a4b2b6-ca08-49f6-9948-e835f1461b9c) |
-| 2 | pass | 100 | 28 | 11.4 | 4 | 4 | [run](https://argusic.com/run/1e20d91c-f3f6-4fdd-9170-3cdcc599cb8c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 11.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f3a4b2b6-ca08-49f6-9948-e835f1461b9c) |
+| 2 | pass | 100 | 28 | 11.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1e20d91c-f3f6-4fdd-9170-3cdcc599cb8c) |
 
 ## What was observed on a clean machine
 

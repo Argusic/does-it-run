@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/full-stack-ai-agent-templat
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 37.2 to 50 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 37.2 | 3 | 3 | [run](https://argusic.com/run/0be22d35-d87b-4d62-a716-c773e29e5cc8) |
-| 2 | fail | 20 | n/a | 50 | 0 | 0 | [run](https://argusic.com/run/44722305-afdc-4c0a-b629-1a0d80bd116d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 37.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0be22d35-d87b-4d62-a716-c773e29e5cc8) |
+| 2 | fail | 20 | n/a | 50 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/44722305-afdc-4c0a-b629-1a0d80bd116d) |
 
 ## What was observed on a clean machine
 

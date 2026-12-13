@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/jira-cli
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 3; wall time 2.1 to 14 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass with mocks | 92 | 13 | 14 | 3 | 3 | [run](https://argusic.com/run/331e3a4a-005b-464d-92e7-efc7cf77519c) |
-| 2 | pass with mocks | 92 | 3 | 5 | 0 | 0 | [run](https://argusic.com/run/64840c20-fc75-4b21-8ef1-8e1e237ee310) |
-| 3 | fail | 80 | 4 | 2.1 | 0 | 0 | [run](https://argusic.com/run/acad380d-3a05-45f2-a39e-3487a0024ba0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass with mocks | 92 | 13 | 14 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/331e3a4a-005b-464d-92e7-efc7cf77519c) |
+| 2 | pass with mocks | 92 | 3 | 5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/64840c20-fc75-4b21-8ef1-8e1e237ee310) |
+| 3 | fail | 80 | 4 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/acad380d-3a05-45f2-a39e-3487a0024ba0) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/boterdrop-solver
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 3.9 to 16.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 16.9 | 0 | 0 | [run](https://argusic.com/run/4122f92c-6e5e-478c-baa7-4c619fe6dc3f) |
-| 2 | pass with mocks | 92 | 0.5 | 3.9 | 2 | 2 | [run](https://argusic.com/run/9b6a4a26-6740-4078-ad55-f74730b5cc3c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 16.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4122f92c-6e5e-478c-baa7-4c619fe6dc3f) |
+| 2 | pass with mocks | 92 | 0.5 | 3.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9b6a4a26-6740-4078-ad55-f74730b5cc3c) |
 
 ## What was observed on a clean machine
 

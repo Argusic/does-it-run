@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/birdview
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.1 to 6.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 6.6 | 4 | 4 | [run](https://argusic.com/run/d288fd5a-4122-4065-9185-4b6a223bb3ce) |
-| 2 | pass | 100 | 0.1 | 2.1 | 0 | 0 | [run](https://argusic.com/run/fa10ab3d-14ea-4233-8627-89adc07f0ee4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 6.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d288fd5a-4122-4065-9185-4b6a223bb3ce) |
+| 2 | pass | 100 | 0.1 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fa10ab3d-14ea-4233-8627-89adc07f0ee4) |
 
 ## What was observed on a clean machine
 

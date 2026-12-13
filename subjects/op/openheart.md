@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openheart
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.9 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.3 | 1.9 | 0 | 0 | [run](https://argusic.com/run/63886de1-7da0-4187-a3b4-327f23d45a48) |
-| 2 | pass | 100 | 2.1 | 2.7 | 0 | 0 | [run](https://argusic.com/run/9f06e844-930e-498b-ac18-06c86293aedb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.3 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/63886de1-7da0-4187-a3b4-327f23d45a48) |
+| 2 | pass | 100 | 2.1 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9f06e844-930e-498b-ac18-06c86293aedb) |
 
 ## What was observed on a clean machine
 

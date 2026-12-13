@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/phantom
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1.9 to 33.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 1.9 | 0 | 0 | [run](https://argusic.com/run/157e9281-d2b2-4202-ba20-c7a17bd688ae) |
-| 2 | pass | 100 | 1 | 33.6 | 3 | 3 | [run](https://argusic.com/run/ac51bca0-4687-4fc6-9322-4c86152f78e3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/157e9281-d2b2-4202-ba20-c7a17bd688ae) |
+| 2 | pass | 100 | 1 | 33.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ac51bca0-4687-4fc6-9322-4c86152f78e3) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/django-bakery
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.9 to 2.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 1.9 | 0 | 0 | [run](https://argusic.com/run/ecfb77bc-3042-4bde-8ca3-697b542a3ca7) |
-| 2 | pass | 100 | 0.12 | 2.4 | 0 | 0 | [run](https://argusic.com/run/7b5f2e3d-5848-43ca-b546-697eeeabb831) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ecfb77bc-3042-4bde-8ca3-697b542a3ca7) |
+| 2 | pass | 100 | 0.12 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7b5f2e3d-5848-43ca-b546-697eeeabb831) |
 
 ## What was observed on a clean machine
 

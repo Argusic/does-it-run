@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/generator-office
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 52.3 to 84.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 45 | 52.3 | 9 | 9 | [run](https://argusic.com/run/02e2fe81-714b-4e1b-ba28-faeaa69a5074) |
-| 2 | pass | 95 | 12 | 84.5 | 4 | 3 | [run](https://argusic.com/run/8db969d5-0a59-495a-9d21-b81ca16f1bbf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 45 | 52.3 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/02e2fe81-714b-4e1b-ba28-faeaa69a5074) |
+| 2 | pass | 95 | 12 | 84.5 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8db969d5-0a59-495a-9d21-b81ca16f1bbf) |
 
 ## What was observed on a clean machine
 

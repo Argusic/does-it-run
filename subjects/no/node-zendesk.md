@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/node-zendesk
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.4 to 1.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.6 | 1.4 | 0 | 0 | [run](https://argusic.com/run/7a49e938-ccb4-4afa-9ea0-0cdddd38274b) |
-| 2 | pass with mocks | 92 | 1.5 | 1.6 | 0 | 0 | [run](https://argusic.com/run/3a09213b-477f-4145-90fd-fca146797927) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.6 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7a49e938-ccb4-4afa-9ea0-0cdddd38274b) |
+| 2 | pass with mocks | 92 | 1.5 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3a09213b-477f-4145-90fd-fca146797927) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bookstack
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 2.9 to 32.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 31 | 32.8 | 6 | 6 | [run](https://argusic.com/run/ccefd565-d911-4326-8a0c-faa5f62f384b) |
-| 2 | fail | 20 | n/a | 2.9 | 0 | 0 | [run](https://argusic.com/run/b644aa44-65b4-4ea2-825d-6391b944d993) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 31 | 32.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/ccefd565-d911-4326-8a0c-faa5f62f384b) |
+| 2 | fail | 20 | n/a | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b644aa44-65b4-4ea2-825d-6391b944d993) |
 
 ## What was observed on a clean machine
 

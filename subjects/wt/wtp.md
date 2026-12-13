@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wtp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.7 to 5.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 5.4 | 2 | 2 | [run](https://argusic.com/run/29995106-e90d-4f47-825c-dca6b52b3fe3) |
-| 2 | pass | 100 | 2 | 1.7 | 1 | 1 | [run](https://argusic.com/run/2951426d-43e4-41b4-b8f7-b2b63347b57d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 5.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/29995106-e90d-4f47-825c-dca6b52b3fe3) |
+| 2 | pass | 100 | 2 | 1.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2951426d-43e4-41b4-b8f7-b2b63347b57d) |
 
 ## What was observed on a clean machine
 

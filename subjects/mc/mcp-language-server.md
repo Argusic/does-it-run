@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-language-server
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 31.2 to 61.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 67 | 61.8 | 9 | 6 | [run](https://argusic.com/run/b653c109-b342-488e-86a3-7a5668104b8a) |
-| 2 | pass | 100 | 2 | 31.2 | 7 | 7 | [run](https://argusic.com/run/aa0e3db8-d9fa-47f3-b220-f6fe772754d7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 67 | 61.8 | 9 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/b653c109-b342-488e-86a3-7a5668104b8a) |
+| 2 | pass | 100 | 2 | 31.2 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/aa0e3db8-d9fa-47f3-b220-f6fe772754d7) |
 
 ## What was observed on a clean machine
 

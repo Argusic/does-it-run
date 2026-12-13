@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/abstruse
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 9.6 to 76.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 76.5 | 0 | 0 | [run](https://argusic.com/run/f83d9642-1ce4-4234-8413-8afe93525095) |
-| 2 | pass | 100 | 10 | 9.6 | 3 | 3 | [run](https://argusic.com/run/c96f7d92-4b69-4789-9ca9-93eb117f08c9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 76.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f83d9642-1ce4-4234-8413-8afe93525095) |
+| 2 | pass | 100 | 10 | 9.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c96f7d92-4b69-4789-9ca9-93eb117f08c9) |
 
 ## What was observed on a clean machine
 

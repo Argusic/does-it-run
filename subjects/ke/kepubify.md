@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kepubify
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.5 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 2.5 | 1 | 1 | [run](https://argusic.com/run/b94e7dca-cba4-456b-9507-38d8eb5b9f12) |
-| 2 | pass | 100 | 2.5 | 4.1 | 0 | 0 | [run](https://argusic.com/run/305c4f19-ca42-4abf-81d5-076ebf6ae1f0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b94e7dca-cba4-456b-9507-38d8eb5b9f12) |
+| 2 | pass | 100 | 2.5 | 4.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/305c4f19-ca42-4abf-81d5-076ebf6ae1f0) |
 
 ## What was observed on a clean machine
 

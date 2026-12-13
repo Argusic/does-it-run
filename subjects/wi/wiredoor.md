@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wiredoor
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 0.5 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 8.5 | 2 | 2 | [run](https://argusic.com/run/c513f1ff-0f88-4f76-b17c-4a03a83f3097) |
-| 2 | fail | 20 | n/a | 0.5 | 0 | 0 | [run](https://argusic.com/run/92d93b26-4021-4a3b-aad3-66106572f3e0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 8.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c513f1ff-0f88-4f76-b17c-4a03a83f3097) |
+| 2 | fail | 20 | n/a | 0.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/92d93b26-4021-4a3b-aad3-66106572f3e0) |
 
 ## What was observed on a clean machine
 

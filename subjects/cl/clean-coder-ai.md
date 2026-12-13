@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/clean-coder-ai
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.8 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 3.8 | 1 | 1 | [run](https://argusic.com/run/fdc8d26d-984d-44a0-b965-08c541605b68) |
-| 2 | pass with mocks | 92 | 2 | 6.1 | 1 | 1 | [run](https://argusic.com/run/1c3ecf30-33f1-46ce-bfbf-809d769ffa13) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 3.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fdc8d26d-984d-44a0-b965-08c541605b68) |
+| 2 | pass with mocks | 92 | 2 | 6.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1c3ecf30-33f1-46ce-bfbf-809d769ffa13) |
 
 ## What was observed on a clean machine
 

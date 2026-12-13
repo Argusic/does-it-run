@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/graft
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 9.6 to 18.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 18.3 | 2 | 2 | [run](https://argusic.com/run/7da78e14-f9c3-42a1-916c-90d7513f1896) |
-| 2 | pass | 100 | 4.5 | 11.3 | 2 | 2 | [run](https://argusic.com/run/4cdba5a6-b51c-4b64-ad7a-ab6a21a34098) |
-| 3 | pass | 100 | 2.5 | 9.6 | 1 | 1 | [run](https://argusic.com/run/4f741261-c432-48e5-8128-8574e59c4a21) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 18.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7da78e14-f9c3-42a1-916c-90d7513f1896) |
+| 2 | pass | 100 | 4.5 | 11.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4cdba5a6-b51c-4b64-ad7a-ab6a21a34098) |
+| 3 | pass | 100 | 2.5 | 9.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4f741261-c432-48e5-8128-8574e59c4a21) |
 
 ## What was observed on a clean machine
 

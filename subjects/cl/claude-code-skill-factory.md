@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-code-skill-factory
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.5 to 23.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 23 | 23.3 | 1 | 1 | [run](https://argusic.com/run/9e1709c1-e540-4b3a-944b-b0ac77dd6e01) |
-| 2 | pass with mocks | 92 | 0 | 8.5 | 2 | 2 | [run](https://argusic.com/run/048641e1-97c3-4364-a8d2-e945d7db56e0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 23 | 23.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9e1709c1-e540-4b3a-944b-b0ac77dd6e01) |
+| 2 | pass with mocks | 92 | 0 | 8.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/048641e1-97c3-4364-a8d2-e945d7db56e0) |
 
 ## What was observed on a clean machine
 

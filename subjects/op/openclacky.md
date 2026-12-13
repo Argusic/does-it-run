@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openclacky
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.8 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1.5 | 3.8 | 2 | 2 | [run](https://argusic.com/run/fa32c943-ca21-4c5f-9975-11d0094ff79b) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/8d253445-4753-4bd8-a788-54d16664f77c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1.5 | 3.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fa32c943-ca21-4c5f-9975-11d0094ff79b) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8d253445-4753-4bd8-a788-54d16664f77c) |
 
 ## What was observed on a clean machine
 

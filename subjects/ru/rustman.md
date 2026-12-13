@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rustman
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.2 to 17.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 17.7 | 1 | 1 | [run](https://argusic.com/run/bf41d631-8d5f-4a78-92f8-633d6dbc9aef) |
-| 2 | pass | 100 | 12 | 17.2 | 0 | 0 | [run](https://argusic.com/run/86fbd6f7-09af-4934-b22b-34177899c890) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 17.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bf41d631-8d5f-4a78-92f8-633d6dbc9aef) |
+| 2 | pass | 100 | 12 | 17.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/86fbd6f7-09af-4934-b22b-34177899c890) |
 
 ## What was observed on a clean machine
 

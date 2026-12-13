@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/meetingly-ai
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.2 to 10.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 10.2 | 5 | 5 | [run](https://argusic.com/run/d9d4ea20-c05f-4872-98cd-23ceeabebb82) |
-| 2 | pass | 100 | 5 | 3.2 | 2 | 2 | [run](https://argusic.com/run/22b17e98-c489-434b-9907-664addc123c9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 13 | 10.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d9d4ea20-c05f-4872-98cd-23ceeabebb82) |
+| 2 | pass | 100 | 5 | 3.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/22b17e98-c489-434b-9907-664addc123c9) |
 
 ## What was observed on a clean machine
 

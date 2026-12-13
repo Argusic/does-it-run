@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zcode
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 12.2 to 32.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 32.5 | 0 | 0 | [run](https://argusic.com/run/e1237878-d43a-4a8e-8e23-10cfc0b79a8a) |
-| 2 | pass | 100 | 12 | 12.2 | 3 | 3 | [run](https://argusic.com/run/150acdfd-763b-41d7-903c-9ac32c6aaf64) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 32.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e1237878-d43a-4a8e-8e23-10cfc0b79a8a) |
+| 2 | pass | 100 | 12 | 12.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/150acdfd-763b-41d7-903c-9ac32c6aaf64) |
 
 ## What was observed on a clean machine
 

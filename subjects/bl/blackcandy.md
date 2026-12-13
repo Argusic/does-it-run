@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/blackcandy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 16 to 50.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 42 | 50.6 | 7 | 7 | [run](https://argusic.com/run/a4adb99c-b7d2-4709-99f8-3d7aa3348653) |
-| 2 | pass | 100 | 30 | 42.3 | 5 | 5 | [run](https://argusic.com/run/75579ee7-3ec8-4b76-9fe0-73924c978b10) |
-| 3 | pass | 100 | 14 | 16 | 3 | 3 | [run](https://argusic.com/run/dc771b56-da3e-4998-a3f4-bed1c91792b5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 42 | 50.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/a4adb99c-b7d2-4709-99f8-3d7aa3348653) |
+| 2 | pass | 100 | 30 | 42.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/75579ee7-3ec8-4b76-9fe0-73924c978b10) |
+| 3 | pass | 100 | 14 | 16 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/dc771b56-da3e-4998-a3f4-bed1c91792b5) |
 
 ## What was observed on a clean machine
 

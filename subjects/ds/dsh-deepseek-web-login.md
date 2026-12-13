@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dsh-deepseek-web-login
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.6 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 4.6 | 1 | 1 | [run](https://argusic.com/run/1c43eed1-ab55-4471-a4fa-1e952148722d) |
-| 2 | pass with mocks | 92 | 1 | 5.3 | 2 | 2 | [run](https://argusic.com/run/1e966c91-7c7a-40c0-a393-222259d0e97d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 4.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1c43eed1-ab55-4471-a4fa-1e952148722d) |
+| 2 | pass with mocks | 92 | 1 | 5.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1e966c91-7c7a-40c0-a393-222259d0e97d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/serenedb
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 45.7 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 45.7 | 0 | 0 | [run](https://argusic.com/run/e598f7b0-0846-4452-bf4b-2157c04ff113) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/8596c00b-f217-43d2-a43a-49a8b55b896a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 45.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e598f7b0-0846-4452-bf4b-2157c04ff113) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8596c00b-f217-43d2-a43a-49a8b55b896a) |
 
 ## What was observed on a clean machine
 

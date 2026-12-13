@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lemo-opuscar
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.1 to 31.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.75 | 31.7 | 1 | 1 | [run](https://argusic.com/run/7bca3a12-abf7-40ea-96f3-b6ecc050f254) |
-| 2 | pass | 100 | 2 | 7.1 | 5 | 5 | [run](https://argusic.com/run/cc224e78-6815-4cdd-a442-0cb69db06fca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.75 | 31.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7bca3a12-abf7-40ea-96f3-b6ecc050f254) |
+| 2 | pass | 100 | 2 | 7.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/cc224e78-6815-4cdd-a442-0cb69db06fca) |
 
 ## What was observed on a clean machine
 

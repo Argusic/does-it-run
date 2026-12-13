@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cobalt-rs
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.5 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.8 | 2.5 | 0 | 0 | [run](https://argusic.com/run/7ec76d16-fcb8-4c08-a260-085fadec8629) |
-| 2 | fail | 20 | n/a | 0.5 | 0 | 0 | [run](https://argusic.com/run/1ff27d49-f095-4b3a-b9a5-566d1d4c7ce6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.8 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7ec76d16-fcb8-4c08-a260-085fadec8629) |
+| 2 | fail | 20 | n/a | 0.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1ff27d49-f095-4b3a-b9a5-566d1d4c7ce6) |
 
 ## What was observed on a clean machine
 

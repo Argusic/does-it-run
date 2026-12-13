@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/quicky
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.8 to 89.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 89.8 | 0 | 0 | [run](https://argusic.com/run/e556feb2-5836-40a3-89c1-4e60c948039d) |
-| 2 | pass | 100 | 0.1 | 6.8 | 3 | 3 | [run](https://argusic.com/run/61cf244b-e728-45a3-9753-033f61995369) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 89.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e556feb2-5836-40a3-89c1-4e60c948039d) |
+| 2 | pass | 100 | 0.1 | 6.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/61cf244b-e728-45a3-9753-033f61995369) |
 
 ## What was observed on a clean machine
 

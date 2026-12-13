@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/erupt
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.8 to 25.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 25.4 | 2 | 2 | [run](https://argusic.com/run/9f75d07a-9f8a-49e7-8689-88aa9ec419d0) |
-| 2 | pass | 100 | 6 | 7.8 | 3 | 3 | [run](https://argusic.com/run/037aa7f6-2291-4df2-82d5-5bb886816719) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 25.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9f75d07a-9f8a-49e7-8689-88aa9ec419d0) |
+| 2 | pass | 100 | 6 | 7.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/037aa7f6-2291-4df2-82d5-5bb886816719) |
 
 ## What was observed on a clean machine
 

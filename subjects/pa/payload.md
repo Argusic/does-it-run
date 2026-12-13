@@ -14,17 +14,17 @@ Evidence and recordings: https://argusic.com/subject/payload
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services, real run
 - Valid runs: 5; wall time 6.2 to 58.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 4 | 6.2 | 4 | 4 | [run](https://argusic.com/run/89707f97-4848-470b-a577-b2ce5d62ea31) |
-| 1 | fail | 50 | 3 | 32.3 | 3 | 3 | [run](https://argusic.com/run/1e916a6f-ead1-42b6-a6b5-1d6d1a0645b5) |
-| 2 | pass | 100 | 7 | 20.5 | 4 | 4 | [run](https://argusic.com/run/515d551f-f630-4fae-89f0-d95dc66dd4e4) |
-| 2 | pass | 100 | 13 | 13.7 | 2 | 2 | [run](https://argusic.com/run/022275ff-20e3-4cb2-b37b-7602e58c029a) |
-| 3 | pass | 100 | 57 | 58.1 | 7 | 7 | [run](https://argusic.com/run/2b307a38-0089-4de9-84c7-bea4cdede82f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 4 | 6.2 | 4 | 4 | calibration | not yet reviewed | [run](https://argusic.com/run/89707f97-4848-470b-a577-b2ce5d62ea31) |
+| 1 | fail | 50 | 3 | 32.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1e916a6f-ead1-42b6-a6b5-1d6d1a0645b5) |
+| 2 | pass | 100 | 7 | 20.5 | 4 | 4 | calibration | not yet reviewed | [run](https://argusic.com/run/515d551f-f630-4fae-89f0-d95dc66dd4e4) |
+| 2 | pass | 100 | 13 | 13.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/022275ff-20e3-4cb2-b37b-7602e58c029a) |
+| 3 | pass | 100 | 57 | 58.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/2b307a38-0089-4de9-84c7-bea4cdede82f) |
 
 ## What was observed on a clean machine
 

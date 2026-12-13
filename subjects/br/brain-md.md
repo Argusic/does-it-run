@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/brain-md
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2 to 3.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 3.5 | 0 | 0 | [run](https://argusic.com/run/4967c962-5eb3-46aa-aa94-d590a9510578) |
-| 2 | pass | 100 | 0.3 | 2 | 0 | 0 | [run](https://argusic.com/run/1d6c03e8-8f79-40b2-87ee-97198b135608) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4967c962-5eb3-46aa-aa94-d590a9510578) |
+| 2 | pass | 100 | 0.3 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1d6c03e8-8f79-40b2-87ee-97198b135608) |
 
 ## What was observed on a clean machine
 

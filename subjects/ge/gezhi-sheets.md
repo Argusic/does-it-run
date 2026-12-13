@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gezhi-sheets
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.9 to 5.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 5.6 | 2 | 2 | [run](https://argusic.com/run/520dfd28-319d-41db-9018-0f36e9275113) |
-| 2 | fail | 20 | n/a | 2.9 | 0 | 0 | [run](https://argusic.com/run/f771b54f-f314-45e1-a7a0-04fb34d43c90) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 5.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/520dfd28-319d-41db-9018-0f36e9275113) |
+| 2 | fail | 20 | n/a | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f771b54f-f314-45e1-a7a0-04fb34d43c90) |
 
 ## What was observed on a clean machine
 

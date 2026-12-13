@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shopping-cart
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 10.1 to 16 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 10.1 | 6 | 6 | [run](https://argusic.com/run/3e064399-1ec2-4f09-82fc-38f62cf0586b) |
-| 2 | pass | 100 | 16 | 16 | 4 | 4 | [run](https://argusic.com/run/d4d1403d-675b-41c3-86d6-9a8685bbc831) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 10.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/3e064399-1ec2-4f09-82fc-38f62cf0586b) |
+| 2 | pass | 100 | 16 | 16 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d4d1403d-675b-41c3-86d6-9a8685bbc831) |
 
 ## What was observed on a clean machine
 

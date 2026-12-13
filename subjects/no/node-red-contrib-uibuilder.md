@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/node-red-contrib-uibuilder
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.7 to 35.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 34.3 | 35.5 | 5 | 5 | [run](https://argusic.com/run/2dcc1b0d-c85e-483a-925b-9723c0399264) |
-| 2 | pass | 100 | 9 | 8.7 | 1 | 1 | [run](https://argusic.com/run/e026e4d0-f06d-4fa2-b741-851fc505602b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 34.3 | 35.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2dcc1b0d-c85e-483a-925b-9723c0399264) |
+| 2 | pass | 100 | 9 | 8.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e026e4d0-f06d-4fa2-b741-851fc505602b) |
 
 ## What was observed on a clean machine
 

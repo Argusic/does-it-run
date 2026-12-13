@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gel
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 24.6 to 81.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 64 | 24.6 | 5 | 5 | [run](https://argusic.com/run/f02a60b4-590c-4ae3-aa10-47583dcbbc6a) |
-| 2 | pass with mocks | 92 | 18 | 81.5 | 9 | 9 | [run](https://argusic.com/run/f3c37938-d897-47d3-bf16-e26b1ae73ada) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 64 | 24.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f02a60b4-590c-4ae3-aa10-47583dcbbc6a) |
+| 2 | pass with mocks | 92 | 18 | 81.5 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/f3c37938-d897-47d3-bf16-e26b1ae73ada) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-brain
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.6 to 8.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 8.4 | 1 | 1 | [run](https://argusic.com/run/1928e433-a2e5-4787-8230-829643d696c6) |
-| 2 | pass with mocks | 92 | 5 | 5.6 | 5 | 5 | [run](https://argusic.com/run/9d49a07e-2e98-4024-8b95-2043841b1f79) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 8.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1928e433-a2e5-4787-8230-829643d696c6) |
+| 2 | pass with mocks | 92 | 5 | 5.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/9d49a07e-2e98-4024-8b95-2043841b1f79) |
 
 ## What was observed on a clean machine
 

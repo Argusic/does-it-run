@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/skillopt
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.6 to 12.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 1.6 | 0 | 0 | [run](https://argusic.com/run/fecc128e-8f9e-4fb6-98c1-5903e3177e97) |
-| 2 | pass with mocks | 92 | 12 | 12.6 | 0 | 0 | [run](https://argusic.com/run/d57be847-c561-4ad5-9c07-14aabecaea01) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fecc128e-8f9e-4fb6-98c1-5903e3177e97) |
+| 2 | pass with mocks | 92 | 12 | 12.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d57be847-c561-4ad5-9c07-14aabecaea01) |
 
 ## What was observed on a clean machine
 

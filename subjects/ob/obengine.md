@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obengine
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 17.9 to 37.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 37 | 37.2 | 4 | 4 | [run](https://argusic.com/run/60ee0c14-419a-4321-a3b0-7ae55454a670) |
-| 2 | pass | 100 | 17 | 17.9 | 4 | 4 | [run](https://argusic.com/run/bd31ce50-8774-4409-a129-bcbb2562dd0a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 37 | 37.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/60ee0c14-419a-4321-a3b0-7ae55454a670) |
+| 2 | pass | 100 | 17 | 17.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/bd31ce50-8774-4409-a129-bcbb2562dd0a) |
 
 ## What was observed on a clean machine
 

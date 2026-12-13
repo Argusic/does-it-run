@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/browserkitten
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.7 to 10.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11.4 | 10.9 | 1 | 1 | [run](https://argusic.com/run/e346f48b-8d53-4b91-987b-1f108b204775) |
-| 2 | pass | 100 | 15 | 4.7 | 1 | 1 | [run](https://argusic.com/run/186c6907-ca04-4cf5-a26e-657a18fcc099) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11.4 | 10.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e346f48b-8d53-4b91-987b-1f108b204775) |
+| 2 | pass | 100 | 15 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/186c6907-ca04-4cf5-a26e-657a18fcc099) |
 
 ## What was observed on a clean machine
 

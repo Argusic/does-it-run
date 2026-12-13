@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/herdr
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 15.3 to 18.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 17.3 | 3 | 3 | [run](https://argusic.com/run/146318be-8d64-498d-b8fd-2ab642848499) |
-| 2 | pass | 100 | 5 | 15.3 | 1 | 1 | [run](https://argusic.com/run/eff57474-5e35-45c6-8d10-38cfc95a2f3f) |
-| 3 | pass | 100 | 6 | 18.7 | 0 | 0 | [run](https://argusic.com/run/20df757a-5718-4d32-a8da-6b0bc5d1e08e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 13 | 17.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/146318be-8d64-498d-b8fd-2ab642848499) |
+| 2 | pass | 100 | 5 | 15.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/eff57474-5e35-45c6-8d10-38cfc95a2f3f) |
+| 3 | pass | 100 | 6 | 18.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/20df757a-5718-4d32-a8da-6b0bc5d1e08e) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/laravel-cart
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.8 | 2.9 | 0 | 0 | [run](https://argusic.com/run/be2292c3-eb92-4259-af4f-87dfea524086) |
-| 2 | pass | 100 | 1.2 | 1.5 | 1 | 1 | [run](https://argusic.com/run/86d18233-d68b-4009-8fb2-d5f30661abeb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.8 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/be2292c3-eb92-4259-af4f-87dfea524086) |
+| 2 | pass | 100 | 1.2 | 1.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/86d18233-d68b-4009-8fb2-d5f30661abeb) |
 
 ## What was observed on a clean machine
 

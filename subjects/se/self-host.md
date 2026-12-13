@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/self-host
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.6 to 8.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.2 | 8.3 | 1 | 1 | [run](https://argusic.com/run/6c534891-8372-486d-8767-44bbdf848dd6) |
-| 2 | fail | 80 | 0.5 | 2.6 | 0 | 0 | [run](https://argusic.com/run/99512fc5-a4a7-4942-bf46-ad4646fb71d2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.2 | 8.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6c534891-8372-486d-8767-44bbdf848dd6) |
+| 2 | fail | 80 | 0.5 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/99512fc5-a4a7-4942-bf46-ad4646fb71d2) |
 
 ## What was observed on a clean machine
 

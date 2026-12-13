@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flink-learning
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 52.1 to 53.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 53 | 53.4 | 8 | 8 | [run](https://argusic.com/run/fa450a31-d261-4ff9-ab84-2c9c95a9bb4e) |
-| 2 | pass with mocks | 92 | 7.1 | 52.1 | 3 | 3 | [run](https://argusic.com/run/1629c92e-0f6f-4183-9d56-41787b0099dc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 53 | 53.4 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/fa450a31-d261-4ff9-ab84-2c9c95a9bb4e) |
+| 2 | pass with mocks | 92 | 7.1 | 52.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1629c92e-0f6f-4183-9d56-41787b0099dc) |
 
 ## What was observed on a clean machine
 

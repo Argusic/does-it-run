@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/streamyfin
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 4.3 to 15.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 6.1 | 3 | 3 | [run](https://argusic.com/run/690f8554-883e-43a9-85b3-71a7ec945594) |
-| 2 | pass | 100 | 15 | 15.2 | 5 | 5 | [run](https://argusic.com/run/b8e62402-9323-4d3a-9959-2c956c28b074) |
-| 3 | fail | 36.67 | 0.5 | 4.3 | 3 | 1 | [run](https://argusic.com/run/0dc63836-4b8f-4105-ad07-a6f7b432cd64) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 6.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/690f8554-883e-43a9-85b3-71a7ec945594) |
+| 2 | pass | 100 | 15 | 15.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b8e62402-9323-4d3a-9959-2c956c28b074) |
+| 3 | fail | 36.67 | 0.5 | 4.3 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0dc63836-4b8f-4105-ad07-a6f7b432cd64) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/apipark
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 20.3 to 56.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14.5 | 56.8 | 6 | 6 | [run](https://argusic.com/run/4d97bdd7-58f8-409d-b65d-777a7c789d62) |
-| 2 | fail | 20 | n/a | 20.3 | 0 | 0 | [run](https://argusic.com/run/3c564b47-3711-400a-94da-b397e545421e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 14.5 | 56.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/4d97bdd7-58f8-409d-b65d-777a7c789d62) |
+| 2 | fail | 20 | n/a | 20.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3c564b47-3711-400a-94da-b397e545421e) |
 
 ## What was observed on a clean machine
 

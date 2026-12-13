@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/open-workflow-library
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2.2 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0 | 2.2 | 0 | 0 | [run](https://argusic.com/run/1f0a13eb-ca52-4312-a733-e5a6a30de9ad) |
-| 2 | pass | 100 | 0 | 2.5 | 0 | 0 | [run](https://argusic.com/run/def69ca0-a65c-4327-b5c1-071f16d7a4fc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1f0a13eb-ca52-4312-a733-e5a6a30de9ad) |
+| 2 | pass | 100 | 0 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/def69ca0-a65c-4327-b5c1-071f16d7a4fc) |
 
 ## What was observed on a clean machine
 

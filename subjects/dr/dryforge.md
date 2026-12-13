@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dryforge
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1 to 2.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.1 | 2.6 | 0 | 0 | [run](https://argusic.com/run/0b6bf0b8-d900-4308-94c5-40a4ca6e0322) |
-| 2 | pass with mocks | 92 | 1 | 1 | 0 | 0 | [run](https://argusic.com/run/40cb582f-1fdc-4b32-8bd7-4a0fcfcf7b7c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.1 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0b6bf0b8-d900-4308-94c5-40a4ca6e0322) |
+| 2 | pass with mocks | 92 | 1 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/40cb582f-1fdc-4b32-8bd7-4a0fcfcf7b7c) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/skywalking
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 37 to 55.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 55.1 | 0 | 0 | [run](https://argusic.com/run/c557f33e-a01e-475c-8f2d-fdf15115129a) |
-| 2 | pass | 100 | 20 | 37 | 5 | 5 | [run](https://argusic.com/run/55a33bc8-20b9-4828-acf1-610b4c5ac26a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 55.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c557f33e-a01e-475c-8f2d-fdf15115129a) |
+| 2 | pass | 100 | 20 | 37 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/55a33bc8-20b9-4828-acf1-610b4c5ac26a) |
 
 ## What was observed on a clean machine
 

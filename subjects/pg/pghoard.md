@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pghoard
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11.1 to 47.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 45 | 47.8 | 4 | 4 | [run](https://argusic.com/run/fcc28e1d-9a52-447f-be6d-78f27852d0f1) |
-| 2 | pass with mocks | 92 | 0.7 | 11.1 | 3 | 3 | [run](https://argusic.com/run/0a19eabc-a76f-4a55-bd7a-9cf409647b74) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 45 | 47.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/fcc28e1d-9a52-447f-be6d-78f27852d0f1) |
+| 2 | pass with mocks | 92 | 0.7 | 11.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0a19eabc-a76f-4a55-bd7a-9cf409647b74) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nod
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 32 to 33.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 0.5 | 32 | 5 | 5 | [run](https://argusic.com/run/1bd08d00-87a4-4723-8b56-94c81a55a92f) |
-| 2 | pass with mocks | 92 | 2.1 | 33.3 | 3 | 3 | [run](https://argusic.com/run/69faa96b-a975-48e3-b5a7-4cc3bb524d71) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 0.5 | 32 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1bd08d00-87a4-4723-8b56-94c81a55a92f) |
+| 2 | pass with mocks | 92 | 2.1 | 33.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/69faa96b-a975-48e3-b5a7-4cc3bb524d71) |
 
 ## What was observed on a clean machine
 

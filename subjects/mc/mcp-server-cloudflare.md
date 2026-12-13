@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-server-cloudflare
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.5 to 7.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 6.5 | 1 | 1 | [run](https://argusic.com/run/2afce454-776c-4dd8-bd17-4030c0ebabbe) |
-| 2 | pass | 100 | 12 | 7.5 | 2 | 2 | [run](https://argusic.com/run/95be7076-44a3-4e5f-b7c7-93c212259a84) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 6.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2afce454-776c-4dd8-bd17-4030c0ebabbe) |
+| 2 | pass | 100 | 12 | 7.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/95be7076-44a3-4e5f-b7c7-93c212259a84) |
 
 ## What was observed on a clean machine
 

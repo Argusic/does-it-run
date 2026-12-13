@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openreader
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 7.6 to 18.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 18.1 | 0 | 0 | [run](https://argusic.com/run/37b54ff0-b4fa-47b9-9e3c-39568eb31d30) |
-| 2 | pass with mocks | 92 | 20 | 7.6 | 6 | 6 | [run](https://argusic.com/run/7878fe97-e330-4669-9b96-0709ba37685d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 18.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/37b54ff0-b4fa-47b9-9e3c-39568eb31d30) |
+| 2 | pass with mocks | 92 | 20 | 7.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7878fe97-e330-4669-9b96-0709ba37685d) |
 
 ## What was observed on a clean machine
 

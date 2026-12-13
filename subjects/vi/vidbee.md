@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vidbee
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4.5 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 4.5 | 4.5 | 4 | 4 | [run](https://argusic.com/run/876a21ff-0b01-45d0-a260-5734ee18b097) |
-| 2 | pass | 100 | 7 | 6.1 | 3 | 3 | [run](https://argusic.com/run/42cd5c71-c06d-4dd5-96b7-4dd91feba97b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 4.5 | 4.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/876a21ff-0b01-45d0-a260-5734ee18b097) |
+| 2 | pass | 100 | 7 | 6.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/42cd5c71-c06d-4dd5-96b7-4dd91feba97b) |
 
 ## What was observed on a clean machine
 

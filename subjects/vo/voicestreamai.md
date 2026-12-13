@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/voicestreamai
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.4 to 41.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 15.4 | 3 | 3 | [run](https://argusic.com/run/031ccbab-e424-4816-829d-93a7a770a7e8) |
-| 2 | pass | 100 | 35 | 41.6 | 3 | 3 | [run](https://argusic.com/run/93542bf9-f7bf-48e4-a114-e5b64f1b66a0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 15.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/031ccbab-e424-4816-829d-93a7a770a7e8) |
+| 2 | pass | 100 | 35 | 41.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/93542bf9-f7bf-48e4-a114-e5b64f1b66a0) |
 
 ## What was observed on a clean machine
 

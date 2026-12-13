@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/cli-printing-press
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 3; wall time 42.2 to 42.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.2 | 0 | 0 | [run](https://argusic.com/run/d75cbe95-b95d-4173-9857-9ccf8afa407f) |
-| 1 | timeout | none | n/a | 42.2 | 0 | 0 | [run](https://argusic.com/run/d797e728-5653-432a-8aba-7e2b51c9f43c) |
-| 2 | timeout | none | n/a | 42.2 | 0 | 0 | [run](https://argusic.com/run/ee918bff-cf67-415c-a89a-ceb5a02306c4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d75cbe95-b95d-4173-9857-9ccf8afa407f) |
+| 1 | timeout | none | n/a | 42.2 | 0 | 0 | escalation (strong tier) | not yet reviewed | [run](https://argusic.com/run/d797e728-5653-432a-8aba-7e2b51c9f43c) |
+| 2 | timeout | none | n/a | 42.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ee918bff-cf67-415c-a89a-ceb5a02306c4) |
 
 ## What was observed on a clean machine
 

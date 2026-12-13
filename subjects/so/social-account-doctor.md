@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/social-account-doctor
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.4 to 6.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 6.5 | 1 | 1 | [run](https://argusic.com/run/052759c9-1033-4896-9033-e8953a7bd297) |
-| 2 | pass | 100 | 8 | 2.4 | 2 | 2 | [run](https://argusic.com/run/9a5a22bd-5402-4728-9ad8-e1d4c18e691e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 6.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/052759c9-1033-4896-9033-e8953a7bd297) |
+| 2 | pass | 100 | 8 | 2.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9a5a22bd-5402-4728-9ad8-e1d4c18e691e) |
 
 ## What was observed on a clean machine
 

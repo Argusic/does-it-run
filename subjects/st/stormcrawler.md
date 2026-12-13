@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/stormcrawler
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.3 to 19.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 15.3 | 2 | 2 | [run](https://argusic.com/run/759a6fe5-7509-45c3-a669-4b7831efa45d) |
-| 2 | pass | 100 | 14 | 19.8 | 5 | 5 | [run](https://argusic.com/run/f6b0de80-c4a0-4398-ae33-50612857fd0e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 15.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/759a6fe5-7509-45c3-a669-4b7831efa45d) |
+| 2 | pass | 100 | 14 | 19.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f6b0de80-c4a0-4398-ae33-50612857fd0e) |
 
 ## What was observed on a clean machine
 

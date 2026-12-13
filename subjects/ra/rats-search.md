@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rats-search
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.4 to 13.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 9.4 | 1 | 1 | [run](https://argusic.com/run/dab1ad00-2209-4000-b65a-cb6b2bfdf958) |
-| 2 | pass | 100 | 13 | 13.8 | 5 | 5 | [run](https://argusic.com/run/af6aaa96-c4b9-4e81-9a90-388be08c5705) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 9.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/dab1ad00-2209-4000-b65a-cb6b2bfdf958) |
+| 2 | pass | 100 | 13 | 13.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/af6aaa96-c4b9-4e81-9a90-388be08c5705) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kyanos
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 31.7 to 38 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 31.7 | 0 | 0 | [run](https://argusic.com/run/954c7fd0-8dc3-4494-a44a-4d491c0ca2a9) |
-| 2 | fail | 20 | n/a | 38 | 0 | 0 | [run](https://argusic.com/run/b307e0c9-3086-499d-a0b7-3d0906ca452c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 31.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/954c7fd0-8dc3-4494-a44a-4d491c0ca2a9) |
+| 2 | fail | 20 | n/a | 38 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b307e0c9-3086-499d-a0b7-3d0906ca452c) |
 
 ## What was observed on a clean machine
 

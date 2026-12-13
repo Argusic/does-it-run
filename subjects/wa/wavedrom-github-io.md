@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wavedrom-github-io
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.3 to 25.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 25.6 | 2 | 2 | [run](https://argusic.com/run/37370c9c-20ce-44cf-a69c-6ffb437ac2e1) |
-| 2 | pass | 100 | 1 | 4.3 | 0 | 0 | [run](https://argusic.com/run/9c6021dc-3a8a-4481-b48e-10449e9f3df1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 25.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/37370c9c-20ce-44cf-a69c-6ffb437ac2e1) |
+| 2 | pass | 100 | 1 | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9c6021dc-3a8a-4481-b48e-10449e9f3df1) |
 
 ## What was observed on a clean machine
 

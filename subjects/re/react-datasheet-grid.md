@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-datasheet-grid
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.8 to 3.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.3 | 3.3 | 0 | 0 | [run](https://argusic.com/run/339627d4-ffad-4cc8-b9d1-cc22c4500d83) |
-| 2 | pass | 100 | 1 | 2.8 | 0 | 0 | [run](https://argusic.com/run/32864af6-8747-46d0-8f25-01337c235f22) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.3 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/339627d4-ffad-4cc8-b9d1-cc22c4500d83) |
+| 2 | pass | 100 | 1 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/32864af6-8747-46d0-8f25-01337c235f22) |
 
 ## What was observed on a clean machine
 

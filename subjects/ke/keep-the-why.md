@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/keep-the-why
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.4 to 3.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.6 | 0 | 0 | [run](https://argusic.com/run/1f136982-17d4-49d5-b551-713dee9571b4) |
-| 2 | pass | 100 | 6 | 1.4 | 0 | 0 | [run](https://argusic.com/run/18670eac-4377-42b4-b950-2f5080ba7230) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1f136982-17d4-49d5-b551-713dee9571b4) |
+| 2 | pass | 100 | 6 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/18670eac-4377-42b4-b950-2f5080ba7230) |
 
 ## What was observed on a clean machine
 

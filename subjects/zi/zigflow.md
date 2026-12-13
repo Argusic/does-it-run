@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zigflow
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.5 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.2 | 10 | 4 | 4 | [run](https://argusic.com/run/530b1cd0-12a1-44d8-bbb4-961eaff75498) |
-| 2 | pass | 100 | 7.8 | 5.5 | 2 | 2 | [run](https://argusic.com/run/403b6d5b-a0e6-482d-99ef-e9fafc9a1090) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.2 | 10 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/530b1cd0-12a1-44d8-bbb4-961eaff75498) |
+| 2 | pass | 100 | 7.8 | 5.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/403b6d5b-a0e6-482d-99ef-e9fafc9a1090) |
 
 ## What was observed on a clean machine
 

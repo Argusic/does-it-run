@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wireguird
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.6 to 10.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 5.6 | 6 | 6 | [run](https://argusic.com/run/e3993a35-a279-4174-8707-9b9856cc7a60) |
-| 2 | fail | 20 | 10.5 | 10.4 | 9 | 9 | [run](https://argusic.com/run/0e00a6ee-9d8f-4314-a0a0-1712a50fe90b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 5.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e3993a35-a279-4174-8707-9b9856cc7a60) |
+| 2 | fail | 20 | 10.5 | 10.4 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/0e00a6ee-9d8f-4314-a0a0-1712a50fe90b) |
 
 ## What was observed on a clean machine
 

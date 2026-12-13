@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/renamer
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.9 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 4.2 | 2 | 2 | [run](https://argusic.com/run/fa40ff54-785d-4674-b068-e2e73f5a5afb) |
-| 2 | pass | 100 | 1 | 1.9 | 1 | 1 | [run](https://argusic.com/run/caf2fbee-c917-409c-9d0a-5e1dd16d047f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 4.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fa40ff54-785d-4674-b068-e2e73f5a5afb) |
+| 2 | pass | 100 | 1 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/caf2fbee-c917-409c-9d0a-5e1dd16d047f) |
 
 ## What was observed on a clean machine
 

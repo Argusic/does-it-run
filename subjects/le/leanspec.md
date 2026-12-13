@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/leanspec
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.6 to 28 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 28 | 1 | 1 | [run](https://argusic.com/run/a29107fb-9cdb-41a5-a7ef-b73986429c7c) |
-| 2 | pass | 100 | 15 | 15.6 | 5 | 5 | [run](https://argusic.com/run/3523fb37-1be9-4c99-b5d5-9eeeb6b1afd9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 27 | 28 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a29107fb-9cdb-41a5-a7ef-b73986429c7c) |
+| 2 | pass | 100 | 15 | 15.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3523fb37-1be9-4c99-b5d5-9eeeb6b1afd9) |
 
 ## What was observed on a clean machine
 

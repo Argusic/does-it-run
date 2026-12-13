@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/corteza
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 62.6 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/970a202c-78e2-4ec6-bdb2-261561d7187e) |
-| 2 | pass | 100 | 18 | 62.6 | 3 | 3 | [run](https://argusic.com/run/f76b5a27-fc7b-41e2-97dd-6ff2195bba2e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/970a202c-78e2-4ec6-bdb2-261561d7187e) |
+| 2 | pass | 100 | 18 | 62.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f76b5a27-fc7b-41e2-97dd-6ff2195bba2e) |
 
 ## What was observed on a clean machine
 

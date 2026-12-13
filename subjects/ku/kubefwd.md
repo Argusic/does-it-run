@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kubefwd
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.9 to 16.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 4 | 16.1 | 2 | 2 | [run](https://argusic.com/run/3945b60b-a4e0-47c7-af86-3ea731197708) |
-| 2 | pass | 100 | 5 | 6.9 | 0 | 0 | [run](https://argusic.com/run/26f81b84-96c2-45f8-83f3-02f311d6e6ed) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 4 | 16.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3945b60b-a4e0-47c7-af86-3ea731197708) |
+| 2 | pass | 100 | 5 | 6.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/26f81b84-96c2-45f8-83f3-02f311d6e6ed) |
 
 ## What was observed on a clean machine
 

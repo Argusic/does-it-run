@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/repository-harness
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.2 to 46 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 46 | 2 | 2 | [run](https://argusic.com/run/e4d017cd-6d95-4ec3-8a38-9be3bac3b2d4) |
-| 2 | pass | 100 | 2.5 | 5.2 | 0 | 0 | [run](https://argusic.com/run/c30317d2-f20a-4d9d-a4eb-2b8da0ec9f8e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.5 | 46 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e4d017cd-6d95-4ec3-8a38-9be3bac3b2d4) |
+| 2 | pass | 100 | 2.5 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c30317d2-f20a-4d9d-a4eb-2b8da0ec9f8e) |
 
 ## What was observed on a clean machine
 

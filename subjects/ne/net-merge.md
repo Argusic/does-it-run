@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/net-merge
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.1 to 4.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 4.7 | 1 | 1 | [run](https://argusic.com/run/0948c215-59c7-45cc-afe1-6e0b3cc65ffb) |
-| 2 | pass | 100 | 1 | 2.1 | 0 | 0 | [run](https://argusic.com/run/fa241dbc-bfcc-4d11-91ba-992489bbad0d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0948c215-59c7-45cc-afe1-6e0b3cc65ffb) |
+| 2 | pass | 100 | 1 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fa241dbc-bfcc-4d11-91ba-992489bbad0d) |
 
 ## What was observed on a clean machine
 

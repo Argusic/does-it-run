@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ccload
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.4 to 10.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 10.4 | 0 | 0 | [run](https://argusic.com/run/804297bc-d361-411d-b403-a55fa73a5581) |
-| 2 | pass | 100 | 7 | 10.9 | 1 | 1 | [run](https://argusic.com/run/bb380542-b2a7-4bf4-81c6-7f26a635c95b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 10.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/804297bc-d361-411d-b403-a55fa73a5581) |
+| 2 | pass | 100 | 7 | 10.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bb380542-b2a7-4bf4-81c6-7f26a635c95b) |
 
 ## What was observed on a clean machine
 

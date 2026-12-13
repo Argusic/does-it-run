@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pytools
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.7 to 15 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 15 | 4 | 4 | [run](https://argusic.com/run/0123b15a-0ca3-42e7-8f7a-76725415cb57) |
-| 2 | pass | 100 | 0.1 | 9.7 | 10 | 10 | [run](https://argusic.com/run/fb9162bb-e037-4438-93d5-41e25e6fd974) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 13 | 15 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0123b15a-0ca3-42e7-8f7a-76725415cb57) |
+| 2 | pass | 100 | 0.1 | 9.7 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/fb9162bb-e037-4438-93d5-41e25e6fd974) |
 
 ## What was observed on a clean machine
 

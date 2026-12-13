@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/little-coder
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.4 to 6.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3.1 | 6.8 | 3 | 3 | [run](https://argusic.com/run/c7d7e10f-c832-47e7-bf0d-e6fb0166b053) |
-| 2 | pass | 100 | 2 | 4.4 | 2 | 2 | [run](https://argusic.com/run/ad5a59f5-e18b-41dc-be81-5bbbaa98b31c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3.1 | 6.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c7d7e10f-c832-47e7-bf0d-e6fb0166b053) |
+| 2 | pass | 100 | 2 | 4.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ad5a59f5-e18b-41dc-be81-5bbbaa98b31c) |
 
 ## What was observed on a clean machine
 

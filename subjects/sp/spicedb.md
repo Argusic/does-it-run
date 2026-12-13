@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spicedb
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.9 to 26.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 86.67 | 15 | 15.9 | 3 | 1 | [run](https://argusic.com/run/12a6c304-9361-48c1-85b8-377172e026da) |
-| 2 | pass | 95 | 26 | 26.3 | 4 | 3 | [run](https://argusic.com/run/4f88cd42-b722-4611-a024-3109efdea706) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 86.67 | 15 | 15.9 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/12a6c304-9361-48c1-85b8-377172e026da) |
+| 2 | pass | 95 | 26 | 26.3 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4f88cd42-b722-4611-a024-3109efdea706) |
 
 ## What was observed on a clean machine
 

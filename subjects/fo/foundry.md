@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/foundry
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.6 to 33 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 7.6 | 0 | 0 | [run](https://argusic.com/run/ad1af3b9-74b1-4206-a354-6431050ff0ae) |
-| 2 | pass | 100 | 3.5 | 33 | 1 | 1 | [run](https://argusic.com/run/3316d7a0-4e82-4bb7-9d2b-5f5567cb20e7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 7.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ad1af3b9-74b1-4206-a354-6431050ff0ae) |
+| 2 | pass | 100 | 3.5 | 33 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3316d7a0-4e82-4bb7-9d2b-5f5567cb20e7) |
 
 ## What was observed on a clean machine
 

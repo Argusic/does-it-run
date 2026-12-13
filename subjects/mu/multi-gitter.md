@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/multi-gitter
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.2 to 40.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 40.1 | 5 | 5 | [run](https://argusic.com/run/f851c71b-ce77-49f1-8b0f-d0d5e7cea79d) |
-| 2 | pass | 100 | 1.6 | 4.2 | 1 | 1 | [run](https://argusic.com/run/3313f237-bc33-4ed2-97ff-79fd20679d70) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 40.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f851c71b-ce77-49f1-8b0f-d0d5e7cea79d) |
+| 2 | pass | 100 | 1.6 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3313f237-bc33-4ed2-97ff-79fd20679d70) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tiptap-ui-components
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 2.2 to 3.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 70 | 0.1 | 3.9 | 2 | 1 | [run](https://argusic.com/run/e5080db5-d042-4140-9994-1805d27613d0) |
-| 2 | fail | 80 | 0.5 | 2.2 | 2 | 2 | [run](https://argusic.com/run/97bb6a3b-0c14-44ef-b7d3-2b88977b5afe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 70 | 0.1 | 3.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e5080db5-d042-4140-9994-1805d27613d0) |
+| 2 | fail | 80 | 0.5 | 2.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/97bb6a3b-0c14-44ef-b7d3-2b88977b5afe) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/leafwiki
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.1 to 12.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 12.7 | 0 | 0 | [run](https://argusic.com/run/171a2fee-410b-4263-94a2-39d33b32d0c4) |
-| 2 | pass | 100 | 1.5 | 12.1 | 0 | 0 | [run](https://argusic.com/run/ccb34d9b-2b8f-43f5-ae1a-f4989c55572b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 12.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/171a2fee-410b-4263-94a2-39d33b32d0c4) |
+| 2 | pass | 100 | 1.5 | 12.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ccb34d9b-2b8f-43f5-ae1a-f4989c55572b) |
 
 ## What was observed on a clean machine
 

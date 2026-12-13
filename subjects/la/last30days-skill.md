@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/last30days-skill
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 35 to 35.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 34 | 35.6 | 3 | 3 | [run](https://argusic.com/run/293683f9-f9d3-4500-aed8-8a2f006b8b80) |
-| 2 | pass with mocks | 92 | 3 | 35 | 1 | 1 | [run](https://argusic.com/run/9945b947-7581-4488-9d20-28c53e3a32e7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 34 | 35.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/293683f9-f9d3-4500-aed8-8a2f006b8b80) |
+| 2 | pass with mocks | 92 | 3 | 35 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9945b947-7581-4488-9d20-28c53e3a32e7) |
 
 ## What was observed on a clean machine
 

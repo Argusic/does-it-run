@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fast-jev-compaction
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.9 to 3.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.06 | 3.8 | 1 | 1 | [run](https://argusic.com/run/8c6b80c3-7d2f-4811-8284-cdca7a1cd5d2) |
-| 2 | pass | 100 | 0.1 | 1.9 | 0 | 0 | [run](https://argusic.com/run/df0cb9bb-caee-43fe-9da2-b65c9881a22d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.06 | 3.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8c6b80c3-7d2f-4811-8284-cdca7a1cd5d2) |
+| 2 | pass | 100 | 0.1 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/df0cb9bb-caee-43fe-9da2-b65c9881a22d) |
 
 ## What was observed on a clean machine
 

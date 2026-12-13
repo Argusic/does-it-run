@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dbhub
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 6.4 to 12.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 6.4 | 0 | 0 | [run](https://argusic.com/run/23364c38-c299-4a1a-afda-db74bef155a5) |
-| 2 | fail | 20 | n/a | 12.2 | 0 | 0 | [run](https://argusic.com/run/903739a7-08a8-4287-bcbe-b231e757e34c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 6.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/23364c38-c299-4a1a-afda-db74bef155a5) |
+| 2 | fail | 20 | n/a | 12.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/903739a7-08a8-4287-bcbe-b231e757e34c) |
 
 ## What was observed on a clean machine
 

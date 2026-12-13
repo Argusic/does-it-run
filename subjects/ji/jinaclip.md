@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jinaclip
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 0.3 to 14.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.3 | 0 | 0 | [run](https://argusic.com/run/aae8452a-54a4-4317-a217-a37e99ce7b47) |
-| 2 | pass | 100 | 11 | 14.7 | 3 | 3 | [run](https://argusic.com/run/4415808f-0497-43e3-9946-09a78f0853b2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/aae8452a-54a4-4317-a217-a37e99ce7b47) |
+| 2 | pass | 100 | 11 | 14.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4415808f-0497-43e3-9946-09a78f0853b2) |
 
 ## What was observed on a clean machine
 

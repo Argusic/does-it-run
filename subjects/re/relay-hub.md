@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/relay-hub
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.5 to 1.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3.5 | 1.5 | 0 | 0 | [run](https://argusic.com/run/36ce1996-2749-4184-8166-c73265c30b57) |
-| 2 | pass | 100 | 41 | 1.7 | 2 | 2 | [run](https://argusic.com/run/53cd0b88-ec95-439d-8266-11d24db3083d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3.5 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/36ce1996-2749-4184-8166-c73265c30b57) |
+| 2 | pass | 100 | 41 | 1.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/53cd0b88-ec95-439d-8266-11d24db3083d) |
 
 ## What was observed on a clean machine
 

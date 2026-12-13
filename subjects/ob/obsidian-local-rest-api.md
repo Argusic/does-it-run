@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obsidian-local-rest-api
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.1 to 16.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 2 | 16.8 | 2 | 1 | [run](https://argusic.com/run/1674d3ba-95f4-44fd-b3bd-2c004b8efb84) |
-| 2 | pass with mocks | 92 | 8 | 2.1 | 1 | 1 | [run](https://argusic.com/run/83513ca3-5536-4110-885f-fe42e6980560) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 2 | 16.8 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1674d3ba-95f4-44fd-b3bd-2c004b8efb84) |
+| 2 | pass with mocks | 92 | 8 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/83513ca3-5536-4110-885f-fe42e6980560) |
 
 ## What was observed on a clean machine
 

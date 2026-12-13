@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aisearch-openai-rag-audio
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.9 to 3.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 3.4 | 3 | 3 | [run](https://argusic.com/run/bc4b78a2-066a-4d9b-abe8-55443da51409) |
-| 2 | pass with mocks | 92 | 3 | 2.9 | 3 | 3 | [run](https://argusic.com/run/6a418593-729d-4f46-9497-b3459cd1fff2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 3.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bc4b78a2-066a-4d9b-abe8-55443da51409) |
+| 2 | pass with mocks | 92 | 3 | 2.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6a418593-729d-4f46-9497-b3459cd1fff2) |
 
 ## What was observed on a clean machine
 

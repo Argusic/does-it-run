@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/miniblue
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.4 to 9.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 6 | 9.6 | 3 | 2 | [run](https://argusic.com/run/ec12e26a-8c50-4aea-bbdb-cb96c4e7381b) |
-| 2 | pass | 100 | 2 | 3.4 | 0 | 0 | [run](https://argusic.com/run/0d873260-cad2-450d-ab3c-28c74d5f2282) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 6 | 9.6 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ec12e26a-8c50-4aea-bbdb-cb96c4e7381b) |
+| 2 | pass | 100 | 2 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0d873260-cad2-450d-ab3c-28c74d5f2282) |
 
 ## What was observed on a clean machine
 

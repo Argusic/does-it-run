@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/enqueue-bundle
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4 to 35.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 97.5 | 34 | 35.4 | 8 | 7 | [run](https://argusic.com/run/3fb774a3-3dde-4c29-b2b2-cc386d34ac20) |
-| 2 | pass with mocks | 92 | 8 | 4 | 7 | 7 | [run](https://argusic.com/run/d1d18207-a9cc-4039-8f89-f473e766ea26) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 97.5 | 34 | 35.4 | 8 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/3fb774a3-3dde-4c29-b2b2-cc386d34ac20) |
+| 2 | pass with mocks | 92 | 8 | 4 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/d1d18207-a9cc-4039-8f89-f473e766ea26) |
 
 ## What was observed on a clean machine
 

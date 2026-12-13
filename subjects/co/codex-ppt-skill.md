@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codex-ppt-skill
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.5 to 2.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.2 | 2.5 | 0 | 0 | [run](https://argusic.com/run/01f4b8b1-da9a-4ec9-b90f-066907aaa36c) |
-| 2 | pass | 100 | 0.5 | 2.6 | 0 | 0 | [run](https://argusic.com/run/86d03bc1-fa51-4341-85e0-3d8844d84b71) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.2 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01f4b8b1-da9a-4ec9-b90f-066907aaa36c) |
+| 2 | pass | 100 | 0.5 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/86d03bc1-fa51-4341-85e0-3d8844d84b71) |
 
 ## What was observed on a clean machine
 

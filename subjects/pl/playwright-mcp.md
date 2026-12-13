@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/playwright-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 6.1 to 20.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 20.7 | 20.9 | 5 | 5 | [run](https://argusic.com/run/40b2153d-7858-4452-9128-4063f79e85e2) |
-| 2 | pass | 100 | 2 | 6.3 | 2 | 2 | [run](https://argusic.com/run/df3dd1b5-6811-439a-8152-daefcb9b041d) |
-| 3 | pass | 100 | 1 | 6.1 | 2 | 2 | [run](https://argusic.com/run/518ea071-f911-4833-9353-e9705e6a1ef2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 20.7 | 20.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/40b2153d-7858-4452-9128-4063f79e85e2) |
+| 2 | pass | 100 | 2 | 6.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/df3dd1b5-6811-439a-8152-daefcb9b041d) |
+| 3 | pass | 100 | 1 | 6.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/518ea071-f911-4833-9353-e9705e6a1ef2) |
 
 ## What was observed on a clean machine
 

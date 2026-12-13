@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opensteer
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.4 to 1.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 1.4 | 4 | 4 | [run](https://argusic.com/run/90b5091a-8e81-4b7c-ac9d-7e9653d69806) |
-| 2 | pass with mocks | 92 | 1.5 | 1.4 | 0 | 0 | [run](https://argusic.com/run/d9f63af3-2d5a-4dcd-b9d8-e55335a4d16a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 1.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/90b5091a-8e81-4b7c-ac9d-7e9653d69806) |
+| 2 | pass with mocks | 92 | 1.5 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d9f63af3-2d5a-4dcd-b9d8-e55335a4d16a) |
 
 ## What was observed on a clean machine
 

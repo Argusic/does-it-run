@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rok8s-scripts
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 4.1 | 1 | 1 | [run](https://argusic.com/run/52bc99b9-7f4c-4249-89ab-ff5c5fc7ae65) |
-| 2 | fail | 20 | n/a | 2 | 0 | 0 | [run](https://argusic.com/run/1570419c-0f1c-4c91-acd4-fa7437f8a9a3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/52bc99b9-7f4c-4249-89ab-ff5c5fc7ae65) |
+| 2 | fail | 20 | n/a | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1570419c-0f1c-4c91-acd4-fa7437f8a9a3) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ffetch
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.4 to 14.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.4 | 4 | 4 | [run](https://argusic.com/run/42221cf9-f4e9-44b8-b860-cef6dd256b47) |
-| 2 | pass | 100 | 41 | 14.1 | 5 | 5 | [run](https://argusic.com/run/a1d66fb8-8587-4b86-80dd-fe1d432e6a96) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/42221cf9-f4e9-44b8-b860-cef6dd256b47) |
+| 2 | pass | 100 | 41 | 14.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a1d66fb8-8587-4b86-80dd-fe1d432e6a96) |
 
 ## What was observed on a clean machine
 

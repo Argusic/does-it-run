@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/slack-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 9.9 to 15.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9 | 15.2 | 0 | 0 | [run](https://argusic.com/run/bd8eff04-c5d1-4c57-8b66-d52ec0524f5e) |
-| 2 | pass | 100 | 6 | 9.9 | 2 | 2 | [run](https://argusic.com/run/b8929a1f-fb43-430f-aee2-3e26b130748a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 9 | 15.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bd8eff04-c5d1-4c57-8b66-d52ec0524f5e) |
+| 2 | pass | 100 | 6 | 9.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b8929a1f-fb43-430f-aee2-3e26b130748a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dsh-market
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.1 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 4.6 | 0 | 0 | [run](https://argusic.com/run/f2d8ee4e-d185-4f2b-83ea-7ec3fcf553ed) |
-| 2 | pass | 100 | 1 | 4.1 | 1 | 1 | [run](https://argusic.com/run/11dcb1b7-67f8-4fd2-9e15-a5e6ce1246ff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f2d8ee4e-d185-4f2b-83ea-7ec3fcf553ed) |
+| 2 | pass | 100 | 1 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/11dcb1b7-67f8-4fd2-9e15-a5e6ce1246ff) |
 
 ## What was observed on a clean machine
 

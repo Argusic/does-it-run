@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/abacusai-bot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.7 to 24.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 3.7 | 2 | 2 | [run](https://argusic.com/run/601a96e2-e87a-4c90-b994-fef9b8f8ec8e) |
-| 2 | pass | 100 | 2 | 24.3 | 5 | 5 | [run](https://argusic.com/run/dc831f30-2ea0-4383-96e1-a2f3041eb570) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 3.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/601a96e2-e87a-4c90-b994-fef9b8f8ec8e) |
+| 2 | pass | 100 | 2 | 24.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dc831f30-2ea0-4383-96e1-a2f3041eb570) |
 
 ## What was observed on a clean machine
 

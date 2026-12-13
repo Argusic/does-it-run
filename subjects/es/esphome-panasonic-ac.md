@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/esphome-panasonic-ac
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4.1 to 4.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 2 | 4.1 | 0 | 0 | [run](https://argusic.com/run/a2d5d350-e18e-4fd8-9508-b4e34016ae15) |
-| 2 | pass | 100 | 12 | 4.7 | 1 | 1 | [run](https://argusic.com/run/7709633f-babc-486a-be66-35ba4cdf9108) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 2 | 4.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a2d5d350-e18e-4fd8-9508-b4e34016ae15) |
+| 2 | pass | 100 | 12 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7709633f-babc-486a-be66-35ba4cdf9108) |
 
 ## What was observed on a clean machine
 

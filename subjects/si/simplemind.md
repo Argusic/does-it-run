@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/simplemind
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 19.1 to 21.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 19.1 | 5 | 5 | [run](https://argusic.com/run/6a56066c-c1d3-48b2-a5bf-a8704c5ed954) |
-| 2 | pass with mocks | 92 | 0.5 | 21.4 | 4 | 4 | [run](https://argusic.com/run/e2f148b8-9bd3-4821-80a0-f3cfff6223bd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.5 | 19.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6a56066c-c1d3-48b2-a5bf-a8704c5ed954) |
+| 2 | pass with mocks | 92 | 0.5 | 21.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e2f148b8-9bd3-4821-80a0-f3cfff6223bd) |
 
 ## What was observed on a clean machine
 

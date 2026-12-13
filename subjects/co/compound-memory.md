@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/compound-memory
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 2.4 to 8.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 8.4 | 3 | 3 | [run](https://argusic.com/run/f2a5f523-e83f-404d-894f-37f988cd261d) |
-| 2 | fail | 80 | 2 | 2.4 | 1 | 1 | [run](https://argusic.com/run/5c6711aa-799e-41aa-9b5f-890682a9178a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 8.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f2a5f523-e83f-404d-894f-37f988cd261d) |
+| 2 | fail | 80 | 2 | 2.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5c6711aa-799e-41aa-9b5f-890682a9178a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/emissary
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.7 to 21 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 8 | 21 | 2 | 1 | [run](https://argusic.com/run/0f471bef-c86e-499f-8ac1-fb27c9e56eaa) |
-| 2 | pass with mocks | 87 | 12 | 8.7 | 4 | 3 | [run](https://argusic.com/run/49128d17-565c-4e50-987e-7d5fad9035ff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 8 | 21 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0f471bef-c86e-499f-8ac1-fb27c9e56eaa) |
+| 2 | pass with mocks | 87 | 12 | 8.7 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/49128d17-565c-4e50-987e-7d5fad9035ff) |
 
 ## What was observed on a clean machine
 

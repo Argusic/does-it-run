@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/youdub-webui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 19.3 to 20.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 20.2 | 3 | 3 | [run](https://argusic.com/run/d0073f21-4784-4c52-9347-6162e06e7049) |
-| 2 | pass | 100 | 45 | 19.3 | 5 | 5 | [run](https://argusic.com/run/20c66b3b-24e6-4df1-9cf2-129353077040) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 20.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d0073f21-4784-4c52-9347-6162e06e7049) |
+| 2 | pass | 100 | 45 | 19.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/20c66b3b-24e6-4df1-9cf2-129353077040) |
 
 ## What was observed on a clean machine
 

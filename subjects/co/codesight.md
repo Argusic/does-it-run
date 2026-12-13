@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codesight
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.6 to 3.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.2 | 3.9 | 2 | 2 | [run](https://argusic.com/run/4f650245-2b1c-4c71-af20-839c0cf54233) |
-| 2 | pass | 100 | 2.9 | 2.6 | 2 | 2 | [run](https://argusic.com/run/f7e4583c-a900-457b-a043-8a5005215308) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.2 | 3.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4f650245-2b1c-4c71-af20-839c0cf54233) |
+| 2 | pass | 100 | 2.9 | 2.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f7e4583c-a900-457b-a043-8a5005215308) |
 
 ## What was observed on a clean machine
 

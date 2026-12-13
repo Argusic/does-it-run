@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ripwire
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 21.3 to 52.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 50 | 52.2 | 2 | 0 | [run](https://argusic.com/run/878216de-15b5-460f-afe8-6ed23ad93064) |
-| 2 | pass | 100 | 16 | 21.3 | 3 | 3 | [run](https://argusic.com/run/5df10c10-d571-4b22-872f-2f20187bfcf7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 50 | 52.2 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/878216de-15b5-460f-afe8-6ed23ad93064) |
+| 2 | pass | 100 | 16 | 21.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5df10c10-d571-4b22-872f-2f20187bfcf7) |
 
 ## What was observed on a clean machine
 

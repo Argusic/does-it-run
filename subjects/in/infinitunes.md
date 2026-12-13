@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/infinitunes
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 31.6 to 39.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 31.6 | 4 | 4 | [run](https://argusic.com/run/750e6b73-0745-45ab-8e1e-4676cd087a1d) |
-| 2 | pass with mocks | 83.43 | 16 | 39.6 | 7 | 4 | [run](https://argusic.com/run/8beeb8aa-8269-484b-a6d9-4216ce39d7f9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 31.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/750e6b73-0745-45ab-8e1e-4676cd087a1d) |
+| 2 | pass with mocks | 83.43 | 16 | 39.6 | 7 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8beeb8aa-8269-484b-a6d9-4216ce39d7f9) |
 
 ## What was observed on a clean machine
 

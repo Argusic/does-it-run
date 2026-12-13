@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/open-seo-mcp-skills
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.8 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 0.5 | 5.8 | 0 | 0 | [run](https://argusic.com/run/cc51fbd9-1507-405d-80e4-de311cf71b25) |
-| 2 | fail | 50 | 0.2 | 6.1 | 0 | 0 | [run](https://argusic.com/run/7e8e0bbd-4077-4a3a-9e5f-41774df9b38f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 0.5 | 5.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cc51fbd9-1507-405d-80e4-de311cf71b25) |
+| 2 | fail | 50 | 0.2 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7e8e0bbd-4077-4a3a-9e5f-41774df9b38f) |
 
 ## What was observed on a clean machine
 

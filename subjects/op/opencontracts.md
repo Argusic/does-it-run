@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opencontracts
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 55.6 to 77.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 77.3 | 3 | 3 | [run](https://argusic.com/run/ffe8e6fc-c8fc-4a77-949a-b9681eb03281) |
-| 2 | pass with mocks | 92 | 5 | 55.6 | 5 | 5 | [run](https://argusic.com/run/12d99f02-4441-42ed-9e34-eb51e52a8055) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 77.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ffe8e6fc-c8fc-4a77-949a-b9681eb03281) |
+| 2 | pass with mocks | 92 | 5 | 55.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/12d99f02-4441-42ed-9e34-eb51e52a8055) |
 
 ## What was observed on a clean machine
 

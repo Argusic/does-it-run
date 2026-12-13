@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/leanrea
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 2 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 0.1 | 3.2 | 1 | 1 | [run](https://argusic.com/run/87f4bbeb-90c8-43e4-b55e-d1cbb32bf0c9) |
-| 2 | fail | 50 | 2 | 2 | 1 | 1 | [run](https://argusic.com/run/ac4ec8dd-7d4a-47c0-a6f8-e4f3a16879b4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 0.1 | 3.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/87f4bbeb-90c8-43e4-b55e-d1cbb32bf0c9) |
+| 2 | fail | 50 | 2 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ac4ec8dd-7d4a-47c0-a6f8-e4f3a16879b4) |
 
 ## What was observed on a clean machine
 

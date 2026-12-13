@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ha-linky
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 11.5 to 16.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 11.5 | 0 | 0 | [run](https://argusic.com/run/be096c55-e99b-48a3-89fc-adbd0c78f1fb) |
-| 2 | pass with mocks | 92 | 0.1 | 16.9 | 2 | 2 | [run](https://argusic.com/run/d5390719-4c84-439c-b652-1ace43a9abe5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 11.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/be096c55-e99b-48a3-89fc-adbd0c78f1fb) |
+| 2 | pass with mocks | 92 | 0.1 | 16.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d5390719-4c84-439c-b652-1ace43a9abe5) |
 
 ## What was observed on a clean machine
 

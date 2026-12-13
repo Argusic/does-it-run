@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/brotab
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.2 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 2.7 | 3 | 3 | [run](https://argusic.com/run/c2e8a673-90ce-4ee0-add6-b1a93b8514ef) |
-| 2 | pass | 100 | 3 | 1.2 | 1 | 1 | [run](https://argusic.com/run/a735ebda-4745-4f0b-b5f5-b64b6891aea8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 2.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c2e8a673-90ce-4ee0-add6-b1a93b8514ef) |
+| 2 | pass | 100 | 3 | 1.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a735ebda-4745-4f0b-b5f5-b64b6891aea8) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/intunecd
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.1 to 1.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.25 | 1.1 | 0 | 0 | [run](https://argusic.com/run/5bea66df-63bf-458e-bd70-8b4ef9772e40) |
-| 2 | pass with mocks | 92 | 0.8 | 1.1 | 0 | 0 | [run](https://argusic.com/run/12ad2b08-a65f-40c7-9d8f-d183ec6618ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.25 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5bea66df-63bf-458e-bd70-8b4ef9772e40) |
+| 2 | pass with mocks | 92 | 0.8 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/12ad2b08-a65f-40c7-9d8f-d183ec6618ea) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/orca-agent
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.2 to 0.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/14d33155-c3af-4fd2-bbeb-4b5958b3e367) |
-| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/0379989c-b066-4e6e-a59c-2ddc86a75d93) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/14d33155-c3af-4fd2-bbeb-4b5958b3e367) |
+| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0379989c-b066-4e6e-a59c-2ddc86a75d93) |
 
 ## What was observed on a clean machine
 

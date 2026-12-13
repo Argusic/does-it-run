@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/omg-dev
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 28.8 to 38.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 62 | 38.5 | 3 | 2 | [run](https://argusic.com/run/6cd7c896-e07c-465e-bdd6-1f5ea9e35418) |
-| 2 | pass | 100 | 10 | 28.8 | 5 | 5 | [run](https://argusic.com/run/8bf92a38-5969-4197-ac05-859b5b859017) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 62 | 38.5 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6cd7c896-e07c-465e-bdd6-1f5ea9e35418) |
+| 2 | pass | 100 | 10 | 28.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/8bf92a38-5969-4197-ac05-859b5b859017) |
 
 ## What was observed on a clean machine
 

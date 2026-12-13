@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/js-webflow-api
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.4 to 4.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 1 | 4.9 | 1 | 0 | [run](https://argusic.com/run/e790b3b8-d958-4465-a647-97ae59a9ef21) |
-| 2 | pass with mocks | 92 | 1.5 | 1.4 | 0 | 0 | [run](https://argusic.com/run/5c08876c-89c9-43b3-a1ef-bb5ba41a7aa0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 1 | 4.9 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e790b3b8-d958-4465-a647-97ae59a9ef21) |
+| 2 | pass with mocks | 92 | 1.5 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5c08876c-89c9-43b3-a1ef-bb5ba41a7aa0) |
 
 ## What was observed on a clean machine
 

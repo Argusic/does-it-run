@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pi-bolt
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 15.4 to 28.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 28.5 | 3 | 3 | [run](https://argusic.com/run/6a85beb6-e2b9-4246-89a7-2a37921f6a5c) |
-| 2 | pass with mocks | 92 | 20 | 15.4 | 5 | 5 | [run](https://argusic.com/run/36d466c3-03ff-4379-bb52-345524201330) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 28.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6a85beb6-e2b9-4246-89a7-2a37921f6a5c) |
+| 2 | pass with mocks | 92 | 20 | 15.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/36d466c3-03ff-4379-bb52-345524201330) |
 
 ## What was observed on a clean machine
 

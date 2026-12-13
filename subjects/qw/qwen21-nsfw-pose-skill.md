@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qwen21-nsfw-pose-skill
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7.6 to 31.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 7.6 | 0 | 0 | [run](https://argusic.com/run/25318b89-4f64-4ec6-ab62-57ee4f3fd1f0) |
-| 2 | pass | 100 | 32 | 31.7 | 1 | 1 | [run](https://argusic.com/run/fd675658-3742-42a5-a07c-b3e7d2c741ff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 7.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/25318b89-4f64-4ec6-ab62-57ee4f3fd1f0) |
+| 2 | pass | 100 | 32 | 31.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fd675658-3742-42a5-a07c-b3e7d2c741ff) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-canvas
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.7 to 1.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 1.6 | 1 | 1 | [run](https://argusic.com/run/989b7f92-8fc6-474a-8bcd-df4567654402) |
-| 2 | fail | 20 | n/a | 0.7 | 0 | 0 | [run](https://argusic.com/run/5592fc79-26c7-493a-a801-23eaccc575e7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 1.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/989b7f92-8fc6-474a-8bcd-df4567654402) |
+| 2 | fail | 20 | n/a | 0.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5592fc79-26c7-493a-a801-23eaccc575e7) |
 
 ## What was observed on a clean machine
 

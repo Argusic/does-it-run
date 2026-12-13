@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/moss-tts
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 9 to 31.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 25 | 31.3 | 7 | 7 | [run](https://argusic.com/run/48f9ab83-aa0d-4f45-a542-8394a8b33cae) |
-| 2 | fail | 80 | 3.5 | 9 | 3 | 3 | [run](https://argusic.com/run/3b0a9d68-840d-46b6-9531-0ff6a1ec7455) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 25 | 31.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/48f9ab83-aa0d-4f45-a542-8394a8b33cae) |
+| 2 | fail | 80 | 3.5 | 9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3b0a9d68-840d-46b6-9531-0ff6a1ec7455) |
 
 ## What was observed on a clean machine
 

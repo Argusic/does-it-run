@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sonic
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.9 to 35.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 35.7 | 5 | 5 | [run](https://argusic.com/run/591e0651-5d8c-4170-a0ca-307f6a3b1ac5) |
-| 2 | pass | 100 | 18 | 17.9 | 3 | 3 | [run](https://argusic.com/run/052b3081-f99a-4538-9e76-586ccc75ed8c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 35.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/591e0651-5d8c-4170-a0ca-307f6a3b1ac5) |
+| 2 | pass | 100 | 18 | 17.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/052b3081-f99a-4538-9e76-586ccc75ed8c) |
 
 ## What was observed on a clean machine
 

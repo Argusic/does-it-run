@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vectordbz
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.4 to 30.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 29 | 30.4 | 5 | 5 | [run](https://argusic.com/run/1e75a75d-9500-452c-9302-c1dd86f5793e) |
-| 2 | pass with mocks | 92 | 10 | 7.4 | 2 | 2 | [run](https://argusic.com/run/74ad3353-7565-44cb-8af2-ad0825c55b69) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 29 | 30.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1e75a75d-9500-452c-9302-c1dd86f5793e) |
+| 2 | pass with mocks | 92 | 10 | 7.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/74ad3353-7565-44cb-8af2-ad0825c55b69) |
 
 ## What was observed on a clean machine
 

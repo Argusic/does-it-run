@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agentenv
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 41.5 to 41.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 36 | 41.9 | 5 | 4 | [run](https://argusic.com/run/b4cd6ee8-b90f-4a40-b06b-f50e7a06e8d3) |
-| 2 | pass with mocks | 92 | 5 | 41.5 | 4 | 4 | [run](https://argusic.com/run/513bf4e3-1241-40ad-b397-2ddf06d902fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 36 | 41.9 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b4cd6ee8-b90f-4a40-b06b-f50e7a06e8d3) |
+| 2 | pass with mocks | 92 | 5 | 41.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/513bf4e3-1241-40ad-b397-2ddf06d902fe) |
 
 ## What was observed on a clean machine
 

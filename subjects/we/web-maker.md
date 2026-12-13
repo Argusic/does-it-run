@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/web-maker
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 15.6 to 20.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 19 | 20.1 | 6 | 6 | [run](https://argusic.com/run/b72267ed-f5f9-4f89-8278-95724a230372) |
-| 2 | pass | 100 | 15 | 15.6 | 6 | 6 | [run](https://argusic.com/run/d0b5460c-3ceb-4fde-a639-c8106de6e792) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 19 | 20.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/b72267ed-f5f9-4f89-8278-95724a230372) |
+| 2 | pass | 100 | 15 | 15.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/d0b5460c-3ceb-4fde-a639-c8106de6e792) |
 
 ## What was observed on a clean machine
 

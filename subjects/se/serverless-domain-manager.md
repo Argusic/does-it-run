@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/serverless-domain-manager
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.7 to 3.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 2.7 | 1 | 1 | [run](https://argusic.com/run/d6f3863e-1ecd-4479-9fe5-35c97aeeed98) |
-| 2 | pass | 100 | 2 | 3.4 | 0 | 0 | [run](https://argusic.com/run/453c0802-3883-42b6-a7ed-77d39cc8ca9e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 2.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d6f3863e-1ecd-4479-9fe5-35c97aeeed98) |
+| 2 | pass | 100 | 2 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/453c0802-3883-42b6-a7ed-77d39cc8ca9e) |
 
 ## What was observed on a clean machine
 

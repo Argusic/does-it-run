@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homespan
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 37.2 to 63.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 62 | 63.1 | 3 | 3 | [run](https://argusic.com/run/061bbd02-cec1-46ac-928f-d25ceb8f28a9) |
-| 2 | pass with mocks | 92 | 18 | 37.2 | 4 | 4 | [run](https://argusic.com/run/980109bd-eb54-4975-a9f4-ffb42c71ee63) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 62 | 63.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/061bbd02-cec1-46ac-928f-d25ceb8f28a9) |
+| 2 | pass with mocks | 92 | 18 | 37.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/980109bd-eb54-4975-a9f4-ffb42c71ee63) |
 
 ## What was observed on a clean machine
 

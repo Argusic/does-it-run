@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/silver-tourism-digital-twin
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1.1 to 5.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 1.1 | 0 | 0 | [run](https://argusic.com/run/09839d19-ae6e-4ae9-87c9-ffe1ae4bd2cf) |
-| 2 | pass | 100 | 20 | 5.5 | 2 | 2 | [run](https://argusic.com/run/0b28867f-10c9-41f5-88e8-3bb73e10c316) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/09839d19-ae6e-4ae9-87c9-ffe1ae4bd2cf) |
+| 2 | pass | 100 | 20 | 5.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0b28867f-10c9-41f5-88e8-3bb73e10c316) |
 
 ## What was observed on a clean machine
 

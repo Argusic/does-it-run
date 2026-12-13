@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/eko
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 8.2 to 27.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 7 | 8.2 | 5 | 5 | [run](https://argusic.com/run/695131be-17c3-4a66-b8d6-f7faf72fd399) |
-| 2 | pass with mocks | 80 | 12 | 27.3 | 5 | 2 | [run](https://argusic.com/run/9ca87832-ef93-4752-992b-f43d3c968777) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 7 | 8.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/695131be-17c3-4a66-b8d6-f7faf72fd399) |
+| 2 | pass with mocks | 80 | 12 | 27.3 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9ca87832-ef93-4752-992b-f43d3c968777) |
 
 ## What was observed on a clean machine
 

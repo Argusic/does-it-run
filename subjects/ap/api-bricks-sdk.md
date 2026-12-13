@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/api-bricks-sdk
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 5.1 to 7.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 5.1 | 0 | 0 | [run](https://argusic.com/run/2074aee5-52c1-4857-a4d3-839dc273e7a9) |
-| 2 | pass with mocks | 92 | 7.2 | 7.4 | 5 | 5 | [run](https://argusic.com/run/e6adc781-ab8a-4ad3-a8d2-deccc4bf280c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2074aee5-52c1-4857-a4d3-839dc273e7a9) |
+| 2 | pass with mocks | 92 | 7.2 | 7.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/e6adc781-ab8a-4ad3-a8d2-deccc4bf280c) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hermes-hudui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2 to 4.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 4.9 | 3 | 3 | [run](https://argusic.com/run/32bd9786-9f3b-4324-8427-0efe6d306ecb) |
-| 2 | pass | 100 | 4 | 2 | 1 | 1 | [run](https://argusic.com/run/d2ab74bd-2324-4a71-81de-b3d7f0e51982) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 4.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/32bd9786-9f3b-4324-8427-0efe6d306ecb) |
+| 2 | pass | 100 | 4 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d2ab74bd-2324-4a71-81de-b3d7f0e51982) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sleepytoken
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.1 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 2.1 | 0 | 0 | [run](https://argusic.com/run/2ab1a1e9-0384-4055-bd20-e58587eefd82) |
-| 2 | pass | 100 | 2.3 | 3 | 0 | 0 | [run](https://argusic.com/run/0b4ca4e5-d240-4778-838b-62e0380e4de6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2ab1a1e9-0384-4055-bd20-e58587eefd82) |
+| 2 | pass | 100 | 2.3 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0b4ca4e5-d240-4778-838b-62e0380e4de6) |
 
 ## What was observed on a clean machine
 

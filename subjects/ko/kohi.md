@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kohi
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.5 to 44.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 42 | 44.5 | 5 | 5 | [run](https://argusic.com/run/21fd258f-e15a-4692-8c69-34001c590e48) |
-| 2 | pass | 100 | 24.5 | 11.5 | 10 | 10 | [run](https://argusic.com/run/4bead3ca-1a7b-45d9-a233-8ffaafa6fa7c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 42 | 44.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/21fd258f-e15a-4692-8c69-34001c590e48) |
+| 2 | pass | 100 | 24.5 | 11.5 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/4bead3ca-1a7b-45d9-a233-8ffaafa6fa7c) |
 
 ## What was observed on a clean machine
 

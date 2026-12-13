@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-ace
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 3.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 3.7 | 2 | 2 | [run](https://argusic.com/run/90b8e29c-a6f6-4fd1-92a1-928111242457) |
-| 2 | pass | 100 | 3 | 3.3 | 3 | 3 | [run](https://argusic.com/run/0673dadf-ef97-4aa9-88e6-f3f7f53ecdb1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 3.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/90b8e29c-a6f6-4fd1-92a1-928111242457) |
+| 2 | pass | 100 | 3 | 3.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0673dadf-ef97-4aa9-88e6-f3f7f53ecdb1) |
 
 ## What was observed on a clean machine
 

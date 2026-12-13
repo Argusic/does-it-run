@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/digirunner-open-source
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 8.1 to 10.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 8 | 8.1 | 1 | 1 | [run](https://argusic.com/run/73ed4dc9-baae-417d-b6b9-db1aef9587d5) |
-| 2 | fail | 70 | 2 | 10.3 | 2 | 1 | [run](https://argusic.com/run/8db5f379-c19f-45b4-827a-47e88bd255ac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 8 | 8.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/73ed4dc9-baae-417d-b6b9-db1aef9587d5) |
+| 2 | fail | 70 | 2 | 10.3 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8db5f379-c19f-45b4-827a-47e88bd255ac) |
 
 ## What was observed on a clean machine
 

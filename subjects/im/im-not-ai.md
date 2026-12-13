@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/im-not-ai
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.7 to 9.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 9.3 | 0 | 0 | [run](https://argusic.com/run/634e61a1-9856-4c38-ac78-2afae725f979) |
-| 2 | pass with mocks | 92 | 1 | 1.7 | 0 | 0 | [run](https://argusic.com/run/52b3785c-125e-469a-bc90-1e98967caa50) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 9.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/634e61a1-9856-4c38-ac78-2afae725f979) |
+| 2 | pass with mocks | 92 | 1 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/52b3785c-125e-469a-bc90-1e98967caa50) |
 
 ## What was observed on a clean machine
 

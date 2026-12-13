@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/safari-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 3.5 to 15.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 1 | 15.6 | 4 | 2 | [run](https://argusic.com/run/0c9fe7e3-181f-43ed-8733-8e57e366a9d6) |
-| 2 | fail | 20 | n/a | 3.5 | 0 | 0 | [run](https://argusic.com/run/468d8048-4ec8-44a2-8258-b49e2abde03a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 1 | 15.6 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0c9fe7e3-181f-43ed-8733-8e57e366a9d6) |
+| 2 | fail | 20 | n/a | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/468d8048-4ec8-44a2-8258-b49e2abde03a) |
 
 ## What was observed on a clean machine
 

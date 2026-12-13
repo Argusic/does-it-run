@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pigo
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.9 to 21 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 47 | 21 | 3 | 3 | [run](https://argusic.com/run/86133a65-6bb9-4f07-88ae-0fd9e8a1e96c) |
-| 2 | pass | 100 | 10 | 4.9 | 1 | 1 | [run](https://argusic.com/run/e48c1c6d-6f1a-48e5-ba83-99c23f870ab6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 47 | 21 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/86133a65-6bb9-4f07-88ae-0fd9e8a1e96c) |
+| 2 | pass | 100 | 10 | 4.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e48c1c6d-6f1a-48e5-ba83-99c23f870ab6) |
 
 ## What was observed on a clean machine
 

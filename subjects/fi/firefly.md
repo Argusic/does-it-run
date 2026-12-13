@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/firefly
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.8 to 29.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 15.8 | 0 | 0 | [run](https://argusic.com/run/3b79c058-36c2-4daf-9648-efd28b9b21ea) |
-| 2 | pass | 100 | 4.5 | 29.9 | 0 | 0 | [run](https://argusic.com/run/a627a01b-94e5-4ed8-8f2a-58105da922d8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 15.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3b79c058-36c2-4daf-9648-efd28b9b21ea) |
+| 2 | pass | 100 | 4.5 | 29.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a627a01b-94e5-4ed8-8f2a-58105da922d8) |
 
 ## What was observed on a clean machine
 

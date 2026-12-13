@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ethora
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 6.2 to 78 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 77 | 78 | 8 | 8 | [run](https://argusic.com/run/cbf84fca-fb7d-4a9f-855a-3b683af87791) |
-| 2 | pass | 100 | 2.5 | 6.2 | 2 | 2 | [run](https://argusic.com/run/81d4633b-3aa1-4e29-9bce-eebf3c25738a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 77 | 78 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/cbf84fca-fb7d-4a9f-855a-3b683af87791) |
+| 2 | pass | 100 | 2.5 | 6.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/81d4633b-3aa1-4e29-9bce-eebf3c25738a) |
 
 ## What was observed on a clean machine
 

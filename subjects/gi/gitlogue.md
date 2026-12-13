@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/gitlogue
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 4.3 to 30.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 29.5 | 30.5 | 9 | 9 | [run](https://argusic.com/run/8691da58-6fe2-47c9-a196-84590a0390c5) |
-| 2 | pass | 100 | 8 | 5 | 0 | 0 | [run](https://argusic.com/run/bdcde4da-beff-4a41-82bc-2a32fdb387bd) |
-| 3 | pass | 100 | 3.3 | 4.3 | 0 | 0 | [run](https://argusic.com/run/3020d709-1a10-490b-b046-dfa3f0e295b3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 29.5 | 30.5 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/8691da58-6fe2-47c9-a196-84590a0390c5) |
+| 2 | pass | 100 | 8 | 5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bdcde4da-beff-4a41-82bc-2a32fdb387bd) |
+| 3 | pass | 100 | 3.3 | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3020d709-1a10-490b-b046-dfa3f0e295b3) |
 
 ## What was observed on a clean machine
 

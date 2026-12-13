@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vector-db-benchmark
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.2 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 2.7 | 3 | 3 | [run](https://argusic.com/run/40e984bc-ac00-444f-beef-a166c285a091) |
-| 2 | pass with mocks | 92 | 0.25 | 2.2 | 2 | 2 | [run](https://argusic.com/run/c9aa46e8-31f2-49bf-9e1e-6f2953299abb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 2.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/40e984bc-ac00-444f-beef-a166c285a091) |
+| 2 | pass with mocks | 92 | 0.25 | 2.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c9aa46e8-31f2-49bf-9e1e-6f2953299abb) |
 
 ## What was observed on a clean machine
 

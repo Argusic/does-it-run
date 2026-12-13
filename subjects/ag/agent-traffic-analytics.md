@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-traffic-analytics
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.2 to 21 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 8.2 | 3 | 3 | [run](https://argusic.com/run/c69737b0-f348-4572-be0a-b03e9f6229fb) |
-| 2 | pass | 93.33 | 20 | 21 | 3 | 2 | [run](https://argusic.com/run/b2a3eb84-e544-4845-9a84-89ea5745b919) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 8.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c69737b0-f348-4572-be0a-b03e9f6229fb) |
+| 2 | pass | 93.33 | 20 | 21 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b2a3eb84-e544-4845-9a84-89ea5745b919) |
 
 ## What was observed on a clean machine
 

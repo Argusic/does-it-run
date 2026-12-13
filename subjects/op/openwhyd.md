@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openwhyd
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.1 to 14 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 13.1 | 2 | 2 | [run](https://argusic.com/run/8daca00e-30fc-4d7b-a47b-ab6295326a89) |
-| 2 | pass | 100 | 25 | 14 | 1 | 1 | [run](https://argusic.com/run/a342e91b-0b5e-4e72-adf9-24ea6035d43b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 13 | 13.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8daca00e-30fc-4d7b-a47b-ab6295326a89) |
+| 2 | pass | 100 | 25 | 14 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a342e91b-0b5e-4e72-adf9-24ea6035d43b) |
 
 ## What was observed on a clean machine
 

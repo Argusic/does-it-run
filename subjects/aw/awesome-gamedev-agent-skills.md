@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/awesome-gamedev-agent-skill
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.9 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 2.9 | 2 | 2 | [run](https://argusic.com/run/9efe521a-d3ef-470e-8251-9a1815f4fae1) |
-| 2 | pass with mocks | 92 | 18 | 3 | 3 | 3 | [run](https://argusic.com/run/6724a19f-dd55-42ae-bc8c-c18dc9f82975) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9efe521a-d3ef-470e-8251-9a1815f4fae1) |
+| 2 | pass with mocks | 92 | 18 | 3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6724a19f-dd55-42ae-bc8c-c18dc9f82975) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/winshun
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 35 to 36.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 45 | 35 | 2 | 2 | [run](https://argusic.com/run/8288df4c-b8bf-44dd-81f3-f5274db02763) |
-| 2 | fail | 20 | 15 | 36.2 | 2 | 2 | [run](https://argusic.com/run/42b6fb64-cf37-4fdc-b08b-10bc1872c729) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 45 | 35 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8288df4c-b8bf-44dd-81f3-f5274db02763) |
+| 2 | fail | 20 | 15 | 36.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/42b6fb64-cf37-4fdc-b08b-10bc1872c729) |
 
 ## What was observed on a clean machine
 

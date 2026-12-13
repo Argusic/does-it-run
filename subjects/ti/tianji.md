@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tianji
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 24.8 to 34.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 34.7 | 6 | 6 | [run](https://argusic.com/run/08f05761-4a9f-4eb1-a732-096735c6cdce) |
-| 2 | pass with mocks | 92 | 15 | 24.8 | 3 | 3 | [run](https://argusic.com/run/566618a8-5db9-454c-9e40-f0dab3324b2b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 34.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/08f05761-4a9f-4eb1-a732-096735c6cdce) |
+| 2 | pass with mocks | 92 | 15 | 24.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/566618a8-5db9-454c-9e40-f0dab3324b2b) |
 
 ## What was observed on a clean machine
 

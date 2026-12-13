@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lazycodex
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 15.7 to 36.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 85.33 | 8.5 | 36.8 | 3 | 2 | [run](https://argusic.com/run/bde52935-c6fe-4d4c-98fa-d7eaa9ab45ed) |
-| 2 | pass with mocks | 72 | 3 | 15.7 | 3 | 0 | [run](https://argusic.com/run/9cb4bd66-9f47-4c34-ba61-e27b42776b85) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 85.33 | 8.5 | 36.8 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bde52935-c6fe-4d4c-98fa-d7eaa9ab45ed) |
+| 2 | pass with mocks | 72 | 3 | 15.7 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9cb4bd66-9f47-4c34-ba61-e27b42776b85) |
 
 ## What was observed on a clean machine
 

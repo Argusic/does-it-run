@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hax
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.2 to 6.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 88 | 18 | 6.9 | 5 | 4 | [run](https://argusic.com/run/f36ff3c9-674f-4f27-8fae-6207eb16dc1f) |
-| 2 | pass with mocks | 92 | 22 | 2.2 | 3 | 3 | [run](https://argusic.com/run/c11cc56e-4772-4165-b698-f132ef1dcdf2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 88 | 18 | 6.9 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f36ff3c9-674f-4f27-8fae-6207eb16dc1f) |
+| 2 | pass with mocks | 92 | 22 | 2.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c11cc56e-4772-4165-b698-f132ef1dcdf2) |
 
 ## What was observed on a clean machine
 

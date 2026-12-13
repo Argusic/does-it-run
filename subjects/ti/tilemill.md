@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tilemill
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 39.5 to 52.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.2 | 39.5 | 5 | 5 | [run](https://argusic.com/run/3704a45b-2ab4-41a8-9cb9-35477688816e) |
-| 2 | pass with mocks | 92 | 10 | 52.8 | 4 | 4 | [run](https://argusic.com/run/b3b6b2d4-c66c-4525-b4c6-f5dd0fcdbbc3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.2 | 39.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3704a45b-2ab4-41a8-9cb9-35477688816e) |
+| 2 | pass with mocks | 92 | 10 | 52.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b3b6b2d4-c66c-4525-b4c6-f5dd0fcdbbc3) |
 
 ## What was observed on a clean machine
 

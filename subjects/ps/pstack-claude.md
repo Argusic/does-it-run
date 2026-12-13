@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pstack-claude
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.4 to 8.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 3.4 | 2 | 2 | [run](https://argusic.com/run/8853165c-8926-4e36-b386-ede8ae5f6e23) |
-| 2 | pass | 100 | 5 | 8.4 | 2 | 2 | [run](https://argusic.com/run/8688d83d-cd74-4b74-9fe1-d1ef6c698a03) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 3.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8853165c-8926-4e36-b386-ede8ae5f6e23) |
+| 2 | pass | 100 | 5 | 8.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8688d83d-cd74-4b74-9fe1-d1ef6c698a03) |
 
 ## What was observed on a clean machine
 

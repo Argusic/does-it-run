@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-fomo-skills
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.6 to 20.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 20.5 | 0 | 0 | [run](https://argusic.com/run/ace85eed-f9ea-432f-9b19-0f49304b2f4e) |
-| 2 | fail | 20 | n/a | 2.6 | 0 | 0 | [run](https://argusic.com/run/e47761b0-261b-4758-9de0-b2032d19cb8c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 20.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ace85eed-f9ea-432f-9b19-0f49304b2f4e) |
+| 2 | fail | 20 | n/a | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e47761b0-261b-4758-9de0-b2032d19cb8c) |
 
 ## What was observed on a clean machine
 

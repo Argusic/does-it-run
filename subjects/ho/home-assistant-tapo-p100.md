@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/home-assistant-tapo-p100
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 0.4 to 32.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 30 | 32.1 | 7 | 7 | [run](https://argusic.com/run/77995fb7-7674-4b49-88ad-520cf96f8a32) |
-| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | [run](https://argusic.com/run/0a5adcf8-fc70-4aa0-8e79-99e7b466e316) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 30 | 32.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/77995fb7-7674-4b49-88ad-520cf96f8a32) |
+| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0a5adcf8-fc70-4aa0-8e79-99e7b466e316) |
 
 ## What was observed on a clean machine
 

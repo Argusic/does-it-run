@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-server-chart
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 37.8 to 44.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 37 | 37.8 | 3 | 3 | [run](https://argusic.com/run/3c481f48-dc51-45c8-a930-efe75b0d5a46) |
-| 2 | pass | 100 | 47 | 44.6 | 2 | 2 | [run](https://argusic.com/run/6093a4b2-6c7b-4443-a06e-35df63f6c04f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 37 | 37.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3c481f48-dc51-45c8-a930-efe75b0d5a46) |
+| 2 | pass | 100 | 47 | 44.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6093a4b2-6c7b-4443-a06e-35df63f6c04f) |
 
 ## What was observed on a clean machine
 

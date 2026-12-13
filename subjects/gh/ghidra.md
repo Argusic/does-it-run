@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/ghidra
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 22.1 to 45.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 22.1 | 0 | 0 | [run](https://argusic.com/run/e46f4f09-2bf7-4a94-b8e1-8e3ead9baded) |
-| 2 | pass | 100 | 18 | 45.6 | 1 | 1 | [run](https://argusic.com/run/bd3b9c49-045c-40bc-964a-db63b538d9e1) |
-| 3 | pass | 100 | 34 | 36.7 | 3 | 3 | [run](https://argusic.com/run/96594b89-ab82-44ec-a6f5-bd02392b2cf7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11 | 22.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e46f4f09-2bf7-4a94-b8e1-8e3ead9baded) |
+| 2 | pass | 100 | 18 | 45.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bd3b9c49-045c-40bc-964a-db63b538d9e1) |
+| 3 | pass | 100 | 34 | 36.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/96594b89-ab82-44ec-a6f5-bd02392b2cf7) |
 
 ## What was observed on a clean machine
 

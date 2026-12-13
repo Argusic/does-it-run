@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/app-tailscale
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.5 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 5.2 | 5.5 | 1 | 0 | [run](https://argusic.com/run/22b891cb-2428-44eb-bf59-f9f55716b6ad) |
-| 2 | fail | 20 | 7.2 | 9.1 | 2 | 2 | [run](https://argusic.com/run/b1b9b1ad-39b8-4b18-aa07-9b2b046df9a9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 5.2 | 5.5 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/22b891cb-2428-44eb-bf59-f9f55716b6ad) |
+| 2 | fail | 20 | 7.2 | 9.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b1b9b1ad-39b8-4b18-aa07-9b2b046df9a9) |
 
 ## What was observed on a clean machine
 

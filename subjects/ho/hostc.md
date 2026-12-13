@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hostc
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.4 to 7.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.2 | 7.5 | 2 | 2 | [run](https://argusic.com/run/e6737d36-3a88-4051-9b4a-d9ab9b6ea589) |
-| 2 | pass | 100 | 4 | 2.4 | 0 | 0 | [run](https://argusic.com/run/a4148d2e-2861-4592-a731-93014b316817) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.2 | 7.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e6737d36-3a88-4051-9b4a-d9ab9b6ea589) |
+| 2 | pass | 100 | 4 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a4148d2e-2861-4592-a731-93014b316817) |
 
 ## What was observed on a clean machine
 

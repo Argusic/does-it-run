@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fast-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.8 to 55.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.6 | 55.8 | 2 | 2 | [run](https://argusic.com/run/9fac3438-c555-4244-b97b-ba41bbeb7bc4) |
-| 2 | pass | 100 | 1 | 14.8 | 2 | 2 | [run](https://argusic.com/run/aab5ad4b-6a4b-48a6-8084-8734133a5a45) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.6 | 55.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9fac3438-c555-4244-b97b-ba41bbeb7bc4) |
+| 2 | pass | 100 | 1 | 14.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/aab5ad4b-6a4b-48a6-8084-8734133a5a45) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spook
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.4 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.9 | 0 | 0 | [run](https://argusic.com/run/04b1c4eb-2fc4-4c50-99d3-5f67f3c2da55) |
-| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | [run](https://argusic.com/run/f11fb649-2fac-4f54-96cc-13d6ca97077d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/04b1c4eb-2fc4-4c50-99d3-5f67f3c2da55) |
+| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f11fb649-2fac-4f54-96cc-13d6ca97077d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/drawio-mcp-server
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.1 to 0.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.1 | 0 | 0 | [run](https://argusic.com/run/93c85043-814a-4600-9044-d03737339c76) |
-| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/11e7cdb5-719c-41a0-bd1b-ee2b98ca8668) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/93c85043-814a-4600-9044-d03737339c76) |
+| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/11e7cdb5-719c-41a0-bd1b-ee2b98ca8668) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/cheat-sh
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 7.7 to 21.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 7.7 | 2 | 2 | [run](https://argusic.com/run/16700e15-9d24-4a77-a37c-52cf2b44bee7) |
-| 2 | pass | 100 | 17 | 21.4 | 5 | 5 | [run](https://argusic.com/run/7e41e101-fe37-456a-9f4a-2bef224eb399) |
-| 3 | pass | 100 | 18 | 16.2 | 1 | 1 | [run](https://argusic.com/run/49fa7651-1a6f-40ac-8a8d-862636d40955) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 7.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/16700e15-9d24-4a77-a37c-52cf2b44bee7) |
+| 2 | pass | 100 | 17 | 21.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7e41e101-fe37-456a-9f4a-2bef224eb399) |
+| 3 | pass | 100 | 18 | 16.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/49fa7651-1a6f-40ac-8a8d-862636d40955) |
 
 ## What was observed on a clean machine
 

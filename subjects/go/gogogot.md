@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gogogot
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.9 to 9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9 | 9 | 3 | 3 | [run](https://argusic.com/run/899f2df7-c4a9-483c-a4d5-272e00c71242) |
-| 2 | pass with mocks | 92 | 3 | 3.9 | 3 | 3 | [run](https://argusic.com/run/0da77529-e81d-46c6-a087-3e74a55da039) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 9 | 9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/899f2df7-c4a9-483c-a4d5-272e00c71242) |
+| 2 | pass with mocks | 92 | 3 | 3.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0da77529-e81d-46c6-a087-3e74a55da039) |
 
 ## What was observed on a clean machine
 

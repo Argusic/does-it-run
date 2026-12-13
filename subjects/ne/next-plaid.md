@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/next-plaid
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14 to 23.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 14 | 1 | 1 | [run](https://argusic.com/run/e7e20e4d-9364-4b13-868c-9ec4510308ae) |
-| 2 | pass | 100 | 14 | 23.8 | 1 | 1 | [run](https://argusic.com/run/cad8d2dc-0b50-4bd0-9057-ded1a0874d46) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 14 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e7e20e4d-9364-4b13-868c-9ec4510308ae) |
+| 2 | pass | 100 | 14 | 23.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cad8d2dc-0b50-4bd0-9057-ded1a0874d46) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cloudflared
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 15.6 to 44 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 43 | 44 | 5 | 5 | [run](https://argusic.com/run/758cfd6d-8673-44a9-850e-353d950417c1) |
-| 2 | fail | 20 | n/a | 15.6 | 0 | 0 | [run](https://argusic.com/run/928ed678-8c2a-49eb-ad9f-3ef3a96edb37) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 43 | 44 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/758cfd6d-8673-44a9-850e-353d950417c1) |
+| 2 | fail | 20 | n/a | 15.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/928ed678-8c2a-49eb-ad9f-3ef3a96edb37) |
 
 ## What was observed on a clean machine
 

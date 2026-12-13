@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-starter-pack
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7.7 to 21.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 3 | 21.6 | 1 | 1 | [run](https://argusic.com/run/a3cdf4c5-35b4-45ac-9418-c70760c845ab) |
-| 2 | pass | 100 | 5 | 7.7 | 1 | 1 | [run](https://argusic.com/run/fbf38182-c3e0-4948-bd1d-21f6c5de37dd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 3 | 21.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a3cdf4c5-35b4-45ac-9418-c70760c845ab) |
+| 2 | pass | 100 | 5 | 7.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fbf38182-c3e0-4948-bd1d-21f6c5de37dd) |
 
 ## What was observed on a clean machine
 

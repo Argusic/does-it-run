@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sleepless-agent
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.7 to 52.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 51 | 52.7 | 3 | 3 | [run](https://argusic.com/run/3dcf8fa6-b95b-4c89-a954-5794a2f3373d) |
-| 2 | pass with mocks | 82 | 0.5 | 2.7 | 2 | 1 | [run](https://argusic.com/run/c79c0665-bb3a-4b1f-ac04-96492504aeae) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 51 | 52.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3dcf8fa6-b95b-4c89-a954-5794a2f3373d) |
+| 2 | pass with mocks | 82 | 0.5 | 2.7 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c79c0665-bb3a-4b1f-ac04-96492504aeae) |
 
 ## What was observed on a clean machine
 

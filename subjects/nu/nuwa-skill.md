@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/nuwa-skill
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 11.2 to 18.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 16 | 18.6 | 2 | 1 | [run](https://argusic.com/run/783b34b9-085b-4129-8d1e-7b9cccf378c5) |
-| 2 | pass with mocks | 92 | 1 | 11.2 | 2 | 2 | [run](https://argusic.com/run/8f696377-b643-4e23-af13-0537937feaa6) |
-| 3 | pass with mocks | 80 | 14 | 13.6 | 5 | 2 | [run](https://argusic.com/run/e27f646b-9a30-445c-821c-aae81af16b09) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 16 | 18.6 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/783b34b9-085b-4129-8d1e-7b9cccf378c5) |
+| 2 | pass with mocks | 92 | 1 | 11.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8f696377-b643-4e23-af13-0537937feaa6) |
+| 3 | pass with mocks | 80 | 14 | 13.6 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e27f646b-9a30-445c-821c-aae81af16b09) |
 
 ## What was observed on a clean machine
 

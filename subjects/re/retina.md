@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/retina
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 32.4 to 36 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 35 | 36 | 6 | 4 | [run](https://argusic.com/run/41e9f3b0-d893-4a73-b4d4-718740bfde16) |
-| 2 | pass | 100 | 32 | 32.4 | 3 | 3 | [run](https://argusic.com/run/e9afdf6f-3c35-424b-9ac5-ddcb7d7531e9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 35 | 36 | 6 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/41e9f3b0-d893-4a73-b4d4-718740bfde16) |
+| 2 | pass | 100 | 32 | 32.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e9afdf6f-3c35-424b-9ac5-ddcb7d7531e9) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jampack
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2.5 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 2 | 2.5 | 3 | 3 | [run](https://argusic.com/run/c71096fb-dfcb-487d-a998-73f060b3d18e) |
-| 2 | pass | 100 | 3 | 3.2 | 5 | 5 | [run](https://argusic.com/run/2bb37431-45d5-41da-9dd8-2bf25b34264d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 2 | 2.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c71096fb-dfcb-487d-a998-73f060b3d18e) |
+| 2 | pass | 100 | 3 | 3.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2bb37431-45d5-41da-9dd8-2bf25b34264d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lasso
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.5 to 11.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 11.9 | 1 | 1 | [run](https://argusic.com/run/f62642a2-13e6-4b05-ba65-58051aa0acd2) |
-| 2 | pass | 100 | 4.5 | 5.5 | 1 | 1 | [run](https://argusic.com/run/e9d8700c-4b2b-4382-a88e-4c946278ac96) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 11.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f62642a2-13e6-4b05-ba65-58051aa0acd2) |
+| 2 | pass | 100 | 4.5 | 5.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e9d8700c-4b2b-4382-a88e-4c946278ac96) |
 
 ## What was observed on a clean machine
 

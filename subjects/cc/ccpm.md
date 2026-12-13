@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ccpm
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.2 to 4.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.7 | 4.3 | 2 | 2 | [run](https://argusic.com/run/2e8735a8-ae55-41ef-b565-3eb96bb5d984) |
-| 2 | pass | 100 | 0.5 | 2.2 | 0 | 0 | [run](https://argusic.com/run/a22602b6-2042-4330-b555-a3920b4b6048) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.7 | 4.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2e8735a8-ae55-41ef-b565-3eb96bb5d984) |
+| 2 | pass | 100 | 0.5 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a22602b6-2042-4330-b555-a3920b4b6048) |
 
 ## What was observed on a clean machine
 

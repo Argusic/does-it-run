@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qdrant-client
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.8 to 32.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 32.1 | 3 | 3 | [run](https://argusic.com/run/7c4f341a-a1bb-4b38-aec3-b6f897d3c8e3) |
-| 2 | pass | 80 | 15 | 5.8 | 1 | 0 | [run](https://argusic.com/run/e305fbf7-28e1-4207-a82a-8a398f8f9742) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 32.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7c4f341a-a1bb-4b38-aec3-b6f897d3c8e3) |
+| 2 | pass | 80 | 15 | 5.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e305fbf7-28e1-4207-a82a-8a398f8f9742) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-code-video-toolkit
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.4 to 16.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 12 | 16.4 | 2 | 1 | [run](https://argusic.com/run/178e078f-6f40-4816-b2a5-05ab26c76655) |
-| 2 | pass with mocks | 92 | 7.2 | 7.4 | 2 | 2 | [run](https://argusic.com/run/7fd1d688-8b23-4dfb-87a4-f61ef194c843) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 12 | 16.4 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/178e078f-6f40-4816-b2a5-05ab26c76655) |
+| 2 | pass with mocks | 92 | 7.2 | 7.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7fd1d688-8b23-4dfb-87a4-f61ef194c843) |
 
 ## What was observed on a clean machine
 

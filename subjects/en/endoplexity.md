@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/endoplexity
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.6 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 2.6 | 1 | 1 | [run](https://argusic.com/run/e2169be2-5cbf-40b9-9231-0cbbe6febc8f) |
-| 2 | fail | 80 | 3.2 | 4.1 | 0 | 0 | [run](https://argusic.com/run/31f681f0-f82b-4c51-90be-1e2c72f817f6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 2.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e2169be2-5cbf-40b9-9231-0cbbe6febc8f) |
+| 2 | fail | 80 | 3.2 | 4.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/31f681f0-f82b-4c51-90be-1e2c72f817f6) |
 
 ## What was observed on a clean machine
 

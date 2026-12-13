@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/astrid
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 40.3 to 72 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 40.3 | 0 | 0 | [run](https://argusic.com/run/e8dbe6b9-064e-45bd-820b-41c65c9ea558) |
-| 2 | fail | 20 | n/a | 72 | 0 | 0 | [run](https://argusic.com/run/1cc62282-be68-4fd1-9eb5-b07cb9cac83c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 40.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e8dbe6b9-064e-45bd-820b-41c65c9ea558) |
+| 2 | fail | 20 | n/a | 72 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1cc62282-be68-4fd1-9eb5-b07cb9cac83c) |
 
 ## What was observed on a clean machine
 

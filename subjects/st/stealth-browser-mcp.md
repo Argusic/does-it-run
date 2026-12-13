@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/stealth-browser-mcp
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 14.9 to 20.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 14.9 | 0 | 0 | [run](https://argusic.com/run/bfc1d79b-a556-4e53-872e-5e87af76aa05) |
-| 2 | fail | 20 | n/a | 20.3 | 0 | 0 | [run](https://argusic.com/run/c25e96d3-8b3d-45e3-bd3f-3098d73f8cb0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 14.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bfc1d79b-a556-4e53-872e-5e87af76aa05) |
+| 2 | fail | 20 | n/a | 20.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c25e96d3-8b3d-45e3-bd3f-3098d73f8cb0) |
 
 ## What was observed on a clean machine
 

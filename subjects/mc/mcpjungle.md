@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcpjungle
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.1 to 14.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 14.1 | 2 | 2 | [run](https://argusic.com/run/4d798ed9-e49f-4e4c-a823-70528fe56553) |
-| 2 | pass | 100 | 5 | 4.1 | 2 | 2 | [run](https://argusic.com/run/b7559ce1-953c-4c6e-a590-072b975d1c7e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 14.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4d798ed9-e49f-4e4c-a823-70528fe56553) |
+| 2 | pass | 100 | 5 | 4.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b7559ce1-953c-4c6e-a590-072b975d1c7e) |
 
 ## What was observed on a clean machine
 

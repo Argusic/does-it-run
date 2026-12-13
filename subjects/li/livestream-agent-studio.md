@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/livestream-agent-studio
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.3 to 26.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 27 | 26.6 | 7 | 7 | [run](https://argusic.com/run/df721664-aaf0-484a-8d41-a7fc108c61e9) |
-| 2 | pass | 100 | 12 | 3.3 | 3 | 3 | [run](https://argusic.com/run/eeaa8623-e542-4918-897a-58f3b0a5b46d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 27 | 26.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/df721664-aaf0-484a-8d41-a7fc108c61e9) |
+| 2 | pass | 100 | 12 | 3.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/eeaa8623-e542-4918-897a-58f3b0a5b46d) |
 
 ## What was observed on a clean machine
 

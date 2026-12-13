@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/headscale
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 47 to 83.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 1.5 | 83.2 | 3 | 0 | [run](https://argusic.com/run/6ebb1eee-4b5b-4679-8977-9177726efd7a) |
-| 2 | pass | 100 | 18 | 47 | 3 | 3 | [run](https://argusic.com/run/ced79dae-ef84-48df-9bf2-849d333659ff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 1.5 | 83.2 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ebb1eee-4b5b-4679-8977-9177726efd7a) |
+| 2 | pass | 100 | 18 | 47 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ced79dae-ef84-48df-9bf2-849d333659ff) |
 
 ## What was observed on a clean machine
 

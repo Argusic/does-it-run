@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-konva
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 9.8 to 30.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 9.8 | 0 | 0 | [run](https://argusic.com/run/1e89eaaa-c501-4d73-9d23-3a400c6cd200) |
-| 2 | pass | 100 | 13 | 30.3 | 2 | 2 | [run](https://argusic.com/run/418c983a-95ac-4508-b866-45a3d4380429) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 9.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1e89eaaa-c501-4d73-9d23-3a400c6cd200) |
+| 2 | pass | 100 | 13 | 30.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/418c983a-95ac-4508-b866-45a3d4380429) |
 
 ## What was observed on a clean machine
 

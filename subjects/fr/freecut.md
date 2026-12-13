@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/freecut
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 40 to 43.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 41 | 42.4 | 2 | 2 | [run](https://argusic.com/run/fee28446-2459-4c5c-a756-0ffa359198e9) |
-| 1 | pass | 100 | 17 | 40 | 3 | 3 | [run](https://argusic.com/run/dff0d555-ae67-4b80-9160-89debf3deda4) |
-| 2 | timeout | none | 43 | 43.8 | 5 | 5 | [run](https://argusic.com/run/ba64f93f-270c-4b5f-a754-c31c63ac36a0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 41 | 42.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fee28446-2459-4c5c-a756-0ffa359198e9) |
+| 1 | pass | 100 | 17 | 40 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/dff0d555-ae67-4b80-9160-89debf3deda4) |
+| 2 | timeout | none | 43 | 43.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ba64f93f-270c-4b5f-a754-c31c63ac36a0) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agno
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 42.6 to 62.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 42.6 | 6 | 6 | [run](https://argusic.com/run/5854a61f-16c7-4915-93f4-9251f3755223) |
-| 2 | pass with mocks | 78.67 | 12 | 62.2 | 6 | 2 | [run](https://argusic.com/run/0e9092b4-0e8f-42a2-9d6c-9d14123e5c1d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 42.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/5854a61f-16c7-4915-93f4-9251f3755223) |
+| 2 | pass with mocks | 78.67 | 12 | 62.2 | 6 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0e9092b4-0e8f-42a2-9d6c-9d14123e5c1d) |
 
 ## What was observed on a clean machine
 

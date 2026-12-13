@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zeroclaw
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 23.2 to 73.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 73.2 | 0 | 0 | [run](https://argusic.com/run/347e187d-ff0a-4d82-8f95-47f70b154ce9) |
-| 2 | pass with mocks | 92 | 7.5 | 23.2 | 1 | 1 | [run](https://argusic.com/run/08905a4c-fa49-4764-8d98-eec421a6a872) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 73.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/347e187d-ff0a-4d82-8f95-47f70b154ce9) |
+| 2 | pass with mocks | 92 | 7.5 | 23.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/08905a4c-fa49-4764-8d98-eec421a6a872) |
 
 ## What was observed on a clean machine
 

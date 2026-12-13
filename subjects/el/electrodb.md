@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/electrodb
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 25.4 to 61.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 21 | 61.4 | 3 | 3 | [run](https://argusic.com/run/edb8a27f-83ea-4393-a3c4-7f79cb34b62c) |
-| 2 | pass with mocks | 92 | 1.5 | 25.4 | 3 | 3 | [run](https://argusic.com/run/aefbe2a9-317e-4a39-8b43-878e24f3304b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 21 | 61.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/edb8a27f-83ea-4393-a3c4-7f79cb34b62c) |
+| 2 | pass with mocks | 92 | 1.5 | 25.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/aefbe2a9-317e-4a39-8b43-878e24f3304b) |
 
 ## What was observed on a clean machine
 

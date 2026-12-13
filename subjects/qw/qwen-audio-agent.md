@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qwen-audio-agent
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.1 to 8.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 8.6 | 0 | 0 | [run](https://argusic.com/run/8a5afbe6-8834-4649-857e-669722cfeb11) |
-| 2 | pass with mocks | 92 | 0.8 | 5.1 | 2 | 2 | [run](https://argusic.com/run/0cc93bda-1551-4428-add5-659bddcd21e1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 22 | 8.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8a5afbe6-8834-4649-857e-669722cfeb11) |
+| 2 | pass with mocks | 92 | 0.8 | 5.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0cc93bda-1551-4428-add5-659bddcd21e1) |
 
 ## What was observed on a clean machine
 

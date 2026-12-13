@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mern-marketplace
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 6.2 to 7.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 6.2 | 2 | 2 | [run](https://argusic.com/run/75291c95-f6a3-4648-b8ab-df109c7abbf5) |
-| 2 | pass with mocks | 92 | 18 | 7.4 | 4 | 4 | [run](https://argusic.com/run/e3b34f52-2713-4711-a7ac-93ca96d3570c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 6.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/75291c95-f6a3-4648-b8ab-df109c7abbf5) |
+| 2 | pass with mocks | 92 | 18 | 7.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e3b34f52-2713-4711-a7ac-93ca96d3570c) |
 
 ## What was observed on a clean machine
 

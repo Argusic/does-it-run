@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pibot
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 11.1 to 47 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 47 | 3 | 3 | [run](https://argusic.com/run/88e6eb63-6066-4799-a1af-6e6f31d499da) |
-| 2 | pass | 100 | 10 | 11.1 | 3 | 3 | [run](https://argusic.com/run/4a9de12d-b063-4901-b6e5-d8d092b24276) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 47 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/88e6eb63-6066-4799-a1af-6e6f31d499da) |
+| 2 | pass | 100 | 10 | 11.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4a9de12d-b063-4901-b6e5-d8d092b24276) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kander
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 46.8 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/248f118d-d93b-49ec-9b33-e6eb7408ffbf) |
-| 2 | pass | 100 | 3 | 46.8 | 4 | 4 | [run](https://argusic.com/run/2b3e7e1d-a07e-43f8-b3d7-91a37bf305ca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/248f118d-d93b-49ec-9b33-e6eb7408ffbf) |
+| 2 | pass | 100 | 3 | 46.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2b3e7e1d-a07e-43f8-b3d7-91a37bf305ca) |
 
 ## What was observed on a clean machine
 

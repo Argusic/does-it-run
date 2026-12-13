@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/no-human
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 60.3 to 71 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 86.67 | 1.2 | 71 | 3 | 1 | [run](https://argusic.com/run/4d453df9-8667-4778-83f6-0e7137ceeeb3) |
-| 2 | pass with mocks | 92 | 13.5 | 60.3 | 4 | 4 | [run](https://argusic.com/run/4474e1aa-b14b-4331-b403-dd6d4115e742) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 86.67 | 1.2 | 71 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4d453df9-8667-4778-83f6-0e7137ceeeb3) |
+| 2 | pass with mocks | 92 | 13.5 | 60.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4474e1aa-b14b-4331-b403-dd6d4115e742) |
 
 ## What was observed on a clean machine
 

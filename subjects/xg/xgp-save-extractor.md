@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xgp-save-extractor
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 0.6 to 12.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 12.7 | 4 | 4 | [run](https://argusic.com/run/ddac7cdc-3fd0-4cd3-9151-46930d913c3c) |
-| 2 | fail | 20 | n/a | 0.6 | 0 | 0 | [run](https://argusic.com/run/7ecc2e6f-427f-435c-8708-1af07cf2c921) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 12.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ddac7cdc-3fd0-4cd3-9151-46930d913c3c) |
+| 2 | fail | 20 | n/a | 0.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7ecc2e6f-427f-435c-8708-1af07cf2c921) |
 
 ## What was observed on a clean machine
 

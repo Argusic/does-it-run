@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/webpack
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 57.9 to 87.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.9 | 0 | 0 | [run](https://argusic.com/run/cdfd1d35-ace5-4d6d-b99c-2976a5e5d184) |
-| 2 | pass | 93.33 | 4 | 57.9 | 3 | 2 | [run](https://argusic.com/run/06bc1d6b-b4ec-4930-aff5-d134c381be74) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cdfd1d35-ace5-4d6d-b99c-2976a5e5d184) |
+| 2 | pass | 93.33 | 4 | 57.9 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/06bc1d6b-b4ec-4930-aff5-d134c381be74) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nanolize
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 48.5 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/ee4ffb78-b158-4f7b-9e18-562a4350127f) |
-| 2 | pass | 100 | 11.1 | 48.5 | 3 | 3 | [run](https://argusic.com/run/7fe90916-bd20-4d10-a0f7-0a851d4637b8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ee4ffb78-b158-4f7b-9e18-562a4350127f) |
+| 2 | pass | 100 | 11.1 | 48.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7fe90916-bd20-4d10-a0f7-0a851d4637b8) |
 
 ## What was observed on a clean machine
 

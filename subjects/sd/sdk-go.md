@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sdk-go
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 19.3 to 29.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 29.1 | 3 | 3 | [run](https://argusic.com/run/5785534b-2a41-426d-b90b-d592258a5828) |
-| 2 | pass | 100 | 13 | 19.3 | 0 | 0 | [run](https://argusic.com/run/532588a6-f278-4fd8-8c15-b59ed3815a5b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 29.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5785534b-2a41-426d-b90b-d592258a5828) |
+| 2 | pass | 100 | 13 | 19.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/532588a6-f278-4fd8-8c15-b59ed3815a5b) |
 
 ## What was observed on a clean machine
 

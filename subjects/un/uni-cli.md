@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/uni-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.5 to 20 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 42 | 20 | 1 | 1 | [run](https://argusic.com/run/03f26bd1-646a-4a70-ae7b-77e9f5628829) |
-| 2 | pass | 100 | 12 | 12.5 | 3 | 3 | [run](https://argusic.com/run/8a3e16ac-4575-4fa9-b311-5ed7e6c1ad1f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 42 | 20 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/03f26bd1-646a-4a70-ae7b-77e9f5628829) |
+| 2 | pass | 100 | 12 | 12.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8a3e16ac-4575-4fa9-b311-5ed7e6c1ad1f) |
 
 ## What was observed on a clean machine
 

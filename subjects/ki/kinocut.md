@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kinocut
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 57.8 to 85 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 57.8 | 1 | 1 | [run](https://argusic.com/run/bd119ed0-a69b-4040-bec5-f567cca32fef) |
-| 2 | pass | 100 | 0.5 | 85 | 3 | 3 | [run](https://argusic.com/run/d3896114-2a20-4495-9a08-a19b10503f01) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 57.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bd119ed0-a69b-4040-bec5-f567cca32fef) |
+| 2 | pass | 100 | 0.5 | 85 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d3896114-2a20-4495-9a08-a19b10503f01) |
 
 ## What was observed on a clean machine
 

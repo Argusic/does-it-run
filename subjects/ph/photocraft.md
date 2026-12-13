@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/photocraft
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 74 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/cd82075d-6cb6-4498-a6e7-ea2e61d4a2f0) |
-| 2 | fail | 20 | n/a | 74 | 0 | 0 | [run](https://argusic.com/run/55094477-a410-4270-8e6c-d4e079a985dc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cd82075d-6cb6-4498-a6e7-ea2e61d4a2f0) |
+| 2 | fail | 20 | n/a | 74 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/55094477-a410-4270-8e6c-d4e079a985dc) |
 
 ## What was observed on a clean machine
 

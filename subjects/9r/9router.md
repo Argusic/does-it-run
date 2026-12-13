@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/9router
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 17.6 to 42 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8.2 | 42 | 3 | 3 | [run](https://argusic.com/run/6c9de159-ad3b-4e6f-bf1e-43978c798ae8) |
-| 2 | fail | 20 | n/a | 17.6 | 0 | 0 | [run](https://argusic.com/run/bd95c45c-cc5a-4818-b9da-de04e39d53ce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8.2 | 42 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6c9de159-ad3b-4e6f-bf1e-43978c798ae8) |
+| 2 | fail | 20 | n/a | 17.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bd95c45c-cc5a-4818-b9da-de04e39d53ce) |
 
 ## What was observed on a clean machine
 

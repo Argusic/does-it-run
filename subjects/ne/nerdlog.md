@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nerdlog
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.4 to 16.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 7.4 | 3 | 3 | [run](https://argusic.com/run/8f58a565-08a7-4a6f-bebe-a794e5780d90) |
-| 2 | pass | 95 | 4 | 16.5 | 4 | 3 | [run](https://argusic.com/run/4d0c696a-474f-43cd-a0ec-e4406a08102c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 7.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8f58a565-08a7-4a6f-bebe-a794e5780d90) |
+| 2 | pass | 95 | 4 | 16.5 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4d0c696a-474f-43cd-a0ec-e4406a08102c) |
 
 ## What was observed on a clean machine
 

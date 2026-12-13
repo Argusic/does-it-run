@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/social-media-skills
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 4.5 to 13.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 13.9 | 0 | 0 | [run](https://argusic.com/run/77d906cf-1b73-424e-8480-9c275af331a1) |
-| 2 | pass with mocks | 92 | 0.5 | 4.5 | 0 | 0 | [run](https://argusic.com/run/1a37cec9-5048-45aa-a819-19fae1448e23) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 13.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/77d906cf-1b73-424e-8480-9c275af331a1) |
+| 2 | pass with mocks | 92 | 0.5 | 4.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1a37cec9-5048-45aa-a819-19fae1448e23) |
 
 ## What was observed on a clean machine
 

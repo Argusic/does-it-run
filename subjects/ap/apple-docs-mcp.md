@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/apple-docs-mcp
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.3 to 9.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.3 | 1 | 1 | [run](https://argusic.com/run/ae46777b-71f5-46aa-906c-eb48fefebce2) |
-| 2 | pass with mocks | 92 | 0.1 | 9.2 | 1 | 1 | [run](https://argusic.com/run/92664d3d-5e33-4817-9036-1fedd625e401) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ae46777b-71f5-46aa-906c-eb48fefebce2) |
+| 2 | pass with mocks | 92 | 0.1 | 9.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/92664d3d-5e33-4817-9036-1fedd625e401) |
 
 ## What was observed on a clean machine
 

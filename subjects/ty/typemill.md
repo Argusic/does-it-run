@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/typemill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.4 to 21 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 17.4 | 4 | 4 | [run](https://argusic.com/run/e0459860-3fc1-41d7-9c4a-8bd1c01d6246) |
-| 2 | pass | 100 | 7 | 21 | 2 | 2 | [run](https://argusic.com/run/93a85691-5d7e-415b-8a7b-793c063870db) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 17.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e0459860-3fc1-41d7-9c4a-8bd1c01d6246) |
+| 2 | pass | 100 | 7 | 21 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/93a85691-5d7e-415b-8a7b-793c063870db) |
 
 ## What was observed on a clean machine
 

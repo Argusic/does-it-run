@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/token-monitor
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 6.7 to 6.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 6.7 | 0 | 0 | [run](https://argusic.com/run/9572c4de-3b89-4e27-9344-43d455196dce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 6.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9572c4de-3b89-4e27-9344-43d455196dce) |
 
 ## What was observed on a clean machine
 

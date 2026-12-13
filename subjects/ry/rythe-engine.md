@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rythe-engine
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 24 to 90.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 89 | 90.2 | 11 | 8 | [run](https://argusic.com/run/9f283f1e-641b-4007-9941-3ef7a467223b) |
-| 2 | fail | 20 | n/a | 24 | 0 | 0 | [run](https://argusic.com/run/49675425-9c8a-4b9c-babc-38b6e4239250) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 89 | 90.2 | 11 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/9f283f1e-641b-4007-9941-3ef7a467223b) |
+| 2 | fail | 20 | n/a | 24 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/49675425-9c8a-4b9c-babc-38b6e4239250) |
 
 ## What was observed on a clean machine
 

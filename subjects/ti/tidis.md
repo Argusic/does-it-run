@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tidis
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 41.5 to 61.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 61.4 | 0 | 0 | [run](https://argusic.com/run/028276af-9f7d-481a-a310-e9c5c8b3a930) |
-| 2 | pass | 100 | 15 | 41.5 | 1 | 1 | [run](https://argusic.com/run/ea1567f0-4c51-4852-8532-516c1b246f07) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 61.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/028276af-9f7d-481a-a310-e9c5c8b3a930) |
+| 2 | pass | 100 | 15 | 41.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ea1567f0-4c51-4852-8532-516c1b246f07) |
 
 ## What was observed on a clean machine
 

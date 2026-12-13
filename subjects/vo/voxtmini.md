@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/voxtmini
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.7 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 12.3 | 3 | 3 | [run](https://argusic.com/run/6d89b087-9ddf-4868-b86c-53512c8aff63) |
-| 2 | pass with mocks | 92 | 9 | 8.7 | 2 | 2 | [run](https://argusic.com/run/498fed51-c5c1-4df8-8559-0d7cc7846773) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 12.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6d89b087-9ddf-4868-b86c-53512c8aff63) |
+| 2 | pass with mocks | 92 | 9 | 8.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/498fed51-c5c1-4df8-8559-0d7cc7846773) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obsidian-second-brain
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.8 to 25.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 9.8 | 0 | 0 | [run](https://argusic.com/run/90ea6ff1-d1b7-4444-bfcd-8b1154016e98) |
-| 2 | pass | 100 | 2 | 25.5 | 0 | 0 | [run](https://argusic.com/run/089a37fe-1d74-4fb8-9cc2-549212f00f41) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 30 | 9.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/90ea6ff1-d1b7-4444-bfcd-8b1154016e98) |
+| 2 | pass | 100 | 2 | 25.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/089a37fe-1d74-4fb8-9cc2-549212f00f41) |
 
 ## What was observed on a clean machine
 

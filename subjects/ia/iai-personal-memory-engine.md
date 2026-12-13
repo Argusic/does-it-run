@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/iai-personal-memory-engine
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 9 | 0 | 0 | [run](https://argusic.com/run/01de705a-fa26-4dc8-a959-204c3a365786) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/f3d674c0-e561-4dcb-890f-06a274286fe1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01de705a-fa26-4dc8-a959-204c3a365786) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f3d674c0-e561-4dcb-890f-06a274286fe1) |
 
 ## What was observed on a clean machine
 

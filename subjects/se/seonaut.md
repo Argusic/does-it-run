@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/seonaut
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.6 to 9.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 8.6 | 3 | 3 | [run](https://argusic.com/run/4e0a49a2-64cb-4eba-9970-1ed847c1d85c) |
-| 2 | pass with mocks | 92 | 8 | 9.8 | 2 | 2 | [run](https://argusic.com/run/d911f3d5-48dc-4034-b7b7-8d8423643711) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 8.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4e0a49a2-64cb-4eba-9970-1ed847c1d85c) |
+| 2 | pass with mocks | 92 | 8 | 9.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d911f3d5-48dc-4034-b7b7-8d8423643711) |
 
 ## What was observed on a clean machine
 

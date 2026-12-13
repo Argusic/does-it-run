@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pico
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 6.7 to 45.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 45.9 | 5 | 5 | [run](https://argusic.com/run/bef467eb-c6a9-463f-b3ac-eed350f17d16) |
-| 2 | pass with mocks | 92 | 7 | 6.7 | 5 | 5 | [run](https://argusic.com/run/f48aa132-86f6-49cb-ab23-1551b2cebeda) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 45.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/bef467eb-c6a9-463f-b3ac-eed350f17d16) |
+| 2 | pass with mocks | 92 | 7 | 6.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f48aa132-86f6-49cb-ab23-1551b2cebeda) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openspot-music-app
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4.8 to 20.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 4.8 | 0 | 0 | [run](https://argusic.com/run/b8a4162f-d6b3-49b6-9b9c-29e4e10e906c) |
-| 2 | pass | 100 | 15 | 20.3 | 3 | 3 | [run](https://argusic.com/run/e1735aac-54f3-463d-89c2-dae66bdcb71d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b8a4162f-d6b3-49b6-9b9c-29e4e10e906c) |
+| 2 | pass | 100 | 15 | 20.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e1735aac-54f3-463d-89c2-dae66bdcb71d) |
 
 ## What was observed on a clean machine
 

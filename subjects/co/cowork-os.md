@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cowork-os
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 28.1 to 71 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 28.1 | 0 | 0 | [run](https://argusic.com/run/23cfddd7-b956-4815-8619-8bc00c651a60) |
-| 2 | pass | 100 | 2 | 71 | 5 | 5 | [run](https://argusic.com/run/ba9447b8-a58d-415a-86e8-a15c8b79db74) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 28.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/23cfddd7-b956-4815-8619-8bc00c651a60) |
+| 2 | pass | 100 | 2 | 71 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ba9447b8-a58d-415a-86e8-a15c8b79db74) |
 
 ## What was observed on a clean machine
 

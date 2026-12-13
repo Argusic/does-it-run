@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/crestalnetwork/intentkit, licensed MIT, written in Python.
+Project: https://github.com/crestalnetwork/intentkit, licensed MIT, written in Go.
 
 Evidence and recordings: https://argusic.com/subject/intentkit
 
@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/intentkit
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 27.6 to 55.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 36 | 55.8 | 2 | 2 | [run](https://argusic.com/run/cf5e0bec-cd3b-4cbf-a2fc-ad8a456d5077) |
-| 2 | pass | 100 | 35 | 27.6 | 6 | 6 | [run](https://argusic.com/run/137faac0-f33f-42db-8d2e-af1a5ebc54bc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 36 | 55.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cf5e0bec-cd3b-4cbf-a2fc-ad8a456d5077) |
+| 2 | pass | 100 | 35 | 27.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/137faac0-f33f-42db-8d2e-af1a5ebc54bc) |
 
 ## What was observed on a clean machine
 

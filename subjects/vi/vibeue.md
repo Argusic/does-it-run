@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vibeue
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.8 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 0.4 | 9.1 | 1 | 0 | [run](https://argusic.com/run/43ecfe69-74c5-433f-a462-c437a88a0f1f) |
-| 2 | fail | 20 | 0 | 0.8 | 2 | 2 | [run](https://argusic.com/run/d8812051-57b5-4fd2-9e19-d93f632e54ca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 0.4 | 9.1 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/43ecfe69-74c5-433f-a462-c437a88a0f1f) |
+| 2 | fail | 20 | 0 | 0.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d8812051-57b5-4fd2-9e19-d93f632e54ca) |
 
 ## What was observed on a clean machine
 

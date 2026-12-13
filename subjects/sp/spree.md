@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spree
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.6 to 6.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6.9 | 1 | 1 | [run](https://argusic.com/run/f047d831-7933-4f62-8eb9-95b5aba4bed5) |
-| 2 | pass | 100 | 2 | 5.6 | 0 | 0 | [run](https://argusic.com/run/cf27468f-6c6f-4dcf-8a93-381683f25589) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 6.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f047d831-7933-4f62-8eb9-95b5aba4bed5) |
+| 2 | pass | 100 | 2 | 5.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cf27468f-6c6f-4dcf-8a93-381683f25589) |
 
 ## What was observed on a clean machine
 

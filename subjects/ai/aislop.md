@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aislop
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.3 to 12.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 12.7 | 5 | 5 | [run](https://argusic.com/run/c359d330-9e66-4830-921f-36fd2606c839) |
-| 2 | pass | 100 | 6 | 2.3 | 2 | 2 | [run](https://argusic.com/run/6fdf2ef1-97f9-4f5b-8875-3459e2566806) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9 | 12.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c359d330-9e66-4830-921f-36fd2606c839) |
+| 2 | pass | 100 | 6 | 2.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6fdf2ef1-97f9-4f5b-8875-3459e2566806) |
 
 ## What was observed on a clean machine
 

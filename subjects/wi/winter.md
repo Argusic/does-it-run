@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/winter
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.8 to 22.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 22.3 | 2 | 2 | [run](https://argusic.com/run/7579d63b-04ae-458d-ba34-b375c5fc2e5b) |
-| 2 | pass | 100 | 5 | 3.8 | 4 | 4 | [run](https://argusic.com/run/4e2a2daf-e1b6-45d3-a9f0-35a0d6cd1c20) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 22.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7579d63b-04ae-458d-ba34-b375c5fc2e5b) |
+| 2 | pass | 100 | 5 | 3.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4e2a2daf-e1b6-45d3-a9f0-35a0d6cd1c20) |
 
 ## What was observed on a clean machine
 

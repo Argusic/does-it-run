@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/context-attachment-manager
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.4 to 6.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 3.4 | 1 | 1 | [run](https://argusic.com/run/590f43e5-68f3-4077-a451-0f4c7c390951) |
-| 2 | pass with mocks | 92 | 9 | 6.4 | 1 | 1 | [run](https://argusic.com/run/322e7fe2-a739-4384-8239-ebb77ef1b5fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 13 | 3.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/590f43e5-68f3-4077-a451-0f4c7c390951) |
+| 2 | pass with mocks | 92 | 9 | 6.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/322e7fe2-a739-4384-8239-ebb77ef1b5fe) |
 
 ## What was observed on a clean machine
 

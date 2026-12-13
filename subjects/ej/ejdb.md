@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ejdb
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.1 to 0.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.1 | 0 | 0 | [run](https://argusic.com/run/6bc4e0da-9839-4190-b16c-1215ae519c3d) |
-| 2 | fail | 20 | n/a | 0.1 | 0 | 0 | [run](https://argusic.com/run/e102fa3d-5360-452b-a120-932ca2a08f02) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6bc4e0da-9839-4190-b16c-1215ae519c3d) |
+| 2 | fail | 20 | n/a | 0.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e102fa3d-5360-452b-a120-932ca2a08f02) |
 
 ## What was observed on a clean machine
 

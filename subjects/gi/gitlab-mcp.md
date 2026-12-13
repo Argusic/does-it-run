@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gitlab-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 22 to 75.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 20.1 | 22 | 1 | 1 | [run](https://argusic.com/run/846b26cf-def1-48e3-96b8-56c05c176de8) |
-| 2 | pass | 100 | 0.5 | 75.4 | 4 | 4 | [run](https://argusic.com/run/45e3247d-7bc9-4ad3-9baf-de8c67451d8b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 20.1 | 22 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/846b26cf-def1-48e3-96b8-56c05c176de8) |
+| 2 | pass | 100 | 0.5 | 75.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/45e3247d-7bc9-4ad3-9baf-de8c67451d8b) |
 
 ## What was observed on a clean machine
 

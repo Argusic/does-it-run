@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nassav
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 6.5 to 17 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 6.5 | 0 | 0 | [run](https://argusic.com/run/36fe792e-169b-42e9-aff0-0b2df0f56e21) |
-| 2 | pass with mocks | 92 | 18 | 17 | 7 | 7 | [run](https://argusic.com/run/441e9117-56fd-43ca-8121-867a88425b57) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 6.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/36fe792e-169b-42e9-aff0-0b2df0f56e21) |
+| 2 | pass with mocks | 92 | 18 | 17 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/441e9117-56fd-43ca-8121-867a88425b57) |
 
 ## What was observed on a clean machine
 

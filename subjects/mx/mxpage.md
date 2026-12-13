@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mxpage
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 10.6 to 28.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 43 | 28.2 | 4 | 4 | [run](https://argusic.com/run/8ab739f6-fa23-4156-b7b5-11c791860011) |
-| 2 | pass with mocks | 92 | 18 | 10.6 | 5 | 5 | [run](https://argusic.com/run/479bd921-c590-48e1-ae61-f17f64016cf9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 43 | 28.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8ab739f6-fa23-4156-b7b5-11c791860011) |
+| 2 | pass with mocks | 92 | 18 | 10.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/479bd921-c590-48e1-ae61-f17f64016cf9) |
 
 ## What was observed on a clean machine
 

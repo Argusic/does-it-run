@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/web-ui
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 16.2 to 37.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 80.57 | 3 | 16.2 | 7 | 3 | [run](https://argusic.com/run/c525a635-374e-4f88-b415-b6019e7c4ad0) |
-| 2 | pass | 100 | 6 | 37.4 | 3 | 3 | [run](https://argusic.com/run/72175228-4edc-4631-a3ac-b3a8b085eeae) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 80.57 | 3 | 16.2 | 7 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c525a635-374e-4f88-b415-b6019e7c4ad0) |
+| 2 | pass | 100 | 6 | 37.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/72175228-4edc-4631-a3ac-b3a8b085eeae) |
 
 ## What was observed on a clean machine
 

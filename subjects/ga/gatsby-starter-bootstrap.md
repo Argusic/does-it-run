@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gatsby-starter-bootstrap
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 20.1 to 21.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 21.3 | 4 | 4 | [run](https://argusic.com/run/7dae2de5-6dba-44e8-81d5-8937ba7254e1) |
-| 2 | fail | 20 | n/a | 20.1 | 0 | 0 | [run](https://argusic.com/run/887c8f2b-0469-410b-ad39-26452802f0c3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 21.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7dae2de5-6dba-44e8-81d5-8937ba7254e1) |
+| 2 | fail | 20 | n/a | 20.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/887c8f2b-0469-410b-ad39-26452802f0c3) |
 
 ## What was observed on a clean machine
 

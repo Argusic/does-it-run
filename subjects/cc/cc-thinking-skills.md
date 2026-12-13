@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cc-thinking-skills
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.8 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 5.8 | 2 | 2 | [run](https://argusic.com/run/7f38b63b-316e-4776-8e58-1e8983df39ff) |
-| 2 | fail | 20 | 3 | 3.8 | 3 | 3 | [run](https://argusic.com/run/b9253669-01bf-4c84-b081-44b790fa905c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 5.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7f38b63b-316e-4776-8e58-1e8983df39ff) |
+| 2 | fail | 20 | 3 | 3.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b9253669-01bf-4c84-b081-44b790fa905c) |
 
 ## What was observed on a clean machine
 

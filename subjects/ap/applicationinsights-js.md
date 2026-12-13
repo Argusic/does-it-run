@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/applicationinsights-js
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 34.1 to 58.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 52 | 58.3 | 3 | 3 | [run](https://argusic.com/run/1cbb04b2-080e-4857-a1d5-05ca5f4cc2e1) |
-| 2 | pass | 100 | 34 | 34.1 | 3 | 3 | [run](https://argusic.com/run/7b021375-bda1-43b7-a6a6-3871c905079f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 52 | 58.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1cbb04b2-080e-4857-a1d5-05ca5f4cc2e1) |
+| 2 | pass | 100 | 34 | 34.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7b021375-bda1-43b7-a6a6-3871c905079f) |
 
 ## What was observed on a clean machine
 

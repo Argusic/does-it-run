@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bux
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 3.8 to 3.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.05 | 3.9 | 1 | 1 | [run](https://argusic.com/run/465b369a-33cf-46d1-8dfb-d84c3a020838) |
-| 2 | fail | 80 | 5 | 3.8 | 2 | 2 | [run](https://argusic.com/run/5d263d07-8c3c-4421-85a2-c7c0d264135f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.05 | 3.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/465b369a-33cf-46d1-8dfb-d84c3a020838) |
+| 2 | fail | 80 | 5 | 3.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5d263d07-8c3c-4421-85a2-c7c0d264135f) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/huginn
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11 to 68.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 11 | 3 | 3 | [run](https://argusic.com/run/730f7920-64de-4d1e-a15d-6b237ca7f520) |
-| 2 | pass | 100 | 62 | 68.2 | 5 | 5 | [run](https://argusic.com/run/09245a9d-2540-40ad-ad39-c4de58c93667) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 27 | 11 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/730f7920-64de-4d1e-a15d-6b237ca7f520) |
+| 2 | pass | 100 | 62 | 68.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/09245a9d-2540-40ad-ad39-c4de58c93667) |
 
 ## What was observed on a clean machine
 

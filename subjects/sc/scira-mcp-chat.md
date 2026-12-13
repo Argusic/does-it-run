@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scira-mcp-chat
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.9 to 37.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 97.14 | 30 | 37.5 | 7 | 6 | [run](https://argusic.com/run/5e1843b2-6b0c-4fed-80d7-06946c296b72) |
-| 2 | pass with mocks | 92 | 2 | 3.9 | 1 | 1 | [run](https://argusic.com/run/09f0b657-6ca8-4941-a6df-455cb4de0d1c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 97.14 | 30 | 37.5 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/5e1843b2-6b0c-4fed-80d7-06946c296b72) |
+| 2 | pass with mocks | 92 | 2 | 3.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/09f0b657-6ca8-4941-a6df-455cb4de0d1c) |
 
 ## What was observed on a clean machine
 

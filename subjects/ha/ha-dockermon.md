@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ha-dockermon
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.3 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.3 | 8.1 | 3 | 3 | [run](https://argusic.com/run/7dff45c6-7bde-4e83-814a-bd53daf24223) |
-| 2 | pass with mocks | 92 | 0.5 | 7.3 | 1 | 1 | [run](https://argusic.com/run/9937c269-0a00-48f0-8dbd-379a3d8bb02f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.3 | 8.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7dff45c6-7bde-4e83-814a-bd53daf24223) |
+| 2 | pass with mocks | 92 | 0.5 | 7.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9937c269-0a00-48f0-8dbd-379a3d8bb02f) |
 
 ## What was observed on a clean machine
 

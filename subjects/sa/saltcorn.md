@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/saltcorn
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.4 to 44.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 29 | 44.5 | 4 | 4 | [run](https://argusic.com/run/49bcbfb5-77e3-4603-8970-4ccb36427624) |
-| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | [run](https://argusic.com/run/eb9663a5-8acd-4b79-ae0d-7cd1866ee237) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 29 | 44.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/49bcbfb5-77e3-4603-8970-4ccb36427624) |
+| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/eb9663a5-8acd-4b79-ae0d-7cd1866ee237) |
 
 ## What was observed on a clean machine
 

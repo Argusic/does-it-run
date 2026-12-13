@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/substrate
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 16.5 to 21.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 12 | 16.5 | 2 | 0 | [run](https://argusic.com/run/aeda57bb-da1c-4e9b-bda4-f3e56e453c28) |
-| 2 | pass with mocks | 92 | 8 | 21.6 | 3 | 3 | [run](https://argusic.com/run/830bb4d7-3b78-44d5-b1bd-9f79dde88fe3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 12 | 16.5 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/aeda57bb-da1c-4e9b-bda4-f3e56e453c28) |
+| 2 | pass with mocks | 92 | 8 | 21.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/830bb4d7-3b78-44d5-b1bd-9f79dde88fe3) |
 
 ## What was observed on a clean machine
 

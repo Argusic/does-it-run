@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vnpy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 7 | 4 | 4 | [run](https://argusic.com/run/dbae8635-8909-4fd4-ba59-fe1c97975c37) |
-| 2 | pass | 100 | 8 | 4.6 | 3 | 3 | [run](https://argusic.com/run/131d3180-ad5d-4a72-8917-60e3defed743) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.5 | 7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/dbae8635-8909-4fd4-ba59-fe1c97975c37) |
+| 2 | pass | 100 | 8 | 4.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/131d3180-ad5d-4a72-8917-60e3defed743) |
 
 ## What was observed on a clean machine
 

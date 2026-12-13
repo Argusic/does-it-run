@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vprox
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 2.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 2.8 | 0 | 0 | [run](https://argusic.com/run/25038e38-5cec-4e49-9d72-fa32cd598a28) |
-| 2 | pass | 100 | 2 | 1.8 | 0 | 0 | [run](https://argusic.com/run/0daf6805-8c4c-4b76-8a14-711d67680f1b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/25038e38-5cec-4e49-9d72-fa32cd598a28) |
+| 2 | pass | 100 | 2 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0daf6805-8c4c-4b76-8a14-711d67680f1b) |
 
 ## What was observed on a clean machine
 

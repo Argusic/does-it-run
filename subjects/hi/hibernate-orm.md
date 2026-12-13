@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hibernate-orm
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 24.4 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 24.4 | 3 | 3 | [run](https://argusic.com/run/e1751342-ca89-4ada-b1ce-2a8c605a3b8f) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/9a048509-a9b7-4bfb-bd9c-ecfabe5aa363) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 22 | 24.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e1751342-ca89-4ada-b1ce-2a8c605a3b8f) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9a048509-a9b7-4bfb-bd9c-ecfabe5aa363) |
 
 ## What was observed on a clean machine
 

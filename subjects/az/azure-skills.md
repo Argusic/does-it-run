@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/azure-skills
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.9 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 8 | 10 | 1 | 1 | [run](https://argusic.com/run/8d0b7090-dea2-4e72-81bb-a173e81ddeae) |
-| 2 | fail | 80 | 2 | 3.9 | 2 | 2 | [run](https://argusic.com/run/5a6e4c3b-1d9c-4579-ad6c-50031fe9c6ce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 8 | 10 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8d0b7090-dea2-4e72-81bb-a173e81ddeae) |
+| 2 | fail | 80 | 2 | 3.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5a6e4c3b-1d9c-4579-ad6c-50031fe9c6ce) |
 
 ## What was observed on a clean machine
 

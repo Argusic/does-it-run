@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mobilerun
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.1 to 45.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23.89 | 5.1 | 1 | 1 | [run](https://argusic.com/run/1dd1f181-825c-4da0-ab40-a2416ccb1f42) |
-| 2 | pass | 100 | 4.5 | 45.3 | 5 | 5 | [run](https://argusic.com/run/dd5b3fc6-bdb8-47d1-bdf4-76287f1c9bd1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 23.89 | 5.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1dd1f181-825c-4da0-ab40-a2416ccb1f42) |
+| 2 | pass | 100 | 4.5 | 45.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dd5b3fc6-bdb8-47d1-bdf4-76287f1c9bd1) |
 
 ## What was observed on a clean machine
 

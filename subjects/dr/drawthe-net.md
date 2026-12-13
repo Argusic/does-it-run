@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/drawthe-net
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.6 to 7.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 7.6 | 1 | 1 | [run](https://argusic.com/run/9e2c9107-b334-4442-894e-3792c66a281a) |
-| 2 | fail | 80 | 10 | 3.6 | 1 | 1 | [run](https://argusic.com/run/fe2ac4cb-4b28-4fc7-a68e-ab54a1b179c7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 7.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9e2c9107-b334-4442-894e-3792c66a281a) |
+| 2 | fail | 80 | 10 | 3.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fe2ac4cb-4b28-4fc7-a68e-ab54a1b179c7) |
 
 ## What was observed on a clean machine
 

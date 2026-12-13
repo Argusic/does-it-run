@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/opencli
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 16 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/54f48b3e-42bb-48e8-84b5-419934595c62) |
-| 2 | pass | 100 | 15.8 | 16 | 4 | 4 | [run](https://argusic.com/run/ec1f556b-63df-43c3-baee-256435a1c272) |
-| 3 | pass | 100 | 26 | 27.4 | 3 | 3 | [run](https://argusic.com/run/e9945e0f-4556-4a6e-bf1a-e07f713df514) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/54f48b3e-42bb-48e8-84b5-419934595c62) |
+| 2 | pass | 100 | 15.8 | 16 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ec1f556b-63df-43c3-baee-256435a1c272) |
+| 3 | pass | 100 | 26 | 27.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e9945e0f-4556-4a6e-bf1a-e07f713df514) |
 
 ## What was observed on a clean machine
 

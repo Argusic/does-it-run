@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tsdproxy
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.9 to 8.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 6.9 | 1 | 1 | [run](https://argusic.com/run/ce957cac-2718-43f1-86bd-0278b9b2ba96) |
-| 2 | pass with mocks | 92 | 8 | 8.4 | 5 | 5 | [run](https://argusic.com/run/2273bc20-0b00-4ab2-b795-f8eb1f50619e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 6.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ce957cac-2718-43f1-86bd-0278b9b2ba96) |
+| 2 | pass with mocks | 92 | 8 | 8.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2273bc20-0b00-4ab2-b795-f8eb1f50619e) |
 
 ## What was observed on a clean machine
 

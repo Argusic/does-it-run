@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/feign
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 32 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 10 | 87.1 | 3 | 3 | [run](https://argusic.com/run/4eb5f1e3-1705-4c99-ac6d-96e5ba18ab92) |
-| 2 | pass with mocks | 92 | 32 | 32 | 6 | 6 | [run](https://argusic.com/run/71e86a14-5d64-449c-8c29-7719ef402f8a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 10 | 87.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4eb5f1e3-1705-4c99-ac6d-96e5ba18ab92) |
+| 2 | pass with mocks | 92 | 32 | 32 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/71e86a14-5d64-449c-8c29-7719ef402f8a) |
 
 ## What was observed on a clean machine
 

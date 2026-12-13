@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/influxdb
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 72.8 to 85.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 85.6 | 0 | 0 | [run](https://argusic.com/run/b7a71490-3fe8-434d-819a-525529547bce) |
-| 2 | fail | 20 | n/a | 72.8 | 0 | 0 | [run](https://argusic.com/run/4badc5c4-3a8e-47c4-b73f-8e27ea1d12d7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 85.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b7a71490-3fe8-434d-819a-525529547bce) |
+| 2 | fail | 20 | n/a | 72.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4badc5c4-3a8e-47c4-b73f-8e27ea1d12d7) |
 
 ## What was observed on a clean machine
 

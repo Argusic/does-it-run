@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vue-quill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5 to 13.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 13.9 | 3 | 3 | [run](https://argusic.com/run/05fb5b2e-d0da-4535-b4d2-1599a642dc45) |
-| 2 | pass | 100 | 5 | 5 | 4 | 4 | [run](https://argusic.com/run/13fb470f-2f65-42b4-96ef-54968e79a9dc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 13.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/05fb5b2e-d0da-4535-b4d2-1599a642dc45) |
+| 2 | pass | 100 | 5 | 5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/13fb470f-2f65-42b4-96ef-54968e79a9dc) |
 
 ## What was observed on a clean machine
 

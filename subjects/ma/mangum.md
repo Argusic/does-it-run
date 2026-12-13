@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mangum
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 3 to 7.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 3 | 0 | 0 | [run](https://argusic.com/run/93edb198-aaf2-431a-a62d-da22d3e2ed3f) |
-| 2 | pass with mocks | 92 | 3 | 7.5 | 4 | 4 | [run](https://argusic.com/run/693789b1-088c-4d5a-9016-ba32c4c69118) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/93edb198-aaf2-431a-a62d-da22d3e2ed3f) |
+| 2 | pass with mocks | 92 | 3 | 7.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/693789b1-088c-4d5a-9016-ba32c4c69118) |
 
 ## What was observed on a clean machine
 

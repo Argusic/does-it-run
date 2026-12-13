@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/neobrutal-ui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 8.1 to 27.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 27.3 | 4 | 4 | [run](https://argusic.com/run/1e418527-c053-483a-9993-4116e05b971d) |
-| 1 | pass | 100 | 9.5 | 21.9 | 3 | 3 | [run](https://argusic.com/run/f59458d0-74c7-4873-8f6a-497c5c12a211) |
-| 2 | pass | 100 | 28 | 10.4 | 2 | 2 | [run](https://argusic.com/run/740966c2-76a6-4812-a1c0-4f63af477358) |
-| 3 | pass | 100 | 3 | 8.1 | 1 | 1 | [run](https://argusic.com/run/96412c3f-a1c2-4b70-9653-b7dbdb7c3c5a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 27 | 27.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1e418527-c053-483a-9993-4116e05b971d) |
+| 1 | pass | 100 | 9.5 | 21.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f59458d0-74c7-4873-8f6a-497c5c12a211) |
+| 2 | pass | 100 | 28 | 10.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/740966c2-76a6-4812-a1c0-4f63af477358) |
+| 3 | pass | 100 | 3 | 8.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/96412c3f-a1c2-4b70-9653-b7dbdb7c3c5a) |
 
 ## What was observed on a clean machine
 

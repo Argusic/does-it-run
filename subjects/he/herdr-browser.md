@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/herdr-browser
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 6.4 to 32.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 32.7 | 2 | 2 | [run](https://argusic.com/run/65d0ce1e-0659-4bd9-834b-0d85ba74e976) |
-| 2 | fail | 80 | 2 | 6.4 | 2 | 2 | [run](https://argusic.com/run/281536e8-7989-4aea-86b6-02711cb81db3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 32.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/65d0ce1e-0659-4bd9-834b-0d85ba74e976) |
+| 2 | fail | 80 | 2 | 6.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/281536e8-7989-4aea-86b6-02711cb81db3) |
 
 ## What was observed on a clean machine
 

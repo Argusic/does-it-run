@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rester
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 9.8 to 15.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 15.6 | 0 | 0 | [run](https://argusic.com/run/0a2851ac-2a50-42d0-8ce8-2e7375ae4413) |
-| 2 | pass | 90 | 10 | 9.8 | 4 | 2 | [run](https://argusic.com/run/b641e36f-587b-43b9-a4df-66a56d71bb0d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 15.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0a2851ac-2a50-42d0-8ce8-2e7375ae4413) |
+| 2 | pass | 90 | 10 | 9.8 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b641e36f-587b-43b9-a4df-66a56d71bb0d) |
 
 ## What was observed on a clean machine
 

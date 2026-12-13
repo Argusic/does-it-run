@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/db-gpt
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.1 to 16.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 16.6 | 4 | 4 | [run](https://argusic.com/run/a2a123bc-d71b-49ed-bf2f-a66cd4bc76c8) |
-| 2 | pass | 100 | 3.4 | 5.1 | 4 | 4 | [run](https://argusic.com/run/6ca43f80-eabd-467d-83fe-ada209cd584c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 16.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a2a123bc-d71b-49ed-bf2f-a66cd4bc76c8) |
+| 2 | pass | 100 | 3.4 | 5.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6ca43f80-eabd-467d-83fe-ada209cd584c) |
 
 ## What was observed on a clean machine
 

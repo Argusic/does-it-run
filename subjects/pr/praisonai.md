@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/praisonai
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 25.7 to 31.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 31.5 | 5 | 5 | [run](https://argusic.com/run/f697d13f-b28b-48f1-9bde-b9df0ce63721) |
-| 2 | pass | 100 | 30 | 25.7 | 5 | 5 | [run](https://argusic.com/run/cc31d33c-ab53-4b7e-b4b0-7ee08b222370) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 31.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f697d13f-b28b-48f1-9bde-b9df0ce63721) |
+| 2 | pass | 100 | 30 | 25.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/cc31d33c-ab53-4b7e-b4b0-7ee08b222370) |
 
 ## What was observed on a clean machine
 

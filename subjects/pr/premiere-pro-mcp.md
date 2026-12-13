@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/premiere-pro-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3 to 3.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 3.9 | 1 | 1 | [run](https://argusic.com/run/78d9ce66-76a5-4478-8f0f-3fa8bd2c4393) |
-| 2 | pass with mocks | 92 | 2 | 3 | 1 | 1 | [run](https://argusic.com/run/cd452523-17e4-4f65-bc04-3a1f276cb017) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 3.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/78d9ce66-76a5-4478-8f0f-3fa8bd2c4393) |
+| 2 | pass with mocks | 92 | 2 | 3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cd452523-17e4-4f65-bc04-3a1f276cb017) |
 
 ## What was observed on a clean machine
 

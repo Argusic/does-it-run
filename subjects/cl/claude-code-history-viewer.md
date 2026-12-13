@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-code-history-viewer
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 23 to 42.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 41 | 42.8 | 6 | 6 | [run](https://argusic.com/run/a56ecf99-b1c4-495a-a778-e3e91db3ab6b) |
-| 2 | pass | 100 | 22 | 23 | 4 | 4 | [run](https://argusic.com/run/5357977c-db69-417e-8681-0fd575fec3ca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 41 | 42.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/a56ecf99-b1c4-495a-a778-e3e91db3ab6b) |
+| 2 | pass | 100 | 22 | 23 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5357977c-db69-417e-8681-0fd575fec3ca) |
 
 ## What was observed on a clean machine
 

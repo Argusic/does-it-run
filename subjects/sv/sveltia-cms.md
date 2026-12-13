@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sveltia-cms
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.9 to 26 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 26 | 0 | 0 | [run](https://argusic.com/run/d2256c18-953b-4d86-9ceb-a73303322deb) |
-| 2 | pass | 100 | 9.5 | 11.9 | 0 | 0 | [run](https://argusic.com/run/ad18bf0d-6163-4618-b2c7-8aeccbea47ab) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 26 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d2256c18-953b-4d86-9ceb-a73303322deb) |
+| 2 | pass | 100 | 9.5 | 11.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ad18bf0d-6163-4618-b2c7-8aeccbea47ab) |
 
 ## What was observed on a clean machine
 

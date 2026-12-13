@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/pixijs
 - Worker type: cpu
 - Test depth: real run, run with mocked services, no run possible
 - Valid runs: 4; wall time 48 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 48 | 5 | 5 | [run](https://argusic.com/run/b71d3a0d-b65e-4ad9-8f8f-613bd26ab13c) |
-| 1 | pass with mocks | 92 | 0.7 | 60.2 | 6 | 6 | [run](https://argusic.com/run/c432bd4c-2b53-4af0-b0f2-0d1b45c7e44d) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/513d3933-fd95-4689-833d-a3cdaeead6f4) |
-| 3 | pass | 100 | 18 | 80.9 | 7 | 7 | [run](https://argusic.com/run/04f97292-ac07-4923-becb-9be23ec6fde5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 48 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b71d3a0d-b65e-4ad9-8f8f-613bd26ab13c) |
+| 1 | pass with mocks | 92 | 0.7 | 60.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c432bd4c-2b53-4af0-b0f2-0d1b45c7e44d) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/513d3933-fd95-4689-833d-a3cdaeead6f4) |
+| 3 | pass | 100 | 18 | 80.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/04f97292-ac07-4923-becb-9be23ec6fde5) |
 
 ## What was observed on a clean machine
 

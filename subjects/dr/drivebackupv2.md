@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/drivebackupv2
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 4.6 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 4.6 | 3 | 3 | [run](https://argusic.com/run/32798317-e39d-48a2-b69c-2d5c877ccb3f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 4.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/32798317-e39d-48a2-b69c-2d5c877ccb3f) |
 
 ## What was observed on a clean machine
 

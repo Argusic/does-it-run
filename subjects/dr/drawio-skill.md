@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/drawio-skill
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 5.8 to 14.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 14.6 | 1 | 1 | [run](https://argusic.com/run/15bdc678-5096-403c-9351-2d932050de25) |
-| 2 | pass | 100 | 0 | 10.3 | 1 | 1 | [run](https://argusic.com/run/7718f1ab-4997-47ea-9086-156d54cd1ca2) |
-| 3 | pass with mocks | 92 | 0 | 5.8 | 1 | 1 | [run](https://argusic.com/run/c5f1dc60-33c2-4cba-8277-046d41e8cd88) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 14.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/15bdc678-5096-403c-9351-2d932050de25) |
+| 2 | pass | 100 | 0 | 10.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7718f1ab-4997-47ea-9086-156d54cd1ca2) |
+| 3 | pass with mocks | 92 | 0 | 5.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c5f1dc60-33c2-4cba-8277-046d41e8cd88) |
 
 ## What was observed on a clean machine
 

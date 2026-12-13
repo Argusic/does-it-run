@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flowx
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 14.3 to 34.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 38 | 34.9 | 8 | 8 | [run](https://argusic.com/run/84ee9132-4ca3-4d5e-b4db-f9fd9c1c69d5) |
-| 2 | pass | 100 | 14 | 14.3 | 3 | 3 | [run](https://argusic.com/run/c255b1d1-48b3-4a4c-a4ab-4d111e2554ce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 38 | 34.9 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/84ee9132-4ca3-4d5e-b4db-f9fd9c1c69d5) |
+| 2 | pass | 100 | 14 | 14.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c255b1d1-48b3-4a4c-a4ab-4d111e2554ce) |
 
 ## What was observed on a clean machine
 

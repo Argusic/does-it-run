@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/quillman
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 11.1 to 11.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.14 | 11.1 | 3 | 3 | [run](https://argusic.com/run/12866e46-9a36-4473-af93-0de8d1a22f4b) |
-| 2 | fail | 20 | n/a | 11.9 | 0 | 0 | [run](https://argusic.com/run/e29deb4c-0711-467b-b245-c7affda6a7d3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.14 | 11.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/12866e46-9a36-4473-af93-0de8d1a22f4b) |
+| 2 | fail | 20 | n/a | 11.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e29deb4c-0711-467b-b245-c7affda6a7d3) |
 
 ## What was observed on a clean machine
 

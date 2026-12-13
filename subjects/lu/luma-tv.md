@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/luma-tv
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.4 to 4.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 95 | 12 | 4.9 | 4 | 3 | [run](https://argusic.com/run/6212ea27-eef8-4562-9543-f6f9109b324c) |
-| 2 | fail | 50 | 4 | 4.4 | 1 | 1 | [run](https://argusic.com/run/3e65a6c4-83a4-4623-acb5-d16fb71711eb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 95 | 12 | 4.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6212ea27-eef8-4562-9543-f6f9109b324c) |
+| 2 | fail | 50 | 4 | 4.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3e65a6c4-83a4-4623-acb5-d16fb71711eb) |
 
 ## What was observed on a clean machine
 

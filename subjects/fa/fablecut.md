@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fablecut
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.2 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 0 | 2.7 | 0 | 0 | [run](https://argusic.com/run/f68e7182-abb5-48b7-aa8e-16cd784f1d16) |
-| 2 | pass | 100 | 0 | 1.2 | 0 | 0 | [run](https://argusic.com/run/516df72f-1c64-4f3f-b64c-4e9a23d5fba0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 0 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f68e7182-abb5-48b7-aa8e-16cd784f1d16) |
+| 2 | pass | 100 | 0 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/516df72f-1c64-4f3f-b64c-4e9a23d5fba0) |
 
 ## What was observed on a clean machine
 

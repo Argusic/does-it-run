@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mypka
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 7 | 3 | 3 | [run](https://argusic.com/run/b50f932c-465d-4757-b379-1a74096fbbfa) |
-| 2 | pass | 100 | 3 | 4 | 3 | 3 | [run](https://argusic.com/run/1bde8bd8-db73-4cb6-b6b7-d4964df20403) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b50f932c-465d-4757-b379-1a74096fbbfa) |
+| 2 | pass | 100 | 3 | 4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1bde8bd8-db73-4cb6-b6b7-d4964df20403) |
 
 ## What was observed on a clean machine
 

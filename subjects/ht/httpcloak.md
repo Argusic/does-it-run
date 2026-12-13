@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/httpcloak
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 7 to 7.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 7.9 | 0 | 0 | [run](https://argusic.com/run/4607c01f-34c6-4be2-a6f4-63a095f2708c) |
-| 2 | pass | 100 | 1 | 7 | 2 | 2 | [run](https://argusic.com/run/11cafdf1-6374-4088-ae2d-fb83775a55fd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 7.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4607c01f-34c6-4be2-a6f4-63a095f2708c) |
+| 2 | pass | 100 | 1 | 7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/11cafdf1-6374-4088-ae2d-fb83775a55fd) |
 
 ## What was observed on a clean machine
 

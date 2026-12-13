@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/decap-cms
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 15.2 to 18 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 18 | 2 | 2 | [run](https://argusic.com/run/ff7bcca3-25be-4ccb-aeb5-36326ba3aec6) |
-| 2 | fail | 20 | n/a | 15.2 | 0 | 0 | [run](https://argusic.com/run/a042ccff-537d-4c6c-b82c-862657957deb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 18 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ff7bcca3-25be-4ccb-aeb5-36326ba3aec6) |
+| 2 | fail | 20 | n/a | 15.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a042ccff-537d-4c6c-b82c-862657957deb) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/oh-my-mermaid
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.2 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 1.2 | 0 | 0 | [run](https://argusic.com/run/2e11f143-dbec-4dca-a777-1d1e49a47469) |
-| 2 | pass | 100 | 0.5 | 2.7 | 1 | 1 | [run](https://argusic.com/run/4e1aac2f-91ce-4a5c-bdcf-ed4fc4dd89a4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2e11f143-dbec-4dca-a777-1d1e49a47469) |
+| 2 | pass | 100 | 0.5 | 2.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4e1aac2f-91ce-4a5c-bdcf-ed4fc4dd89a4) |
 
 ## What was observed on a clean machine
 

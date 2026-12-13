@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/soundcraft
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 26.8 to 60.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 60.7 | 0 | 0 | [run](https://argusic.com/run/555cd57f-3e19-4fb4-b98f-24d57479e085) |
-| 2 | pass | 100 | 24 | 26.8 | 4 | 4 | [run](https://argusic.com/run/28cebcff-6cca-47d8-8343-6d8b7241826d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 60.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/555cd57f-3e19-4fb4-b98f-24d57479e085) |
+| 2 | pass | 100 | 24 | 26.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/28cebcff-6cca-47d8-8343-6d8b7241826d) |
 
 ## What was observed on a clean machine
 

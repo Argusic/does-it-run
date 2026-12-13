@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/botium-speech-processing
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 4.9 to 5.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 5.9 | 5 | 5 | [run](https://argusic.com/run/2642be0c-0b2b-4052-98d1-f43f9b6a2ad2) |
-| 2 | fail | 20 | n/a | 4.9 | 0 | 0 | [run](https://argusic.com/run/43277492-83d4-4659-add2-96f2633816fc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 5.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2642be0c-0b2b-4052-98d1-f43f9b6a2ad2) |
+| 2 | fail | 20 | n/a | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/43277492-83d4-4659-add2-96f2633816fc) |
 
 ## What was observed on a clean machine
 

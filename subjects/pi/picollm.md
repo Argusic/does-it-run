@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/picollm
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 7.9 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 30 | 5 | 7.9 | 1 | 0 | [run](https://argusic.com/run/6d7722d4-545b-4ce8-bcd6-59631452731f) |
-| 2 | fail | 80 | 8 | 13.6 | 1 | 1 | [run](https://argusic.com/run/9a6e0d02-d3e8-46fc-a403-788d222cb910) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 30 | 5 | 7.9 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6d7722d4-545b-4ce8-bcd6-59631452731f) |
+| 2 | fail | 80 | 8 | 13.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9a6e0d02-d3e8-46fc-a403-788d222cb910) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/serviette
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 41.3 to 86 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.2 | 86 | 2 | 2 | [run](https://argusic.com/run/13ecb31e-bc7a-4de0-a080-6169b0fd5d78) |
-| 2 | fail | 30 | 2.5 | 41.3 | 1 | 0 | [run](https://argusic.com/run/e54b6368-2306-4a48-bfa9-9e9b14e9314b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.2 | 86 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/13ecb31e-bc7a-4de0-a080-6169b0fd5d78) |
+| 2 | fail | 30 | 2.5 | 41.3 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e54b6368-2306-4a48-bfa9-9e9b14e9314b) |
 
 ## What was observed on a clean machine
 

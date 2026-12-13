@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/harmonyos-ai-skill
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 2.9 to 9.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1 | 2.9 | 0 | 0 | [run](https://argusic.com/run/c553ec0a-a373-4995-982e-3915039a6e6c) |
-| 2 | fail | 80 | 1 | 9.9 | 0 | 0 | [run](https://argusic.com/run/6a9111a2-84a0-49ee-b723-8f3cebe9292d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c553ec0a-a373-4995-982e-3915039a6e6c) |
+| 2 | fail | 80 | 1 | 9.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6a9111a2-84a0-49ee-b723-8f3cebe9292d) |
 
 ## What was observed on a clean machine
 

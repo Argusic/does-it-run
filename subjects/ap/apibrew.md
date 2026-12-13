@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/apibrew
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 6.9 to 24.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9 | 24.2 | 4 | 4 | [run](https://argusic.com/run/92b28caf-9742-453a-92b3-3478a0dcc5c9) |
-| 2 | fail | 50 | 7 | 6.9 | 1 | 1 | [run](https://argusic.com/run/956e67ee-f3b5-48ef-bf39-48c986ae3fe3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 9 | 24.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/92b28caf-9742-453a-92b3-3478a0dcc5c9) |
+| 2 | fail | 50 | 7 | 6.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/956e67ee-f3b5-48ef-bf39-48c986ae3fe3) |
 
 ## What was observed on a clean machine
 

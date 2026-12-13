@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/matrixone
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 19.9 to 33.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 29 | 33.7 | 3 | 3 | [run](https://argusic.com/run/6421bdf3-652c-4b29-842f-d800bc71b2c4) |
-| 2 | pass | 100 | 19 | 19.9 | 4 | 4 | [run](https://argusic.com/run/2fbb40ed-dcf2-4448-a300-bbfbb1d87bb0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 29 | 33.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6421bdf3-652c-4b29-842f-d800bc71b2c4) |
+| 2 | pass | 100 | 19 | 19.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2fbb40ed-dcf2-4448-a300-bbfbb1d87bb0) |
 
 ## What was observed on a clean machine
 

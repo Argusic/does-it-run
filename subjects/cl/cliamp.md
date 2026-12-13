@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/cliamp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 7.5 to 10.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 8.2 | 3 | 3 | [run](https://argusic.com/run/707ce1fb-d8fa-4f8d-955c-e0d34be6d750) |
-| 2 | pass | 100 | 15 | 10.1 | 3 | 3 | [run](https://argusic.com/run/e15a920d-8df0-4645-a3d2-44e80617392d) |
-| 3 | pass | 100 | 12 | 7.5 | 3 | 3 | [run](https://argusic.com/run/664577e7-3dcd-4659-8c8f-70dfc1f3e5d7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 8.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/707ce1fb-d8fa-4f8d-955c-e0d34be6d750) |
+| 2 | pass | 100 | 15 | 10.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e15a920d-8df0-4645-a3d2-44e80617392d) |
+| 3 | pass | 100 | 12 | 7.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/664577e7-3dcd-4659-8c8f-70dfc1f3e5d7) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/geo-aeo-tracker
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.9 to 4.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.4 | 1 | 1 | [run](https://argusic.com/run/3ad7ab8f-55f2-473d-a8b0-e4bc2693a86f) |
-| 2 | pass | 100 | 17 | 3.9 | 2 | 2 | [run](https://argusic.com/run/3c4a4a15-91fa-4dc3-a4d0-6ee36021bf1f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3ad7ab8f-55f2-473d-a8b0-e4bc2693a86f) |
+| 2 | pass | 100 | 17 | 3.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3c4a4a15-91fa-4dc3-a4d0-6ee36021bf1f) |
 
 ## What was observed on a clean machine
 

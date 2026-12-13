@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/n8n-workflow-builder
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.5 to 26.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.5 | 4.5 | 1 | 1 | [run](https://argusic.com/run/9c08e909-ebf4-40c2-854d-7eb4d15f8b18) |
-| 2 | pass | 100 | 0.1 | 26.4 | 1 | 1 | [run](https://argusic.com/run/231bac25-d04f-41e4-9e50-93e103091541) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.5 | 4.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9c08e909-ebf4-40c2-854d-7eb4d15f8b18) |
+| 2 | pass | 100 | 0.1 | 26.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/231bac25-d04f-41e4-9e50-93e103091541) |
 
 ## What was observed on a clean machine
 

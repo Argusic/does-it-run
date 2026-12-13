@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mijia-desktop
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 9.1 to 15.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 15.1 | 3 | 3 | [run](https://argusic.com/run/b245a376-35bc-4a47-803d-c890e2ba8c68) |
-| 2 | pass | 100 | 10 | 9.1 | 4 | 4 | [run](https://argusic.com/run/c572ea23-831e-4ac5-99d2-426daa38035e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 13 | 15.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b245a376-35bc-4a47-803d-c890e2ba8c68) |
+| 2 | pass | 100 | 10 | 9.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c572ea23-831e-4ac5-99d2-426daa38035e) |
 
 ## What was observed on a clean machine
 

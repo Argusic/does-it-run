@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/neuron-ai
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 10.7 to 33.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 10.7 | 0 | 0 | [run](https://argusic.com/run/4f5a1942-044b-4b14-b763-a233616ff71c) |
-| 2 | pass | 97.14 | 15 | 33.3 | 7 | 6 | [run](https://argusic.com/run/109af3f9-1e41-47e9-82e2-633ac1ae15cd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 10.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4f5a1942-044b-4b14-b763-a233616ff71c) |
+| 2 | pass | 97.14 | 15 | 33.3 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/109af3f9-1e41-47e9-82e2-633ac1ae15cd) |
 
 ## What was observed on a clean machine
 

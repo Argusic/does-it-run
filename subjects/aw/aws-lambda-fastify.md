@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aws-lambda-fastify
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 4 | 2 | 2 | [run](https://argusic.com/run/2424101c-c8f3-47d7-babd-12dd3833befa) |
-| 2 | pass | 100 | 0.2 | 10 | 2 | 2 | [run](https://argusic.com/run/bde06f95-0b6e-4d6f-b460-33d02b2669e0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2424101c-c8f3-47d7-babd-12dd3833befa) |
+| 2 | pass | 100 | 0.2 | 10 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bde06f95-0b6e-4d6f-b460-33d02b2669e0) |
 
 ## What was observed on a clean machine
 

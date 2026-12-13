@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/odevio-cli
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 12.5 to 43.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 42 | 43.3 | 8 | 8 | [run](https://argusic.com/run/8c5ef56f-35aa-404f-b181-d9f2f3c7c3a8) |
-| 2 | fail | 20 | n/a | 12.5 | 0 | 0 | [run](https://argusic.com/run/1a6dd201-e083-4536-ad51-f4efa6611dab) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 42 | 43.3 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/8c5ef56f-35aa-404f-b181-d9f2f3c7c3a8) |
+| 2 | fail | 20 | n/a | 12.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1a6dd201-e083-4536-ad51-f4efa6611dab) |
 
 ## What was observed on a clean machine
 

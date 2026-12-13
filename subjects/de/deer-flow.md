@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deer-flow
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 61.7 to 62.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 61.7 | 4 | 4 | [run](https://argusic.com/run/686691bf-5329-43e0-a397-8cc36eef8ee4) |
-| 2 | pass | 100 | 2 | 62.3 | 5 | 5 | [run](https://argusic.com/run/60ff7aff-a589-4680-87a0-44268347d598) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 61.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/686691bf-5329-43e0-a397-8cc36eef8ee4) |
+| 2 | pass | 100 | 2 | 62.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/60ff7aff-a589-4680-87a0-44268347d598) |
 
 ## What was observed on a clean machine
 

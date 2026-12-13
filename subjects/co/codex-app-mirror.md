@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codex-app-mirror
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 16.5 to 27 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12.5 | 27 | 6 | 6 | [run](https://argusic.com/run/f3f7d678-1388-4a4d-8855-f78162c5cd93) |
-| 2 | pass with mocks | 92 | 4.5 | 16.5 | 7 | 7 | [run](https://argusic.com/run/4c30f680-dae2-42ae-9b0b-4d3c96f46574) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12.5 | 27 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/f3f7d678-1388-4a4d-8855-f78162c5cd93) |
+| 2 | pass with mocks | 92 | 4.5 | 16.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/4c30f680-dae2-42ae-9b0b-4d3c96f46574) |
 
 ## What was observed on a clean machine
 

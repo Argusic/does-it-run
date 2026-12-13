@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lcu
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.1 to 11.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 44 | 7.1 | 2 | 2 | [run](https://argusic.com/run/0cae5d53-24d4-46f6-8896-2e4388ba6346) |
-| 2 | pass with mocks | 92 | 7.5 | 11.4 | 3 | 3 | [run](https://argusic.com/run/8c857cb6-bdbc-4873-bc79-079e4ae6ba9b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 44 | 7.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0cae5d53-24d4-46f6-8896-2e4388ba6346) |
+| 2 | pass with mocks | 92 | 7.5 | 11.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8c857cb6-bdbc-4873-bc79-079e4ae6ba9b) |
 
 ## What was observed on a clean machine
 

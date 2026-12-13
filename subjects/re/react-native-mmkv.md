@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-native-mmkv
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.7 to 4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4 | 4 | 1 | 1 | [run](https://argusic.com/run/d3b7f2e9-7e3e-4dc4-ac90-97dbf2f259ca) |
-| 2 | pass | 100 | 0.12 | 2.7 | 0 | 0 | [run](https://argusic.com/run/cd6c1932-4053-450c-a0b8-bfac795d0828) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4 | 4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d3b7f2e9-7e3e-4dc4-ac90-97dbf2f259ca) |
+| 2 | pass | 100 | 0.12 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cd6c1932-4053-450c-a0b8-bfac795d0828) |
 
 ## What was observed on a clean machine
 

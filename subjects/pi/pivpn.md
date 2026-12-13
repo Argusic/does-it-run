@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pivpn
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 16 to 24.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 16 | 16 | 1 | 1 | [run](https://argusic.com/run/be783be6-0025-4575-91b0-fae26a2898c4) |
-| 2 | fail | 15 | 0 | 24.1 | 4 | 3 | [run](https://argusic.com/run/b817fb97-7b32-4e7f-8494-f35bedb8c7d9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 16 | 16 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/be783be6-0025-4575-91b0-fae26a2898c4) |
+| 2 | fail | 15 | 0 | 24.1 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b817fb97-7b32-4e7f-8494-f35bedb8c7d9) |
 
 ## What was observed on a clean machine
 

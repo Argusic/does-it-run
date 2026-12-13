@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/osiris
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.2 to 75.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 8.2 | 2 | 2 | [run](https://argusic.com/run/482f15b8-0b5a-4854-b643-e769db7b8b62) |
-| 2 | pass | 100 | 31 | 75.9 | 3 | 3 | [run](https://argusic.com/run/2a9facd2-fff2-4f36-8ba0-7c35e2f2b230) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 8.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/482f15b8-0b5a-4854-b643-e769db7b8b62) |
+| 2 | pass | 100 | 31 | 75.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2a9facd2-fff2-4f36-8ba0-7c35e2f2b230) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kadath
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.2 to 4.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.4 | 4.2 | 0 | 0 | [run](https://argusic.com/run/3b65f5cf-5224-4d99-a89e-56d1a31b3c0a) |
-| 2 | pass with mocks | 92 | 2 | 4.3 | 1 | 1 | [run](https://argusic.com/run/c73bb38b-0b9c-48c1-94c7-e6bea8f8f482) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.4 | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3b65f5cf-5224-4d99-a89e-56d1a31b3c0a) |
+| 2 | pass with mocks | 92 | 2 | 4.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c73bb38b-0b9c-48c1-94c7-e6bea8f8f482) |
 
 ## What was observed on a clean machine
 

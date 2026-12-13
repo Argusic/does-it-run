@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/better-deepseek
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 4.3 to 27.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 85.33 | 10 | 27.8 | 3 | 2 | [run](https://argusic.com/run/3301fdf0-94a6-44bc-af4c-df678ef68474) |
-| 2 | fail | 20 | n/a | 4.3 | 0 | 0 | [run](https://argusic.com/run/c9400a6e-70ed-4c3b-bee6-42373137dba3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 85.33 | 10 | 27.8 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3301fdf0-94a6-44bc-af4c-df678ef68474) |
+| 2 | fail | 20 | n/a | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c9400a6e-70ed-4c3b-bee6-42373137dba3) |
 
 ## What was observed on a clean machine
 

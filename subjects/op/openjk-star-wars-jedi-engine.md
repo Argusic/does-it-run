@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openjk-star-wars-jedi-engin
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 14.7 to 14.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 14.8 | 5 | 5 | [run](https://argusic.com/run/6ae44206-65b5-4ab4-b014-917da08ef223) |
-| 2 | pass | 100 | 14 | 14.7 | 7 | 7 | [run](https://argusic.com/run/dd3a3a73-b4b2-4957-92f7-515f69ca326a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 14.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6ae44206-65b5-4ab4-b014-917da08ef223) |
+| 2 | pass | 100 | 14 | 14.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/dd3a3a73-b4b2-4957-92f7-515f69ca326a) |
 
 ## What was observed on a clean machine
 

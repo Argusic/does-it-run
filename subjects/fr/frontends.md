@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/frontends
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | n/a | 10 | 2 | 2 | [run](https://argusic.com/run/971f2237-7316-4f10-b79c-e1126014bbee) |
-| 2 | pass | 100 | 9 | 4.6 | 1 | 1 | [run](https://argusic.com/run/6090c074-64b9-4b78-8098-cdc4ef70aa63) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | n/a | 10 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/971f2237-7316-4f10-b79c-e1126014bbee) |
+| 2 | pass | 100 | 9 | 4.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6090c074-64b9-4b78-8098-cdc4ef70aa63) |
 
 ## What was observed on a clean machine
 

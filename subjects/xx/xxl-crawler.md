@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xxl-crawler
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.6 to 12.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 91.43 | 12 | 12.6 | 7 | 4 | [run](https://argusic.com/run/6c0c5d2e-3fbf-4d55-ab9d-e8a9b872c829) |
-| 2 | pass | 100 | 16 | 7.6 | 2 | 2 | [run](https://argusic.com/run/755d611e-fc6c-4e39-91d3-399c7edbb8f4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 91.43 | 12 | 12.6 | 7 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6c0c5d2e-3fbf-4d55-ab9d-e8a9b872c829) |
+| 2 | pass | 100 | 16 | 7.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/755d611e-fc6c-4e39-91d3-399c7edbb8f4) |
 
 ## What was observed on a clean machine
 

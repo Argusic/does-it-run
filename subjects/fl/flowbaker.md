@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/flowbaker
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 4.2 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 4.2 to 8.9 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 4.2 | 2 | 2 | [run](https://argusic.com/run/cd84ad7d-cb80-4d5d-89da-ced5c1836163) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.5 | 4.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cd84ad7d-cb80-4d5d-89da-ced5c1836163) |
+| 2 | pass | 100 | 5 | 8.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b8e665ed-e42b-4abd-8fab-e99caf5173be) |
 
 ## What was observed on a clean machine
 

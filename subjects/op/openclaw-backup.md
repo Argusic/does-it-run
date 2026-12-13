@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openclaw-backup
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.1 to 7.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 7.1 | 1 | 1 | [run](https://argusic.com/run/f411bdd3-5948-47af-a8ce-a13451ec362a) |
-| 2 | pass | 100 | 4 | 5.1 | 1 | 1 | [run](https://argusic.com/run/e250cf8f-b436-471a-b597-65a1cb696c84) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 7.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f411bdd3-5948-47af-a8ce-a13451ec362a) |
+| 2 | pass | 100 | 4 | 5.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e250cf8f-b436-471a-b597-65a1cb696c84) |
 
 ## What was observed on a clean machine
 

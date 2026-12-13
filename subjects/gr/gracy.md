@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gracy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.9 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 7 | 1 | 1 | [run](https://argusic.com/run/58a4b24d-0f3e-4745-abf9-ac09b85c951b) |
-| 2 | pass | 100 | 12 | 4.9 | 2 | 2 | [run](https://argusic.com/run/637ac4c0-70e7-42d6-a2d4-4cfc4f0d1f9d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/58a4b24d-0f3e-4745-abf9-ac09b85c951b) |
+| 2 | pass | 100 | 12 | 4.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/637ac4c0-70e7-42d6-a2d4-4cfc4f0d1f9d) |
 
 ## What was observed on a clean machine
 

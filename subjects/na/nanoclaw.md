@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nanoclaw
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 9.9 to 50.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 9.9 | 4 | 4 | [run](https://argusic.com/run/d05f4245-cb0f-48fa-b07e-de35afc0e557) |
-| 2 | pass with mocks | 92 | 51 | 50.9 | 3 | 3 | [run](https://argusic.com/run/ee797e04-31ac-4e9a-9c3d-7d685852eb8b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9 | 9.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d05f4245-cb0f-48fa-b07e-de35afc0e557) |
+| 2 | pass with mocks | 92 | 51 | 50.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ee797e04-31ac-4e9a-9c3d-7d685852eb8b) |
 
 ## What was observed on a clean machine
 

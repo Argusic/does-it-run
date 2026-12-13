@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wordcraft
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 38.3 to 71.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 68 | 71.7 | 1 | 1 | [run](https://argusic.com/run/e04ea0af-98f0-43b9-9011-969345088d4c) |
-| 2 | pass | 96.67 | 9 | 38.3 | 6 | 5 | [run](https://argusic.com/run/59222233-9530-4a70-a094-245e19329d43) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 68 | 71.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e04ea0af-98f0-43b9-9011-969345088d4c) |
+| 2 | pass | 96.67 | 9 | 38.3 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/59222233-9530-4a70-a094-245e19329d43) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mongo-go-driver
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.4 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6.5 | 6.4 | 3 | 3 | [run](https://argusic.com/run/b8562621-4362-439a-83c5-7a4538a86ceb) |
-| 2 | pass with mocks | 92 | 3 | 7 | 3 | 3 | [run](https://argusic.com/run/11f1e3cc-b716-4ed9-80c5-269b10869a22) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6.5 | 6.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b8562621-4362-439a-83c5-7a4538a86ceb) |
+| 2 | pass with mocks | 92 | 3 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/11f1e3cc-b716-4ed9-80c5-269b10869a22) |
 
 ## What was observed on a clean machine
 

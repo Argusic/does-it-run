@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vynchronize
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 3.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3.5 | 1 | 1 | [run](https://argusic.com/run/032b741b-000c-4021-b4f9-0c2bf236c5f5) |
-| 2 | pass | 100 | 1 | 1.8 | 1 | 1 | [run](https://argusic.com/run/79b18b41-5417-499a-98ff-d12dbb626a06) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 3.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/032b741b-000c-4021-b4f9-0c2bf236c5f5) |
+| 2 | pass | 100 | 1 | 1.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/79b18b41-5417-499a-98ff-d12dbb626a06) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/serverless-express
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.3 to 2.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 8 | 2.3 | 2 | 1 | [run](https://argusic.com/run/18cbf479-efe6-44c7-8f78-04737b6da68f) |
-| 2 | pass | 100 | 0.5 | 2.6 | 1 | 1 | [run](https://argusic.com/run/9e6a2d28-381e-4816-90f1-513bf7814b5c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 8 | 2.3 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/18cbf479-efe6-44c7-8f78-04737b6da68f) |
+| 2 | pass | 100 | 0.5 | 2.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9e6a2d28-381e-4816-90f1-513bf7814b5c) |
 
 ## What was observed on a clean machine
 

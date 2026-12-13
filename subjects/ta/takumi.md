@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/takumi
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 30.6 to 43.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 35 | 43.9 | 3 | 3 | [run](https://argusic.com/run/bc0bbe52-1566-4e74-81a6-64ef2e86f025) |
-| 1 | pass | 100 | 18 | 34.9 | 3 | 3 | [run](https://argusic.com/run/e669c8c8-65f9-4997-8577-2e6e7c7ab14a) |
-| 2 | pass | 100 | 17.2 | 30.6 | 1 | 1 | [run](https://argusic.com/run/e07b156e-4ac7-475f-9789-dcf8e94b460c) |
-| 3 | pass | 100 | 39 | 42.9 | 3 | 3 | [run](https://argusic.com/run/47768346-17cf-430a-9ba3-f2578c7d3fcb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 35 | 43.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bc0bbe52-1566-4e74-81a6-64ef2e86f025) |
+| 1 | pass | 100 | 18 | 34.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e669c8c8-65f9-4997-8577-2e6e7c7ab14a) |
+| 2 | pass | 100 | 17.2 | 30.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e07b156e-4ac7-475f-9789-dcf8e94b460c) |
+| 3 | pass | 100 | 39 | 42.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/47768346-17cf-430a-9ba3-f2578c7d3fcb) |
 
 ## What was observed on a clean machine
 

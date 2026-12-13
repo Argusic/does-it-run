@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gh-skyline
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.8 to 18.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14 | 18.7 | 4 | 4 | [run](https://argusic.com/run/3eb93747-8643-4320-82c3-41e66a7c4996) |
-| 2 | pass with mocks | 92 | 4 | 3.8 | 2 | 2 | [run](https://argusic.com/run/ad8ff281-0aab-4ec6-9a05-79d3b39625fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 14 | 18.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3eb93747-8643-4320-82c3-41e66a7c4996) |
+| 2 | pass with mocks | 92 | 4 | 3.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ad8ff281-0aab-4ec6-9a05-79d3b39625fe) |
 
 ## What was observed on a clean machine
 

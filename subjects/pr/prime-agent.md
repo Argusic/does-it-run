@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/prime-agent
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 55.4 to 64.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 55.4 | 5 | 5 | [run](https://argusic.com/run/94b14b72-2fb5-4d17-ae75-0efc22cb5481) |
-| 2 | pass | 100 | 18 | 64.9 | 7 | 7 | [run](https://argusic.com/run/4553a224-a4a5-45d3-b5ff-568dc2bd42fd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 55.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/94b14b72-2fb5-4d17-ae75-0efc22cb5481) |
+| 2 | pass | 100 | 18 | 64.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/4553a224-a4a5-45d3-b5ff-568dc2bd42fd) |
 
 ## What was observed on a clean machine
 

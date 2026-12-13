@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bubble-card
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.8 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/33342ed8-7541-496b-a2de-c27ba9e224ea) |
-| 2 | fail | 20 | n/a | 0.8 | 0 | 0 | [run](https://argusic.com/run/ebd263a5-12d0-4a22-aa30-ddd1281e23d3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/33342ed8-7541-496b-a2de-c27ba9e224ea) |
+| 2 | fail | 20 | n/a | 0.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ebd263a5-12d0-4a22-aa30-ddd1281e23d3) |
 
 ## What was observed on a clean machine
 

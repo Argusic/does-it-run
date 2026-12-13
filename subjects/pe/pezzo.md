@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pezzo
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 19.6 to 19.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 19.7 | 2 | 2 | [run](https://argusic.com/run/d12c3437-f075-4d73-a83e-a28b9a3abaef) |
-| 2 | pass | 100 | 19 | 19.6 | 0 | 0 | [run](https://argusic.com/run/5be51526-8f85-4d86-ad96-a527b01d6ffa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 19.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d12c3437-f075-4d73-a83e-a28b9a3abaef) |
+| 2 | pass | 100 | 19 | 19.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5be51526-8f85-4d86-ad96-a527b01d6ffa) |
 
 ## What was observed on a clean machine
 

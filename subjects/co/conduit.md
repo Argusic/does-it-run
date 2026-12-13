@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/conduit
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 9.5 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 10 | 5 | 5 | [run](https://argusic.com/run/ab01bd14-5c63-4cec-ace4-d787a9224dd7) |
-| 2 | fail | 50 | 8 | 9.5 | 4 | 4 | [run](https://argusic.com/run/af3962af-dcf2-4451-8010-db02409fe684) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 10 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ab01bd14-5c63-4cec-ace4-d787a9224dd7) |
+| 2 | fail | 50 | 8 | 9.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/af3962af-dcf2-4451-8010-db02409fe684) |
 
 ## What was observed on a clean machine
 

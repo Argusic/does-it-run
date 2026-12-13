@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/uilayouts
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 4; wall time 15.6 to 31.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.33 | 18.6 | 3 | 3 | [run](https://argusic.com/run/a7b0005b-acf1-4392-9d17-bd8a4fc4f1a2) |
-| 1 | fail | 80 | 1.2 | 15.6 | 3 | 3 | [run](https://argusic.com/run/b59c6cfd-3baa-4e63-b2de-e86a2cf87df1) |
-| 2 | pass | 100 | 25 | 23.8 | 4 | 4 | [run](https://argusic.com/run/b1ea74bc-be86-4bfe-ae82-312799a8b609) |
-| 3 | pass | 100 | 14 | 31.7 | 4 | 4 | [run](https://argusic.com/run/70596ab8-c4c5-4621-80f2-787f72d5b2f7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.33 | 18.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a7b0005b-acf1-4392-9d17-bd8a4fc4f1a2) |
+| 1 | fail | 80 | 1.2 | 15.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b59c6cfd-3baa-4e63-b2de-e86a2cf87df1) |
+| 2 | pass | 100 | 25 | 23.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b1ea74bc-be86-4bfe-ae82-312799a8b609) |
+| 3 | pass | 100 | 14 | 31.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/70596ab8-c4c5-4621-80f2-787f72d5b2f7) |
 
 ## What was observed on a clean machine
 

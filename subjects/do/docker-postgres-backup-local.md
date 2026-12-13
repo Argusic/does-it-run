@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/docker-postgres-backup-loca
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4 to 6.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 6.2 | 0 | 0 | [run](https://argusic.com/run/caedb719-4fc6-43a0-afae-a2646685ec8a) |
-| 2 | pass | 100 | 4 | 4 | 2 | 2 | [run](https://argusic.com/run/26a8f9dd-a568-4dc6-a2cc-cbb4df7b5a0a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 6.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/caedb719-4fc6-43a0-afae-a2646685ec8a) |
+| 2 | pass | 100 | 4 | 4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/26a8f9dd-a568-4dc6-a2cc-cbb4df7b5a0a) |
 
 ## What was observed on a clean machine
 

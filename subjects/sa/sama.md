@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sama
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 9.2 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 6 | 9.2 | 3 | 3 | [run](https://argusic.com/run/81dd47f6-c6ee-41dd-8ee4-8b4b2aaad0da) |
-| 2 | pass with mocks | 92 | 12 | 12.3 | 5 | 5 | [run](https://argusic.com/run/4dd5e131-0c35-4fdf-97e1-f6124b20b9cc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 6 | 9.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/81dd47f6-c6ee-41dd-8ee4-8b4b2aaad0da) |
+| 2 | pass with mocks | 92 | 12 | 12.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/4dd5e131-0c35-4fdf-97e1-f6124b20b9cc) |
 
 ## What was observed on a clean machine
 

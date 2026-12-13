@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opentag
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.3 to 26.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 26.9 | 4 | 4 | [run](https://argusic.com/run/211aaf19-6687-41c6-83ad-b1b9c6773376) |
-| 2 | pass | 100 | 4 | 5.3 | 1 | 1 | [run](https://argusic.com/run/139846f8-af06-43aa-810b-279da3fdb1cd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10 | 26.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/211aaf19-6687-41c6-83ad-b1b9c6773376) |
+| 2 | pass | 100 | 4 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/139846f8-af06-43aa-810b-279da3fdb1cd) |
 
 ## What was observed on a clean machine
 

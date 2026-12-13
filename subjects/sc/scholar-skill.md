@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scholar-skill
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 1.8 to 1.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1.5 | 1.8 | 3 | 3 | [run](https://argusic.com/run/68324081-b2f5-4306-afb3-13063dc5379b) |
-| 2 | pass with mocks | 92 | 2 | 1.8 | 2 | 2 | [run](https://argusic.com/run/9fa5828f-a717-4e84-a074-f91b3382c32f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1.5 | 1.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/68324081-b2f5-4306-afb3-13063dc5379b) |
+| 2 | pass with mocks | 92 | 2 | 1.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9fa5828f-a717-4e84-a074-f91b3382c32f) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deepseek-harness-desktop
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 22.3 to 49.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96.67 | 12 | 49.7 | 6 | 5 | [run](https://argusic.com/run/0d6fd8ea-db1a-402e-b597-ada16a9b5d38) |
-| 2 | pass | 100 | 5 | 22.3 | 5 | 5 | [run](https://argusic.com/run/fdc43c1d-0986-4cc2-87a5-b9b71dede38b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96.67 | 12 | 49.7 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0d6fd8ea-db1a-402e-b597-ada16a9b5d38) |
+| 2 | pass | 100 | 5 | 22.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/fdc43c1d-0986-4cc2-87a5-b9b71dede38b) |
 
 ## What was observed on a clean machine
 

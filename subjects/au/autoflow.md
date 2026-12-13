@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/autoflow
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 24.4 to 29.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 30 | 3 | 24.4 | 4 | 0 | [run](https://argusic.com/run/c176f961-b33a-4df1-93d7-3ff385ad68b5) |
-| 2 | fail | 20 | n/a | 29.5 | 0 | 0 | [run](https://argusic.com/run/7fdcec64-1ef5-4f5b-82cb-7bd6085f2baf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 30 | 3 | 24.4 | 4 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c176f961-b33a-4df1-93d7-3ff385ad68b5) |
+| 2 | fail | 20 | n/a | 29.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7fdcec64-1ef5-4f5b-82cb-7bd6085f2baf) |
 
 ## What was observed on a clean machine
 

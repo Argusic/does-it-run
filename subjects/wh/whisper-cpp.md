@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/whisper-cpp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.8 to 5.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 5.2 | 0 | 0 | [run](https://argusic.com/run/90bfdd5d-7133-4946-87f6-05944edf386b) |
-| 2 | pass | 96 | 3 | 4.8 | 5 | 4 | [run](https://argusic.com/run/9f5d4721-10de-43b3-a88c-2c87ae256823) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/90bfdd5d-7133-4946-87f6-05944edf386b) |
+| 2 | pass | 96 | 3 | 4.8 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9f5d4721-10de-43b3-a88c-2c87ae256823) |
 
 ## What was observed on a clean machine
 

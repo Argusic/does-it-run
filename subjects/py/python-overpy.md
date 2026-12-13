@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/python-overpy
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.3 to 1.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 1.3 | 1 | 1 | [run](https://argusic.com/run/909a4f5c-4a6c-4cd4-8ec1-b261a60bfcb6) |
-| 2 | pass with mocks | 92 | 2 | 1.8 | 1 | 1 | [run](https://argusic.com/run/03924398-33c0-43b3-8dd7-30877b89d9bc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 1.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/909a4f5c-4a6c-4cd4-8ec1-b261a60bfcb6) |
+| 2 | pass with mocks | 92 | 2 | 1.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/03924398-33c0-43b3-8dd7-30877b89d9bc) |
 
 ## What was observed on a clean machine
 

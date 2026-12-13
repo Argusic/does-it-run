@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dockside
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 13.5 to 17.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 13.5 | 4 | 4 | [run](https://argusic.com/run/35752eac-e165-45b8-9259-655118270753) |
-| 2 | pass with mocks | 92 | 48 | 17.7 | 3 | 3 | [run](https://argusic.com/run/45a75a1b-ab9f-4b66-9199-27df6829c01a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 13 | 13.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/35752eac-e165-45b8-9259-655118270753) |
+| 2 | pass with mocks | 92 | 48 | 17.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/45a75a1b-ab9f-4b66-9199-27df6829c01a) |
 
 ## What was observed on a clean machine
 

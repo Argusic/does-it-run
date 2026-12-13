@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bloom
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.4 to 3.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3.5 | 3.4 | 3 | 3 | [run](https://argusic.com/run/e690a0b3-584f-4e68-97f3-3590a118b519) |
-| 2 | pass with mocks | 92 | 6 | 2.4 | 2 | 2 | [run](https://argusic.com/run/845f6135-5ae2-4c59-9309-ad8b7b0a4a45) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3.5 | 3.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e690a0b3-584f-4e68-97f3-3590a118b519) |
+| 2 | pass with mocks | 92 | 6 | 2.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/845f6135-5ae2-4c59-9309-ad8b7b0a4a45) |
 
 ## What was observed on a clean machine
 

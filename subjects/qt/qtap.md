@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qtap
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.6 to 13.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 13.7 | 4 | 4 | [run](https://argusic.com/run/612642e9-1cb5-4e88-8901-b626e9d47fdb) |
-| 2 | pass with mocks | 92 | 2.3 | 5.6 | 3 | 3 | [run](https://argusic.com/run/f213205e-447f-48aa-b00b-0c58a18d7e49) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 13.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/612642e9-1cb5-4e88-8901-b626e9d47fdb) |
+| 2 | pass with mocks | 92 | 2.3 | 5.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f213205e-447f-48aa-b00b-0c58a18d7e49) |
 
 ## What was observed on a clean machine
 

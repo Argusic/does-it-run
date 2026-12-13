@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openchoreo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 44.4 to 69 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 38 | 44.4 | 4 | 4 | [run](https://argusic.com/run/23985225-8f26-4c28-917c-dc6ed12c927c) |
-| 2 | pass | 100 | 0 | 69 | 4 | 4 | [run](https://argusic.com/run/60ca90a8-6a54-4c22-88f9-07fb5c8a63b0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 38 | 44.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/23985225-8f26-4c28-917c-dc6ed12c927c) |
+| 2 | pass | 100 | 0 | 69 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/60ca90a8-6a54-4c22-88f9-07fb5c8a63b0) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nanzi-ai-agent-platform
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 28.2 to 34.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 30 | 35 | 28.2 | 4 | 0 | [run](https://argusic.com/run/bb38a7cf-f68c-4d5e-bc6b-8ea9bd7e767d) |
-| 2 | pass with mocks | 92 | 4.5 | 34.9 | 3 | 3 | [run](https://argusic.com/run/0bff4bdd-538f-43c3-94df-32d4cb0073fd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 30 | 35 | 28.2 | 4 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bb38a7cf-f68c-4d5e-bc6b-8ea9bd7e767d) |
+| 2 | pass with mocks | 92 | 4.5 | 34.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0bff4bdd-538f-43c3-94df-32d4cb0073fd) |
 
 ## What was observed on a clean machine
 

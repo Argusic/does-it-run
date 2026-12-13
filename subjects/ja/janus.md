@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/janus
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.1 to 1.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 1.4 | 1 | 1 | [run](https://argusic.com/run/a143ae58-0968-49d8-9615-42f3f6a6a82e) |
-| 2 | pass with mocks | 92 | 0.4 | 1.1 | 1 | 1 | [run](https://argusic.com/run/c2cb765b-bd55-44c9-a1e9-d2e8b49d4570) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 1.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a143ae58-0968-49d8-9615-42f3f6a6a82e) |
+| 2 | pass with mocks | 92 | 0.4 | 1.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c2cb765b-bd55-44c9-a1e9-d2e8b49d4570) |
 
 ## What was observed on a clean machine
 

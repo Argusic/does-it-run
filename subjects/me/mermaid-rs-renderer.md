@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mermaid-rs-renderer
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 38.3 to 54.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 54.5 | 2 | 2 | [run](https://argusic.com/run/6466c264-13af-4e0c-a4a3-89c420d2265e) |
-| 2 | pass | 100 | 36 | 38.3 | 1 | 1 | [run](https://argusic.com/run/02838b57-416a-4daa-9339-710ccca4e0e1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 54.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6466c264-13af-4e0c-a4a3-89c420d2265e) |
+| 2 | pass | 100 | 36 | 38.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/02838b57-416a-4daa-9339-710ccca4e0e1) |
 
 ## What was observed on a clean machine
 

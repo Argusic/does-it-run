@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/blade
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 44.7 to 48.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 47 | 48.4 | 5 | 5 | [run](https://argusic.com/run/dea09f5c-6deb-45a2-ad92-361200ef5e7f) |
-| 2 | pass | 100 | 45 | 44.7 | 3 | 3 | [run](https://argusic.com/run/1b5f96b2-9542-4d4e-87d6-6b5b2cfff1ff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 47 | 48.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dea09f5c-6deb-45a2-ad92-361200ef5e7f) |
+| 2 | pass | 100 | 45 | 44.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1b5f96b2-9542-4d4e-87d6-6b5b2cfff1ff) |
 
 ## What was observed on a clean machine
 

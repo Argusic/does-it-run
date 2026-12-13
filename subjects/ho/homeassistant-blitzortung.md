@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homeassistant-blitzortung
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.3 to 34.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 32 | 34.4 | 3 | 2 | [run](https://argusic.com/run/2e1ef791-74a1-417a-be7b-b4887f002482) |
-| 2 | pass with mocks | 92 | 2.5 | 4.3 | 4 | 4 | [run](https://argusic.com/run/9f0df69f-7b9e-46c1-b68a-8e6d30e75969) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 32 | 34.4 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2e1ef791-74a1-417a-be7b-b4887f002482) |
+| 2 | pass with mocks | 92 | 2.5 | 4.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9f0df69f-7b9e-46c1-b68a-8e6d30e75969) |
 
 ## What was observed on a clean machine
 

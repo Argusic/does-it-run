@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/randpypwman
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 5.8 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 6.1 | 0 | 0 | [run](https://argusic.com/run/7a7609bd-a2c8-429a-a6fa-4c9761a2453d) |
-| 2 | pass | 100 | 8 | 5.8 | 3 | 3 | [run](https://argusic.com/run/ea76cd6a-49d1-4320-b69c-749cd89b499e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7a7609bd-a2c8-429a-a6fa-4c9761a2453d) |
+| 2 | pass | 100 | 8 | 5.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ea76cd6a-49d1-4320-b69c-749cd89b499e) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nats-c
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.4 to 25.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 14.4 | 3 | 3 | [run](https://argusic.com/run/7caacfa5-52a0-41f4-82da-466a6f1cfcaf) |
-| 2 | pass | 100 | 0.5 | 25.7 | 3 | 3 | [run](https://argusic.com/run/b2a5d206-15d8-4516-b229-e8bc9ea95064) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 14.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7caacfa5-52a0-41f4-82da-466a6f1cfcaf) |
+| 2 | pass | 100 | 0.5 | 25.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b2a5d206-15d8-4516-b229-e8bc9ea95064) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kanban-python
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.2 to 1.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.1 | 1.2 | 0 | 0 | [run](https://argusic.com/run/85e0c68d-5f61-4a92-a4cc-51f1157a12c3) |
-| 2 | pass | 100 | 1 | 1.6 | 0 | 0 | [run](https://argusic.com/run/4c4c26cc-2b61-45bd-8aea-efb40ecfc782) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.1 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/85e0c68d-5f61-4a92-a4cc-51f1157a12c3) |
+| 2 | pass | 100 | 1 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4c4c26cc-2b61-45bd-8aea-efb40ecfc782) |
 
 ## What was observed on a clean machine
 

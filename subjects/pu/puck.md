@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/puck
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7 to 14.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 14.9 | 0 | 0 | [run](https://argusic.com/run/4f738c4b-1754-432e-b209-229d2ebba4b1) |
-| 2 | pass | 100 | 8 | 7 | 5 | 5 | [run](https://argusic.com/run/83c8685d-886a-4aeb-a4f2-80ad9446a0d2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 14.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4f738c4b-1754-432e-b209-229d2ebba4b1) |
+| 2 | pass | 100 | 8 | 7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/83c8685d-886a-4aeb-a4f2-80ad9446a0d2) |
 
 ## What was observed on a clean machine
 

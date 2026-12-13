@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dim0
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 12.3 to 17.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 17.5 | 0 | 0 | [run](https://argusic.com/run/c7ffd9f6-973e-4f12-a7ad-0f358a31f432) |
-| 2 | pass with mocks | 92 | 13 | 12.3 | 6 | 6 | [run](https://argusic.com/run/95621767-8765-4a1f-859c-8f9ec6a24989) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 17.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c7ffd9f6-973e-4f12-a7ad-0f358a31f432) |
+| 2 | pass with mocks | 92 | 13 | 12.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/95621767-8765-4a1f-859c-8f9ec6a24989) |
 
 ## What was observed on a clean machine
 

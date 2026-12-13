@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/home-generative-agent
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.8 to 19.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 30 | 19.2 | 1 | 1 | [run](https://argusic.com/run/b8a544ae-978d-487d-95ca-102654fdc1c9) |
-| 2 | pass | 100 | 4 | 5.8 | 2 | 2 | [run](https://argusic.com/run/27e2aeba-82d6-4e74-8e56-be491b389a7a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 30 | 19.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b8a544ae-978d-487d-95ca-102654fdc1c9) |
+| 2 | pass | 100 | 4 | 5.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/27e2aeba-82d6-4e74-8e56-be491b389a7a) |
 
 ## What was observed on a clean machine
 

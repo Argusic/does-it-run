@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vrct
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 23.2 to 24.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 23.2 | 0 | 0 | [run](https://argusic.com/run/b306d51b-22d4-49a6-b696-f6a11367ff8d) |
-| 2 | pass | 100 | 48 | 24.8 | 6 | 6 | [run](https://argusic.com/run/513b3658-fdbf-4ddd-81eb-766d46c75ce0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 23.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b306d51b-22d4-49a6-b696-f6a11367ff8d) |
+| 2 | pass | 100 | 48 | 24.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/513b3658-fdbf-4ddd-81eb-766d46c75ce0) |
 
 ## What was observed on a clean machine
 

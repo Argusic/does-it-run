@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/antigravity-zh-cn
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 9.7 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 5 | 9.7 | 1 | 1 | [run](https://argusic.com/run/4710b79c-f8a5-47fe-87c1-2b133e0a338f) |
-| 2 | pass with mocks | 92 | 9 | 9.7 | 1 | 1 | [run](https://argusic.com/run/d3d36bf4-9239-4728-a217-cc85c333c5a1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 5 | 9.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4710b79c-f8a5-47fe-87c1-2b133e0a338f) |
+| 2 | pass with mocks | 92 | 9 | 9.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d3d36bf4-9239-4728-a217-cc85c333c5a1) |
 
 ## What was observed on a clean machine
 

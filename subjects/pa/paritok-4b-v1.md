@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/paritok-4b-v1
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 7.9 to 20.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 20.4 | 0 | 0 | [run](https://argusic.com/run/92673dcb-f4ca-4d74-9dee-c38b9b5fb4d9) |
-| 2 | pass | 100 | 2 | 7.9 | 1 | 1 | [run](https://argusic.com/run/c065d72c-b51a-4bb8-998f-5f800afd0637) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 20.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/92673dcb-f4ca-4d74-9dee-c38b9b5fb4d9) |
+| 2 | pass | 100 | 2 | 7.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c065d72c-b51a-4bb8-998f-5f800afd0637) |
 
 ## What was observed on a clean machine
 

@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/mapcn
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 4.4 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 8.1 | 2 | 2 | [run](https://argusic.com/run/054bb1c4-9faa-45fe-a7d1-4a00fdd13a77) |
-| 1 | pass | 100 | 3 | 4.4 | 1 | 1 | [run](https://argusic.com/run/d13a9fe8-40bd-4dd5-9b75-e39f74eb6df9) |
-| 2 | pass | 100 | 9.1 | 5.8 | 3 | 3 | [run](https://argusic.com/run/09d27f47-3efe-43e1-b5e9-a0a46b01ed07) |
-| 3 | pass | 100 | 5 | 6 | 1 | 1 | [run](https://argusic.com/run/703f7cfa-4314-4685-ad57-891335fe8d61) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 8.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/054bb1c4-9faa-45fe-a7d1-4a00fdd13a77) |
+| 1 | pass | 100 | 3 | 4.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d13a9fe8-40bd-4dd5-9b75-e39f74eb6df9) |
+| 2 | pass | 100 | 9.1 | 5.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/09d27f47-3efe-43e1-b5e9-a0a46b01ed07) |
+| 3 | pass | 100 | 5 | 6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/703f7cfa-4314-4685-ad57-891335fe8d61) |
 
 ## What was observed on a clean machine
 

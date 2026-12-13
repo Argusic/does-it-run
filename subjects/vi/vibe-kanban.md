@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vibe-kanban
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 82.3 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/da7fcaec-26b8-4d29-a9a4-2173329d8b72) |
-| 2 | pass with mocks | 92 | 48 | 82.3 | 7 | 7 | [run](https://argusic.com/run/7284b795-1564-4973-a2c9-82ee1babda4d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/da7fcaec-26b8-4d29-a9a4-2173329d8b72) |
+| 2 | pass with mocks | 92 | 48 | 82.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/7284b795-1564-4973-a2c9-82ee1babda4d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/speech-recognition
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.3 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.3 | 0 | 0 | [run](https://argusic.com/run/d7f3fb02-0509-48a9-adf8-4856b345e261) |
-| 2 | pass with mocks | 92 | 75 | 6 | 4 | 4 | [run](https://argusic.com/run/244bafe8-a254-4ff7-a5ec-75e112fe4a1d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d7f3fb02-0509-48a9-adf8-4856b345e261) |
+| 2 | pass with mocks | 92 | 75 | 6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/244bafe8-a254-4ff7-a5ec-75e112fe4a1d) |
 
 ## What was observed on a clean machine
 

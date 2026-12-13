@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vortice-windows
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 18.5 to 21.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 7 | 18.5 | 1 | 1 | [run](https://argusic.com/run/caf9db28-632a-4062-b3d1-e927cd821ccb) |
-| 2 | fail | 15 | 18 | 21.4 | 4 | 3 | [run](https://argusic.com/run/0b5cfdda-83c0-47ea-8fe3-f67759497df7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 7 | 18.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/caf9db28-632a-4062-b3d1-e927cd821ccb) |
+| 2 | fail | 15 | 18 | 21.4 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0b5cfdda-83c0-47ea-8fe3-f67759497df7) |
 
 ## What was observed on a clean machine
 

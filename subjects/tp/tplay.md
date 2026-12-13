@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tplay
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 24.1 to 26.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 26.3 | 5 | 5 | [run](https://argusic.com/run/0b491d7e-3669-443b-ae4f-9613854f8e59) |
-| 2 | pass | 100 | 14 | 24.1 | 7 | 7 | [run](https://argusic.com/run/a0676590-58ce-466c-bec9-7137d25ff9b9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 26.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0b491d7e-3669-443b-ae4f-9613854f8e59) |
+| 2 | pass | 100 | 14 | 24.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/a0676590-58ce-466c-bec9-7137d25ff9b9) |
 
 ## What was observed on a clean machine
 

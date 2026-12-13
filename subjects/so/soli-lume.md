@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/soli-lume
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 6 to 13.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 12.5 | 13.7 | 7 | 7 | [run](https://argusic.com/run/33e1ff12-e691-4869-8313-441a35a923af) |
-| 2 | fail | 46 | 6 | 6 | 5 | 4 | [run](https://argusic.com/run/c5338ff7-81f2-4b25-985f-72f3a7a0b58e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 12.5 | 13.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/33e1ff12-e691-4869-8313-441a35a923af) |
+| 2 | fail | 46 | 6 | 6 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c5338ff7-81f2-4b25-985f-72f3a7a0b58e) |
 
 ## What was observed on a clean machine
 

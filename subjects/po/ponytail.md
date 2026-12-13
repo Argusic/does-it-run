@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/ponytail
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 4; wall time 1.8 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 7 | 1 | 1 | [run](https://argusic.com/run/d3155a33-4913-4de7-9b2e-5a3c5ec95f8b) |
-| 1 | pass | 100 | 0.2 | 1.8 | 1 | 1 | [run](https://argusic.com/run/cf29a14c-4aec-4897-bdf6-df5f097523bc) |
-| 2 | pass | 100 | 8 | 3.5 | 1 | 1 | [run](https://argusic.com/run/4b40ca33-32ed-477a-80ba-37bdbf756dce) |
-| 3 | pass | 100 | 0.2 | 3 | 1 | 1 | [run](https://argusic.com/run/d7c394fd-2171-44b3-91ee-63dbfa5a572d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 7 | 1 | 1 | calibration | not yet reviewed | [run](https://argusic.com/run/d3155a33-4913-4de7-9b2e-5a3c5ec95f8b) |
+| 1 | pass | 100 | 0.2 | 1.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cf29a14c-4aec-4897-bdf6-df5f097523bc) |
+| 2 | pass | 100 | 8 | 3.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4b40ca33-32ed-477a-80ba-37bdbf756dce) |
+| 3 | pass | 100 | 0.2 | 3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d7c394fd-2171-44b3-91ee-63dbfa5a572d) |
 
 ## What was observed on a clean machine
 

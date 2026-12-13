@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/microstudio
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3 to 4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3 | 0 | 0 | [run](https://argusic.com/run/751980e2-e95e-402b-a446-c23c7c800867) |
-| 2 | pass | 100 | 20 | 4 | 0 | 0 | [run](https://argusic.com/run/0bc6e8ed-317c-4c66-a38f-8770c7ebc07f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/751980e2-e95e-402b-a446-c23c7c800867) |
+| 2 | pass | 100 | 20 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0bc6e8ed-317c-4c66-a38f-8770c7ebc07f) |
 
 ## What was observed on a clean machine
 

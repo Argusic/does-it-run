@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/noria
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.6 to 11.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 11.3 | 2 | 2 | [run](https://argusic.com/run/5cb59b46-b7cb-4560-81fd-b96b23e58f81) |
-| 2 | pass | 100 | 2.5 | 2.6 | 2 | 2 | [run](https://argusic.com/run/d84b4841-d468-4701-89d2-79abe7b79223) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10 | 11.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5cb59b46-b7cb-4560-81fd-b96b23e58f81) |
+| 2 | pass | 100 | 2.5 | 2.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d84b4841-d468-4701-89d2-79abe7b79223) |
 
 ## What was observed on a clean machine
 

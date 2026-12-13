@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/freetoken
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 23 to 28.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 32 | 28.2 | 4 | 4 | [run](https://argusic.com/run/4986ea59-1202-4793-b57c-9c422df5b627) |
-| 2 | pass with mocks | 92 | 20 | 23 | 3 | 3 | [run](https://argusic.com/run/ab21d321-5f35-4d24-a0ed-6c65e5ce9f73) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 32 | 28.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4986ea59-1202-4793-b57c-9c422df5b627) |
+| 2 | pass with mocks | 92 | 20 | 23 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ab21d321-5f35-4d24-a0ed-6c65e5ce9f73) |
 
 ## What was observed on a clean machine
 

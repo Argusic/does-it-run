@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vectorcraft
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 73.9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 73.9 | 0 | 0 | [run](https://argusic.com/run/92b96de6-69f5-4aa7-9985-72358b111b98) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/5141d76b-cdcd-497c-8c58-d1c713667f79) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 73.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/92b96de6-69f5-4aa7-9985-72358b111b98) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5141d76b-cdcd-497c-8c58-d1c713667f79) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/metatube-sdk-go
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 8.6 to 17.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 3 | 17.7 | 4 | 4 | [run](https://argusic.com/run/ecf47b25-3d03-4adc-aa12-88508541ecee) |
-| 2 | fail | 20 | n/a | 8.6 | 0 | 0 | [run](https://argusic.com/run/2f5d8b43-fd38-4ca0-b26b-0e84c5039c14) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 3 | 17.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ecf47b25-3d03-4adc-aa12-88508541ecee) |
+| 2 | fail | 20 | n/a | 8.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2f5d8b43-fd38-4ca0-b26b-0e84c5039c14) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rag-api
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.2 to 13.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 4.2 | 2 | 2 | [run](https://argusic.com/run/e4fd1d0c-87b4-4630-89a4-e17fc450ea57) |
-| 2 | pass with mocks | 92 | 12 | 13.8 | 2 | 2 | [run](https://argusic.com/run/02904ea0-394b-4af3-8dc4-436efaf53233) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 4.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e4fd1d0c-87b4-4630-89a4-e17fc450ea57) |
+| 2 | pass with mocks | 92 | 12 | 13.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/02904ea0-394b-4af3-8dc4-436efaf53233) |
 
 ## What was observed on a clean machine
 

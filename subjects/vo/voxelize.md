@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/voxelize
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 21.1 to 26.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 26.7 | 3 | 3 | [run](https://argusic.com/run/d9e29504-dcc5-4d6c-ad8e-95c4f3a953a3) |
-| 2 | pass | 100 | 20 | 21.1 | 7 | 7 | [run](https://argusic.com/run/6785cdf8-1ddb-4dbe-a2a1-26f305cf152b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 26.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d9e29504-dcc5-4d6c-ad8e-95c4f3a953a3) |
+| 2 | pass | 100 | 20 | 21.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/6785cdf8-1ddb-4dbe-a2a1-26f305cf152b) |
 
 ## What was observed on a clean machine
 

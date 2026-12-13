@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vibevoice
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 17.3 to 26.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 17.3 | 3 | 3 | [run](https://argusic.com/run/689470ae-83af-4123-b0ab-231d32bc4d9d) |
-| 2 | pass | 96 | 2 | 26.9 | 5 | 4 | [run](https://argusic.com/run/976c2c51-e806-45e0-821a-0a3227255265) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 13 | 17.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/689470ae-83af-4123-b0ab-231d32bc4d9d) |
+| 2 | pass | 96 | 2 | 26.9 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/976c2c51-e806-45e0-821a-0a3227255265) |
 
 ## What was observed on a clean machine
 

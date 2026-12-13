@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flagsmith
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 39.8 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/2aff8444-13bd-4e02-b5ca-57042fdf4620) |
-| 2 | pass with mocks | 92 | 1.5 | 39.8 | 6 | 6 | [run](https://argusic.com/run/512777c4-37e0-45e3-b160-4b0277dcf9fa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2aff8444-13bd-4e02-b5ca-57042fdf4620) |
+| 2 | pass with mocks | 92 | 1.5 | 39.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/512777c4-37e0-45e3-b160-4b0277dcf9fa) |
 
 ## What was observed on a clean machine
 

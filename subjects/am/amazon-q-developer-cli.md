@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/amazon-q-developer-cli
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 6.5 to 12.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.7 | 6.5 | 0 | 0 | [run](https://argusic.com/run/fcb7a3b8-8bcf-4774-b8ab-f3300939fcd0) |
-| 2 | pass with mocks | 85.33 | 35 | 12.9 | 3 | 2 | [run](https://argusic.com/run/c2150be4-4680-4f59-88d4-546dbae586b0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.7 | 6.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fcb7a3b8-8bcf-4774-b8ab-f3300939fcd0) |
+| 2 | pass with mocks | 85.33 | 35 | 12.9 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c2150be4-4680-4f59-88d4-546dbae586b0) |
 
 ## What was observed on a clean machine
 

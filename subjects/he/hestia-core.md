@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hestia-core
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 4.4 to 18.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 18.3 | 0 | 0 | [run](https://argusic.com/run/d432a10c-9bb1-42fa-af22-2bd2fc3d013d) |
-| 2 | fail | 80 | 0.5 | 4.4 | 0 | 0 | [run](https://argusic.com/run/80b272ba-6755-4da7-b569-5e7dba631a1a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 18.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d432a10c-9bb1-42fa-af22-2bd2fc3d013d) |
+| 2 | fail | 80 | 0.5 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/80b272ba-6755-4da7-b569-5e7dba631a1a) |
 
 ## What was observed on a clean machine
 

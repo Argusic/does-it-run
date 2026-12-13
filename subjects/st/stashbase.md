@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/stashbase
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11 to 15.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 11 | 0 | 0 | [run](https://argusic.com/run/d33857f7-fcca-4300-a2e1-b48840eec41f) |
-| 2 | pass | 100 | 22 | 15.5 | 3 | 3 | [run](https://argusic.com/run/e033c3fb-cd4b-4175-8784-5c754ae92963) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 11 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d33857f7-fcca-4300-a2e1-b48840eec41f) |
+| 2 | pass | 100 | 22 | 15.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e033c3fb-cd4b-4175-8784-5c754ae92963) |
 
 ## What was observed on a clean machine
 

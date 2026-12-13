@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tuios
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 22.3 to 23.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 22.3 | 0 | 0 | [run](https://argusic.com/run/0c1bb86d-f180-4c56-8b71-fa6ba949fa94) |
-| 2 | pass | 100 | 8 | 23.5 | 0 | 0 | [run](https://argusic.com/run/a281dcee-2cfd-4c96-b16c-92e7b578db4f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 22.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0c1bb86d-f180-4c56-8b71-fa6ba949fa94) |
+| 2 | pass | 100 | 8 | 23.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a281dcee-2cfd-4c96-b16c-92e7b578db4f) |
 
 ## What was observed on a clean machine
 

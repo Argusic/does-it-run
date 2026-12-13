@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/arkhammirror
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 23.2 to 24.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 19 | 23.2 | 4 | 4 | [run](https://argusic.com/run/fa730c50-5e7f-41ed-a932-a3bf1e71f091) |
-| 2 | pass with mocks | 92 | 24 | 24.9 | 6 | 6 | [run](https://argusic.com/run/5cfef71b-e5e0-4f7f-a539-822907136e75) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 19 | 23.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/fa730c50-5e7f-41ed-a932-a3bf1e71f091) |
+| 2 | pass with mocks | 92 | 24 | 24.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/5cfef71b-e5e0-4f7f-a539-822907136e75) |
 
 ## What was observed on a clean machine
 

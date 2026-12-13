@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/piazza-api
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 25.7 to 25.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 7.5 to 25.7 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 25 | 25.7 | 3 | 3 | [run](https://argusic.com/run/0f8c38d2-e6c3-456c-808f-e75815a7b635) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 25 | 25.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0f8c38d2-e6c3-456c-808f-e75815a7b635) |
+| 2 | pass with mocks | 92 | 17 | 7.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5f138b82-61df-431f-8dd2-f0c65db73f2f) |
 
 ## What was observed on a clean machine
 

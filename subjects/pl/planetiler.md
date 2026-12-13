@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/planetiler
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.6 to 24.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 17.6 | 3 | 3 | [run](https://argusic.com/run/b116ab0c-8b50-4681-8b16-2cdebb0aa148) |
-| 2 | pass | 100 | 3.5 | 24.9 | 2 | 2 | [run](https://argusic.com/run/fdb7c087-46ed-49d6-9e31-38a29cc44a19) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 17.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b116ab0c-8b50-4681-8b16-2cdebb0aa148) |
+| 2 | pass | 100 | 3.5 | 24.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fdb7c087-46ed-49d6-9e31-38a29cc44a19) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/davinci-resolve-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.4 to 21.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 35 | 21.6 | 2 | 0 | [run](https://argusic.com/run/a5601ea3-9531-4afb-af11-8ef1d91c72d9) |
-| 2 | pass | 100 | 0.8 | 16.4 | 3 | 3 | [run](https://argusic.com/run/794d1588-e882-4b97-9e8d-c6b4146f188c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 35 | 21.6 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a5601ea3-9531-4afb-af11-8ef1d91c72d9) |
+| 2 | pass | 100 | 0.8 | 16.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/794d1588-e882-4b97-9e8d-c6b4146f188c) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dojoagents
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.2 to 23.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 23.2 | 3 | 3 | [run](https://argusic.com/run/cc103e30-40bc-4022-8e73-f29b84d45583) |
-| 2 | pass | 100 | 2 | 15.2 | 3 | 3 | [run](https://argusic.com/run/35208f04-157d-4823-834c-0544eae1e74a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 23.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cc103e30-40bc-4022-8e73-f29b84d45583) |
+| 2 | pass | 100 | 2 | 15.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/35208f04-157d-4823-834c-0544eae1e74a) |
 
 ## What was observed on a clean machine
 

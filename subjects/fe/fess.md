@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fess
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 35.9 to 79 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 4 | 79 | 3 | 3 | [run](https://argusic.com/run/c9fc419b-d18a-4479-8540-df58955830a4) |
-| 2 | fail | 45 | 35 | 35.9 | 4 | 3 | [run](https://argusic.com/run/bfd05a9b-af65-479f-a3da-c5146dd314b1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 4 | 79 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c9fc419b-d18a-4479-8540-df58955830a4) |
+| 2 | fail | 45 | 35 | 35.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bfd05a9b-af65-479f-a3da-c5146dd314b1) |
 
 ## What was observed on a clean machine
 

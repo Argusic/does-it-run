@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/jscpd
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 8.9 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/2fab8162-bf11-4f09-8d26-0e98559b6520) |
-| 2 | pass | 100 | 2.5 | 20.1 | 1 | 1 | [run](https://argusic.com/run/213d33ac-5e3a-4b26-abba-0c624ad4a8cc) |
-| 3 | pass | 100 | 1 | 8.9 | 0 | 0 | [run](https://argusic.com/run/2b775cf9-6a85-44ee-9937-643729da51bf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2fab8162-bf11-4f09-8d26-0e98559b6520) |
+| 2 | pass | 100 | 2.5 | 20.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/213d33ac-5e3a-4b26-abba-0c624ad4a8cc) |
+| 3 | pass | 100 | 1 | 8.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2b775cf9-6a85-44ee-9937-643729da51bf) |
 
 ## What was observed on a clean machine
 

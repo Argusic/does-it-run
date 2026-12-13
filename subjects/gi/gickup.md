@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gickup
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.1 to 0.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.1 | 0 | 0 | [run](https://argusic.com/run/338b02c9-4515-4532-bb72-a0fe46a8defd) |
-| 2 | fail | 20 | n/a | 0.1 | 0 | 0 | [run](https://argusic.com/run/84738847-792d-4655-a277-eef7b7b2f12d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/338b02c9-4515-4532-bb72-a0fe46a8defd) |
+| 2 | fail | 20 | n/a | 0.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/84738847-792d-4655-a277-eef7b7b2f12d) |
 
 ## What was observed on a clean machine
 

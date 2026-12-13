@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/curl-cffi
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.6 to 38.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 38.1 | 4 | 4 | [run](https://argusic.com/run/bcf43944-77dd-4a5d-a398-e0e4d8cd6bd8) |
-| 2 | pass | 100 | 1.2 | 6.6 | 1 | 1 | [run](https://argusic.com/run/70b9ca4a-4c89-4937-b392-fd383f744013) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 38.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/bcf43944-77dd-4a5d-a398-e0e4d8cd6bd8) |
+| 2 | pass | 100 | 1.2 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/70b9ca4a-4c89-4937-b392-fd383f744013) |
 
 ## What was observed on a clean machine
 

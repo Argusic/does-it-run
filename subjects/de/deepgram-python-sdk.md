@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deepgram-python-sdk
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.9 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 30 | 7 | 4 | 4 | [run](https://argusic.com/run/7399c44a-9335-42ef-8399-76adb253d510) |
-| 2 | pass with mocks | 92 | 1.5 | 2.9 | 3 | 3 | [run](https://argusic.com/run/d70f35aa-3538-494b-a4b5-5150f3a50449) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 30 | 7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7399c44a-9335-42ef-8399-76adb253d510) |
+| 2 | pass with mocks | 92 | 1.5 | 2.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d70f35aa-3538-494b-a4b5-5150f3a50449) |
 
 ## What was observed on a clean machine
 

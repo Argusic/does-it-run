@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/node-red-contrib-homekit-br
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1 to 2.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 2.2 | 0 | 0 | [run](https://argusic.com/run/a257d6a2-dd14-4b55-af75-59c0dcd565b2) |
-| 2 | pass | 100 | 0.2 | 1 | 0 | 0 | [run](https://argusic.com/run/672a8925-344e-4e46-b670-1dfa71de6bdc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a257d6a2-dd14-4b55-af75-59c0dcd565b2) |
+| 2 | pass | 100 | 0.2 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/672a8925-344e-4e46-b670-1dfa71de6bdc) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jellyfin-webos
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 2.1 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 6.1 | 0 | 0 | [run](https://argusic.com/run/beebccdf-d7d6-41a5-bd78-c2ea809c57bd) |
-| 2 | fail | 80 | 0.15 | 2.1 | 0 | 0 | [run](https://argusic.com/run/f4b3cd5c-a39b-4c78-aef7-6af698f3dbb8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/beebccdf-d7d6-41a5-bd78-c2ea809c57bd) |
+| 2 | fail | 80 | 0.15 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f4b3cd5c-a39b-4c78-aef7-6af698f3dbb8) |
 
 ## What was observed on a clean machine
 

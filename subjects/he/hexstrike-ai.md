@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/hexstrike-ai
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 12 to 33.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 31 | 33.8 | 2 | 2 | [run](https://argusic.com/run/5fe66301-0a9b-4a81-8bfd-2060dc754584) |
-| 2 | pass with mocks | 92 | 6.2 | 12.3 | 0 | 0 | [run](https://argusic.com/run/69dab2b0-6e22-473a-affd-a23ca623cf11) |
-| 3 | pass with mocks | 92 | 10 | 12 | 0 | 0 | [run](https://argusic.com/run/0fe94c01-fd45-41f5-a6f7-814d94a1e615) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 31 | 33.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5fe66301-0a9b-4a81-8bfd-2060dc754584) |
+| 2 | pass with mocks | 92 | 6.2 | 12.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/69dab2b0-6e22-473a-affd-a23ca623cf11) |
+| 3 | pass with mocks | 92 | 10 | 12 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0fe94c01-fd45-41f5-a6f7-814d94a1e615) |
 
 ## What was observed on a clean machine
 

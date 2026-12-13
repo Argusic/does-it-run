@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gravitee-api-management
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 37 to 48.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 23 | 37 | 1 | 0 | [run](https://argusic.com/run/0356a3ff-3aa1-45cc-9077-63ce8a5f9029) |
-| 2 | pass with mocks | 92 | 48 | 48.7 | 5 | 5 | [run](https://argusic.com/run/e2e8fbf0-34da-47b4-a975-38f747cb960c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 23 | 37 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0356a3ff-3aa1-45cc-9077-63ce8a5f9029) |
+| 2 | pass with mocks | 92 | 48 | 48.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/e2e8fbf0-34da-47b4-a975-38f747cb960c) |
 
 ## What was observed on a clean machine
 

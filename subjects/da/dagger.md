@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dagger
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 21.9 to 23.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 13 | 23.7 | 3 | 3 | [run](https://argusic.com/run/2b940875-7783-4c83-b412-3afee0bf104b) |
-| 2 | fail | 50 | 3 | 21.9 | 2 | 2 | [run](https://argusic.com/run/4c5c48d6-3317-491b-a7cc-fbab4cb42522) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 13 | 23.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2b940875-7783-4c83-b412-3afee0bf104b) |
+| 2 | fail | 50 | 3 | 21.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4c5c48d6-3317-491b-a7cc-fbab4cb42522) |
 
 ## What was observed on a clean machine
 

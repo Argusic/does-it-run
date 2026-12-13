@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/frontieragent
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 10.7 to 39.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.1 | 39.9 | 4 | 4 | [run](https://argusic.com/run/5539c023-1991-4d83-8ae6-8072f0e0dc69) |
-| 2 | pass with mocks | 92 | 3.2 | 10.7 | 0 | 0 | [run](https://argusic.com/run/82e01269-7641-42b7-a45a-39a6fc1bbcc1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.1 | 39.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5539c023-1991-4d83-8ae6-8072f0e0dc69) |
+| 2 | pass with mocks | 92 | 3.2 | 10.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/82e01269-7641-42b7-a45a-39a6fc1bbcc1) |
 
 ## What was observed on a clean machine
 

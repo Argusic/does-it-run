@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/niubigeo
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.5 to 12.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 25 | 12.6 | 3 | 3 | [run](https://argusic.com/run/162594b7-9c97-452e-b82a-4afaf1fb884f) |
-| 2 | pass with mocks | 92 | 10 | 7.5 | 2 | 2 | [run](https://argusic.com/run/5ea1550f-57a7-4cc0-b572-c0a3cc1f5771) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 25 | 12.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/162594b7-9c97-452e-b82a-4afaf1fb884f) |
+| 2 | pass with mocks | 92 | 10 | 7.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5ea1550f-57a7-4cc0-b572-c0a3cc1f5771) |
 
 ## What was observed on a clean machine
 

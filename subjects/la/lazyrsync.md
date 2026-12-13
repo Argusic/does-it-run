@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lazyrsync
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 31.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 31.4 | 4 | 4 | [run](https://argusic.com/run/ad119250-438a-449b-a2e4-387c4ec35863) |
-| 2 | pass | 100 | 3 | 1.8 | 2 | 2 | [run](https://argusic.com/run/4e4aaa91-b3a4-4103-b08e-34326f0f9cc0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 31.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ad119250-438a-449b-a2e4-387c4ec35863) |
+| 2 | pass | 100 | 3 | 1.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4e4aaa91-b3a4-4103-b08e-34326f0f9cc0) |
 
 ## What was observed on a clean machine
 

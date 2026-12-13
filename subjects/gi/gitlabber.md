@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gitlabber
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 0.7 to 1.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.12 | 1.5 | 1 | 1 | [run](https://argusic.com/run/44e52d6c-2dbb-4640-b5c0-dd1ae48d3492) |
-| 2 | pass | 100 | 11 | 0.7 | 1 | 1 | [run](https://argusic.com/run/be508fab-d900-4711-8f37-b7ad72bcc264) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.12 | 1.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/44e52d6c-2dbb-4640-b5c0-dd1ae48d3492) |
+| 2 | pass | 100 | 11 | 0.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/be508fab-d900-4711-8f37-b7ad72bcc264) |
 
 ## What was observed on a clean machine
 

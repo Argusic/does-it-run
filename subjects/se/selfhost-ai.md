@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/selfhost-ai
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 13.4 to 25.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 10 | 25 | 25.2 | 6 | 3 | [run](https://argusic.com/run/0d1a6eac-da5f-41d3-8536-172eb74f1586) |
-| 2 | fail | 20 | 11 | 13.4 | 3 | 3 | [run](https://argusic.com/run/beec22b3-23b9-44c7-9cf8-4f6733862c0e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 10 | 25 | 25.2 | 6 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0d1a6eac-da5f-41d3-8536-172eb74f1586) |
+| 2 | fail | 20 | 11 | 13.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/beec22b3-23b9-44c7-9cf8-4f6733862c0e) |
 
 ## What was observed on a clean machine
 

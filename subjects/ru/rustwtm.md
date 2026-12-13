@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rustwtm
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.3 to 45.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 44.7 | 45.2 | 6 | 6 | [run](https://argusic.com/run/a2cabcab-ec05-40d6-9592-4ecdae3e0748) |
-| 2 | fail | 0 | 8 | 5.3 | 2 | 0 | [run](https://argusic.com/run/55164567-d07f-4e73-a6c8-2af3eb58251e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 44.7 | 45.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/a2cabcab-ec05-40d6-9592-4ecdae3e0748) |
+| 2 | fail | 0 | 8 | 5.3 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/55164567-d07f-4e73-a6c8-2af3eb58251e) |
 
 ## What was observed on a clean machine
 

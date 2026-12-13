@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/querqy
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.2 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 3.1 to 3.2 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3.2 | 0 | 0 | [run](https://argusic.com/run/90f48c3c-87c5-4a84-89cb-e253e798a329) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/90f48c3c-87c5-4a84-89cb-e253e798a329) |
+| 2 | pass | 100 | 1.5 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/42188451-2497-4aee-b089-91549447145f) |
 
 ## What was observed on a clean machine
 

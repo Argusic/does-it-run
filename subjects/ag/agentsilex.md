@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agentsilex
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1.7 to 10.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 10.9 | 0 | 0 | [run](https://argusic.com/run/6ce65438-27af-4c29-b05e-3598ecd9e76a) |
-| 2 | pass | 100 | 1.2 | 1.7 | 1 | 1 | [run](https://argusic.com/run/e49bed62-78c5-4635-8bbd-cf188ec27213) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 10.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ce65438-27af-4c29-b05e-3598ecd9e76a) |
+| 2 | pass | 100 | 1.2 | 1.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e49bed62-78c5-4635-8bbd-cf188ec27213) |
 
 ## What was observed on a clean machine
 

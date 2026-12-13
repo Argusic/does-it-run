@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/crowi
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.7 to 50.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 50.3 | 2 | 2 | [run](https://argusic.com/run/cef92007-ab87-43e1-b9b4-b4a2f63446bc) |
-| 2 | pass | 100 | 18 | 18.7 | 8 | 8 | [run](https://argusic.com/run/d75bc19b-2a1a-4b7b-b79d-097233385817) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 50.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cef92007-ab87-43e1-b9b4-b4a2f63446bc) |
+| 2 | pass | 100 | 18 | 18.7 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/d75bc19b-2a1a-4b7b-b79d-097233385817) |
 
 ## What was observed on a clean machine
 

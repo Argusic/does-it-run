@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pydantic-ai-skills
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18 to 48.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 48.9 | 5 | 5 | [run](https://argusic.com/run/51123a47-99a9-4b0c-95dc-f5dbdf2e5ef4) |
-| 2 | pass | 100 | 5 | 18 | 1 | 1 | [run](https://argusic.com/run/5f993fc0-46ab-4858-95d3-a2df680d4686) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 48.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/51123a47-99a9-4b0c-95dc-f5dbdf2e5ef4) |
+| 2 | pass | 100 | 5 | 18 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5f993fc0-46ab-4858-95d3-a2df680d4686) |
 
 ## What was observed on a clean machine
 

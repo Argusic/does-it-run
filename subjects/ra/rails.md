@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rails
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 53.7 to 88.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 53.7 | 6 | 6 | [run](https://argusic.com/run/a0766516-675b-43fe-8c8e-cb04b9d5b764) |
-| 2 | timeout | none | 22 | 88.3 | 5 | 5 | [run](https://argusic.com/run/d6aae8d1-a814-42a3-b742-6bff505a620e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 53.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/a0766516-675b-43fe-8c8e-cb04b9d5b764) |
+| 2 | timeout | none | 22 | 88.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d6aae8d1-a814-42a3-b742-6bff505a620e) |
 
 ## What was observed on a clean machine
 

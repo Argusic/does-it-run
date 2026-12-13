@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/streama
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.7 to 27.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 27.2 | 3 | 3 | [run](https://argusic.com/run/3c85e617-de8c-4391-afa6-33940ef0e5df) |
-| 2 | pass | 100 | 15 | 15.7 | 6 | 6 | [run](https://argusic.com/run/0e17f86e-9ffe-4512-89f9-e6954011508f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 27.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3c85e617-de8c-4391-afa6-33940ef0e5df) |
+| 2 | pass | 100 | 15 | 15.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0e17f86e-9ffe-4512-89f9-e6954011508f) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/habit-hooks
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.5 to 17.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18.3 | 17.7 | 3 | 3 | [run](https://argusic.com/run/3b405dbc-ffdc-41e4-9bc2-cb9b804cb0eb) |
-| 2 | pass | 92 | 5.2 | 15.5 | 5 | 3 | [run](https://argusic.com/run/a1d3d157-260f-4d4c-9599-ff27d27de4eb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18.3 | 17.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3b405dbc-ffdc-41e4-9bc2-cb9b804cb0eb) |
+| 2 | pass | 92 | 5.2 | 15.5 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a1d3d157-260f-4d4c-9599-ff27d27de4eb) |
 
 ## What was observed on a clean machine
 

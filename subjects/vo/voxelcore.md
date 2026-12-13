@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/voxelcore
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 20.4 to 68.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 20.4 | 0 | 0 | [run](https://argusic.com/run/19f90c55-0355-450e-bdf1-b9dbb0c944ee) |
-| 2 | fail | 20 | n/a | 68.6 | 0 | 0 | [run](https://argusic.com/run/d53c5b1f-555f-446f-a5e4-b111fd56cb45) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 20.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/19f90c55-0355-450e-bdf1-b9dbb0c944ee) |
+| 2 | fail | 20 | n/a | 68.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d53c5b1f-555f-446f-a5e4-b111fd56cb45) |
 
 ## What was observed on a clean machine
 

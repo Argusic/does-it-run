@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/f3d
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 26.9 to 36.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 26.9 | 0 | 0 | [run](https://argusic.com/run/ee378dd2-a89f-4bc7-bd9a-ac28c7b82411) |
-| 2 | pass | 100 | 36 | 36.1 | 3 | 3 | [run](https://argusic.com/run/32335a49-159e-4a4b-80f3-d9493bcd34b3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 26.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ee378dd2-a89f-4bc7-bd9a-ac28c7b82411) |
+| 2 | pass | 100 | 36 | 36.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/32335a49-159e-4a4b-80f3-d9493bcd34b3) |
 
 ## What was observed on a clean machine
 

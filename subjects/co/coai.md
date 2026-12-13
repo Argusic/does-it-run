@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/coai
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 15.4 to 17.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 17 | 17.7 | 5 | 5 | [run](https://argusic.com/run/87b2694e-f197-401e-9dea-c0ef8c868207) |
-| 2 | pass with mocks | 92 | 15 | 15.4 | 6 | 6 | [run](https://argusic.com/run/0a26b55d-dc4e-43c7-a957-21d65bf7c7c3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 17 | 17.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/87b2694e-f197-401e-9dea-c0ef8c868207) |
+| 2 | pass with mocks | 92 | 15 | 15.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0a26b55d-dc4e-43c7-a957-21d65bf7c7c3) |
 
 ## What was observed on a clean machine
 

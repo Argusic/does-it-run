@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/substance
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.4 to 3.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 3.6 | 0 | 0 | [run](https://argusic.com/run/a3e5a20f-2d37-428f-b916-542b6c1d4ba1) |
-| 2 | pass | 100 | 0.32 | 2.4 | 2 | 2 | [run](https://argusic.com/run/ce6af999-d496-426a-85ff-dc2843f09882) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a3e5a20f-2d37-428f-b916-542b6c1d4ba1) |
+| 2 | pass | 100 | 0.32 | 2.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ce6af999-d496-426a-85ff-dc2843f09882) |
 
 ## What was observed on a clean machine
 

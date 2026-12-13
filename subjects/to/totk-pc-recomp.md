@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/totk-pc-recomp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 31.5 to 48 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 47 | 48 | 5 | 5 | [run](https://argusic.com/run/767eaab5-cdb8-40dd-b529-19df11e9d88d) |
-| 2 | fail | 20 | 30 | 31.5 | 6 | 6 | [run](https://argusic.com/run/61819a0c-163f-4ca3-946c-04cd1b917331) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 47 | 48 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/767eaab5-cdb8-40dd-b529-19df11e9d88d) |
+| 2 | fail | 20 | 30 | 31.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/61819a0c-163f-4ca3-946c-04cd1b917331) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ego-lite
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.7 to 1.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4.3 | 1.7 | 1 | 1 | [run](https://argusic.com/run/94bd6d02-bd91-4c58-b225-2d1e947e6372) |
-| 2 | pass with mocks | 92 | 2.3 | 1.8 | 1 | 1 | [run](https://argusic.com/run/e0f718d8-47a2-4451-a589-85bbe177488d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4.3 | 1.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/94bd6d02-bd91-4c58-b225-2d1e947e6372) |
+| 2 | pass with mocks | 92 | 2.3 | 1.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e0f718d8-47a2-4451-a589-85bbe177488d) |
 
 ## What was observed on a clean machine
 

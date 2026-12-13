@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flowgram-ai
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.4 to 29.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 15.4 | 1 | 1 | [run](https://argusic.com/run/b5eaab9f-f472-4a11-9be9-f530aabfa02d) |
-| 2 | pass | 100 | 7.3 | 29.4 | 6 | 6 | [run](https://argusic.com/run/ee0bbd3f-7d16-450d-9041-9046844df3a2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 15.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b5eaab9f-f472-4a11-9be9-f530aabfa02d) |
+| 2 | pass | 100 | 7.3 | 29.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/ee0bbd3f-7d16-450d-9041-9046844df3a2) |
 
 ## What was observed on a clean machine
 

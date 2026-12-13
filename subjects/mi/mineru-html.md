@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mineru-html
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 10 to 15.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 15.5 | 2 | 2 | [run](https://argusic.com/run/46bee207-de87-4986-a953-57ce97b7e832) |
-| 2 | pass with mocks | 92 | 0.5 | 10 | 2 | 2 | [run](https://argusic.com/run/f8c902a3-c415-49d8-9531-a017fece1628) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 15.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/46bee207-de87-4986-a953-57ce97b7e832) |
+| 2 | pass with mocks | 92 | 0.5 | 10 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f8c902a3-c415-49d8-9531-a017fece1628) |
 
 ## What was observed on a clean machine
 

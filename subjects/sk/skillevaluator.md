@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/skillevaluator
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 56.4 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/08b031a9-22e1-4b71-a3cc-2cc67fd09a29) |
-| 2 | pass with mocks | 92 | 55 | 56.4 | 1 | 1 | [run](https://argusic.com/run/3b70f935-6dd5-4d7a-9a3e-1d560f28ccfc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/08b031a9-22e1-4b71-a3cc-2cc67fd09a29) |
+| 2 | pass with mocks | 92 | 55 | 56.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3b70f935-6dd5-4d7a-9a3e-1d560f28ccfc) |
 
 ## What was observed on a clean machine
 

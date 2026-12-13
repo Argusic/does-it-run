@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/doracms
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 25.8 to 50.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 25 | 50.1 | 7 | 7 | [run](https://argusic.com/run/fa6f89f1-b0b4-408c-a596-866939b3278d) |
-| 2 | pass with mocks | 92 | 1.5 | 25.8 | 4 | 4 | [run](https://argusic.com/run/c72f7174-a9ea-47cc-ae86-d6cf1a1409de) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 25 | 50.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/fa6f89f1-b0b4-408c-a596-866939b3278d) |
+| 2 | pass with mocks | 92 | 1.5 | 25.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c72f7174-a9ea-47cc-ae86-d6cf1a1409de) |
 
 ## What was observed on a clean machine
 

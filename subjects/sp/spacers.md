@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spacers
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.2 to 10.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 10.7 | 0 | 0 | [run](https://argusic.com/run/363b8809-fb58-4569-8114-a1c836f68211) |
-| 2 | pass with mocks | 92 | 0.1 | 3.2 | 2 | 2 | [run](https://argusic.com/run/2fb8f48b-c1dc-4ffe-ad9d-063a21477e8e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 10.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/363b8809-fb58-4569-8114-a1c836f68211) |
+| 2 | pass with mocks | 92 | 0.1 | 3.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2fb8f48b-c1dc-4ffe-ad9d-063a21477e8e) |
 
 ## What was observed on a clean machine
 

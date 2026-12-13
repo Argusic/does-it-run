@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cli-agent-orchestrator
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 42.8 to 98.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 89 | 98.3 | 4 | 4 | [run](https://argusic.com/run/969aa512-d2ef-4fb9-b34e-d4d27d9f8d2b) |
-| 2 | pass | 96 | 5 | 42.8 | 5 | 4 | [run](https://argusic.com/run/7b9c9191-7856-4c53-95f9-9fa85783e012) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 89 | 98.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/969aa512-d2ef-4fb9-b34e-d4d27d9f8d2b) |
+| 2 | pass | 96 | 5 | 42.8 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7b9c9191-7856-4c53-95f9-9fa85783e012) |
 
 ## What was observed on a clean machine
 

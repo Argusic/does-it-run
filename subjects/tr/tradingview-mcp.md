@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/tradingview-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 1.9 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 5 | 5.3 | 0 | 0 | [run](https://argusic.com/run/e24508ab-6511-4f24-adcc-4c8dab810c8c) |
-| 2 | pass | 100 | 1.5 | 2.3 | 0 | 0 | [run](https://argusic.com/run/7629dcae-ddcd-42a6-b0eb-7f60921f31a1) |
-| 3 | pass | 100 | 3 | 1.9 | 0 | 0 | [run](https://argusic.com/run/966fb0a5-ac42-4ca0-8273-7847f3195811) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 5 | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e24508ab-6511-4f24-adcc-4c8dab810c8c) |
+| 2 | pass | 100 | 1.5 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7629dcae-ddcd-42a6-b0eb-7f60921f31a1) |
+| 3 | pass | 100 | 3 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/966fb0a5-ac42-4ca0-8273-7847f3195811) |
 
 ## What was observed on a clean machine
 

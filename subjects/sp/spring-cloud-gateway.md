@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spring-cloud-gateway
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 68.6 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 68.6 | 3 | 3 | [run](https://argusic.com/run/4265adc7-0d18-4625-94be-04161fbe1970) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/8123f2e7-7f3f-4ef7-b6de-64272ed084a4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 68.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4265adc7-0d18-4625-94be-04161fbe1970) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8123f2e7-7f3f-4ef7-b6de-64272ed084a4) |
 
 ## What was observed on a clean machine
 

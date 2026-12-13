@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/meshlan
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7.8 to 18.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 7.8 | 0 | 0 | [run](https://argusic.com/run/707daec2-33f4-4ff3-ad5e-e6002093898b) |
-| 2 | pass | 100 | 3 | 18.6 | 4 | 4 | [run](https://argusic.com/run/274b6b5a-9adb-4fc4-876c-2ed149d9e744) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 7.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/707daec2-33f4-4ff3-ad5e-e6002093898b) |
+| 2 | pass | 100 | 3 | 18.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/274b6b5a-9adb-4fc4-876c-2ed149d9e744) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ida-pro-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.7 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 0.25 | 3.7 | 2 | 1 | [run](https://argusic.com/run/ab0c2e74-4000-4102-85a7-d22c403d3dcf) |
-| 2 | pass with mocks | 85.33 | 5 | 4.1 | 3 | 2 | [run](https://argusic.com/run/e1ebccb4-671b-4d04-981e-ff66ab36daa1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 0.25 | 3.7 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ab0c2e74-4000-4102-85a7-d22c403d3dcf) |
+| 2 | pass with mocks | 85.33 | 5 | 4.1 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e1ebccb4-671b-4d04-981e-ff66ab36daa1) |
 
 ## What was observed on a clean machine
 

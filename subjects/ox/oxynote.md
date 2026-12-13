@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/oxynote
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 46.2 to 50.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4 | 46.2 | 5 | 5 | [run](https://argusic.com/run/0d16b431-ab40-436f-87b7-499193e61baa) |
-| 2 | pass | 100 | 37 | 50.5 | 2 | 2 | [run](https://argusic.com/run/1995ba87-e1b3-48d2-84a8-8ff7be7d7169) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4 | 46.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0d16b431-ab40-436f-87b7-499193e61baa) |
+| 2 | pass | 100 | 37 | 50.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1995ba87-e1b3-48d2-84a8-8ff7be7d7169) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wizarr
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.7 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 6.7 | 3 | 3 | [run](https://argusic.com/run/abcbd58e-49e1-4503-a939-281e43f541f0) |
-| 2 | pass | 100 | 4 | 10.6 | 1 | 1 | [run](https://argusic.com/run/abf0525c-5208-4d58-bc39-f98640f05af1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 6.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/abcbd58e-49e1-4503-a939-281e43f541f0) |
+| 2 | pass | 100 | 4 | 10.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/abf0525c-5208-4d58-bc39-f98640f05af1) |
 
 ## What was observed on a clean machine
 

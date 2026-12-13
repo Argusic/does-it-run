@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/presskit-html
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.2 to 1.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.08 | 1.5 | 0 | 0 | [run](https://argusic.com/run/0461b5ec-8aaf-4876-98c2-f0c5841ad85e) |
-| 2 | pass | 100 | 0.4 | 1.2 | 0 | 0 | [run](https://argusic.com/run/34f4d5ff-df9f-4f82-afcf-c4e8d96c43c6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.08 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0461b5ec-8aaf-4876-98c2-f0c5841ad85e) |
+| 2 | pass | 100 | 0.4 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/34f4d5ff-df9f-4f82-afcf-c4e8d96c43c6) |
 
 ## What was observed on a clean machine
 

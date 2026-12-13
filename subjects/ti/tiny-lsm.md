@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tiny-lsm
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.9 to 15.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 15.2 | 4 | 4 | [run](https://argusic.com/run/7f3af560-5e3d-46b3-91b4-81eb50661849) |
-| 2 | pass | 100 | 13 | 13.9 | 5 | 5 | [run](https://argusic.com/run/95de841f-f6b3-4683-b539-9c782524ec11) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 15.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7f3af560-5e3d-46b3-91b4-81eb50661849) |
+| 2 | pass | 100 | 13 | 13.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/95de841f-f6b3-4683-b539-9c782524ec11) |
 
 ## What was observed on a clean machine
 

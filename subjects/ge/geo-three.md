@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/geo-three
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 1.5 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 7.8 | 0 | 0 | [run](https://argusic.com/run/cea23434-203e-41a5-9895-ac084e1fe411) |
-| 2 | fail | 80 | 0.1 | 1.5 | 0 | 0 | [run](https://argusic.com/run/bc0ecf9d-6e82-4ade-ac95-18b6ce3ea1b0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 7.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cea23434-203e-41a5-9895-ac084e1fe411) |
+| 2 | fail | 80 | 0.1 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bc0ecf9d-6e82-4ade-ac95-18b6ce3ea1b0) |
 
 ## What was observed on a clean machine
 

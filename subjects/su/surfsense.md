@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/surfsense
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 20 to 21.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 46 | 22 | 21.2 | 5 | 4 | [run](https://argusic.com/run/4930d3d7-cd53-486b-844c-69c917b969b8) |
-| 2 | pass | 86.67 | 8 | 20 | 3 | 1 | [run](https://argusic.com/run/8adefa42-1b07-4621-a802-a1aceabea8ac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 46 | 22 | 21.2 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4930d3d7-cd53-486b-844c-69c917b969b8) |
+| 2 | pass | 86.67 | 8 | 20 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8adefa42-1b07-4621-a802-a1aceabea8ac) |
 
 ## What was observed on a clean machine
 

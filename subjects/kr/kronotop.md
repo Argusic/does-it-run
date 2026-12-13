@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kronotop
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 6.1 to 35.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 34.9 | 35.2 | 5 | 5 | [run](https://argusic.com/run/e41eac73-fc3d-4c30-b248-41b4f58349ac) |
-| 2 | fail | 20 | n/a | 6.1 | 0 | 0 | [run](https://argusic.com/run/9ecb5555-2fcb-4d67-aefe-775a462616fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 34.9 | 35.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/e41eac73-fc3d-4c30-b248-41b4f58349ac) |
+| 2 | fail | 20 | n/a | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9ecb5555-2fcb-4d67-aefe-775a462616fe) |
 
 ## What was observed on a clean machine
 

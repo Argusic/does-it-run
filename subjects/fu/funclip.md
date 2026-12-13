@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/funclip
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 4.2 to 48.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 16.3 | 1 | 1 | [run](https://argusic.com/run/c3ad6ca8-e5fd-440e-905c-0baf9301053d) |
-| 1 | pass | 100 | 4 | 4.2 | 1 | 1 | [run](https://argusic.com/run/8bf58dc7-d4f0-4af2-8309-28cfabd64701) |
-| 3 | pass | 100 | 8.2 | 48.6 | 4 | 4 | [run](https://argusic.com/run/6cdefaed-16a3-4cb9-94b0-292993b9bf51) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 16.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c3ad6ca8-e5fd-440e-905c-0baf9301053d) |
+| 1 | pass | 100 | 4 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8bf58dc7-d4f0-4af2-8309-28cfabd64701) |
+| 3 | pass | 100 | 8.2 | 48.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6cdefaed-16a3-4cb9-94b0-292993b9bf51) |
 
 ## What was observed on a clean machine
 

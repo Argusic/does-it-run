@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agentql
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.1 to 0.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 0.1 | 0 | 0 | [run](https://argusic.com/run/1460827a-7215-4573-a30f-8bf661d0f5e5) |
-| 2 | fail | 20 | n/a | 0.1 | 0 | 0 | [run](https://argusic.com/run/399d23ac-fbc2-42f0-802d-535a53fda328) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 0.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1460827a-7215-4573-a30f-8bf661d0f5e5) |
+| 2 | fail | 20 | n/a | 0.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/399d23ac-fbc2-42f0-802d-535a53fda328) |
 
 ## What was observed on a clean machine
 

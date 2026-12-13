@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tapo
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 9.9 to 11.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 11.3 | 0 | 0 | [run](https://argusic.com/run/f76d7bd9-1f0f-4b20-90db-71d75f59aa1b) |
-| 2 | pass with mocks | 92 | 15 | 9.9 | 3 | 3 | [run](https://argusic.com/run/26c13be6-9406-499a-b667-dcd5972ce880) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 11.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f76d7bd9-1f0f-4b20-90db-71d75f59aa1b) |
+| 2 | pass with mocks | 92 | 15 | 9.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/26c13be6-9406-499a-b667-dcd5972ce880) |
 
 ## What was observed on a clean machine
 

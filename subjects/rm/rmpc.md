@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rmpc
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4 to 18.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 18.5 | 0 | 0 | [run](https://argusic.com/run/20a7cd2a-c003-48fb-ad9f-be7602124728) |
-| 2 | pass | 100 | 2.5 | 4 | 0 | 0 | [run](https://argusic.com/run/bc10a071-a48f-4bbf-b606-b9a3775d1126) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 18.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/20a7cd2a-c003-48fb-ad9f-be7602124728) |
+| 2 | pass | 100 | 2.5 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bc10a071-a48f-4bbf-b606-b9a3775d1126) |
 
 ## What was observed on a clean machine
 

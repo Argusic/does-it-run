@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/neutrino
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.7 to 32.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 19 | 32.4 | 6 | 6 | [run](https://argusic.com/run/4a1a2ef2-8e95-4aca-8294-73ba8ada58df) |
-| 2 | pass | 90 | 3 | 13.7 | 6 | 3 | [run](https://argusic.com/run/c609a65f-5fcd-4b20-bcc1-8d712c006cd1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 19 | 32.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/4a1a2ef2-8e95-4aca-8294-73ba8ada58df) |
+| 2 | pass | 90 | 3 | 13.7 | 6 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c609a65f-5fcd-4b20-bcc1-8d712c006cd1) |
 
 ## What was observed on a clean machine
 

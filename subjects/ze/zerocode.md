@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zerocode
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.3 to 64.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 14.3 | 4 | 4 | [run](https://argusic.com/run/de7428df-281e-4100-93b1-580e90a47f75) |
-| 2 | pass | 100 | 64 | 64.3 | 4 | 4 | [run](https://argusic.com/run/5f71111d-742f-4725-b5f6-e29f82becaf5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 14.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/de7428df-281e-4100-93b1-580e90a47f75) |
+| 2 | pass | 100 | 64 | 64.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5f71111d-742f-4725-b5f6-e29f82becaf5) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/omnivoice
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.4 to 18 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 17.6 | 18 | 4 | 4 | [run](https://argusic.com/run/9d884d5d-8b02-4d6a-9fe7-a75b2c88da20) |
-| 2 | pass | 100 | 5 | 5.4 | 4 | 4 | [run](https://argusic.com/run/c8d50ca3-9b4f-490f-8beb-c3cdfdeecb13) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 17.6 | 18 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9d884d5d-8b02-4d6a-9fe7-a75b2c88da20) |
+| 2 | pass | 100 | 5 | 5.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c8d50ca3-9b4f-490f-8beb-c3cdfdeecb13) |
 
 ## What was observed on a clean machine
 

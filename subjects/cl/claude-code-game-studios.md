@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-code-game-studios
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.4 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6.5 | 7 | 3 | 3 | [run](https://argusic.com/run/16dc82ca-9d2b-48f2-a7d3-435fcd875227) |
-| 2 | pass with mocks | 92 | 4 | 4.4 | 0 | 0 | [run](https://argusic.com/run/8bf13cfb-9019-4fce-b1d0-e7efeac45699) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6.5 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/16dc82ca-9d2b-48f2-a7d3-435fcd875227) |
+| 2 | pass with mocks | 92 | 4 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8bf13cfb-9019-4fce-b1d0-e7efeac45699) |
 
 ## What was observed on a clean machine
 

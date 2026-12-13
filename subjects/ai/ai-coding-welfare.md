@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-coding-welfare
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1 to 2.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 1 | 0 | 0 | [run](https://argusic.com/run/9c0795d5-119b-4770-836b-24c24e6756a4) |
-| 2 | pass | 100 | 0 | 2.1 | 0 | 0 | [run](https://argusic.com/run/6346581b-dc1b-4ed9-91fd-042ee3c26aff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9c0795d5-119b-4770-836b-24c24e6756a4) |
+| 2 | pass | 100 | 0 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6346581b-dc1b-4ed9-91fd-042ee3c26aff) |
 
 ## What was observed on a clean machine
 

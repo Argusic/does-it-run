@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/localix-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.8 to 13 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.7 | 13 | 0 | 0 | [run](https://argusic.com/run/27c65a4d-0ba3-4586-8613-e4eb941180b6) |
-| 2 | pass | 100 | 0.67 | 8.8 | 0 | 0 | [run](https://argusic.com/run/6208e1b6-3830-4c1d-8c64-6f4d0873fc16) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.7 | 13 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/27c65a4d-0ba3-4586-8613-e4eb941180b6) |
+| 2 | pass | 100 | 0.67 | 8.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6208e1b6-3830-4c1d-8c64-6f4d0873fc16) |
 
 ## What was observed on a clean machine
 

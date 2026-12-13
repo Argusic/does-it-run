@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/graphify
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 0.4 to 35.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23 | 35.8 | 1 | 1 | [run](https://argusic.com/run/3d009041-3769-4a46-9eaf-4f29104fa9dc) |
-| 2 | pass | 80 | 0.5 | 11.3 | 1 | 0 | [run](https://argusic.com/run/7d8e0538-83b6-472a-a537-d34186082a7d) |
-| 3 | fail | 20 | n/a | 0.4 | 0 | 0 | [run](https://argusic.com/run/726a1483-2f64-4eb7-8c70-cb9b95067af6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 23 | 35.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3d009041-3769-4a46-9eaf-4f29104fa9dc) |
+| 2 | pass | 80 | 0.5 | 11.3 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7d8e0538-83b6-472a-a537-d34186082a7d) |
+| 3 | fail | 20 | n/a | 0.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/726a1483-2f64-4eb7-8c70-cb9b95067af6) |
 
 ## What was observed on a clean machine
 

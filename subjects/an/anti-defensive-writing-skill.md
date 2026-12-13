@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/anti-defensive-writing-skil
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 2.1 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 3 | 2.5 | 0 | 0 | [run](https://argusic.com/run/6e22214b-854c-4226-86b8-ec0b3e4efc09) |
-| 2 | fail | 80 | 2 | 2.1 | 0 | 0 | [run](https://argusic.com/run/618bab43-8073-40bd-a0c5-2804f653bde2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 3 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6e22214b-854c-4226-86b8-ec0b3e4efc09) |
+| 2 | fail | 80 | 2 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/618bab43-8073-40bd-a0c5-2804f653bde2) |
 
 ## What was observed on a clean machine
 

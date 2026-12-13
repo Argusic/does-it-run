@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codeagent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.5 to 6.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 6.3 | 3 | 3 | [run](https://argusic.com/run/2ba220b7-25a6-4bde-b9f6-47605ae69875) |
-| 2 | pass | 100 | 1 | 2.5 | 1 | 1 | [run](https://argusic.com/run/d71d56fd-bd8a-4b0e-a7c9-29fc087e2d09) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 6.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2ba220b7-25a6-4bde-b9f6-47605ae69875) |
+| 2 | pass | 100 | 1 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d71d56fd-bd8a-4b0e-a7c9-29fc087e2d09) |
 
 ## What was observed on a clean machine
 

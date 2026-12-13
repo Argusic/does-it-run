@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/alphora
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 2.2 to 16.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 2.2 | 0 | 0 | [run](https://argusic.com/run/ca9dd725-1877-4378-9d96-a021b33308b9) |
-| 2 | pass with mocks | 85.33 | 3 | 16.6 | 3 | 2 | [run](https://argusic.com/run/9bf7323c-688d-4f70-bca6-4d8ab5372d05) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ca9dd725-1877-4378-9d96-a021b33308b9) |
+| 2 | pass with mocks | 85.33 | 3 | 16.6 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9bf7323c-688d-4f70-bca6-4d8ab5372d05) |
 
 ## What was observed on a clean machine
 

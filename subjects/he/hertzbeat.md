@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/hertzbeat
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 23 to 86.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23.4 | 23 | 2 | 2 | [run](https://argusic.com/run/506614f5-b9fd-49e8-996f-8629acd7c1ca) |
-| 2 | pass | 100 | 6.2 | 86.1 | 5 | 5 | [run](https://argusic.com/run/959095ee-168c-4a49-8354-9e3ed4a9f6f1) |
-| 3 | pass | 100 | 12 | 37.4 | 3 | 3 | [run](https://argusic.com/run/2f68f040-271c-4efc-882a-517e4ca8446c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 23.4 | 23 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/506614f5-b9fd-49e8-996f-8629acd7c1ca) |
+| 2 | pass | 100 | 6.2 | 86.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/959095ee-168c-4a49-8354-9e3ed4a9f6f1) |
+| 3 | pass | 100 | 12 | 37.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2f68f040-271c-4efc-882a-517e4ca8446c) |
 
 ## What was observed on a clean machine
 

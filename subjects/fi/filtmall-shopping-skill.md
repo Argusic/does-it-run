@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/filtmall-shopping-skill
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 10.6 to 17.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 17.8 | 0 | 0 | [run](https://argusic.com/run/ca3e7772-52ac-4561-936c-8b23fbcbce5f) |
-| 2 | fail | 20 | n/a | 10.6 | 0 | 0 | [run](https://argusic.com/run/c098f7f2-26f9-4c57-bafb-23722ca50d5b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 17.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ca3e7772-52ac-4561-936c-8b23fbcbce5f) |
+| 2 | fail | 20 | n/a | 10.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c098f7f2-26f9-4c57-bafb-23722ca50d5b) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/git-limo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 31.7 to 38.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 98 | 36 | 38.3 | 10 | 9 | [run](https://argusic.com/run/900ed811-2496-46b6-88b4-708dc65fe17c) |
-| 2 | pass | 97.14 | 29 | 31.7 | 7 | 6 | [run](https://argusic.com/run/1d07817f-abc5-427b-bee2-9c9a07c90c57) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 98 | 36 | 38.3 | 10 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/900ed811-2496-46b6-88b4-708dc65fe17c) |
+| 2 | pass | 97.14 | 29 | 31.7 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/1d07817f-abc5-427b-bee2-9c9a07c90c57) |
 
 ## What was observed on a clean machine
 

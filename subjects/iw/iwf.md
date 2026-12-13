@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/iwf
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 16.3 to 33.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 16 | 16.3 | 6 | 6 | [run](https://argusic.com/run/dabd25a2-8506-4f33-b06f-9fee6cea7b28) |
-| 2 | pass with mocks | 82 | 8 | 33.5 | 6 | 3 | [run](https://argusic.com/run/c45d2b61-22bc-4ded-a6cd-aff5eb766e82) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 16 | 16.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/dabd25a2-8506-4f33-b06f-9fee6cea7b28) |
+| 2 | pass with mocks | 82 | 8 | 33.5 | 6 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c45d2b61-22bc-4ded-a6cd-aff5eb766e82) |
 
 ## What was observed on a clean machine
 

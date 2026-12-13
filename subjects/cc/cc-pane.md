@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cc-pane
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 56.2 to 60.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 97.14 | 62 | 60.3 | 7 | 6 | [run](https://argusic.com/run/0d24b289-3c52-47f5-8980-dbb5dc9fa7f0) |
-| 2 | pass with mocks | 92 | 53 | 56.2 | 5 | 5 | [run](https://argusic.com/run/a72e9fd5-f919-442b-8062-22d4d90106e4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 97.14 | 62 | 60.3 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0d24b289-3c52-47f5-8980-dbb5dc9fa7f0) |
+| 2 | pass with mocks | 92 | 53 | 56.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a72e9fd5-f919-442b-8062-22d4d90106e4) |
 
 ## What was observed on a clean machine
 

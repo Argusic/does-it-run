@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pythonbuddy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 5.8 | 9 | 9 | [run](https://argusic.com/run/c8e4b3d3-abc9-4bbd-868c-fe88f581ee2c) |
-| 2 | pass | 100 | 4 | 4.6 | 4 | 4 | [run](https://argusic.com/run/47c7afb2-76f8-4c32-9c89-9f6ddf7ba416) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 5.8 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/c8e4b3d3-abc9-4bbd-868c-fe88f581ee2c) |
+| 2 | pass | 100 | 4 | 4.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/47c7afb2-76f8-4c32-9c89-9f6ddf7ba416) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nextcrm-app
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 28.8 to 29.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 28.8 | 5 | 5 | [run](https://argusic.com/run/32b43513-bad3-4a8b-9c13-cafac989355a) |
-| 2 | pass | 97.14 | 22 | 29.5 | 7 | 6 | [run](https://argusic.com/run/1fb3767a-939b-4581-a395-f5e6fe041fb1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 28.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/32b43513-bad3-4a8b-9c13-cafac989355a) |
+| 2 | pass | 97.14 | 22 | 29.5 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/1fb3767a-939b-4581-a395-f5e6fe041fb1) |
 
 ## What was observed on a clean machine
 

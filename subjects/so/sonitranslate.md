@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sonitranslate
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 21.7 to 51.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 28 | 21.7 | 5 | 5 | [run](https://argusic.com/run/d42ef0d1-6c98-44de-93ac-b90e2553a097) |
-| 2 | pass | 100 | 28 | 51.7 | 10 | 10 | [run](https://argusic.com/run/cb011e28-fcee-4fe7-8a29-5aaed825fcc3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 28 | 21.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d42ef0d1-6c98-44de-93ac-b90e2553a097) |
+| 2 | pass | 100 | 28 | 51.7 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/cb011e28-fcee-4fe7-8a29-5aaed825fcc3) |
 
 ## What was observed on a clean machine
 

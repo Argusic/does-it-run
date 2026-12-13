@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lume
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.5 to 3.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 3.5 | 1 | 1 | [run](https://argusic.com/run/99613686-1786-4569-8ad8-a7495231451d) |
-| 2 | pass | 100 | 1.5 | 2.5 | 2 | 2 | [run](https://argusic.com/run/64d52a76-8975-4817-b48d-d38b9ea8ba3a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 3.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/99613686-1786-4569-8ad8-a7495231451d) |
+| 2 | pass | 100 | 1.5 | 2.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/64d52a76-8975-4817-b48d-d38b9ea8ba3a) |
 
 ## What was observed on a clean machine
 

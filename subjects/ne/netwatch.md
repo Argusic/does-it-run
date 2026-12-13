@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/netwatch
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.6 to 23 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 18 | 23 | 5 | 4 | [run](https://argusic.com/run/5d541986-7235-41cf-8afe-2210ee1d336e) |
-| 2 | pass | 100 | 12 | 11.6 | 3 | 3 | [run](https://argusic.com/run/d5cad77f-4115-4050-8f61-d88b26a1aa17) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 18 | 23 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5d541986-7235-41cf-8afe-2210ee1d336e) |
+| 2 | pass | 100 | 12 | 11.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d5cad77f-4115-4050-8f61-d88b26a1aa17) |
 
 ## What was observed on a clean machine
 

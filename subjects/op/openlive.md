@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openlive
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.8 to 3.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 3.7 | 3 | 3 | [run](https://argusic.com/run/4dd0d210-9737-44f9-bf1a-282986d56b47) |
-| 2 | fail | 20 | n/a | 2.8 | 0 | 0 | [run](https://argusic.com/run/27611a3c-2d1a-4d76-8849-3db5e4143e36) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 3.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4dd0d210-9737-44f9-bf1a-282986d56b47) |
+| 2 | fail | 20 | n/a | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/27611a3c-2d1a-4d76-8849-3db5e4143e36) |
 
 ## What was observed on a clean machine
 

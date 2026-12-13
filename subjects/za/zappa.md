@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zappa
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 37.1 to 39.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 39.7 | 0 | 0 | [run](https://argusic.com/run/821b259a-2e45-4e4d-b8da-09d6c958ded8) |
-| 2 | pass with mocks | 92 | 1.5 | 37.1 | 2 | 2 | [run](https://argusic.com/run/da8c1547-d0fa-4b41-a538-0f5afaf3ecb9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 39.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/821b259a-2e45-4e4d-b8da-09d6c958ded8) |
+| 2 | pass with mocks | 92 | 1.5 | 37.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/da8c1547-d0fa-4b41-a538-0f5afaf3ecb9) |
 
 ## What was observed on a clean machine
 

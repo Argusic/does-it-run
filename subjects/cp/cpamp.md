@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cpamp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8 to 8.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 1.5 | 8 | 2 | 0 | [run](https://argusic.com/run/0c7b1a22-a72f-4895-986c-44f50076dfc5) |
-| 2 | pass | 100 | 10 | 8.7 | 3 | 3 | [run](https://argusic.com/run/6c1c7745-f1e1-44a6-8bbc-dd75c2b6c71c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 1.5 | 8 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0c7b1a22-a72f-4895-986c-44f50076dfc5) |
+| 2 | pass | 100 | 10 | 8.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6c1c7745-f1e1-44a6-8bbc-dd75c2b6c71c) |
 
 ## What was observed on a clean machine
 

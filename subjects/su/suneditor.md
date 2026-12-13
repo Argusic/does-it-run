@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/suneditor
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 39.1 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/f7b5f21a-f9ce-41a0-98fe-e984cc5e24f8) |
-| 2 | pass | 100 | 2 | 39.1 | 2 | 2 | [run](https://argusic.com/run/09578a1b-c346-477e-97a2-f7ec9d27672f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f7b5f21a-f9ce-41a0-98fe-e984cc5e24f8) |
+| 2 | pass | 100 | 2 | 39.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/09578a1b-c346-477e-97a2-f7ec9d27672f) |
 
 ## What was observed on a clean machine
 

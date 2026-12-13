@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openwhispr
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 35 to 71.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 71.4 | 5 | 5 | [run](https://argusic.com/run/a7a1dee3-aab0-45dc-9ec9-1d9c1bccff0c) |
-| 2 | pass | 100 | 34 | 35 | 4 | 4 | [run](https://argusic.com/run/7e8924e7-6035-4bb7-84d4-cea77ab33334) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 71.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a7a1dee3-aab0-45dc-9ec9-1d9c1bccff0c) |
+| 2 | pass | 100 | 34 | 35 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7e8924e7-6035-4bb7-84d4-cea77ab33334) |
 
 ## What was observed on a clean machine
 

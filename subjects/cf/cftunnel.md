@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cftunnel
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.1 to 12.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 12.8 | 1 | 1 | [run](https://argusic.com/run/b7b5c14f-f1a1-4843-ac9f-4175e189ae32) |
-| 2 | pass | 100 | 2 | 5.1 | 0 | 0 | [run](https://argusic.com/run/07be9541-b298-45bf-9437-398a3310f748) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 12.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b7b5c14f-f1a1-4843-ac9f-4175e189ae32) |
+| 2 | pass | 100 | 2 | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/07be9541-b298-45bf-9437-398a3310f748) |
 
 ## What was observed on a clean machine
 

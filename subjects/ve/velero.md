@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/velero
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 16 to 31.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 30.4 | 31.6 | 4 | 2 | [run](https://argusic.com/run/f8c18dd3-58ba-4d6f-a49f-30fff8b7f66d) |
-| 2 | pass with mocks | 92 | 15 | 16 | 2 | 2 | [run](https://argusic.com/run/e605f5e2-b501-4573-a4c9-0a020bc39ada) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 30.4 | 31.6 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f8c18dd3-58ba-4d6f-a49f-30fff8b7f66d) |
+| 2 | pass with mocks | 92 | 15 | 16 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e605f5e2-b501-4573-a4c9-0a020bc39ada) |
 
 ## What was observed on a clean machine
 

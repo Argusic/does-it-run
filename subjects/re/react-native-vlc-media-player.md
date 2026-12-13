@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-native-vlc-media-play
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.7 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 1.5 | 5.7 | 1 | 1 | [run](https://argusic.com/run/8847e52d-5111-4bca-9091-211a6603d759) |
-| 2 | fail | 30 | 1.2 | 6 | 1 | 0 | [run](https://argusic.com/run/a348ecf0-b4e9-4cc5-8c24-d587bb01cb98) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 1.5 | 5.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8847e52d-5111-4bca-9091-211a6603d759) |
+| 2 | fail | 30 | 1.2 | 6 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a348ecf0-b4e9-4cc5-8c24-d587bb01cb98) |
 
 ## What was observed on a clean machine
 

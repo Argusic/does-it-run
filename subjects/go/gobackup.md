@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gobackup
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.9 to 6.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 6.5 | 2 | 2 | [run](https://argusic.com/run/d13c7aef-1c95-446d-80dd-1bfa10d586b0) |
-| 2 | pass | 100 | 8 | 5.9 | 3 | 3 | [run](https://argusic.com/run/3f2d8560-ea66-4de0-a118-0a998b9aa17e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 6.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d13c7aef-1c95-446d-80dd-1bfa10d586b0) |
+| 2 | pass | 100 | 8 | 5.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3f2d8560-ea66-4de0-a118-0a998b9aa17e) |
 
 ## What was observed on a clean machine
 

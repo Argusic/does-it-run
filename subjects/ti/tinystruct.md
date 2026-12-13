@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tinystruct
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.3 to 17.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 17.4 | 4 | 4 | [run](https://argusic.com/run/7e936693-9abf-414d-852c-a7b708e50952) |
-| 2 | pass | 100 | 8.5 | 9.3 | 3 | 3 | [run](https://argusic.com/run/d3aeda5e-3498-490f-a596-c0bd706921b2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 17.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7e936693-9abf-414d-852c-a7b708e50952) |
+| 2 | pass | 100 | 8.5 | 9.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d3aeda5e-3498-490f-a596-c0bd706921b2) |
 
 ## What was observed on a clean machine
 

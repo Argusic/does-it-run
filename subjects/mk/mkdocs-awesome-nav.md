@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mkdocs-awesome-nav
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 3.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.2 | 3.6 | 0 | 0 | [run](https://argusic.com/run/c8c1eee5-f454-488c-ba81-db9f2996708a) |
-| 2 | pass | 100 | 0.25 | 1.5 | 0 | 0 | [run](https://argusic.com/run/5f8634b5-dc8b-4605-95fc-de68550b1592) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.2 | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c8c1eee5-f454-488c-ba81-db9f2996708a) |
+| 2 | pass | 100 | 0.25 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5f8634b5-dc8b-4605-95fc-de68550b1592) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jquick-curl
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.2 to 29.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9 | 8.2 | 8 | 8 | [run](https://argusic.com/run/d3195598-1c5f-44b5-9778-53e60b6412c1) |
-| 2 | pass with mocks | 92 | 25 | 29.1 | 4 | 4 | [run](https://argusic.com/run/92f05655-22c6-4d2f-8754-8e5fc028d4e1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 9 | 8.2 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/d3195598-1c5f-44b5-9778-53e60b6412c1) |
+| 2 | pass with mocks | 92 | 25 | 29.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/92f05655-22c6-4d2f-8754-8e5fc028d4e1) |
 
 ## What was observed on a clean machine
 

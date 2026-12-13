@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opencrew
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 13.4 to 25.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 13.4 | 4 | 4 | [run](https://argusic.com/run/8fb29fae-7c2d-4c18-8888-9598b1c3a4f3) |
-| 2 | pass with mocks | 92 | 25 | 25.3 | 3 | 3 | [run](https://argusic.com/run/2950b599-f02b-403e-9810-6916c09c9dfe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 13.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8fb29fae-7c2d-4c18-8888-9598b1c3a4f3) |
+| 2 | pass with mocks | 92 | 25 | 25.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2950b599-f02b-403e-9810-6916c09c9dfe) |
 
 ## What was observed on a clean machine
 

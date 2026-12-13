@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/weibo-archiver
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 4.4 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 18 | 4.4 | 5 | 5 | [run](https://argusic.com/run/f5e694b0-ec81-4969-9c44-86087f29eb9a) |
-| 2 | fail | 80 | 6 | 9.7 | 4 | 4 | [run](https://argusic.com/run/f51de581-689b-4fd1-8275-6c257162e69b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 18 | 4.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f5e694b0-ec81-4969-9c44-86087f29eb9a) |
+| 2 | fail | 80 | 6 | 9.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f51de581-689b-4fd1-8275-6c257162e69b) |
 
 ## What was observed on a clean machine
 

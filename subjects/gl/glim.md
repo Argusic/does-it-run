@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/glim
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 3.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.3 | 0 | 0 | [run](https://argusic.com/run/ed6f2549-f0b6-4cb4-966e-29d3eb4575d2) |
-| 2 | pass | 100 | 2.5 | 3.9 | 0 | 0 | [run](https://argusic.com/run/76ff964a-be5f-47f5-bc09-6f8ccd1b90fb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ed6f2549-f0b6-4cb4-966e-29d3eb4575d2) |
+| 2 | pass | 100 | 2.5 | 3.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/76ff964a-be5f-47f5-bc09-6f8ccd1b90fb) |
 
 ## What was observed on a clean machine
 

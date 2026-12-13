@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fluid-player
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 32.3 to 41.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 41.5 | 0 | 0 | [run](https://argusic.com/run/d80afd0c-46f9-4352-abd0-a8aeba4e9ee3) |
-| 2 | pass | 100 | 15 | 32.3 | 4 | 4 | [run](https://argusic.com/run/50de5ce3-3132-4b01-849c-ae276e66c35f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 41.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d80afd0c-46f9-4352-abd0-a8aeba4e9ee3) |
+| 2 | pass | 100 | 15 | 32.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/50de5ce3-3132-4b01-849c-ae276e66c35f) |
 
 ## What was observed on a clean machine
 

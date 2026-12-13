@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gate
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.8 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 4.8 | 0 | 0 | [run](https://argusic.com/run/0a93bb98-9442-4ca5-954d-d8d5f9baee71) |
-| 2 | pass | 100 | 25 | 3.8 | 0 | 0 | [run](https://argusic.com/run/38d18c17-94ea-4686-874a-088ada570160) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0a93bb98-9442-4ca5-954d-d8d5f9baee71) |
+| 2 | pass | 100 | 25 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/38d18c17-94ea-4686-874a-088ada570160) |
 
 ## What was observed on a clean machine
 

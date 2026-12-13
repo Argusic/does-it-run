@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/collie
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 12.3 | 2 | 2 | [run](https://argusic.com/run/590e432f-e9ba-4964-ae41-e5272e326a02) |
-| 2 | pass | 100 | 10 | 9 | 6 | 6 | [run](https://argusic.com/run/263020bf-21fa-40b6-9182-fa99458cadd5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 12.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/590e432f-e9ba-4964-ae41-e5272e326a02) |
+| 2 | pass | 100 | 10 | 9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/263020bf-21fa-40b6-9182-fa99458cadd5) |
 
 ## What was observed on a clean machine
 

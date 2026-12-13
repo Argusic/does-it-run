@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nodepress
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10 to 12.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 28 | 10 | 5 | 5 | [run](https://argusic.com/run/dd527700-277c-4f5b-9502-45203a7ef45c) |
-| 2 | pass | 100 | 12 | 12.4 | 6 | 6 | [run](https://argusic.com/run/a993eff0-1fdf-4f88-9285-51d9d57b06c2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 28 | 10 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dd527700-277c-4f5b-9502-45203a7ef45c) |
+| 2 | pass | 100 | 12 | 12.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/a993eff0-1fdf-4f88-9285-51d9d57b06c2) |
 
 ## What was observed on a clean machine
 

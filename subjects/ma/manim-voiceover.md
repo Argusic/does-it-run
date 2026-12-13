@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/manim-voiceover
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 10.2 to 12.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 10.2 | 0 | 0 | [run](https://argusic.com/run/80d5f59a-4389-4b9a-8c99-ca5645a2a822) |
-| 2 | pass | 100 | 30 | 12.8 | 5 | 5 | [run](https://argusic.com/run/64022f54-fa9b-4438-b927-247f33a15849) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 10.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/80d5f59a-4389-4b9a-8c99-ca5645a2a822) |
+| 2 | pass | 100 | 30 | 12.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/64022f54-fa9b-4438-b927-247f33a15849) |
 
 ## What was observed on a clean machine
 

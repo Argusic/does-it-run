@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pi-from-scratch
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.3 to 4.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 4.3 | 0 | 0 | [run](https://argusic.com/run/5067c3dd-617c-4e18-8725-1cf3d714e9b4) |
-| 2 | pass with mocks | 92 | 4 | 4.7 | 1 | 1 | [run](https://argusic.com/run/eaea80ad-733a-4024-b381-bc36193ad861) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5067c3dd-617c-4e18-8725-1cf3d714e9b4) |
+| 2 | pass with mocks | 92 | 4 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/eaea80ad-733a-4024-b381-bc36193ad861) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/voicy
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.4 to 6.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 88 | 4 | 6.3 | 5 | 4 | [run](https://argusic.com/run/12228771-e359-4c62-a014-f4e20f1d5a70) |
-| 2 | pass with mocks | 92 | 1 | 4.4 | 1 | 1 | [run](https://argusic.com/run/5a11fa77-44e1-4a0d-872b-f3aca0531ec7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 88 | 4 | 6.3 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/12228771-e359-4c62-a014-f4e20f1d5a70) |
+| 2 | pass with mocks | 92 | 1 | 4.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5a11fa77-44e1-4a0d-872b-f3aca0531ec7) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/earthly
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.7 to 83.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.3 | 2.7 | 0 | 0 | [run](https://argusic.com/run/acc10f3d-0c01-43db-84fe-f6d4daf17ffa) |
-| 2 | pass | 92 | 13 | 83.5 | 5 | 3 | [run](https://argusic.com/run/2e816642-41d1-49f3-a9a9-e7239ccf1260) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.3 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/acc10f3d-0c01-43db-84fe-f6d4daf17ffa) |
+| 2 | pass | 92 | 13 | 83.5 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2e816642-41d1-49f3-a9a9-e7239ccf1260) |
 
 ## What was observed on a clean machine
 

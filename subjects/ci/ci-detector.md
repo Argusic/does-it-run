@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ci-detector
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.9 to 4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.07 | 4 | 1 | 1 | [run](https://argusic.com/run/145b9e74-b3d2-4938-a7db-d2c1f980686e) |
-| 2 | pass | 100 | 7 | 1.9 | 1 | 1 | [run](https://argusic.com/run/688397c0-2fad-4666-9920-06aa79014c6b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.07 | 4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/145b9e74-b3d2-4938-a7db-d2c1f980686e) |
+| 2 | pass | 100 | 7 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/688397c0-2fad-4666-9920-06aa79014c6b) |
 
 ## What was observed on a clean machine
 

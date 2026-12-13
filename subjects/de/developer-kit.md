@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/developer-kit
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.6 to 3.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 3.8 | 1 | 1 | [run](https://argusic.com/run/aa4f73f3-f970-44ac-845d-0010d92989d9) |
-| 2 | pass | 100 | 3 | 3.6 | 1 | 1 | [run](https://argusic.com/run/20093ec1-3fc9-41ac-aa8c-d747115a817d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 3.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/aa4f73f3-f970-44ac-845d-0010d92989d9) |
+| 2 | pass | 100 | 3 | 3.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/20093ec1-3fc9-41ac-aa8c-d747115a817d) |
 
 ## What was observed on a clean machine
 

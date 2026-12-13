@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcd-saver-strategist
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1 to 3.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 1 | 0 | 0 | [run](https://argusic.com/run/688da090-2536-4431-b6a9-0aaa5ff486a5) |
-| 2 | pass | 100 | 1 | 3.1 | 2 | 2 | [run](https://argusic.com/run/0a6df50d-1c2a-44eb-9a89-911ba02a832f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/688da090-2536-4431-b6a9-0aaa5ff486a5) |
+| 2 | pass | 100 | 1 | 3.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0a6df50d-1c2a-44eb-9a89-911ba02a832f) |
 
 ## What was observed on a clean machine
 

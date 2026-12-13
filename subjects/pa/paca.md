@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/paca
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 6.4 to 9.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 28 | 6.4 | 5 | 5 | [run](https://argusic.com/run/8b0227ad-515f-4583-b621-0ba435d3f81b) |
-| 2 | pass | 100 | 3 | 9.8 | 5 | 5 | [run](https://argusic.com/run/13e2f688-0cb8-4b98-a75e-b253c2185b49) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 28 | 6.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/8b0227ad-515f-4583-b621-0ba435d3f81b) |
+| 2 | pass | 100 | 3 | 9.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/13e2f688-0cb8-4b98-a75e-b253c2185b49) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cost-xray
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.8 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 4.8 | 0 | 0 | [run](https://argusic.com/run/e6337884-7058-461d-a585-480794db536d) |
-| 2 | pass | 100 | 2 | 8.5 | 0 | 0 | [run](https://argusic.com/run/a225940f-de7e-4798-a19f-669e0705db89) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e6337884-7058-461d-a585-480794db536d) |
+| 2 | pass | 100 | 2 | 8.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a225940f-de7e-4798-a19f-669e0705db89) |
 
 ## What was observed on a clean machine
 

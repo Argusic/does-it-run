@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pwa-kit
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 53.6 to 58.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 58.6 | 2 | 2 | [run](https://argusic.com/run/51ead1f5-e109-480e-a74e-89a0c46accdc) |
-| 2 | fail | 50 | 2 | 53.6 | 1 | 1 | [run](https://argusic.com/run/6a7fedae-80a5-4344-918d-faaca1684e88) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 58.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/51ead1f5-e109-480e-a74e-89a0c46accdc) |
+| 2 | fail | 50 | 2 | 53.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6a7fedae-80a5-4344-918d-faaca1684e88) |
 
 ## What was observed on a clean machine
 

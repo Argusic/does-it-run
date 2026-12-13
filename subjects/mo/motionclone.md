@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/motionclone
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 8 to 8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7.8 | 8 | 3 | 3 | [run](https://argusic.com/run/02931b86-000a-41db-a96d-ac70b8b44254) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7.8 | 8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/02931b86-000a-41db-a96d-ac70b8b44254) |
 
 ## What was observed on a clean machine
 

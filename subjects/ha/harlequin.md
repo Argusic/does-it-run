@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/harlequin
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 41.1 to 78.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 78.9 | 0 | 0 | [run](https://argusic.com/run/e3023990-1766-48a3-be23-5a2031bd6c3e) |
-| 2 | pass | 100 | 2 | 41.1 | 1 | 1 | [run](https://argusic.com/run/b8dbc5e3-54a9-4eb5-b0e9-7e5eaf3cbce7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 78.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e3023990-1766-48a3-be23-5a2031bd6c3e) |
+| 2 | pass | 100 | 2 | 41.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b8dbc5e3-54a9-4eb5-b0e9-7e5eaf3cbce7) |
 
 ## What was observed on a clean machine
 

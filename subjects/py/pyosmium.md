@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pyosmium
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.6 to 20.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 20.4 | 2 | 2 | [run](https://argusic.com/run/19facaf0-2b68-4b40-9f05-5c964617d427) |
-| 2 | pass | 100 | 5 | 2.6 | 0 | 0 | [run](https://argusic.com/run/9ab2eaa1-19c1-4f61-9d7c-79db0f8c09ee) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 22 | 20.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/19facaf0-2b68-4b40-9f05-5c964617d427) |
+| 2 | pass | 100 | 5 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9ab2eaa1-19c1-4f61-9d7c-79db0f8c09ee) |
 
 ## What was observed on a clean machine
 

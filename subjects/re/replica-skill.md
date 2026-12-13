@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/replica-skill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 2.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 1.5 | 0 | 0 | [run](https://argusic.com/run/a4f7bfb5-6377-495f-8685-569a07911cd6) |
-| 2 | pass | 100 | 0 | 2.2 | 0 | 0 | [run](https://argusic.com/run/81d6652d-52b9-4af9-aba0-e4eaee571129) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a4f7bfb5-6377-495f-8685-569a07911cd6) |
+| 2 | pass | 100 | 0 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/81d6652d-52b9-4af9-aba0-e4eaee571129) |
 
 ## What was observed on a clean machine
 

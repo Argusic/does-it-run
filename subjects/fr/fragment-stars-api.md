@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/fragment-stars-api
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 1.3 to 1.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 1.3 | 0 | 0 | [run](https://argusic.com/run/7925365f-ee15-44f8-b19c-857456796221) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7925365f-ee15-44f8-b19c-857456796221) |
 
 ## What was observed on a clean machine
 

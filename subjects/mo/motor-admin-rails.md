@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/motor-admin-rails
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 42 to 84 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 84 | 0 | 0 | [run](https://argusic.com/run/898d6952-8042-4a8a-a111-daf1dffff5b7) |
-| 2 | fail | 20 | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/097bc539-eda7-4f11-85f5-7bc6228445f0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 84 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/898d6952-8042-4a8a-a111-daf1dffff5b7) |
+| 2 | fail | 20 | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/097bc539-eda7-4f11-85f5-7bc6228445f0) |
 
 ## What was observed on a clean machine
 

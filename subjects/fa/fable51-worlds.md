@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fable51-worlds
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.7 to 64.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 64.1 | 3 | 3 | [run](https://argusic.com/run/de8b6108-8a20-4329-8d55-49ff6ea34614) |
-| 2 | pass | 100 | 5 | 5.7 | 3 | 3 | [run](https://argusic.com/run/056b12cf-f379-4c33-8fac-b550dc2413ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 64.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/de8b6108-8a20-4329-8d55-49ff6ea34614) |
+| 2 | pass | 100 | 5 | 5.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/056b12cf-f379-4c33-8fac-b550dc2413ea) |
 
 ## What was observed on a clean machine
 

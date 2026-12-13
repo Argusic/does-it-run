@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aft
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 42.6 to 54.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 54.2 | 54.5 | 6 | 6 | [run](https://argusic.com/run/57627b41-fe19-4fc7-8cac-2ac37eb1b9be) |
-| 2 | pass | 100 | 41 | 42.6 | 5 | 5 | [run](https://argusic.com/run/380d9f6b-7646-4713-8a12-7a59928549b3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 54.2 | 54.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/57627b41-fe19-4fc7-8cac-2ac37eb1b9be) |
+| 2 | pass | 100 | 41 | 42.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/380d9f6b-7646-4713-8a12-7a59928549b3) |
 
 ## What was observed on a clean machine
 

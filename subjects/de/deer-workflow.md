@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deer-workflow
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.7 to 4.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 1.7 | 0 | 0 | [run](https://argusic.com/run/53317134-6549-43e8-9b6f-67d2fd4b0762) |
-| 2 | pass with mocks | 92 | 1 | 4.3 | 1 | 1 | [run](https://argusic.com/run/ef642e2e-32f7-429a-b309-7fb0f533e08e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/53317134-6549-43e8-9b6f-67d2fd4b0762) |
+| 2 | pass with mocks | 92 | 1 | 4.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ef642e2e-32f7-429a-b309-7fb0f533e08e) |
 
 ## What was observed on a clean machine
 

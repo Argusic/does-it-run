@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-code-filetree
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 5.1 to 14.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 14 | 14.4 | 1 | 1 | [run](https://argusic.com/run/2a036e38-a441-48fa-a927-d4ca6af82fb2) |
-| 2 | pass | 100 | 0.2 | 5.1 | 0 | 0 | [run](https://argusic.com/run/bc67d64d-89c1-4032-9701-93a6a7191f0f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 14 | 14.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2a036e38-a441-48fa-a927-d4ca6af82fb2) |
+| 2 | pass | 100 | 0.2 | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bc67d64d-89c1-4032-9701-93a6a7191f0f) |
 
 ## What was observed on a clean machine
 

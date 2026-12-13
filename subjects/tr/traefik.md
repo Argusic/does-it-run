@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/traefik
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.3 to 34.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 40 | 34.1 | 3 | 3 | [run](https://argusic.com/run/ea78f397-510b-4999-a56d-c0dae9ce45ac) |
-| 2 | pass | 100 | 15 | 12.3 | 2 | 2 | [run](https://argusic.com/run/cd824081-fd62-4fd3-8092-26784ba993e3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 40 | 34.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ea78f397-510b-4999-a56d-c0dae9ce45ac) |
+| 2 | pass | 100 | 15 | 12.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cd824081-fd62-4fd3-8092-26784ba993e3) |
 
 ## What was observed on a clean machine
 

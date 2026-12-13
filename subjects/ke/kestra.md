@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kestra
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 54.6 to 74.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 87 | 54 | 54.6 | 4 | 3 | [run](https://argusic.com/run/5c0124f8-9cad-40d1-8763-e71c6b641f11) |
-| 2 | pass | 100 | 92 | 74.6 | 5 | 5 | [run](https://argusic.com/run/a3347c0e-9fd4-4e8b-b5a9-f33f0a4d2664) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 87 | 54 | 54.6 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5c0124f8-9cad-40d1-8763-e71c6b641f11) |
+| 2 | pass | 100 | 92 | 74.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a3347c0e-9fd4-4e8b-b5a9-f33f0a4d2664) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/apexyard
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 64.4 to 78.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 64.4 | 9 | 9 | [run](https://argusic.com/run/780138c7-49e0-4a98-b686-21d58a9f53b6) |
-| 2 | pass | 100 | 78 | 78.9 | 6 | 6 | [run](https://argusic.com/run/a33f434e-a2fe-4107-8dd5-379cf5158256) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 64.4 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/780138c7-49e0-4a98-b686-21d58a9f53b6) |
+| 2 | pass | 100 | 78 | 78.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/a33f434e-a2fe-4107-8dd5-379cf5158256) |
 
 ## What was observed on a clean machine
 

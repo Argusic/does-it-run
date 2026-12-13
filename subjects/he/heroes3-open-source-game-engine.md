@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/heroes3-open-source-game-en
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 34.7 to 61.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 90 | 61.3 | 6 | 6 | [run](https://argusic.com/run/dedf2e68-a5d8-4883-8b14-b2af3718e233) |
-| 2 | fail | 80 | 34 | 34.7 | 5 | 5 | [run](https://argusic.com/run/ecd81ca2-3598-45c5-8050-cb20f8ae0898) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 90 | 61.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/dedf2e68-a5d8-4883-8b14-b2af3718e233) |
+| 2 | fail | 80 | 34 | 34.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ecd81ca2-3598-45c5-8050-cb20f8ae0898) |
 
 ## What was observed on a clean machine
 

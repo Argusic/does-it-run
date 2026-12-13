@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/elassandra
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 34.6 to 43.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 43.9 | 2 | 2 | [run](https://argusic.com/run/a182ee23-2dc4-4406-9e46-5d28d30a82b4) |
-| 2 | pass with mocks | 92 | 6 | 34.6 | 7 | 7 | [run](https://argusic.com/run/ee7a92a7-5734-400c-9601-9b0325b80add) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.5 | 43.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a182ee23-2dc4-4406-9e46-5d28d30a82b4) |
+| 2 | pass with mocks | 92 | 6 | 34.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/ee7a92a7-5734-400c-9601-9b0325b80add) |
 
 ## What was observed on a clean machine
 

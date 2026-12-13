@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ha-solarman
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.2 to 7.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 2.5 | 7.1 | 2 | 2 | [run](https://argusic.com/run/e5ee3275-aa51-49a2-a357-ba5682bc2100) |
-| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/03ce90d4-1ba0-4899-bb35-c0ba7e021fd9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 2.5 | 7.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e5ee3275-aa51-49a2-a357-ba5682bc2100) |
+| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/03ce90d4-1ba0-4899-bb35-c0ba7e021fd9) |
 
 ## What was observed on a clean machine
 

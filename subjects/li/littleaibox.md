@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/littleaibox
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1.5 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 2 | 3 | 1 | 1 | [run](https://argusic.com/run/da3554f0-b6ef-41a2-9044-6097fc7f32a9) |
-| 2 | pass | 100 | 1 | 1.5 | 1 | 1 | [run](https://argusic.com/run/5cf120e8-3b5a-469e-92b1-7dcd482d2aad) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 2 | 3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/da3554f0-b6ef-41a2-9044-6097fc7f32a9) |
+| 2 | pass | 100 | 1 | 1.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5cf120e8-3b5a-469e-92b1-7dcd482d2aad) |
 
 ## What was observed on a clean machine
 

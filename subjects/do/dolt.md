@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dolt
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 28.4 to 36.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 28.4 | 2 | 2 | [run](https://argusic.com/run/ecb517e3-1325-4456-9ff0-6c2c4b24baca) |
-| 2 | pass | 92 | 15 | 36.7 | 5 | 3 | [run](https://argusic.com/run/2c49de8f-6243-4c0d-bbda-19695fe6394c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 28.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ecb517e3-1325-4456-9ff0-6c2c4b24baca) |
+| 2 | pass | 92 | 15 | 36.7 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2c49de8f-6243-4c0d-bbda-19695fe6394c) |
 
 ## What was observed on a clean machine
 

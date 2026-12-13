@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/miniserve
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 32.7 to 76.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 32.5 | 32.7 | 6 | 6 | [run](https://argusic.com/run/66886562-bbdc-45f2-8073-f22963e2a9aa) |
-| 2 | pass | 100 | 15 | 76.3 | 1 | 1 | [run](https://argusic.com/run/8dea49ea-c420-4fda-af69-eb28860a5351) |
-| 3 | pass | 100 | 72 | 66.8 | 2 | 2 | [run](https://argusic.com/run/c4011be7-107e-4adf-b521-8b4bd42ca761) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 32.5 | 32.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/66886562-bbdc-45f2-8073-f22963e2a9aa) |
+| 2 | pass | 100 | 15 | 76.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8dea49ea-c420-4fda-af69-eb28860a5351) |
+| 3 | pass | 100 | 72 | 66.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c4011be7-107e-4adf-b521-8b4bd42ca761) |
 
 ## What was observed on a clean machine
 

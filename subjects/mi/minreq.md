@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/minreq
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.3 to 3.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 2.3 | 0 | 0 | [run](https://argusic.com/run/571c7725-b117-42c6-a36e-f3137592a932) |
-| 2 | pass | 100 | 3 | 3.6 | 0 | 0 | [run](https://argusic.com/run/3309b003-c53c-4dc9-ac05-740b9b4be808) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/571c7725-b117-42c6-a36e-f3137592a932) |
+| 2 | pass | 100 | 3 | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3309b003-c53c-4dc9-ac05-740b9b4be808) |
 
 ## What was observed on a clean machine
 

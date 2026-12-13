@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/streamrag
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 3.3 to 3.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 3.4 | 0 | 0 | [run](https://argusic.com/run/4361fc2b-2add-40f2-ba5d-ae027ca8079e) |
-| 2 | pass with mocks | 92 | 1 | 3.3 | 2 | 2 | [run](https://argusic.com/run/5110da5c-6faa-46b0-8f49-345eb926ecf3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4361fc2b-2add-40f2-ba5d-ae027ca8079e) |
+| 2 | pass with mocks | 92 | 1 | 3.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5110da5c-6faa-46b0-8f49-345eb926ecf3) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rulego
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 1.1 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 8.1 | 1 | 1 | [run](https://argusic.com/run/bf0b2d52-28b9-4265-b16e-f63d746e079e) |
-| 2 | fail | 20 | 0.5 | 1.1 | 1 | 1 | [run](https://argusic.com/run/bb2b1a1c-be27-4f2b-8bb5-ddf377e32552) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 8.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bf0b2d52-28b9-4265-b16e-f63d746e079e) |
+| 2 | fail | 20 | 0.5 | 1.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bb2b1a1c-be27-4f2b-8bb5-ddf377e32552) |
 
 ## What was observed on a clean machine
 

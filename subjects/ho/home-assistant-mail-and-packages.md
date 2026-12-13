@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/home-assistant-mail-and-pac
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 37 to 56.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 56.1 | 6 | 6 | [run](https://argusic.com/run/ea2fd88f-e398-4e68-b608-560700f133e3) |
-| 2 | fail | 20 | n/a | 37 | 0 | 0 | [run](https://argusic.com/run/06b5056d-b8cc-4fdf-a10e-40a95c7cb67e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 56.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/ea2fd88f-e398-4e68-b608-560700f133e3) |
+| 2 | fail | 20 | n/a | 37 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/06b5056d-b8cc-4fdf-a10e-40a95c7cb67e) |
 
 ## What was observed on a clean machine
 

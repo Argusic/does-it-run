@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/karpathy-llm-wiki
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.7 to 3.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3.4 | 1 | 1 | [run](https://argusic.com/run/e0bc1d6b-3266-45e8-b8da-1c486ea410c3) |
-| 2 | pass | 100 | 2 | 2.7 | 1 | 1 | [run](https://argusic.com/run/ce92f1b4-54ef-45a9-8de3-d484d19b841b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 3.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e0bc1d6b-3266-45e8-b8da-1c486ea410c3) |
+| 2 | pass | 100 | 2 | 2.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ce92f1b4-54ef-45a9-8de3-d484d19b841b) |
 
 ## What was observed on a clean machine
 

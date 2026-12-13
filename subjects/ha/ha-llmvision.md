@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ha-llmvision
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 8.3 to 59.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 59.6 | 3 | 3 | [run](https://argusic.com/run/c25bf301-f1ac-4104-b04b-88fb72126953) |
-| 2 | fail | 80 | 3 | 8.3 | 0 | 0 | [run](https://argusic.com/run/6745f1ff-a89b-4d81-8c80-1cb855254c5e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 59.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c25bf301-f1ac-4104-b04b-88fb72126953) |
+| 2 | fail | 80 | 3 | 8.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6745f1ff-a89b-4d81-8c80-1cb855254c5e) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/office2pdf
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 4.3 to 18.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 3 | 4.3 | 3 | 0 | [run](https://argusic.com/run/7459d6c6-9fbe-476d-ae64-cb46c7fb2fe1) |
-| 2 | pass with mocks | 92 | 15 | 18.7 | 3 | 3 | [run](https://argusic.com/run/7b27c87f-caf8-4978-bae1-fea3f82d8b7b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 3 | 4.3 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7459d6c6-9fbe-476d-ae64-cb46c7fb2fe1) |
+| 2 | pass with mocks | 92 | 15 | 18.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7b27c87f-caf8-4978-bae1-fea3f82d8b7b) |
 
 ## What was observed on a clean machine
 

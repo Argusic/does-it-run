@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lightagent
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.4 to 1.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 1.7 | 0 | 0 | [run](https://argusic.com/run/b589bf89-a42c-41c1-a979-04c33401d794) |
-| 2 | pass with mocks | 92 | 1.4 | 1.4 | 1 | 1 | [run](https://argusic.com/run/3eed60fc-1b4a-460c-9abb-e3664959f787) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b589bf89-a42c-41c1-a979-04c33401d794) |
+| 2 | pass with mocks | 92 | 1.4 | 1.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3eed60fc-1b4a-460c-9abb-e3664959f787) |
 
 ## What was observed on a clean machine
 

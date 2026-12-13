@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/netdiscovery
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.5 to 68.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 38 | 68.7 | 4 | 4 | [run](https://argusic.com/run/c9613841-e7a4-4a5c-a279-c22d23d6b15a) |
-| 2 | pass | 100 | 10 | 10.5 | 5 | 5 | [run](https://argusic.com/run/6a31e037-e588-468a-9bf0-a3af00785344) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 38 | 68.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c9613841-e7a4-4a5c-a279-c22d23d6b15a) |
+| 2 | pass | 100 | 10 | 10.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6a31e037-e588-468a-9bf0-a3af00785344) |
 
 ## What was observed on a clean machine
 

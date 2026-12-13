@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/writer-framework
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.1 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 10.6 | 3 | 3 | [run](https://argusic.com/run/0b8fe6e2-7cd7-495e-bf25-2006786e1788) |
-| 2 | pass | 100 | 11 | 9.1 | 4 | 4 | [run](https://argusic.com/run/7cb901d1-7a21-43f2-8a5f-5ad7a836ab17) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 10.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0b8fe6e2-7cd7-495e-bf25-2006786e1788) |
+| 2 | pass | 100 | 11 | 9.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7cb901d1-7a21-43f2-8a5f-5ad7a836ab17) |
 
 ## What was observed on a clean machine
 

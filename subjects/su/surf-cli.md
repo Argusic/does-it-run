@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/surf-cli
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.7 to 18.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 17.5 | 18.8 | 2 | 2 | [run](https://argusic.com/run/ec5c63f8-fdca-4ffc-9670-9d362d1cb74e) |
-| 2 | pass | 100 | 0.38 | 3.7 | 3 | 3 | [run](https://argusic.com/run/6a5825a7-f9af-4da2-86b6-d11e32f23722) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 17.5 | 18.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ec5c63f8-fdca-4ffc-9670-9d362d1cb74e) |
+| 2 | pass | 100 | 0.38 | 3.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6a5825a7-f9af-4da2-86b6-d11e32f23722) |
 
 ## What was observed on a clean machine
 

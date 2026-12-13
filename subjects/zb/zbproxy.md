@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zbproxy
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 4.1 to 5.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.1 | 2 | 2 | [run](https://argusic.com/run/78e2d176-fd51-4c82-bcad-5e71f76826e6) |
-| 2 | fail | 80 | 1.5 | 5.1 | 2 | 2 | [run](https://argusic.com/run/d515501c-bfce-43e8-bf3a-c3f24efcef72) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/78e2d176-fd51-4c82-bcad-5e71f76826e6) |
+| 2 | fail | 80 | 1.5 | 5.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d515501c-bfce-43e8-bf3a-c3f24efcef72) |
 
 ## What was observed on a clean machine
 

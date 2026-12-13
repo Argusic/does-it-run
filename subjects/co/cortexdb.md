@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cortexdb
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.2 to 14.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 14.7 | 0 | 0 | [run](https://argusic.com/run/4d792a3a-d333-4a33-922c-86c922cb2997) |
-| 2 | pass | 100 | 6 | 6.2 | 1 | 1 | [run](https://argusic.com/run/e7e5e5ea-8303-42a3-90f7-6f5ebe2d2e65) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 14.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4d792a3a-d333-4a33-922c-86c922cb2997) |
+| 2 | pass | 100 | 6 | 6.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e7e5e5ea-8303-42a3-90f7-6f5ebe2d2e65) |
 
 ## What was observed on a clean machine
 

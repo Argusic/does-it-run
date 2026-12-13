@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/herdr-web-ui
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.1 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14 | 3.1 | 2 | 2 | [run](https://argusic.com/run/74b9c766-dd9e-4270-b60c-c94d72cff7bd) |
-| 2 | pass | 100 | 17 | 8.1 | 2 | 2 | [run](https://argusic.com/run/870d8163-d284-4f83-b39d-e9fb9bd9264e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 14 | 3.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/74b9c766-dd9e-4270-b60c-c94d72cff7bd) |
+| 2 | pass | 100 | 17 | 8.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/870d8163-d284-4f83-b39d-e9fb9bd9264e) |
 
 ## What was observed on a clean machine
 

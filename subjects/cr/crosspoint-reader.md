@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/crosspoint-reader
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.3 to 35.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 35.7 | 3 | 3 | [run](https://argusic.com/run/f66d1aac-b77f-47d3-9eec-461fb6716909) |
-| 2 | pass | 100 | 18 | 18.3 | 2 | 2 | [run](https://argusic.com/run/d8e778b6-b10e-4b59-8f16-2efe89d25168) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 35.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f66d1aac-b77f-47d3-9eec-461fb6716909) |
+| 2 | pass | 100 | 18 | 18.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d8e778b6-b10e-4b59-8f16-2efe89d25168) |
 
 ## What was observed on a clean machine
 

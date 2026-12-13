@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/faststream
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 41.9 to 50.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 0.22 | 41.9 | 1 | 0 | [run](https://argusic.com/run/6ae9f1ff-87f9-4110-86bf-1a3a4fd03f1f) |
-| 2 | pass with mocks | 92 | 2.5 | 50.1 | 1 | 1 | [run](https://argusic.com/run/c3a6a7f9-c24d-4c74-bd2f-79e026db52e4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 0.22 | 41.9 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ae9f1ff-87f9-4110-86bf-1a3a4fd03f1f) |
+| 2 | pass with mocks | 92 | 2.5 | 50.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c3a6a7f9-c24d-4c74-bd2f-79e026db52e4) |
 
 ## What was observed on a clean machine
 

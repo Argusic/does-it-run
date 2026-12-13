@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/doxx
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.2 to 11.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 9.2 | 1 | 1 | [run](https://argusic.com/run/6ed57a12-4666-47a1-9c83-2227ec3e2aaf) |
-| 2 | pass | 100 | 7 | 11.8 | 1 | 1 | [run](https://argusic.com/run/240f60bb-be7c-4fc2-bb77-7ba7e89e1611) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 9.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6ed57a12-4666-47a1-9c83-2227ec3e2aaf) |
+| 2 | pass | 100 | 7 | 11.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/240f60bb-be7c-4fc2-bb77-7ba7e89e1611) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/enola
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.6 to 3.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 2.6 | 0 | 0 | [run](https://argusic.com/run/eaa9cf06-ac14-4bfb-88bc-65828353c387) |
-| 2 | fail | 20 | n/a | 3.5 | 0 | 0 | [run](https://argusic.com/run/1f7c4784-45ac-4bf7-bfab-e3e0f283dc23) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/eaa9cf06-ac14-4bfb-88bc-65828353c387) |
+| 2 | fail | 20 | n/a | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1f7c4784-45ac-4bf7-bfab-e3e0f283dc23) |
 
 ## What was observed on a clean machine
 

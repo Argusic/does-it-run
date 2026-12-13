@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nuki-hub
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.2 to 111 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 5.2 | 0 | 0 | [run](https://argusic.com/run/6d54774c-850b-4949-b219-0ec3e381fd7a) |
-| 2 | fail | 50 | 62.7 | 111 | 4 | 4 | [run](https://argusic.com/run/d73a19a9-4d26-4c80-8b37-b63a85c0ceee) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6d54774c-850b-4949-b219-0ec3e381fd7a) |
+| 2 | fail | 50 | 62.7 | 111 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d73a19a9-4d26-4c80-8b37-b63a85c0ceee) |
 
 ## What was observed on a clean machine
 

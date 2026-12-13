@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/supertux
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 27.1 to 28.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 28.8 | 5 | 5 | [run](https://argusic.com/run/611cb9e9-f343-4119-a8ee-17f7dfda0f30) |
-| 2 | fail | 20 | n/a | 27.1 | 0 | 0 | [run](https://argusic.com/run/96483e6d-737e-4a0e-b85c-4a12e863d1df) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 28.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/611cb9e9-f343-4119-a8ee-17f7dfda0f30) |
+| 2 | fail | 20 | n/a | 27.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/96483e6d-737e-4a0e-b85c-4a12e863d1df) |
 
 ## What was observed on a clean machine
 

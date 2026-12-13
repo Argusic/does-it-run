@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/midea-auto-cloud
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 10.3 to 25.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 2.5 | 25.7 | 3 | 3 | [run](https://argusic.com/run/93c578a1-43b0-4a46-b960-c0eb06833901) |
-| 2 | fail | 80 | 10 | 10.3 | 4 | 4 | [run](https://argusic.com/run/817573cf-4ef7-4246-b8ac-3cd1dd88d4df) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 2.5 | 25.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/93c578a1-43b0-4a46-b960-c0eb06833901) |
+| 2 | fail | 80 | 10 | 10.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/817573cf-4ef7-4246-b8ac-3cd1dd88d4df) |
 
 ## What was observed on a clean machine
 

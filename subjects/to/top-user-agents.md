@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/top-user-agents
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.3 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 5 | 2.9 | 2 | 1 | [run](https://argusic.com/run/a330369d-2580-41d9-bfd6-fb378ef3aa5c) |
-| 2 | pass | 100 | 1.5 | 1.3 | 1 | 1 | [run](https://argusic.com/run/c149e55b-3082-4eb8-b83b-2596febb02ff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 5 | 2.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a330369d-2580-41d9-bfd6-fb378ef3aa5c) |
+| 2 | pass | 100 | 1.5 | 1.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c149e55b-3082-4eb8-b83b-2596febb02ff) |
 
 ## What was observed on a clean machine
 

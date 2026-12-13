@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/1flowbase
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 18 to 42.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 42.5 | 0 | 0 | [run](https://argusic.com/run/0ae40723-667a-49c0-9b4f-2c2bc6689931) |
-| 2 | pass | 100 | 12 | 18 | 3 | 3 | [run](https://argusic.com/run/70d3d497-1a0f-493c-96e6-2e761ee342bb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 42.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0ae40723-667a-49c0-9b4f-2c2bc6689931) |
+| 2 | pass | 100 | 12 | 18 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/70d3d497-1a0f-493c-96e6-2e761ee342bb) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openworker
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.1 to 28.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 28.1 | 0 | 0 | [run](https://argusic.com/run/d0a47001-8904-4256-9269-ace1eb02abcf) |
-| 2 | pass | 100 | 4.5 | 6.1 | 0 | 0 | [run](https://argusic.com/run/dc8a8b32-42e0-4905-967f-7d55db0beeeb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 28.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d0a47001-8904-4256-9269-ace1eb02abcf) |
+| 2 | pass | 100 | 4.5 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/dc8a8b32-42e0-4905-967f-7d55db0beeeb) |
 
 ## What was observed on a clean machine
 

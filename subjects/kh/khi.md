@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/khi
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 13.8 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/4dfc6fc2-7e77-4942-833a-c2f1d2135da4) |
-| 2 | pass | 100 | 8 | 13.8 | 4 | 4 | [run](https://argusic.com/run/ac2ceeb1-f167-4c42-ab93-fde24a68414d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4dfc6fc2-7e77-4942-833a-c2f1d2135da4) |
+| 2 | pass | 100 | 8 | 13.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ac2ceeb1-f167-4c42-ab93-fde24a68414d) |
 
 ## What was observed on a clean machine
 

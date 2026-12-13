@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-searxng
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.1 to 3.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 3.1 | 0 | 0 | [run](https://argusic.com/run/ab92d566-54b5-401a-b302-ebbf1e480c5d) |
-| 2 | fail | 20 | n/a | 3.3 | 0 | 0 | [run](https://argusic.com/run/87f91cb8-5aec-4786-b245-5d73cdad4198) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ab92d566-54b5-401a-b302-ebbf1e480c5d) |
+| 2 | fail | 20 | n/a | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/87f91cb8-5aec-4786-b245-5d73cdad4198) |
 
 ## What was observed on a clean machine
 

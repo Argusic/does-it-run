@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/paddlenlp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8 to 21.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 8 | 0 | 0 | [run](https://argusic.com/run/f15af7c4-3312-412a-adfa-2259ed1e7adc) |
-| 2 | pass | 100 | 1.5 | 21.8 | 2 | 2 | [run](https://argusic.com/run/f3512285-71da-4ef3-9b8f-67c126664f93) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f15af7c4-3312-412a-adfa-2259ed1e7adc) |
+| 2 | pass | 100 | 1.5 | 21.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f3512285-71da-4ef3-9b8f-67c126664f93) |
 
 ## What was observed on a clean machine
 

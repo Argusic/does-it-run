@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hiring-without-whiteboards
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.5 to 3.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.12 | 1.5 | 0 | 0 | [run](https://argusic.com/run/572f4790-649d-4fcf-9e9e-c246613e769d) |
-| 2 | pass with mocks | 92 | 0.35 | 3.6 | 0 | 0 | [run](https://argusic.com/run/47279127-380f-4a43-84d8-1c67d28f5a66) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.12 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/572f4790-649d-4fcf-9e9e-c246613e769d) |
+| 2 | pass with mocks | 92 | 0.35 | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/47279127-380f-4a43-84d8-1c67d28f5a66) |
 
 ## What was observed on a clean machine
 

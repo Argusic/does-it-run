@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/seecode
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.6 to 5.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 5.1 | 1 | 1 | [run](https://argusic.com/run/8d886e28-d3b3-47fb-8ebb-de59bcd67788) |
-| 2 | pass | 100 | 3.5 | 1.6 | 2 | 2 | [run](https://argusic.com/run/181b1746-b7f1-4b7c-a31a-99471f980205) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.5 | 5.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8d886e28-d3b3-47fb-8ebb-de59bcd67788) |
+| 2 | pass | 100 | 3.5 | 1.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/181b1746-b7f1-4b7c-a31a-99471f980205) |
 
 ## What was observed on a clean machine
 

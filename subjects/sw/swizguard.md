@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/swizguard
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 5 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 13.33 | 11 | 12.3 | 3 | 2 | [run](https://argusic.com/run/b208585f-9c66-4d35-8cfe-f3a379b0b34d) |
-| 2 | fail | 0 | 15 | 5 | 3 | 0 | [run](https://argusic.com/run/0be10712-ceb8-4009-ab38-7367152a9a2f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 13.33 | 11 | 12.3 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b208585f-9c66-4d35-8cfe-f3a379b0b34d) |
+| 2 | fail | 0 | 15 | 5 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0be10712-ceb8-4009-ab38-7367152a9a2f) |
 
 ## What was observed on a clean machine
 

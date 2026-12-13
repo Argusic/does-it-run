@@ -1,6 +1,6 @@
 # HomuraReader
 
-**Verdict: runs.** Argusic Score 93.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/Leon-Ning-san/HomuraReader, licensed MIT, written in TypeScript.
 
@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/homurareader
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 3.9 to 3.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 3.9 to 4.3 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 25 | 3.9 | 3 | 2 | [run](https://argusic.com/run/509ee0d0-777f-4cc0-b2d1-10a47b876586) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 25 | 3.9 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/509ee0d0-777f-4cc0-b2d1-10a47b876586) |
+| 2 | pass | 100 | 7 | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/81763a5c-7550-4a8d-bf79-cbaeed59e17e) |
 
 ## What was observed on a clean machine
 

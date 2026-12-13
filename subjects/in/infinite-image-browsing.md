@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/infinite-image-browsing
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.3 to 9.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 9.8 | 4 | 4 | [run](https://argusic.com/run/0bd62c1a-0eb0-4053-a1b8-c2f406e12167) |
-| 2 | pass with mocks | 92 | 25 | 5.3 | 2 | 2 | [run](https://argusic.com/run/737ce16d-5a12-4ed5-b8d2-1f030227b77a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 9.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0bd62c1a-0eb0-4053-a1b8-c2f406e12167) |
+| 2 | pass with mocks | 92 | 25 | 5.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/737ce16d-5a12-4ed5-b8d2-1f030227b77a) |
 
 ## What was observed on a clean machine
 

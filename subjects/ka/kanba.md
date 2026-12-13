@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kanba
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 7.5 to 27.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 55 | 27.7 | 8 | 8 | [run](https://argusic.com/run/c183d2e0-93c0-4831-bc1a-73911b21d253) |
-| 2 | fail | 80 | 1.5 | 7.5 | 0 | 0 | [run](https://argusic.com/run/8896d68c-71c1-411e-8a16-1769006a7dda) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 55 | 27.7 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/c183d2e0-93c0-4831-bc1a-73911b21d253) |
+| 2 | fail | 80 | 1.5 | 7.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8896d68c-71c1-411e-8a16-1769006a7dda) |
 
 ## What was observed on a clean machine
 

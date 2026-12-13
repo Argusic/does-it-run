@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tuxedo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.6 to 3.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 3.5 | 1 | 1 | [run](https://argusic.com/run/e88eca38-f773-4cc5-9802-3dac27bb2e86) |
-| 2 | pass | 100 | 17 | 2.6 | 1 | 1 | [run](https://argusic.com/run/25830a23-89f1-4173-ac61-29fa94f02725) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 3.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e88eca38-f773-4cc5-9802-3dac27bb2e86) |
+| 2 | pass | 100 | 17 | 2.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/25830a23-89f1-4173-ac61-29fa94f02725) |
 
 ## What was observed on a clean machine
 

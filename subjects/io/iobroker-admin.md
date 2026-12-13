@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/iobroker-admin
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.3 to 18.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 7.3 | 4 | 4 | [run](https://argusic.com/run/8370c9c4-7719-4788-8af7-254cd0ed144e) |
-| 2 | fail | 50 | 18 | 18.5 | 4 | 4 | [run](https://argusic.com/run/5d1d8e2d-8813-4946-a2bd-9ca4df2cf518) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 7.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8370c9c4-7719-4788-8af7-254cd0ed144e) |
+| 2 | fail | 50 | 18 | 18.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5d1d8e2d-8813-4946-a2bd-9ca4df2cf518) |
 
 ## What was observed on a clean machine
 

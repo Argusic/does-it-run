@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/meigen-ai-design-mcp
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.5 to 55.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 55.9 | 4 | 4 | [run](https://argusic.com/run/3813dc80-6186-422b-b87a-8228feee4fb3) |
-| 2 | pass with mocks | 85.33 | 2 | 8.5 | 3 | 2 | [run](https://argusic.com/run/7cbfb490-9b3a-4187-9549-5aa370a39f79) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 55.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3813dc80-6186-422b-b87a-8228feee4fb3) |
+| 2 | pass with mocks | 85.33 | 2 | 8.5 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7cbfb490-9b3a-4187-9549-5aa370a39f79) |
 
 ## What was observed on a clean machine
 

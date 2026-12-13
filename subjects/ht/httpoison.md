@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/httpoison
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.6 to 11.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 11.6 | 1 | 1 | [run](https://argusic.com/run/aa1000c0-e695-4087-959b-c7504147cd08) |
-| 2 | pass | 100 | 7 | 6.6 | 1 | 1 | [run](https://argusic.com/run/4a673b0f-37c6-4679-8433-1bb0de17ec4b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 11.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/aa1000c0-e695-4087-959b-c7504147cd08) |
+| 2 | pass | 100 | 7 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4a673b0f-37c6-4679-8433-1bb0de17ec4b) |
 
 ## What was observed on a clean machine
 

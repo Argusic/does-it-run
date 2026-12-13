@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/analog
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 49.3 to 84.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 84.9 | 5 | 5 | [run](https://argusic.com/run/10d7236e-d3b1-4651-b544-6d6e759089c7) |
-| 2 | pass | 95 | 2.5 | 49.3 | 4 | 3 | [run](https://argusic.com/run/3ab2e487-0e29-4282-841c-a4186dfca63d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 84.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/10d7236e-d3b1-4651-b544-6d6e759089c7) |
+| 2 | pass | 95 | 2.5 | 49.3 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3ab2e487-0e29-4282-841c-a4186dfca63d) |
 
 ## What was observed on a clean machine
 

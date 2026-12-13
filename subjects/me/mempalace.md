@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/mempalace
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 3.7 to 21.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 1 | 21.5 | 1 | 1 | [run](https://argusic.com/run/70c3b433-cde3-4feb-8846-1e761aef692b) |
-| 2 | pass | 100 | 1.5 | 3.7 | 0 | 0 | [run](https://argusic.com/run/947fc7d2-4b0e-408d-8b99-c4acfd1780e0) |
-| 3 | pass | 100 | 5 | 5.3 | 0 | 0 | [run](https://argusic.com/run/058bd136-7f2a-4349-9183-38c0a044ee51) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 1 | 21.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/70c3b433-cde3-4feb-8846-1e761aef692b) |
+| 2 | pass | 100 | 1.5 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/947fc7d2-4b0e-408d-8b99-c4acfd1780e0) |
+| 3 | pass | 100 | 5 | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/058bd136-7f2a-4349-9183-38c0a044ee51) |
 
 ## What was observed on a clean machine
 

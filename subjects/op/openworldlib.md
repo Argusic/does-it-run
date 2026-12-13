@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openworldlib
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11.5 to 20.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 11.5 | 4 | 4 | [run](https://argusic.com/run/0b36f5aa-7a41-4aa0-8277-1df4764c4269) |
-| 2 | pass with mocks | 92 | 19 | 20.9 | 3 | 3 | [run](https://argusic.com/run/67289a10-3992-4a24-808c-6ed69dd51d23) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11 | 11.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0b36f5aa-7a41-4aa0-8277-1df4764c4269) |
+| 2 | pass with mocks | 92 | 19 | 20.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/67289a10-3992-4a24-808c-6ed69dd51d23) |
 
 ## What was observed on a clean machine
 

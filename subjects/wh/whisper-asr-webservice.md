@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/whisper-asr-webservice
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 10.2 to 13.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 13.8 | 1 | 1 | [run](https://argusic.com/run/9df60faf-0ba6-4874-a15c-c0e5fd424511) |
-| 2 | fail | 80 | 8.5 | 10.2 | 2 | 2 | [run](https://argusic.com/run/429055a2-2822-4705-998b-fdfb29c9529b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 13.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9df60faf-0ba6-4874-a15c-c0e5fd424511) |
+| 2 | fail | 80 | 8.5 | 10.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/429055a2-2822-4705-998b-fdfb29c9529b) |
 
 ## What was observed on a clean machine
 

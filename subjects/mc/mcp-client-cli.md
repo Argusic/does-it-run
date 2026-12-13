@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-client-cli
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 5.6 to 6.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 5.6 | 0 | 0 | [run](https://argusic.com/run/817e35d6-02b1-4e5e-96cf-a95e9491a1ed) |
-| 2 | pass with mocks | 92 | 1.5 | 6.9 | 0 | 0 | [run](https://argusic.com/run/5c3b8aa4-f790-4d7c-b7eb-a2fd3c573558) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 5.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/817e35d6-02b1-4e5e-96cf-a95e9491a1ed) |
+| 2 | pass with mocks | 92 | 1.5 | 6.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5c3b8aa4-f790-4d7c-b7eb-a2fd3c573558) |
 
 ## What was observed on a clean machine
 

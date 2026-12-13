@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jeecgboot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 49.7 to 55.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 54 | 55.4 | 8 | 8 | [run](https://argusic.com/run/ad243ee1-5d10-4447-ad47-fc7b77e4c6d0) |
-| 2 | pass | 100 | 60 | 49.7 | 7 | 7 | [run](https://argusic.com/run/976cfe1c-7d2f-4b76-8e91-51cf3f9e9ac5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 54 | 55.4 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/ad243ee1-5d10-4447-ad47-fc7b77e4c6d0) |
+| 2 | pass | 100 | 60 | 49.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/976cfe1c-7d2f-4b76-8e91-51cf3f9e9ac5) |
 
 ## What was observed on a clean machine
 

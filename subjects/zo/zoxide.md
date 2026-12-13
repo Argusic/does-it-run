@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/zoxide
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 3.2 to 28.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 31 | 28.8 | 3 | 3 | [run](https://argusic.com/run/8d4482da-bd66-4242-a13d-b6e548509d73) |
-| 2 | pass | 100 | 2 | 5.1 | 0 | 0 | [run](https://argusic.com/run/71a65a40-30c5-400e-b3df-dd410b926bd4) |
-| 3 | pass | 100 | 0.3 | 3.2 | 0 | 0 | [run](https://argusic.com/run/b88df33f-bf26-464e-8624-8eb5e9d186a7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 31 | 28.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8d4482da-bd66-4242-a13d-b6e548509d73) |
+| 2 | pass | 100 | 2 | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/71a65a40-30c5-400e-b3df-dd410b926bd4) |
+| 3 | pass | 100 | 0.3 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b88df33f-bf26-464e-8624-8eb5e9d186a7) |
 
 ## What was observed on a clean machine
 

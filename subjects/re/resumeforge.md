@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/resumeforge
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 25.7 to 33.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 25.7 | 2 | 2 | [run](https://argusic.com/run/5177102e-de33-474e-88e4-f52676987d4c) |
-| 2 | fail | 20 | n/a | 33.4 | 0 | 0 | [run](https://argusic.com/run/aba53744-faed-4638-9ec5-3b615fb6e467) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 25.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5177102e-de33-474e-88e4-f52676987d4c) |
+| 2 | fail | 20 | n/a | 33.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/aba53744-faed-4638-9ec5-3b615fb6e467) |
 
 ## What was observed on a clean machine
 

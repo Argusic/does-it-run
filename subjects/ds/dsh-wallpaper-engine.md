@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dsh-wallpaper-engine
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 9.4 to 72.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 72.3 | 5 | 5 | [run](https://argusic.com/run/21cb6e1a-abf6-40a5-87aa-c50a7c8aa17b) |
-| 2 | pass with mocks | 92 | 8 | 9.4 | 3 | 3 | [run](https://argusic.com/run/764d1583-d8d2-4cfa-b2f0-9b0c1e5e7e27) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 72.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/21cb6e1a-abf6-40a5-87aa-c50a7c8aa17b) |
+| 2 | pass with mocks | 92 | 8 | 9.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/764d1583-d8d2-4cfa-b2f0-9b0c1e5e7e27) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agy-staff
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.6 to 46.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 2.6 | 0 | 0 | [run](https://argusic.com/run/348fd344-7d46-454e-8e92-c0d41d940373) |
-| 2 | pass with mocks | 92 | 0 | 46.2 | 1 | 1 | [run](https://argusic.com/run/7ddc7d21-3383-4bd0-aa9d-efb35e9ed792) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/348fd344-7d46-454e-8e92-c0d41d940373) |
+| 2 | pass with mocks | 92 | 0 | 46.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7ddc7d21-3383-4bd0-aa9d-efb35e9ed792) |
 
 ## What was observed on a clean machine
 

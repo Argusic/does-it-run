@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openai-chat-api-workflow
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.6 to 11.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 10 | 11.4 | 3 | 3 | [run](https://argusic.com/run/6cdef407-d537-4107-a2ca-69753bfeea55) |
-| 2 | fail | 80 | 4 | 5.6 | 3 | 3 | [run](https://argusic.com/run/1fe61fe7-03eb-4357-9c04-1d8b3ca468ac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 10 | 11.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6cdef407-d537-4107-a2ca-69753bfeea55) |
+| 2 | fail | 80 | 4 | 5.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1fe61fe7-03eb-4357-9c04-1d8b3ca468ac) |
 
 ## What was observed on a clean machine
 

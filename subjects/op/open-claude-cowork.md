@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/open-claude-cowork
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 4 to 10.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 10.1 | 3 | 3 | [run](https://argusic.com/run/7879a769-f97b-421c-b15e-f22b84413133) |
-| 2 | fail | 20 | n/a | 4 | 0 | 0 | [run](https://argusic.com/run/b2fd1f48-56a7-4b84-b10c-69b6a681061f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 10.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7879a769-f97b-421c-b15e-f22b84413133) |
+| 2 | fail | 20 | n/a | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b2fd1f48-56a7-4b84-b10c-69b6a681061f) |
 
 ## What was observed on a clean machine
 

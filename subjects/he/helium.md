@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/helium
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.7 to 33 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 33 | 2 | 2 | [run](https://argusic.com/run/cf5bed49-8f5a-43e4-9d08-7e00540f4ead) |
-| 2 | pass | 100 | 3 | 14.7 | 3 | 3 | [run](https://argusic.com/run/385a14b7-e9b0-4e6e-87f4-af58121bae92) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 33 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cf5bed49-8f5a-43e4-9d08-7e00540f4ead) |
+| 2 | pass | 100 | 3 | 14.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/385a14b7-e9b0-4e6e-87f4-af58121bae92) |
 
 ## What was observed on a clean machine
 

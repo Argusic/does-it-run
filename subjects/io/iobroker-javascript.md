@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/iobroker-javascript
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8.3 to 10.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 10.1 | 2 | 2 | [run](https://argusic.com/run/1d422fe3-5518-4cb8-96ea-66df2261d986) |
-| 2 | pass | 80 | 2 | 8.3 | 1 | 0 | [run](https://argusic.com/run/45ebb6dc-9ff4-484a-97c0-ac2be9a94237) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 10.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1d422fe3-5518-4cb8-96ea-66df2261d986) |
+| 2 | pass | 80 | 2 | 8.3 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/45ebb6dc-9ff4-484a-97c0-ac2be9a94237) |
 
 ## What was observed on a clean machine
 

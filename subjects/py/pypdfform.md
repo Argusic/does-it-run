@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pypdfform
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.7 to 52.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 52.6 | 0 | 0 | [run](https://argusic.com/run/ef29c3f8-884d-4b29-bc96-de474a9f6875) |
-| 2 | pass | 100 | 2 | 9.7 | 1 | 1 | [run](https://argusic.com/run/14db0e59-da0c-4358-8ba5-8f2ec952dbd4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 52.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ef29c3f8-884d-4b29-bc96-de474a9f6875) |
+| 2 | pass | 100 | 2 | 9.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/14db0e59-da0c-4358-8ba5-8f2ec952dbd4) |
 
 ## What was observed on a clean machine
 

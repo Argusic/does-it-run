@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/continuous-integration
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 6.6 to 23.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 23.9 | 0 | 0 | [run](https://argusic.com/run/91c6e7ef-b8c4-4ba2-ad97-198a481600b6) |
-| 2 | pass with mocks | 76 | 3 | 6.6 | 5 | 1 | [run](https://argusic.com/run/426ac973-5020-41ce-8f35-79279a8b2a36) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 23.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/91c6e7ef-b8c4-4ba2-ad97-198a481600b6) |
+| 2 | pass with mocks | 76 | 3 | 6.6 | 5 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/426ac973-5020-41ce-8f35-79279a8b2a36) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/linkedin-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 23 to 50.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 2 | 50.7 | 7 | 4 | [run](https://argusic.com/run/5251a87b-7671-4c3c-9365-e1bd113a4cb4) |
-| 1 | pass with mocks | 92 | 0.7 | 30.4 | 1 | 1 | [run](https://argusic.com/run/11377424-8c47-4133-96b6-442e7ff9ac3c) |
-| 2 | pass with mocks | 92 | 22 | 23 | 6 | 6 | [run](https://argusic.com/run/6e7eb8bb-a98e-4a20-94f7-e855c6f6ea0e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 2 | 50.7 | 7 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5251a87b-7671-4c3c-9365-e1bd113a4cb4) |
+| 1 | pass with mocks | 92 | 0.7 | 30.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/11377424-8c47-4133-96b6-442e7ff9ac3c) |
+| 2 | pass with mocks | 92 | 22 | 23 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/6e7eb8bb-a98e-4a20-94f7-e855c6f6ea0e) |
 
 ## What was observed on a clean machine
 

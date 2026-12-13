@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openusage
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.8 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 6 | 0 | 0 | [run](https://argusic.com/run/9b50ff36-2ea1-4606-9132-b8da57e70093) |
-| 2 | pass with mocks | 92 | 2 | 3.8 | 0 | 0 | [run](https://argusic.com/run/6791b743-daaa-46a9-b660-a38f582379d4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9b50ff36-2ea1-4606-9132-b8da57e70093) |
+| 2 | pass with mocks | 92 | 2 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6791b743-daaa-46a9-b660-a38f582379d4) |
 
 ## What was observed on a clean machine
 

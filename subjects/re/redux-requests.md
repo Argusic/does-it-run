@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/redux-requests
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.9 to 11 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 11 | 3 | 3 | [run](https://argusic.com/run/85e02e06-decf-4855-8974-715753dc9508) |
-| 2 | pass | 100 | 1 | 8.9 | 3 | 3 | [run](https://argusic.com/run/0daa7192-2ca7-4162-bf5a-c6177d27a3fb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 11 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/85e02e06-decf-4855-8974-715753dc9508) |
+| 2 | pass | 100 | 1 | 8.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0daa7192-2ca7-4162-bf5a-c6177d27a3fb) |
 
 ## What was observed on a clean machine
 

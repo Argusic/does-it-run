@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claudia
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 35.8 to 41.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0 | 41.2 | 3 | 3 | [run](https://argusic.com/run/67ae2181-d3bb-4114-8fec-f70422070994) |
-| 2 | pass with mocks | 87 | 0.05 | 35.8 | 4 | 3 | [run](https://argusic.com/run/8d3eecd8-944d-44ed-86d2-03bc653170e0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0 | 41.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/67ae2181-d3bb-4114-8fec-f70422070994) |
+| 2 | pass with mocks | 87 | 0.05 | 35.8 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8d3eecd8-944d-44ed-86d2-03bc653170e0) |
 
 ## What was observed on a clean machine
 

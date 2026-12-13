@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ghproxy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 4.6 | 3 | 3 | [run](https://argusic.com/run/bbdb556c-c38c-4b5f-8792-e8940520bbc5) |
-| 2 | pass | 100 | 4 | 4.8 | 3 | 3 | [run](https://argusic.com/run/b52a2e02-ffb9-4340-bc43-1f953815c9fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 4.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bbdb556c-c38c-4b5f-8792-e8940520bbc5) |
+| 2 | pass | 100 | 4 | 4.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b52a2e02-ffb9-4340-bc43-1f953815c9fe) |
 
 ## What was observed on a clean machine
 

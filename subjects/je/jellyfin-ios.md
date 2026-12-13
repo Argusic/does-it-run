@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jellyfin-ios
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.4 to 8.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 7.4 | 0 | 0 | [run](https://argusic.com/run/413707a0-bb65-4573-adae-5a145babed8a) |
-| 2 | pass | 100 | 1 | 8.8 | 1 | 1 | [run](https://argusic.com/run/81fcac72-e33d-47fe-8b5d-69358f140416) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 7.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/413707a0-bb65-4573-adae-5a145babed8a) |
+| 2 | pass | 100 | 1 | 8.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/81fcac72-e33d-47fe-8b5d-69358f140416) |
 
 ## What was observed on a clean machine
 

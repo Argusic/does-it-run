@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/everyinfra-agent-plugins
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.2 to 7.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 3.2 | 0 | 0 | [run](https://argusic.com/run/09a23c05-e9ed-405b-92d8-43dd41036657) |
-| 2 | pass | 100 | 8 | 7.1 | 2 | 2 | [run](https://argusic.com/run/9dac3939-532c-41b4-970a-ca0113bc0a67) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/09a23c05-e9ed-405b-92d8-43dd41036657) |
+| 2 | pass | 100 | 8 | 7.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9dac3939-532c-41b4-970a-ca0113bc0a67) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/ai-goofish-monitor
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 7.4 to 14.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 25 | 14.3 | 4 | 4 | [run](https://argusic.com/run/3962fa11-d6d4-4de5-8af7-4679944d50f0) |
-| 2 | pass with mocks | 92 | 5.2 | 9.1 | 3 | 3 | [run](https://argusic.com/run/9f5543c2-ae04-485a-ac97-6a5629abef8e) |
-| 3 | pass with mocks | 92 | 4 | 7.4 | 4 | 4 | [run](https://argusic.com/run/2b4f5eac-0c94-41b7-9286-deb7c3ee4724) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 25 | 14.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3962fa11-d6d4-4de5-8af7-4679944d50f0) |
+| 2 | pass with mocks | 92 | 5.2 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9f5543c2-ae04-485a-ac97-6a5629abef8e) |
+| 3 | pass with mocks | 92 | 4 | 7.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2b4f5eac-0c94-41b7-9286-deb7c3ee4724) |
 
 ## What was observed on a clean machine
 

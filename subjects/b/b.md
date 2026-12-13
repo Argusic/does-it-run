@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/b
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 22.1 to 28.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 23 | 28.4 | 8 | 8 | [run](https://argusic.com/run/10b66630-1ad4-4a89-8f46-a6f92654b534) |
-| 2 | pass with mocks | 92 | 7 | 22.1 | 5 | 5 | [run](https://argusic.com/run/038920e0-728e-4a31-85e6-4d6581812643) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 23 | 28.4 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/10b66630-1ad4-4a89-8f46-a6f92654b534) |
+| 2 | pass with mocks | 92 | 7 | 22.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/038920e0-728e-4a31-85e6-4d6581812643) |
 
 ## What was observed on a clean machine
 

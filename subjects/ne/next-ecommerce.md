@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/next-ecommerce
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.8 to 5.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 5.2 | 3 | 3 | [run](https://argusic.com/run/c04f154b-44b1-4bd6-acdd-37355c00e260) |
-| 2 | pass | 100 | 4 | 3.8 | 1 | 1 | [run](https://argusic.com/run/535c734c-791f-440b-8d1f-0c314720fba0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 5.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c04f154b-44b1-4bd6-acdd-37355c00e260) |
+| 2 | pass | 100 | 4 | 3.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/535c734c-791f-440b-8d1f-0c314720fba0) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nopus
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.7 to 2.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 2.8 | 1 | 1 | [run](https://argusic.com/run/461169d8-29ef-4de0-84d9-cce04283d87b) |
-| 2 | pass | 100 | 2 | 1.7 | 3 | 3 | [run](https://argusic.com/run/a3cc5e07-ae03-408d-b2f2-f9323a4fda6e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 2.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/461169d8-29ef-4de0-84d9-cce04283d87b) |
+| 2 | pass | 100 | 2 | 1.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a3cc5e07-ae03-408d-b2f2-f9323a4fda6e) |
 
 ## What was observed on a clean machine
 

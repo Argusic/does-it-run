@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openccu
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 6.4 to 10.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 5 | 0 | 10.2 | 4 | 1 | [run](https://argusic.com/run/98aaddbc-786b-41a4-8035-fe32ae991b5e) |
-| 2 | pass with mocks | 92 | 5 | 6.4 | 1 | 1 | [run](https://argusic.com/run/87ab993a-acf1-4a83-b449-3cf2ed782dd0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 5 | 0 | 10.2 | 4 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/98aaddbc-786b-41a4-8035-fe32ae991b5e) |
+| 2 | pass with mocks | 92 | 5 | 6.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/87ab993a-acf1-4a83-b449-3cf2ed782dd0) |
 
 ## What was observed on a clean machine
 

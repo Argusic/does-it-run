@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/video-react
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.3 to 1.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.12 | 1.3 | 1 | 1 | [run](https://argusic.com/run/99221af2-0caa-492b-b314-3dc39472d80f) |
-| 2 | pass | 100 | 2 | 1.7 | 1 | 1 | [run](https://argusic.com/run/6219611a-2ff4-466c-a5f7-10e437bd89f5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.12 | 1.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/99221af2-0caa-492b-b314-3dc39472d80f) |
+| 2 | pass | 100 | 2 | 1.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6219611a-2ff4-466c-a5f7-10e437bd89f5) |
 
 ## What was observed on a clean machine
 

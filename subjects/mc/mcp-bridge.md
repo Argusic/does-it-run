@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-bridge
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 3.5 to 6.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.5 | 6.4 | 1 | 1 | [run](https://argusic.com/run/d1afe3a2-162b-4490-80bb-6249f13ed4da) |
-| 2 | fail | 80 | 0.5 | 3.5 | 1 | 1 | [run](https://argusic.com/run/8123c8a9-fdd8-49cc-8991-ddc3c163cb88) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.5 | 6.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d1afe3a2-162b-4490-80bb-6249f13ed4da) |
+| 2 | fail | 80 | 0.5 | 3.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8123c8a9-fdd8-49cc-8991-ddc3c163cb88) |
 
 ## What was observed on a clean machine
 

@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/wesnoth
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 4; wall time 20 to 68.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/4230b926-9a1e-4272-9da2-d63888b44e6d) |
-| 1 | fail | 80 | 37 | 41 | 6 | 6 | [run](https://argusic.com/run/0e5bd651-da0a-4aad-9b8a-da06183fbe13) |
-| 2 | fail | 20 | 5 | 20 | 1 | 1 | [run](https://argusic.com/run/d9a34d8b-4dbe-4049-a5aa-39d6eb0e1650) |
-| 2 | pass | 100 | 64 | 68.4 | 4 | 4 | [run](https://argusic.com/run/f64222a9-5b05-49aa-85b8-1b90146b934a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4230b926-9a1e-4272-9da2-d63888b44e6d) |
+| 1 | fail | 80 | 37 | 41 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0e5bd651-da0a-4aad-9b8a-da06183fbe13) |
+| 2 | fail | 20 | 5 | 20 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d9a34d8b-4dbe-4049-a5aa-39d6eb0e1650) |
+| 2 | pass | 100 | 64 | 68.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f64222a9-5b05-49aa-85b8-1b90146b934a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcpvault
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.8 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 4.1 | 1 | 1 | [run](https://argusic.com/run/1409e01c-40c2-4736-932d-ad1101fff9e0) |
-| 2 | pass | 100 | 4 | 2.8 | 2 | 2 | [run](https://argusic.com/run/e14483fa-bafa-4d8b-9865-df3e281bf934) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1409e01c-40c2-4736-932d-ad1101fff9e0) |
+| 2 | pass | 100 | 4 | 2.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e14483fa-bafa-4d8b-9865-df3e281bf934) |
 
 ## What was observed on a clean machine
 

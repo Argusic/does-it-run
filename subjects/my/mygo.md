@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mygo
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 11.1 to 21.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.3 | 11.1 | 2 | 2 | [run](https://argusic.com/run/9af2bfce-9363-4732-9130-f9032e60aff5) |
-| 2 | fail | 20 | n/a | 21.7 | 0 | 0 | [run](https://argusic.com/run/b9313d95-bbc0-4919-af3b-9ba450b7ec29) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.3 | 11.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9af2bfce-9363-4732-9130-f9032e60aff5) |
+| 2 | fail | 20 | n/a | 21.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b9313d95-bbc0-4919-af3b-9ba450b7ec29) |
 
 ## What was observed on a clean machine
 

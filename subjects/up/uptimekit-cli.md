@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/uptimekit-cli
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.7 to 18.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 8.7 | 2 | 2 | [run](https://argusic.com/run/8654bd0d-c00a-4bba-85ef-72c33868a97c) |
-| 2 | pass with mocks | 92 | 20 | 18.5 | 3 | 3 | [run](https://argusic.com/run/5b1a4be9-8a18-4f62-bd1f-110f136beabd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 8.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8654bd0d-c00a-4bba-85ef-72c33868a97c) |
+| 2 | pass with mocks | 92 | 20 | 18.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5b1a4be9-8a18-4f62-bd1f-110f136beabd) |
 
 ## What was observed on a clean machine
 

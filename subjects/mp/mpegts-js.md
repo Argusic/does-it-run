@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mpegts-js
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1.1 to 2.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 2.2 | 0 | 0 | [run](https://argusic.com/run/95049d4e-f358-4a5b-80db-75db7e75f29d) |
-| 2 | pass | 100 | 0.05 | 1.1 | 0 | 0 | [run](https://argusic.com/run/1910ede0-fb9a-4b7b-a199-3c29308a8f9c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/95049d4e-f358-4a5b-80db-75db7e75f29d) |
+| 2 | pass | 100 | 0.05 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1910ede0-fb9a-4b7b-a199-3c29308a8f9c) |
 
 ## What was observed on a clean machine
 

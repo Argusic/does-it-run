@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nuphus-mcp
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 11.6 to 26.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 86.67 | 12 | 11.6 | 3 | 1 | [run](https://argusic.com/run/75ac074d-8632-4457-a103-aec87133996e) |
-| 2 | fail | 20 | n/a | 26.6 | 0 | 0 | [run](https://argusic.com/run/d6ab3e93-298e-49bc-affe-9027a40fa007) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 86.67 | 12 | 11.6 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/75ac074d-8632-4457-a103-aec87133996e) |
+| 2 | fail | 20 | n/a | 26.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d6ab3e93-298e-49bc-affe-9027a40fa007) |
 
 ## What was observed on a clean machine
 

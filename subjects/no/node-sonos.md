@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/node-sonos
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 0.9 to 25.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 26 | 25.8 | 1 | 1 | [run](https://argusic.com/run/ec233d64-6420-4d06-96ee-0283d6ba45a1) |
-| 2 | pass | 100 | 0.12 | 0.9 | 0 | 0 | [run](https://argusic.com/run/f5748721-7955-474a-b66a-8d229294766b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 26 | 25.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ec233d64-6420-4d06-96ee-0283d6ba45a1) |
+| 2 | pass | 100 | 0.12 | 0.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f5748721-7955-474a-b66a-8d229294766b) |
 
 ## What was observed on a clean machine
 

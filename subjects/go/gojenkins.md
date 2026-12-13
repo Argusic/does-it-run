@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gojenkins
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 4.9 to 5.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 5 | 4.9 | 0 | 0 | [run](https://argusic.com/run/74282f05-c4dc-4f36-8b23-1da98e661146) |
-| 2 | pass with mocks | 92 | 5 | 5.4 | 1 | 1 | [run](https://argusic.com/run/3972c1a6-678a-44d2-9453-1f3339ecb0f1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 5 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/74282f05-c4dc-4f36-8b23-1da98e661146) |
+| 2 | pass with mocks | 92 | 5 | 5.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3972c1a6-678a-44d2-9453-1f3339ecb0f1) |
 
 ## What was observed on a clean machine
 

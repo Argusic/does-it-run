@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/visualize-ruby
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 4.6 | 3 | 3 | [run](https://argusic.com/run/09bb03d4-4051-4d56-93c5-325cb0109030) |
-| 2 | pass | 100 | 31 | 9.1 | 3 | 3 | [run](https://argusic.com/run/4d333965-473f-4094-880d-2388a58cdeda) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 4.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/09bb03d4-4051-4d56-93c5-325cb0109030) |
+| 2 | pass | 100 | 31 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4d333965-473f-4094-880d-2388a58cdeda) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/haystack
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.7 to 8.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 8.8 | 0 | 0 | [run](https://argusic.com/run/fd8114a8-3b44-4773-910d-06a89f91d3e8) |
-| 2 | pass | 100 | 12 | 3.7 | 2 | 2 | [run](https://argusic.com/run/01145969-7a76-4720-a373-79a94bd90231) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 8.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fd8114a8-3b44-4773-910d-06a89f91d3e8) |
+| 2 | pass | 100 | 12 | 3.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/01145969-7a76-4720-a373-79a94bd90231) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-desktop-zh-cn
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 12 to 18.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 10 | 12 | 1 | 0 | [run](https://argusic.com/run/01c1a227-d37b-4673-8d7e-d957f3def55b) |
-| 2 | fail | 20 | 18 | 18.5 | 1 | 1 | [run](https://argusic.com/run/827b1a5b-32d2-4a24-9e10-114d0ded2e84) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 10 | 12 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01c1a227-d37b-4673-8d7e-d957f3def55b) |
+| 2 | fail | 20 | 18 | 18.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/827b1a5b-32d2-4a24-9e10-114d0ded2e84) |
 
 ## What was observed on a clean machine
 

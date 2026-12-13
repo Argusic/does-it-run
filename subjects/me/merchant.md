@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/merchant
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.4 to 6.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 6.6 | 1 | 1 | [run](https://argusic.com/run/50b26c46-72f7-412b-945d-15c6c7e6cc61) |
-| 2 | pass | 100 | 10 | 4.4 | 2 | 2 | [run](https://argusic.com/run/5cdb7775-f27e-4f9d-8122-0d8a971c6df9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/50b26c46-72f7-412b-945d-15c6c7e6cc61) |
+| 2 | pass | 100 | 10 | 4.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5cdb7775-f27e-4f9d-8122-0d8a971c6df9) |
 
 ## What was observed on a clean machine
 

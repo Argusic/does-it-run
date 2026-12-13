@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ha-fordpass
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 6.4 to 10.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 10.1 | 2 | 2 | [run](https://argusic.com/run/7916bdb8-f48a-4e45-823d-f913f7f2fd4e) |
-| 2 | fail | 80 | 10 | 6.4 | 0 | 0 | [run](https://argusic.com/run/e821599b-44a3-4134-85c3-0b641170e1fd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 10.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7916bdb8-f48a-4e45-823d-f913f7f2fd4e) |
+| 2 | fail | 80 | 10 | 6.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e821599b-44a3-4134-85c3-0b641170e1fd) |
 
 ## What was observed on a clean machine
 

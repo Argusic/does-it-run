@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/robusta
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 1.1 to 12.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4.5 | 12.4 | 4 | 4 | [run](https://argusic.com/run/c5edcd70-46cb-4041-864d-432c69b69eaf) |
-| 2 | fail | 20 | n/a | 1.1 | 0 | 0 | [run](https://argusic.com/run/e1f687f4-e008-4552-bb08-ae856e895f4d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4.5 | 12.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c5edcd70-46cb-4041-864d-432c69b69eaf) |
+| 2 | fail | 20 | n/a | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e1f687f4-e008-4552-bb08-ae856e895f4d) |
 
 ## What was observed on a clean machine
 

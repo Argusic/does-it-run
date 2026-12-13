@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scrapecraft
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.5 to 13.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.2 | 13.9 | 1 | 1 | [run](https://argusic.com/run/59c42c80-54eb-44dd-8036-c92f03e4808b) |
-| 2 | pass | 100 | 5 | 5.5 | 2 | 2 | [run](https://argusic.com/run/839feace-3cd3-45e4-8cea-8d440eeb6c2a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.2 | 13.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/59c42c80-54eb-44dd-8036-c92f03e4808b) |
+| 2 | pass | 100 | 5 | 5.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/839feace-3cd3-45e4-8cea-8d440eeb6c2a) |
 
 ## What was observed on a clean machine
 

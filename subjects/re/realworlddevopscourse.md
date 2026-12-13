@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/realworlddevopscourse
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 6 to 11 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 11 | 4 | 4 | [run](https://argusic.com/run/9fe32ca6-e787-45d7-927d-9a33466b72cb) |
-| 2 | fail | 20 | n/a | 6 | 0 | 0 | [run](https://argusic.com/run/f4e8305e-7bee-41be-8305-b1ddce421bfb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 11 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9fe32ca6-e787-45d7-927d-9a33466b72cb) |
+| 2 | fail | 20 | n/a | 6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f4e8305e-7bee-41be-8305-b1ddce421bfb) |
 
 ## What was observed on a clean machine
 

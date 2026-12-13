@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/brightdata-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.5 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 4.2 | 1 | 1 | [run](https://argusic.com/run/178d3683-76c4-40ad-acf6-913b856cfcd7) |
-| 2 | pass with mocks | 92 | 3.5 | 2.5 | 1 | 1 | [run](https://argusic.com/run/2f0aab33-d472-4e47-ba07-f13c54a79263) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/178d3683-76c4-40ad-acf6-913b856cfcd7) |
+| 2 | pass with mocks | 92 | 3.5 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2f0aab33-d472-4e47-ba07-f13c54a79263) |
 
 ## What was observed on a clean machine
 

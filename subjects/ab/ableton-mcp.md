@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ableton-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.9 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 4.9 | 0 | 0 | [run](https://argusic.com/run/c8fd7e2f-f040-4640-893e-37618f140144) |
-| 2 | pass with mocks | 92 | 2 | 5.3 | 2 | 2 | [run](https://argusic.com/run/73b9fe47-b189-4230-8514-5457383a8efc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c8fd7e2f-f040-4640-893e-37618f140144) |
+| 2 | pass with mocks | 92 | 2 | 5.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/73b9fe47-b189-4230-8514-5457383a8efc) |
 
 ## What was observed on a clean machine
 

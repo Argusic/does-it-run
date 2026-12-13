@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/svix-webhooks
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13 to 21.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 6.1 | 21.9 | 2 | 2 | [run](https://argusic.com/run/18a07446-7d38-444d-ab8f-8978570a7a3a) |
-| 2 | pass with mocks | 92 | 3 | 13 | 3 | 3 | [run](https://argusic.com/run/fe0fc990-e30f-484c-bbdb-bfd72a0633fc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 6.1 | 21.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/18a07446-7d38-444d-ab8f-8978570a7a3a) |
+| 2 | pass with mocks | 92 | 3 | 13 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fe0fc990-e30f-484c-bbdb-bfd72a0633fc) |
 
 ## What was observed on a clean machine
 

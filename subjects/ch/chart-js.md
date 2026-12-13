@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chart-js
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.5 to 21.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 21.5 | 3 | 3 | [run](https://argusic.com/run/36ceb506-497d-4ed5-a49a-b579885d9905) |
-| 2 | pass with mocks | 92 | 6 | 7.5 | 1 | 1 | [run](https://argusic.com/run/c957597b-3ae2-49f4-a54c-5e043f915e1e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 21.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/36ceb506-497d-4ed5-a49a-b579885d9905) |
+| 2 | pass with mocks | 92 | 6 | 7.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c957597b-3ae2-49f4-a54c-5e043f915e1e) |
 
 ## What was observed on a clean machine
 

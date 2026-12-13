@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/casbin-gateway
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 7.1 to 9.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8.5 | 9.9 | 1 | 1 | [run](https://argusic.com/run/4d6a88bb-1ebe-40e8-8232-ecd72c2c5bee) |
-| 2 | fail | 20 | n/a | 7.1 | 0 | 0 | [run](https://argusic.com/run/9b5b5cb8-378d-485e-8a7d-d884726490ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8.5 | 9.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4d6a88bb-1ebe-40e8-8232-ecd72c2c5bee) |
+| 2 | fail | 20 | n/a | 7.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9b5b5cb8-378d-485e-8a7d-d884726490ea) |
 
 ## What was observed on a clean machine
 

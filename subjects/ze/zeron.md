@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zeron
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 32.1 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/d14bc241-a291-4f9a-88e9-035f18e8a69e) |
-| 2 | pass | 100 | 26 | 32.1 | 4 | 4 | [run](https://argusic.com/run/d33a52fe-87f9-418c-8dad-fad3ac66fdb3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d14bc241-a291-4f9a-88e9-035f18e8a69e) |
+| 2 | pass | 100 | 26 | 32.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d33a52fe-87f9-418c-8dad-fad3ac66fdb3) |
 
 ## What was observed on a clean machine
 

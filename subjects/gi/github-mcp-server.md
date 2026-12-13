@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/github-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 6.6 to 19.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 19.9 | 0 | 0 | [run](https://argusic.com/run/ae905d2e-facc-4c18-a71b-e3d0746a6bdc) |
-| 2 | pass with mocks | 92 | 2 | 9.7 | 2 | 2 | [run](https://argusic.com/run/91f7c5e9-3f9a-48ff-900e-a4f32201f9c5) |
-| 3 | pass | 100 | 20 | 6.6 | 0 | 0 | [run](https://argusic.com/run/30b343db-53ee-4f8e-802b-313ef2a2e630) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 19.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ae905d2e-facc-4c18-a71b-e3d0746a6bdc) |
+| 2 | pass with mocks | 92 | 2 | 9.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/91f7c5e9-3f9a-48ff-900e-a4f32201f9c5) |
+| 3 | pass | 100 | 20 | 6.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/30b343db-53ee-4f8e-802b-313ef2a2e630) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/laravel-seo-scanner
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.3 to 27.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9 | 27.9 | 5 | 5 | [run](https://argusic.com/run/1aada610-cb92-40c1-8770-91fa1ad7ace6) |
-| 2 | pass | 100 | 2 | 2.3 | 2 | 2 | [run](https://argusic.com/run/7df34b51-ceae-430e-a3f4-1e03ef54d46a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 9 | 27.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1aada610-cb92-40c1-8770-91fa1ad7ace6) |
+| 2 | pass | 100 | 2 | 2.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7df34b51-ceae-430e-a3f4-1e03ef54d46a) |
 
 ## What was observed on a clean machine
 

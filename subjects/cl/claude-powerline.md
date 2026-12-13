@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-powerline
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.5 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 95 | 7 | 6.5 | 4 | 3 | [run](https://argusic.com/run/ab1ca489-9bef-4bf4-8e6e-2a1a23cbf808) |
-| 2 | pass | 100 | 20 | 13.6 | 3 | 3 | [run](https://argusic.com/run/1a838cc6-80f3-4f79-9adf-8173c0bbb67c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 95 | 7 | 6.5 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ab1ca489-9bef-4bf4-8e6e-2a1a23cbf808) |
+| 2 | pass | 100 | 20 | 13.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1a838cc6-80f3-4f79-9adf-8173c0bbb67c) |
 
 ## What was observed on a clean machine
 

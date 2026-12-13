@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/docmd
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 1; wall time 87.1 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/e3799fd0-5af3-4151-b08c-239b2a80db5b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e3799fd0-5af3-4151-b08c-239b2a80db5b) |
 
 ## What was observed on a clean machine
 

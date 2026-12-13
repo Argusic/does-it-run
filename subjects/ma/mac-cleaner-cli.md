@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mac-cleaner-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.1 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 6.1 | 6 | 6 | [run](https://argusic.com/run/d805e583-7e01-4e95-9e5c-fb01b0f93695) |
-| 2 | pass | 100 | 7 | 5.1 | 4 | 4 | [run](https://argusic.com/run/d783606e-2790-4070-9cb4-a67b85e1c1c6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 6.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/d805e583-7e01-4e95-9e5c-fb01b0f93695) |
+| 2 | pass | 100 | 7 | 5.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d783606e-2790-4070-9cb4-a67b85e1c1c6) |
 
 ## What was observed on a clean machine
 

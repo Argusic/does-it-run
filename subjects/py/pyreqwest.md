@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pyreqwest
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 6.6 to 25.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 25.4 | 0 | 0 | [run](https://argusic.com/run/91300496-1ea1-4dc6-927c-85705ffade62) |
-| 2 | pass with mocks | 92 | 7 | 6.6 | 2 | 2 | [run](https://argusic.com/run/20da9bfc-edd0-46aa-8f54-860ef98d61c8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 25.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/91300496-1ea1-4dc6-927c-85705ffade62) |
+| 2 | pass with mocks | 92 | 7 | 6.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/20da9bfc-edd0-46aa-8f54-860ef98d61c8) |
 
 ## What was observed on a clean machine
 

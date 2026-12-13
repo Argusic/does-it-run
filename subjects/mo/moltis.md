@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/moltis
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 21.1 to 48.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 19 | 21.1 | 3 | 3 | [run](https://argusic.com/run/2d7e1379-c5a6-4383-b9e3-7c3c26af568a) |
-| 2 | pass with mocks | 92 | 30 | 48.4 | 4 | 4 | [run](https://argusic.com/run/9c4d646d-bec7-4327-8c20-468facadb3ce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 19 | 21.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2d7e1379-c5a6-4383-b9e3-7c3c26af568a) |
+| 2 | pass with mocks | 92 | 30 | 48.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9c4d646d-bec7-4327-8c20-468facadb3ce) |
 
 ## What was observed on a clean machine
 

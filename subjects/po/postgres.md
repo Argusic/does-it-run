@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/postgres
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.4 to 15.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 15.4 | 6 | 6 | [run](https://argusic.com/run/7c02faaf-0cf5-486f-a76e-cebb062024fd) |
-| 2 | pass | 100 | 0.5 | 8.4 | 7 | 7 | [run](https://argusic.com/run/136bf211-0dd7-4ee2-8e85-29ea66cb1860) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 15.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7c02faaf-0cf5-486f-a76e-cebb062024fd) |
+| 2 | pass | 100 | 0.5 | 8.4 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/136bf211-0dd7-4ee2-8e85-29ea66cb1860) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shopkeeper-agent
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 7.4 to 30.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 28 | 30.9 | 4 | 4 | [run](https://argusic.com/run/a5533f57-0a77-43d5-ae9e-16b1608f73c6) |
-| 2 | fail | 20 | n/a | 7.4 | 0 | 0 | [run](https://argusic.com/run/9f5f1360-f69c-446b-a04c-1e40dcf78182) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 28 | 30.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a5533f57-0a77-43d5-ae9e-16b1608f73c6) |
+| 2 | fail | 20 | n/a | 7.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9f5f1360-f69c-446b-a04c-1e40dcf78182) |
 
 ## What was observed on a clean machine
 

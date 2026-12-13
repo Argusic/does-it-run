@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/code2prompt
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 9.7 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/664946d4-9c4d-4636-b020-ab75160a6739) |
-| 1 | pass | 100 | 3 | 9.7 | 0 | 0 | [run](https://argusic.com/run/dc657f8f-15e6-4a6e-809f-f457213c2b96) |
-| 2 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/c034a3fc-9e10-4dba-b9f0-e66bc8e14653) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/664946d4-9c4d-4636-b020-ab75160a6739) |
+| 1 | pass | 100 | 3 | 9.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/dc657f8f-15e6-4a6e-809f-f457213c2b96) |
+| 2 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c034a3fc-9e10-4dba-b9f0-e66bc8e14653) |
 
 ## What was observed on a clean machine
 

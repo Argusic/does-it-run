@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/poirot
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 27.2 to 29.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 27.2 | 0 | 0 | [run](https://argusic.com/run/19250f1c-0824-4321-aeba-70c02d0b7965) |
-| 2 | pass with mocks | 92 | 30 | 29.7 | 6 | 6 | [run](https://argusic.com/run/0756d27d-8cd8-4f13-9042-a20a61c9e23d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 27.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/19250f1c-0824-4321-aeba-70c02d0b7965) |
+| 2 | pass with mocks | 92 | 30 | 29.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0756d27d-8cd8-4f13-9042-a20a61c9e23d) |
 
 ## What was observed on a clean machine
 

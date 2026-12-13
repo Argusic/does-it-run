@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zha-device-handlers
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.2 to 1.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 1.2 | 0 | 0 | [run](https://argusic.com/run/4e67270e-2780-447c-a395-dbcdc7cce99e) |
-| 2 | pass | 100 | 0.5 | 1.6 | 0 | 0 | [run](https://argusic.com/run/494222e7-68e8-47cb-99c5-96259f4b1c57) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4e67270e-2780-447c-a395-dbcdc7cce99e) |
+| 2 | pass | 100 | 0.5 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/494222e7-68e8-47cb-99c5-96259f4b1c57) |
 
 ## What was observed on a clean machine
 

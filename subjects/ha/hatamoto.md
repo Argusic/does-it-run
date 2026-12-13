@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hatamoto
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 20.9 to 44.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.4 | 44.2 | 1 | 1 | [run](https://argusic.com/run/cc1de1a8-01f6-47b4-b9c4-f3d2286b013f) |
-| 2 | pass | 100 | 20 | 20.9 | 3 | 3 | [run](https://argusic.com/run/d12da631-d728-453d-a53e-cb1baeb308b7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.4 | 44.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cc1de1a8-01f6-47b4-b9c4-f3d2286b013f) |
+| 2 | pass | 100 | 20 | 20.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d12da631-d728-453d-a53e-cb1baeb308b7) |
 
 ## What was observed on a clean machine
 

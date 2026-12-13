@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pig
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 34.4 to 63.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 34 | 34.4 | 4 | 4 | [run](https://argusic.com/run/bc57a0c6-e010-4641-a844-287fe9da142b) |
-| 2 | pass with mocks | 92 | 28 | 63.9 | 11 | 11 | [run](https://argusic.com/run/f346e26f-07c6-49a9-8d80-10c236600b84) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 34 | 34.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/bc57a0c6-e010-4641-a844-287fe9da142b) |
+| 2 | pass with mocks | 92 | 28 | 63.9 | 11 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/f346e26f-07c6-49a9-8d80-10c236600b84) |
 
 ## What was observed on a clean machine
 

@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/allgood
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 23.7 to 23.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 25 | 23.7 | 5 | 5 | [run](https://argusic.com/run/fd4fad73-65a7-45d8-8c19-a62adf5c8545) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 25 | 23.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/fd4fad73-65a7-45d8-8c19-a62adf5c8545) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/windows-pdf-editor
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.8 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 9 | 8.8 | 4 | 4 | [run](https://argusic.com/run/eed26b21-29cc-4da7-8a5b-f080d68e388f) |
-| 2 | pass with mocks | 92 | 10 | 10.6 | 5 | 5 | [run](https://argusic.com/run/3c5aa49d-0e6f-45b4-9437-2bf235e74120) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 9 | 8.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/eed26b21-29cc-4da7-8a5b-f080d68e388f) |
+| 2 | pass with mocks | 92 | 10 | 10.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3c5aa49d-0e6f-45b4-9437-2bf235e74120) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/testsprite-cli
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 10.4 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/74282be7-7e7c-4547-9bab-297cc75705a4) |
-| 2 | pass with mocks | 92 | 9 | 10.4 | 1 | 1 | [run](https://argusic.com/run/9cf63cc4-53e3-49eb-9b28-b50513239ca0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/74282be7-7e7c-4547-9bab-297cc75705a4) |
+| 2 | pass with mocks | 92 | 9 | 10.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9cf63cc4-53e3-49eb-9b28-b50513239ca0) |
 
 ## What was observed on a clean machine
 

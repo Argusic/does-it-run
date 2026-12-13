@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kubeeye
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5 to 6.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 6.6 | 4 | 4 | [run](https://argusic.com/run/50bfe29d-ad92-4520-a3db-8e3066ef3f53) |
-| 2 | pass with mocks | 92 | 4 | 5 | 4 | 4 | [run](https://argusic.com/run/99d11bbc-2803-4264-b2da-019d3035d3fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 6.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/50bfe29d-ad92-4520-a3db-8e3066ef3f53) |
+| 2 | pass with mocks | 92 | 4 | 5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/99d11bbc-2803-4264-b2da-019d3035d3fe) |
 
 ## What was observed on a clean machine
 

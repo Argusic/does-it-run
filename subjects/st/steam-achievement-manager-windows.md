@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/steam-achievement-manager-w
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 4.2 to 11.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3.5 | 4.2 | 3 | 3 | [run](https://argusic.com/run/15bd1068-6dcc-4326-a085-50d7493fa30c) |
-| 2 | fail | 80 | 18 | 11.5 | 3 | 3 | [run](https://argusic.com/run/c0a693b2-0da6-4055-a1a2-3adedcafa7b5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3.5 | 4.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/15bd1068-6dcc-4326-a085-50d7493fa30c) |
+| 2 | fail | 80 | 18 | 11.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c0a693b2-0da6-4055-a1a2-3adedcafa7b5) |
 
 ## What was observed on a clean machine
 

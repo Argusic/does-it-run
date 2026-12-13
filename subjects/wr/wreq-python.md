@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wreq-python
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 14.5 to 15.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9.5 | 14.5 | 3 | 3 | [run](https://argusic.com/run/d8a7a2b9-97e4-4826-8a64-ab100855e2a7) |
-| 2 | fail | 20 | n/a | 15.1 | 0 | 0 | [run](https://argusic.com/run/1a7d84da-5791-4637-ab51-9cd7f0a643df) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9.5 | 14.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d8a7a2b9-97e4-4826-8a64-ab100855e2a7) |
+| 2 | fail | 20 | n/a | 15.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1a7d84da-5791-4637-ab51-9cd7f0a643df) |
 
 ## What was observed on a clean machine
 

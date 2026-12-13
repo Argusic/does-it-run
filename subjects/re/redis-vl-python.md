@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/redis-vl-python
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 17.6 to 18.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 17.6 | 0 | 0 | [run](https://argusic.com/run/d1142424-ff1b-4f2e-9eab-161f4bab34d6) |
-| 2 | pass with mocks | 88 | 0.5 | 18.8 | 5 | 4 | [run](https://argusic.com/run/2fff3f90-8c9f-4536-b670-588672239ffe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 17.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d1142424-ff1b-4f2e-9eab-161f4bab34d6) |
+| 2 | pass with mocks | 88 | 0.5 | 18.8 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2fff3f90-8c9f-4536-b670-588672239ffe) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tdd-guard
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 26.9 to 52.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 26 | 26.9 | 9 | 9 | [run](https://argusic.com/run/1a1bdc66-0b73-4203-845a-831741a3da49) |
-| 2 | pass with mocks | 92 | 3 | 52.8 | 5 | 5 | [run](https://argusic.com/run/f852c1b1-07d4-4a4d-8282-1fe0bd2ba8f7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 26 | 26.9 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/1a1bdc66-0b73-4203-845a-831741a3da49) |
+| 2 | pass with mocks | 92 | 3 | 52.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f852c1b1-07d4-4a4d-8282-1fe0bd2ba8f7) |
 
 ## What was observed on a clean machine
 

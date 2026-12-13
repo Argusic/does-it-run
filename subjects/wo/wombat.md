@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wombat
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 10.4 to 12.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 12.2 | 3 | 3 | [run](https://argusic.com/run/978f1f6c-4491-48a0-bf8f-2821208d6ffd) |
-| 2 | pass with mocks | 92 | 10 | 10.4 | 4 | 4 | [run](https://argusic.com/run/81851442-7525-41fc-b6bc-d05d3cd00f4d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 12.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/978f1f6c-4491-48a0-bf8f-2821208d6ffd) |
+| 2 | pass with mocks | 92 | 10 | 10.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/81851442-7525-41fc-b6bc-d05d3cd00f4d) |
 
 ## What was observed on a clean machine
 

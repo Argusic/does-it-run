@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mink
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.3 to 11.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 11.5 | 5 | 5 | [run](https://argusic.com/run/34c83609-ee98-41f6-a83c-2253c4aab82a) |
-| 2 | pass | 100 | 6 | 5.3 | 3 | 3 | [run](https://argusic.com/run/887620b0-8de8-4bdb-9321-9d6294d41c68) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 11.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/34c83609-ee98-41f6-a83c-2253c4aab82a) |
+| 2 | pass | 100 | 6 | 5.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/887620b0-8de8-4bdb-9321-9d6294d41c68) |
 
 ## What was observed on a clean machine
 

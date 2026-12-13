@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/oak-keyring
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.9 to 50.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 17.9 | 0 | 0 | [run](https://argusic.com/run/bc4d0a48-e54d-454d-bb1b-9bae9c4ef480) |
-| 2 | pass | 100 | 2.75 | 50.5 | 1 | 1 | [run](https://argusic.com/run/1fd32ac6-909e-40c8-8309-f63d6494eed4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 17.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bc4d0a48-e54d-454d-bb1b-9bae9c4ef480) |
+| 2 | pass | 100 | 2.75 | 50.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1fd32ac6-909e-40c8-8309-f63d6494eed4) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xiaohongshu-ai-workbench
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 2.5 | 0 | 0 | [run](https://argusic.com/run/3fc9f2ba-9a87-4444-9d72-d7525c43191a) |
-| 2 | fail | 80 | 0.5 | 2 | 0 | 0 | [run](https://argusic.com/run/b7312175-d301-45aa-bd9e-d335a83bdc4d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3fc9f2ba-9a87-4444-9d72-d7525c43191a) |
+| 2 | fail | 80 | 0.5 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b7312175-d301-45aa-bd9e-d335a83bdc4d) |
 
 ## What was observed on a clean machine
 

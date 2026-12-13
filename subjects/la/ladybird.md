@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ladybird
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.8 to 64.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 6 | 7.8 | 3 | 2 | [run](https://argusic.com/run/fe13f4ce-4baa-40d3-b6cd-d784bc110364) |
-| 2 | fail | 20 | 0 | 64.1 | 3 | 3 | [run](https://argusic.com/run/ab7ffc2a-46df-40c6-8d2b-a25ffcf1c340) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 6 | 7.8 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fe13f4ce-4baa-40d3-b6cd-d784bc110364) |
+| 2 | fail | 20 | 0 | 64.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ab7ffc2a-46df-40c6-8d2b-a25ffcf1c340) |
 
 ## What was observed on a clean machine
 

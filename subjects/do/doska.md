@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/doska
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.7 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 4.8 | 0 | 0 | [run](https://argusic.com/run/6e738321-b24f-47e0-bcec-c074314ddf0f) |
-| 2 | pass | 100 | 25 | 4.7 | 3 | 3 | [run](https://argusic.com/run/4a64a658-2499-4ce4-8728-1159505eafb9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6e738321-b24f-47e0-bcec-c074314ddf0f) |
+| 2 | pass | 100 | 25 | 4.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4a64a658-2499-4ce4-8728-1159505eafb9) |
 
 ## What was observed on a clean machine
 

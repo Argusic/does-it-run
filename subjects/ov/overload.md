@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/overload
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 16.6 to 18.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 17 | 16.6 | 6 | 6 | [run](https://argusic.com/run/ab549a28-7677-4b41-8451-624b294f03bb) |
-| 2 | pass with mocks | 92 | 15 | 18.2 | 9 | 9 | [run](https://argusic.com/run/d465b54b-265b-46bc-9ee0-d6b75e8f03df) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 17 | 16.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/ab549a28-7677-4b41-8451-624b294f03bb) |
+| 2 | pass with mocks | 92 | 15 | 18.2 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/d465b54b-265b-46bc-9ee0-d6b75e8f03df) |
 
 ## What was observed on a clean machine
 

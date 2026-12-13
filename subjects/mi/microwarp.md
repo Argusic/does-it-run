@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/microwarp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 14 to 16.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 12 | 14 | 3 | 0 | [run](https://argusic.com/run/0d4854c3-9982-4b5a-9b28-3ab2eb977b71) |
-| 2 | pass with mocks | 92 | 15 | 16.5 | 3 | 3 | [run](https://argusic.com/run/e02b59ee-bff1-4d5d-8236-73ee2a12975a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 12 | 14 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0d4854c3-9982-4b5a-9b28-3ab2eb977b71) |
+| 2 | pass with mocks | 92 | 15 | 16.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e02b59ee-bff1-4d5d-8236-73ee2a12975a) |
 
 ## What was observed on a clean machine
 

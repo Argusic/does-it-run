@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcphub
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 41.5 to 76.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 76.4 | 3 | 3 | [run](https://argusic.com/run/0388a7b3-31d2-4e8d-8ca4-014ba494c35b) |
-| 2 | pass | 100 | 0.7 | 41.5 | 2 | 2 | [run](https://argusic.com/run/709710d0-7725-415f-88f2-80e57a88ad94) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 76.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0388a7b3-31d2-4e8d-8ca4-014ba494c35b) |
+| 2 | pass | 100 | 0.7 | 41.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/709710d0-7725-415f-88f2-80e57a88ad94) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/graphologue
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 3.7 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1 | 3.7 | 0 | 0 | [run](https://argusic.com/run/55a64677-d2f8-4e63-8d09-3e681df8c6be) |
-| 2 | pass with mocks | 92 | 2 | 13.6 | 2 | 2 | [run](https://argusic.com/run/c7baf43f-2c6c-405b-9eb8-59709a24d0b1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/55a64677-d2f8-4e63-8d09-3e681df8c6be) |
+| 2 | pass with mocks | 92 | 2 | 13.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c7baf43f-2c6c-405b-9eb8-59709a24d0b1) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ecomgen
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11.3 to 14.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14.13 | 14.2 | 4 | 4 | [run](https://argusic.com/run/cc63fd74-e3fe-4c9d-9e48-5800d4c958be) |
-| 2 | pass with mocks | 92 | 10 | 11.3 | 3 | 3 | [run](https://argusic.com/run/fc68000f-4400-45b6-a42c-a10eca5601df) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14.13 | 14.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/cc63fd74-e3fe-4c9d-9e48-5800d4c958be) |
+| 2 | pass with mocks | 92 | 10 | 11.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fc68000f-4400-45b6-a42c-a10eca5601df) |
 
 ## What was observed on a clean machine
 

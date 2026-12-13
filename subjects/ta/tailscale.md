@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tailscale
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.5 to 17.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 10.5 | 0 | 0 | [run](https://argusic.com/run/355c4529-ba8f-489d-b075-4f718224b217) |
-| 2 | pass | 100 | 3.5 | 17.5 | 2 | 2 | [run](https://argusic.com/run/22d8d920-6562-42fc-bd5b-c7335a3a9611) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 10.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/355c4529-ba8f-489d-b075-4f718224b217) |
+| 2 | pass | 100 | 3.5 | 17.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/22d8d920-6562-42fc-bd5b-c7335a3a9611) |
 
 ## What was observed on a clean machine
 

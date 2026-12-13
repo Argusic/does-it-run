@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/packmind
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.9 to 37.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 9.9 | 3 | 3 | [run](https://argusic.com/run/32d9121a-c7b9-4158-a0b4-08f2fd2a043a) |
-| 2 | pass | 100 | 0.5 | 37.7 | 3 | 3 | [run](https://argusic.com/run/f5aaf838-90af-426a-92c6-c40a3eff2a50) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11 | 9.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/32d9121a-c7b9-4158-a0b4-08f2fd2a043a) |
+| 2 | pass | 100 | 0.5 | 37.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f5aaf838-90af-426a-92c6-c40a3eff2a50) |
 
 ## What was observed on a clean machine
 

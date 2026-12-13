@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/go-staticmaps
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.3 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 2.3 | 0 | 0 | [run](https://argusic.com/run/c02887de-a105-4438-a2b9-118a1335e7da) |
-| 2 | pass | 90 | 2 | 2.5 | 2 | 1 | [run](https://argusic.com/run/b3c758d5-de4c-402b-bd2b-64000baf10cd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c02887de-a105-4438-a2b9-118a1335e7da) |
+| 2 | pass | 90 | 2 | 2.5 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b3c758d5-de4c-402b-bd2b-64000baf10cd) |
 
 ## What was observed on a clean machine
 

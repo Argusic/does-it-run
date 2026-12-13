@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/skill-seekers
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 5.7 to 11.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 11.7 | 1 | 1 | [run](https://argusic.com/run/aae6fe3b-3715-40a6-934e-b1ffaa2768af) |
-| 2 | pass | 100 | 6 | 10.5 | 2 | 2 | [run](https://argusic.com/run/69645c54-68fd-4fc0-8d98-664fbc507038) |
-| 3 | pass | 100 | 8 | 5.7 | 2 | 2 | [run](https://argusic.com/run/ff1e5163-5f66-470c-a4e9-326e158392cb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 11.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/aae6fe3b-3715-40a6-934e-b1ffaa2768af) |
+| 2 | pass | 100 | 6 | 10.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/69645c54-68fd-4fc0-8d98-664fbc507038) |
+| 3 | pass | 100 | 8 | 5.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ff1e5163-5f66-470c-a4e9-326e158392cb) |
 
 ## What was observed on a clean machine
 

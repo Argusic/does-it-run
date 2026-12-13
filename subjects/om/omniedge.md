@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/omniedge
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 9.3 to 19.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 19.5 | 0 | 0 | [run](https://argusic.com/run/a8746147-c90b-4295-a33b-b007dc6266e3) |
-| 2 | pass | 100 | 7 | 9.3 | 2 | 2 | [run](https://argusic.com/run/b0c54625-5beb-40ad-865c-0b5f9c7c18e6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 19.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a8746147-c90b-4295-a33b-b007dc6266e3) |
+| 2 | pass | 100 | 7 | 9.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b0c54625-5beb-40ad-865c-0b5f9c7c18e6) |
 
 ## What was observed on a clean machine
 

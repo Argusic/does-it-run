@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scrapy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.2 to 14.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 1 | 11.2 | 1 | 0 | [run](https://argusic.com/run/a175bb1d-cee0-4268-abff-6d57c3cc15f2) |
-| 2 | pass | 100 | 3 | 14.6 | 2 | 2 | [run](https://argusic.com/run/961125a3-af48-4c4d-8cd6-a8dd390b4c39) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 1 | 11.2 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a175bb1d-cee0-4268-abff-6d57c3cc15f2) |
+| 2 | pass | 100 | 3 | 14.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/961125a3-af48-4c4d-8cd6-a8dd390b4c39) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/icloud-passwords-firefox
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 1.9 to 5.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 0.5 | 5.7 | 0 | 0 | [run](https://argusic.com/run/4e366aee-b522-4cd5-929e-0048e543970e) |
-| 2 | fail | 50 | 1.8 | 1.9 | 1 | 1 | [run](https://argusic.com/run/2ae55a8e-e92c-48f6-9c33-5fc8850807dd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 0.5 | 5.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4e366aee-b522-4cd5-929e-0048e543970e) |
+| 2 | fail | 50 | 1.8 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2ae55a8e-e92c-48f6-9c33-5fc8850807dd) |
 
 ## What was observed on a clean machine
 

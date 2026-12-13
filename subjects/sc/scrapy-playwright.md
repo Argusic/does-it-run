@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scrapy-playwright
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 12.4 to 61 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5.5 | 61 | 5 | 5 | [run](https://argusic.com/run/e0688ff3-87ed-402c-9a8b-33c67dc54d0e) |
-| 2 | pass | 95 | 2.5 | 12.4 | 4 | 3 | [run](https://argusic.com/run/28c5e9ec-65a5-4fbe-b3ce-057e3c249dc9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5.5 | 61 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/e0688ff3-87ed-402c-9a8b-33c67dc54d0e) |
+| 2 | pass | 95 | 2.5 | 12.4 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/28c5e9ec-65a5-4fbe-b3ce-057e3c249dc9) |
 
 ## What was observed on a clean machine
 

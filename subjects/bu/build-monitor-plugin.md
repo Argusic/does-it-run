@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/build-monitor-plugin
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 15.2 to 37.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 88 | 92 | 37.6 | 5 | 4 | [run](https://argusic.com/run/e037698c-2a6e-484a-8fdd-94225a7e4995) |
-| 2 | pass | 100 | 15 | 15.2 | 4 | 4 | [run](https://argusic.com/run/b3935225-3fcc-4c4c-bfa6-af870a021b31) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 88 | 92 | 37.6 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e037698c-2a6e-484a-8fdd-94225a7e4995) |
+| 2 | pass | 100 | 15 | 15.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b3935225-3fcc-4c4c-bfa6-af870a021b31) |
 
 ## What was observed on a clean machine
 

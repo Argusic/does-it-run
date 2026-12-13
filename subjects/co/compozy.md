@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/compozy
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 35.1 to 94.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 33 | 35.1 | 6 | 6 | [run](https://argusic.com/run/d9a2ac63-7d67-443d-b185-c5e8e3167a86) |
-| 2 | timeout | none | n/a | 94.4 | 0 | 0 | [run](https://argusic.com/run/ff81cb75-cfad-4056-9ac7-b7c42d741c57) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 33 | 35.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/d9a2ac63-7d67-443d-b185-c5e8e3167a86) |
+| 2 | timeout | none | n/a | 94.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ff81cb75-cfad-4056-9ac7-b7c42d741c57) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/macnativegames
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 15 to 31.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 29 | 31.2 | 8 | 8 | [run](https://argusic.com/run/571c1b4d-c4b4-422a-820a-a87492ff340b) |
-| 2 | pass with mocks | 92 | 6.8 | 15 | 8 | 8 | [run](https://argusic.com/run/17f73a48-b963-4b48-9a40-04e17db753dd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 29 | 31.2 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/571c1b4d-c4b4-422a-820a-a87492ff340b) |
+| 2 | pass with mocks | 92 | 6.8 | 15 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/17f73a48-b963-4b48-9a40-04e17db753dd) |
 
 ## What was observed on a clean machine
 

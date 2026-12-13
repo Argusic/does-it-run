@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sico
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 44.2 to 45.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 89.14 | 4 | 44.2 | 7 | 6 | [run](https://argusic.com/run/5a8cd8ae-4126-4c1a-a835-e09b6b358bc8) |
-| 2 | fail | 20 | n/a | 45.8 | 0 | 0 | [run](https://argusic.com/run/879bf146-5a31-4f65-8bd2-68f5169a53b8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 89.14 | 4 | 44.2 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/5a8cd8ae-4126-4c1a-a835-e09b6b358bc8) |
+| 2 | fail | 20 | n/a | 45.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/879bf146-5a31-4f65-8bd2-68f5169a53b8) |
 
 ## What was observed on a clean machine
 

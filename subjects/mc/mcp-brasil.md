@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-brasil
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.3 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 3.3 | 0 | 0 | [run](https://argusic.com/run/6f452b5c-6f1c-4617-a2ab-88dfaf2c79f4) |
-| 2 | pass with mocks | 92 | 4 | 5.3 | 0 | 0 | [run](https://argusic.com/run/04a0e054-6c02-4c49-ad12-a5be5574dd58) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6f452b5c-6f1c-4617-a2ab-88dfaf2c79f4) |
+| 2 | pass with mocks | 92 | 4 | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/04a0e054-6c02-4c49-ad12-a5be5574dd58) |
 
 ## What was observed on a clean machine
 

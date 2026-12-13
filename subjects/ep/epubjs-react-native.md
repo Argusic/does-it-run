@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/epubjs-react-native
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.7 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 7.2 | 2 | 2 | [run](https://argusic.com/run/96e00135-1b9c-4d5b-bdd5-9d6bf433caa8) |
-| 2 | pass with mocks | 92 | 1.5 | 4.7 | 3 | 3 | [run](https://argusic.com/run/fac52721-f286-40f9-8e8a-d8ddcd530347) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 7.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/96e00135-1b9c-4d5b-bdd5-9d6bf433caa8) |
+| 2 | pass with mocks | 92 | 1.5 | 4.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fac52721-f286-40f9-8e8a-d8ddcd530347) |
 
 ## What was observed on a clean machine
 

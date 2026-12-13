@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xiaozhi-esp32-server
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.2 to 11.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 7.2 | 3 | 3 | [run](https://argusic.com/run/c06bfd40-162f-42b8-b8ae-34ef20f06550) |
-| 2 | pass with mocks | 87 | 11 | 11.7 | 4 | 3 | [run](https://argusic.com/run/5ffc9112-710b-41c8-8043-1a045b220af0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 7.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c06bfd40-162f-42b8-b8ae-34ef20f06550) |
+| 2 | pass with mocks | 87 | 11 | 11.7 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5ffc9112-710b-41c8-8043-1a045b220af0) |
 
 ## What was observed on a clean machine
 

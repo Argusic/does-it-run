@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lmdbjava
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.8 to 8.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 4.8 | 0 | 0 | [run](https://argusic.com/run/ec27dee9-8521-4639-bd66-b038b0c658f0) |
-| 2 | pass | 100 | 7.2 | 8.6 | 0 | 0 | [run](https://argusic.com/run/20680a92-bc60-4a4c-9163-8a7c204ec872) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4.5 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ec27dee9-8521-4639-bd66-b038b0c658f0) |
+| 2 | pass | 100 | 7.2 | 8.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/20680a92-bc60-4a4c-9163-8a7c204ec872) |
 
 ## What was observed on a clean machine
 

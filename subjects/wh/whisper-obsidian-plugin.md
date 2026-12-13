@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/whisper-obsidian-plugin
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.3 to 1.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.4 | 1.3 | 1 | 1 | [run](https://argusic.com/run/9436c131-ec6f-4de6-9373-dbee8ac4ffb7) |
-| 2 | pass | 100 | 2 | 1.4 | 3 | 3 | [run](https://argusic.com/run/c1270777-f6b7-43d0-a5cf-1866ea5795ae) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.4 | 1.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9436c131-ec6f-4de6-9373-dbee8ac4ffb7) |
+| 2 | pass | 100 | 2 | 1.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c1270777-f6b7-43d0-a5cf-1866ea5795ae) |
 
 ## What was observed on a clean machine
 

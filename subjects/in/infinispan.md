@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/infinispan
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 20.5 to 48.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 20.5 | 2 | 2 | [run](https://argusic.com/run/67e1027b-d874-4573-911f-77cf4b0521ff) |
-| 2 | pass | 100 | 48 | 48.5 | 4 | 4 | [run](https://argusic.com/run/7b9c6b35-048c-4df5-bb71-71c44ceb8ba3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 20.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/67e1027b-d874-4573-911f-77cf4b0521ff) |
+| 2 | pass | 100 | 48 | 48.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7b9c6b35-048c-4df5-bb71-71c44ceb8ba3) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/patchright-python
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.6 to 37.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 37.1 | 0 | 0 | [run](https://argusic.com/run/73b82d6d-041b-40fb-b53b-5577d6caf7c5) |
-| 2 | pass | 96 | 10 | 9.6 | 5 | 4 | [run](https://argusic.com/run/16fa0014-a4d9-44cc-9a9e-d8a8aa57278b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 37.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/73b82d6d-041b-40fb-b53b-5577d6caf7c5) |
+| 2 | pass | 96 | 10 | 9.6 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/16fa0014-a4d9-44cc-9a9e-d8a8aa57278b) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/db2rest
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11.1 to 11.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 11.7 | 0 | 0 | [run](https://argusic.com/run/91def6fb-e6e3-4db3-a6a4-abb4b9061d6d) |
-| 2 | pass | 100 | 9 | 11.1 | 0 | 0 | [run](https://argusic.com/run/e93a235c-4199-48d2-a40d-47ed05d9947d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 11.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/91def6fb-e6e3-4db3-a6a4-abb4b9061d6d) |
+| 2 | pass | 100 | 9 | 11.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e93a235c-4199-48d2-a40d-47ed05d9947d) |
 
 ## What was observed on a clean machine
 

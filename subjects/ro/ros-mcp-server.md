@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ros-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.8 to 59.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 50 | 59.7 | 5 | 5 | [run](https://argusic.com/run/777e6104-959f-4a47-a6fb-4e1b9d4284ee) |
-| 2 | pass | 100 | 0.5 | 2.8 | 1 | 1 | [run](https://argusic.com/run/4af76406-79f3-4bc6-9e65-8961b54ecbb5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 50 | 59.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/777e6104-959f-4a47-a6fb-4e1b9d4284ee) |
+| 2 | pass | 100 | 0.5 | 2.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4af76406-79f3-4bc6-9e65-8961b54ecbb5) |
 
 ## What was observed on a clean machine
 

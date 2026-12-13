@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/thehive4py
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 5.2 to 5.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 5.2 | 3 | 3 | [run](https://argusic.com/run/09054fae-541c-4c91-bfe2-1e52cdb11df9) |
-| 2 | pass with mocks | 72 | 5 | 5.7 | 2 | 0 | [run](https://argusic.com/run/97301be9-d4df-4a74-aadb-0928f8a79d13) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 5.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/09054fae-541c-4c91-bfe2-1e52cdb11df9) |
+| 2 | pass with mocks | 72 | 5 | 5.7 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/97301be9-d4df-4a74-aadb-0928f8a79d13) |
 
 ## What was observed on a clean machine
 

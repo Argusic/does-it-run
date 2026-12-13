@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/algermusicplayer
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8.8 to 17.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 8.8 | 5 | 5 | [run](https://argusic.com/run/49755599-8b84-421d-81b7-8fe2f77dcd39) |
-| 2 | pass | 100 | 17 | 17.3 | 2 | 2 | [run](https://argusic.com/run/a2d98b3c-ca3c-494c-aba9-3ed505ee6e54) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 8.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/49755599-8b84-421d-81b7-8fe2f77dcd39) |
+| 2 | pass | 100 | 17 | 17.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a2d98b3c-ca3c-494c-aba9-3ed505ee6e54) |
 
 ## What was observed on a clean machine
 

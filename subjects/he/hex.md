@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hex
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 28.5 to 39.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 36 | 28.5 | 3 | 3 | [run](https://argusic.com/run/4d08702e-5e14-4bad-8a6a-1fd11afbc5ba) |
-| 2 | fail | 20 | n/a | 39.4 | 0 | 0 | [run](https://argusic.com/run/c93c3863-64cf-4dab-89cd-a3f3b1ddd096) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 36 | 28.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4d08702e-5e14-4bad-8a6a-1fd11afbc5ba) |
+| 2 | fail | 20 | n/a | 39.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c93c3863-64cf-4dab-89cd-a3f3b1ddd096) |
 
 ## What was observed on a clean machine
 

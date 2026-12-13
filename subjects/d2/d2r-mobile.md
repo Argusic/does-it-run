@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/d2r-mobile
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 3.4 to 7.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 15 | 7.3 | 6 | 6 | [run](https://argusic.com/run/121e3011-4adc-4ee3-945f-ae98f2689fd9) |
-| 2 | pass with mocks | 92 | 2 | 3.4 | 3 | 3 | [run](https://argusic.com/run/cc6db0c4-5220-46e6-a3f5-eaa7ed10bc4b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 15 | 7.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/121e3011-4adc-4ee3-945f-ae98f2689fd9) |
+| 2 | pass with mocks | 92 | 2 | 3.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cc6db0c4-5220-46e6-a3f5-eaa7ed10bc4b) |
 
 ## What was observed on a clean machine
 

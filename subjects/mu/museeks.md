@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/museeks
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 54.9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/328dfe82-4574-49d3-b60c-aba7a0e76ba0) |
-| 2 | fail | 50 | 54 | 54.9 | 7 | 7 | [run](https://argusic.com/run/1be5ff7a-b394-477c-b94c-d9a9f1391d7f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/328dfe82-4574-49d3-b60c-aba7a0e76ba0) |
+| 2 | fail | 50 | 54 | 54.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/1be5ff7a-b394-477c-b94c-d9a9f1391d7f) |
 
 ## What was observed on a clean machine
 

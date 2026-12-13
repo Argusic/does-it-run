@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dsh-hub-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.2 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 2.2 | 1 | 1 | [run](https://argusic.com/run/d6a6b417-2c1f-416c-9ab1-6bb27eef64ee) |
-| 2 | pass | 100 | 2 | 3 | 2 | 2 | [run](https://argusic.com/run/b095329b-81e9-4b8a-80f8-e6f187291d27) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 2.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d6a6b417-2c1f-416c-9ab1-6bb27eef64ee) |
+| 2 | pass | 100 | 2 | 3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b095329b-81e9-4b8a-80f8-e6f187291d27) |
 
 ## What was observed on a clean machine
 

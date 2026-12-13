@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jelly-app
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.4 to 4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 2 | 3.4 | 0 | 0 | [run](https://argusic.com/run/7e83a4d3-5b61-4b54-b677-8206e210f185) |
-| 2 | fail | 20 | n/a | 4 | 0 | 0 | [run](https://argusic.com/run/5e0dd36d-0964-4772-b26a-bfd213daab6a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 2 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7e83a4d3-5b61-4b54-b677-8206e210f185) |
+| 2 | fail | 20 | n/a | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5e0dd36d-0964-4772-b26a-bfd213daab6a) |
 
 ## What was observed on a clean machine
 

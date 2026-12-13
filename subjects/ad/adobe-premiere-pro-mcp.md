@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/adobe-premiere-pro-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13.9 to 23.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 13.9 | 1 | 1 | [run](https://argusic.com/run/1fb4ddb0-64ee-4d56-b8a9-0f5f466708cb) |
-| 2 | pass with mocks | 92 | 8 | 23.4 | 2 | 2 | [run](https://argusic.com/run/738489fb-cee5-4cdd-bae7-2bf5dd14867a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 13.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1fb4ddb0-64ee-4d56-b8a9-0f5f466708cb) |
+| 2 | pass with mocks | 92 | 8 | 23.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/738489fb-cee5-4cdd-bae7-2bf5dd14867a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kaneo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.6 to 26.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 26.9 | 6 | 6 | [run](https://argusic.com/run/75e47476-58e1-44fb-8e19-e13ca4d07cff) |
-| 2 | pass | 100 | 18 | 9.6 | 3 | 3 | [run](https://argusic.com/run/151ebf8d-7f0a-43cb-aea0-48f12280cb02) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 26.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/75e47476-58e1-44fb-8e19-e13ca4d07cff) |
+| 2 | pass | 100 | 18 | 9.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/151ebf8d-7f0a-43cb-aea0-48f12280cb02) |
 
 ## What was observed on a clean machine
 

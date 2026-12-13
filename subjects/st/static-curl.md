@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/static-curl
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 53.6 to 89.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 76 | 89.5 | 3 | 2 | [run](https://argusic.com/run/cbb07716-90c1-4d04-8fd0-5a22285f7c58) |
-| 2 | pass | 100 | 46 | 53.6 | 5 | 5 | [run](https://argusic.com/run/929be239-46fb-45bb-abb2-350d2f1a84ca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 76 | 89.5 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cbb07716-90c1-4d04-8fd0-5a22285f7c58) |
+| 2 | pass | 100 | 46 | 53.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/929be239-46fb-45bb-abb2-350d2f1a84ca) |
 
 ## What was observed on a clean machine
 

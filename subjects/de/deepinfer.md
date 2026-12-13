@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deepinfer
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 10.8 to 30.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 30.7 | 3 | 3 | [run](https://argusic.com/run/f1ca96dc-254d-43a0-88a3-72f564af8fff) |
-| 2 | pass with mocks | 92 | 10 | 10.8 | 4 | 4 | [run](https://argusic.com/run/a32fe684-a953-4d15-8503-eb94f79ed648) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 30.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f1ca96dc-254d-43a0-88a3-72f564af8fff) |
+| 2 | pass with mocks | 92 | 10 | 10.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a32fe684-a953-4d15-8503-eb94f79ed648) |
 
 ## What was observed on a clean machine
 

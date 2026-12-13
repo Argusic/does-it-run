@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/logfire
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 44.7 to 71.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 71.1 | 4 | 4 | [run](https://argusic.com/run/2ef44daf-5865-4139-b588-4899b877fab5) |
-| 2 | pass | 100 | 0.5 | 44.7 | 0 | 0 | [run](https://argusic.com/run/1db82a09-d77a-4d09-b160-d1bc7cef1f07) |
-| 3 | pass with mocks | 92 | 1 | 51.3 | 2 | 2 | [run](https://argusic.com/run/62a0709d-986f-49ef-b70c-077be7e2daa7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 71.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2ef44daf-5865-4139-b588-4899b877fab5) |
+| 2 | pass | 100 | 0.5 | 44.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1db82a09-d77a-4d09-b160-d1bc7cef1f07) |
+| 3 | pass with mocks | 92 | 1 | 51.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/62a0709d-986f-49ef-b70c-077be7e2daa7) |
 
 ## What was observed on a clean machine
 

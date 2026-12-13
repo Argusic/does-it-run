@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homeassistant-powercalc
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 4.1 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.1 | 1 | 1 | [run](https://argusic.com/run/61bbb386-cad4-4cf3-a513-ad7aa294c5ec) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/8fdaff30-e393-48f5-a715-a1c1e19234fa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/61bbb386-cad4-4cf3-a513-ad7aa294c5ec) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8fdaff30-e393-48f5-a715-a1c1e19234fa) |
 
 ## What was observed on a clean machine
 

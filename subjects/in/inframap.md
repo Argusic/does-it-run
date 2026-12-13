@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/inframap
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.8 to 3.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 2.8 | 0 | 0 | [run](https://argusic.com/run/c1e99672-1656-4597-921f-7c9e5e024acb) |
-| 2 | pass | 100 | 3 | 3.3 | 0 | 0 | [run](https://argusic.com/run/ec45503c-9766-4410-b9c2-da4084bfde32) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c1e99672-1656-4597-921f-7c9e5e024acb) |
+| 2 | pass | 100 | 3 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ec45503c-9766-4410-b9c2-da4084bfde32) |
 
 ## What was observed on a clean machine
 

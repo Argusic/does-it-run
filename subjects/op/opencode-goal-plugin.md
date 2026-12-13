@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opencode-goal-plugin
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2.3 to 12.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 12.2 | 0 | 0 | [run](https://argusic.com/run/8a8bb83e-2a1b-4707-8c1e-39ff0748f78c) |
-| 2 | pass | 100 | 0.33 | 2.3 | 0 | 0 | [run](https://argusic.com/run/c96a32eb-e7e1-459e-9ffe-e2447af98d41) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 12.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8a8bb83e-2a1b-4707-8c1e-39ff0748f78c) |
+| 2 | pass | 100 | 0.33 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c96a32eb-e7e1-459e-9ffe-e2447af98d41) |
 
 ## What was observed on a clean machine
 

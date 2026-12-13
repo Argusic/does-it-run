@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-autoloop
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 13.4 to 56.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 13.4 | 0 | 0 | [run](https://argusic.com/run/5cf1c796-603a-4aa3-bda4-f0431c0d6223) |
-| 2 | pass | 100 | 56 | 56.2 | 5 | 5 | [run](https://argusic.com/run/93a93225-8ffd-414e-ad24-1a41610571f7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 13.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5cf1c796-603a-4aa3-bda4-f0431c0d6223) |
+| 2 | pass | 100 | 56 | 56.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/93a93225-8ffd-414e-ad24-1a41610571f7) |
 
 ## What was observed on a clean machine
 

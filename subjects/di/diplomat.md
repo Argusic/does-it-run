@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/diplomat
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.3 to 22.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 3.3 | 0 | 0 | [run](https://argusic.com/run/74fa997a-5265-416e-9bea-562f8c39ec16) |
-| 2 | pass with mocks | 92 | 14 | 22.5 | 6 | 6 | [run](https://argusic.com/run/0e171f90-4b42-41ba-ac6c-e8218fedbf06) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.5 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/74fa997a-5265-416e-9bea-562f8c39ec16) |
+| 2 | pass with mocks | 92 | 14 | 22.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0e171f90-4b42-41ba-ac6c-e8218fedbf06) |
 
 ## What was observed on a clean machine
 

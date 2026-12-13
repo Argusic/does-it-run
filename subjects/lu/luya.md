@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/luya
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 12.9 to 22 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 21 | 22 | 5 | 5 | [run](https://argusic.com/run/4f18a1a6-ffa5-4b52-97f3-7847afa155d5) |
-| 2 | pass with mocks | 92 | 6 | 12.9 | 5 | 5 | [run](https://argusic.com/run/9101f71b-ca3a-4257-862d-c24e319a530f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 21 | 22 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/4f18a1a6-ffa5-4b52-97f3-7847afa155d5) |
+| 2 | pass with mocks | 92 | 6 | 12.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/9101f71b-ca3a-4257-862d-c24e319a530f) |
 
 ## What was observed on a clean machine
 

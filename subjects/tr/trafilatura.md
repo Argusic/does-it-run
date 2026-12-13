@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/trafilatura
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.1 to 36.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.7 | 6.1 | 1 | 1 | [run](https://argusic.com/run/eac99dbc-f187-496b-a64e-d21ec98e6b8c) |
-| 2 | pass | 100 | 0.22 | 36.4 | 4 | 4 | [run](https://argusic.com/run/6a4a262e-029a-456c-803b-5a8826cc4e73) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.7 | 6.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/eac99dbc-f187-496b-a64e-d21ec98e6b8c) |
+| 2 | pass | 100 | 0.22 | 36.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6a4a262e-029a-456c-803b-5a8826cc4e73) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aipex
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.4 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 4.6 | 3 | 3 | [run](https://argusic.com/run/1cf9692b-00ec-441f-9013-b5c91c400b1a) |
-| 2 | pass | 100 | 1.5 | 4.4 | 1 | 1 | [run](https://argusic.com/run/d6486dd4-b595-4d4d-8c34-7b75a590dee7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 4.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1cf9692b-00ec-441f-9013-b5c91c400b1a) |
+| 2 | pass | 100 | 1.5 | 4.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d6486dd4-b595-4d4d-8c34-7b75a590dee7) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/awesome-agentic-ai-zh
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.4 to 21.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14 | 21.2 | 8 | 8 | [run](https://argusic.com/run/ca6faf93-fd05-4963-a020-e04f34f4331c) |
-| 2 | pass with mocks | 92 | 1 | 7.4 | 2 | 2 | [run](https://argusic.com/run/711836ed-7601-4bfc-9980-252c44d1926d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 14 | 21.2 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/ca6faf93-fd05-4963-a020-e04f34f4331c) |
+| 2 | pass with mocks | 92 | 1 | 7.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/711836ed-7601-4bfc-9980-252c44d1926d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/printfilm
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.9 to 21.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 13.9 | 3 | 3 | [run](https://argusic.com/run/ad997deb-ddba-4a7f-90f9-99772e2920f1) |
-| 2 | pass | 100 | 21 | 21.5 | 2 | 2 | [run](https://argusic.com/run/fa3a8c15-b735-48aa-aa07-c5316dd94b49) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 13 | 13.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ad997deb-ddba-4a7f-90f9-99772e2920f1) |
+| 2 | pass | 100 | 21 | 21.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fa3a8c15-b735-48aa-aa07-c5316dd94b49) |
 
 ## What was observed on a clean machine
 

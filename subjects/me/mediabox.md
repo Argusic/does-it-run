@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mediabox
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 7.4 to 21.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 8 | 7.4 | 3 | 0 | [run](https://argusic.com/run/fba30d00-c9b8-482f-9267-a53cdd4c5d1a) |
-| 2 | fail | 20 | 21 | 21.2 | 3 | 3 | [run](https://argusic.com/run/320c6263-2460-4ffa-b143-4566f6f0d96d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 8 | 7.4 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fba30d00-c9b8-482f-9267-a53cdd4c5d1a) |
+| 2 | fail | 20 | 21 | 21.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/320c6263-2460-4ffa-b143-4566f6f0d96d) |
 
 ## What was observed on a clean machine
 

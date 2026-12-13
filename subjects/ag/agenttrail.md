@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agenttrail
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.9 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3 | 1 | 1 | [run](https://argusic.com/run/ceaac274-e065-4461-b4c1-c900bcdb6467) |
-| 2 | pass | 100 | 5 | 2.9 | 1 | 1 | [run](https://argusic.com/run/e5bbdb93-d4ec-439e-ac77-9c77edfd2d2d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ceaac274-e065-4461-b4c1-c900bcdb6467) |
+| 2 | pass | 100 | 5 | 2.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e5bbdb93-d4ec-439e-ac77-9c77edfd2d2d) |
 
 ## What was observed on a clean machine
 

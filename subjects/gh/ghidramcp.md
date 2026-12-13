@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ghidramcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.2 to 4.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 3 | 4.7 | 2 | 1 | [run](https://argusic.com/run/dc45319c-337f-4a8e-8502-9041320fb93e) |
-| 2 | pass with mocks | 92 | 0.5 | 3.2 | 3 | 3 | [run](https://argusic.com/run/4f5d379e-3310-491c-b0e9-595cb8540a59) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 3 | 4.7 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/dc45319c-337f-4a8e-8502-9041320fb93e) |
+| 2 | pass with mocks | 92 | 0.5 | 3.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4f5d379e-3310-491c-b0e9-595cb8540a59) |
 
 ## What was observed on a clean machine
 

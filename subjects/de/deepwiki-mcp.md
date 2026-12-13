@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deepwiki-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.1 to 4.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.2 | 4.4 | 0 | 0 | [run](https://argusic.com/run/ad8489fe-8c1d-43da-bdf2-679cc7491285) |
-| 2 | pass | 100 | 1 | 2.1 | 3 | 3 | [run](https://argusic.com/run/a68f88e7-189d-4cf2-a6f1-295ad2220d10) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.2 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ad8489fe-8c1d-43da-bdf2-679cc7491285) |
+| 2 | pass | 100 | 1 | 2.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a68f88e7-189d-4cf2-a6f1-295ad2220d10) |
 
 ## What was observed on a clean machine
 

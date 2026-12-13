@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chattyplay-agent
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.1 to 10.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1 | 6.1 | 0 | 0 | [run](https://argusic.com/run/6d0c94b9-e98e-4619-be0f-85aca6698ad7) |
-| 2 | pass | 80 | 5 | 10.2 | 3 | 0 | [run](https://argusic.com/run/3d259542-5230-42af-9d37-a4885a3a252d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6d0c94b9-e98e-4619-be0f-85aca6698ad7) |
+| 2 | pass | 80 | 5 | 10.2 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3d259542-5230-42af-9d37-a4885a3a252d) |
 
 ## What was observed on a clean machine
 

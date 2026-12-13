@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/synthetic-test-documents-ap
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 3.7 to 5.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 3.7 | 0 | 0 | [run](https://argusic.com/run/3fdf67ed-0040-45a8-935b-23c32533ad8a) |
-| 2 | pass with mocks | 92 | 0.2 | 5.4 | 0 | 0 | [run](https://argusic.com/run/c9cacd36-06d4-4ffd-b832-d2daccc4de12) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3fdf67ed-0040-45a8-935b-23c32533ad8a) |
+| 2 | pass with mocks | 92 | 0.2 | 5.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c9cacd36-06d4-4ffd-b832-d2daccc4de12) |
 
 ## What was observed on a clean machine
 

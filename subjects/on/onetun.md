@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/onetun
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.8 to 6.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 6.7 | 1 | 1 | [run](https://argusic.com/run/cc9cb174-8f01-4e67-a105-e693e89c6a0e) |
-| 2 | pass with mocks | 92 | 6 | 4.8 | 0 | 0 | [run](https://argusic.com/run/209aeeee-ca04-4aab-a113-ba2891090296) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 6.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cc9cb174-8f01-4e67-a105-e693e89c6a0e) |
+| 2 | pass with mocks | 92 | 6 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/209aeeee-ca04-4aab-a113-ba2891090296) |
 
 ## What was observed on a clean machine
 

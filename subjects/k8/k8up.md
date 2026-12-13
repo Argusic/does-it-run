@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/k8up
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.9 to 11.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 11.9 | 3 | 3 | [run](https://argusic.com/run/98c316dd-0ee3-428e-b391-10fc082314ab) |
-| 2 | pass with mocks | 92 | 3.5 | 5.9 | 1 | 1 | [run](https://argusic.com/run/415176a8-796e-4613-8cdf-7569bd2d21db) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 11.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/98c316dd-0ee3-428e-b391-10fc082314ab) |
+| 2 | pass with mocks | 92 | 3.5 | 5.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/415176a8-796e-4613-8cdf-7569bd2d21db) |
 
 ## What was observed on a clean machine
 

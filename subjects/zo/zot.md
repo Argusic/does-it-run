@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zot
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13.6 to 21.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 21.5 | 3 | 3 | [run](https://argusic.com/run/dd5bb80f-d44a-4f25-9a95-2592b3ad235e) |
-| 2 | pass with mocks | 82 | 5.5 | 13.6 | 4 | 2 | [run](https://argusic.com/run/d5157c88-857c-44fe-84d4-1d47a8ca1611) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 21.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/dd5bb80f-d44a-4f25-9a95-2592b3ad235e) |
+| 2 | pass with mocks | 82 | 5.5 | 13.6 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d5157c88-857c-44fe-84d4-1d47a8ca1611) |
 
 ## What was observed on a clean machine
 

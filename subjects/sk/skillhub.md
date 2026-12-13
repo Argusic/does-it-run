@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/skillhub
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 35.7 to 88.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 35.7 | 0 | 0 | [run](https://argusic.com/run/337034ee-6748-4ac4-b11f-d369e9089d82) |
-| 2 | timeout | none | 21 | 88.5 | 5 | 3 | [run](https://argusic.com/run/f232c919-5404-46be-9830-ef0a271c1ebe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 35.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/337034ee-6748-4ac4-b11f-d369e9089d82) |
+| 2 | timeout | none | 21 | 88.5 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f232c919-5404-46be-9830-ef0a271c1ebe) |
 
 ## What was observed on a clean machine
 

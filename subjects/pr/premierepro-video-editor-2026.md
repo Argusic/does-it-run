@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/premierepro-video-editor-20
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 2.5 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.04 | 2.5 | 0 | 0 | [run](https://argusic.com/run/80baf601-de8f-4644-b6d5-4bcfe8b2f990) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.04 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/80baf601-de8f-4644-b6d5-4bcfe8b2f990) |
 
 ## What was observed on a clean machine
 

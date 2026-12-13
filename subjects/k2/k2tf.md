@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/k2tf
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.7 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.2 | 0 | 0 | [run](https://argusic.com/run/95c291ce-efec-4cca-b5d9-3c43aa7015dc) |
-| 2 | pass | 100 | 5 | 2.7 | 0 | 0 | [run](https://argusic.com/run/39fa3990-3de8-41f2-b517-4b2ba386dedd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/95c291ce-efec-4cca-b5d9-3c43aa7015dc) |
+| 2 | pass | 100 | 5 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/39fa3990-3de8-41f2-b517-4b2ba386dedd) |
 
 ## What was observed on a clean machine
 

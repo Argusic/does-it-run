@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/marketingskills
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.2 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0 | 2.2 | 0 | 0 | [run](https://argusic.com/run/a4f66d42-566b-41d3-bd1d-c9b230e5903d) |
-| 2 | pass with mocks | 92 | 25 | 5.3 | 1 | 1 | [run](https://argusic.com/run/006b3c1d-e613-49d8-9655-0a7ecbbbd2da) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a4f66d42-566b-41d3-bd1d-c9b230e5903d) |
+| 2 | pass with mocks | 92 | 25 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/006b3c1d-e613-49d8-9655-0a7ecbbbd2da) |
 
 ## What was observed on a clean machine
 

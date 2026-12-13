@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/harness-remote
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.7 to 7.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 3.7 | 2 | 2 | [run](https://argusic.com/run/ed1f603d-cfab-483a-95ee-3014bb6f6aa5) |
-| 2 | pass with mocks | 92 | 1.5 | 7.6 | 2 | 2 | [run](https://argusic.com/run/dc4f64d6-9e5a-4c63-be80-bcdac513e656) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 3.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ed1f603d-cfab-483a-95ee-3014bb6f6aa5) |
+| 2 | pass with mocks | 92 | 1.5 | 7.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dc4f64d6-9e5a-4c63-be80-bcdac513e656) |
 
 ## What was observed on a clean machine
 

@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/threadport
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 4.4 to 4.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.2 | 4.4 | 2 | 2 | [run](https://argusic.com/run/2a21cf9b-c4a8-4f1d-b6b6-ad223aaeea12) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.2 | 4.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2a21cf9b-c4a8-4f1d-b6b6-ad223aaeea12) |
 
 ## What was observed on a clean machine
 

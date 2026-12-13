@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/swe-af
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 14.5 to 25.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 25.1 | 0 | 0 | [run](https://argusic.com/run/16de40a7-6e16-4580-87c1-9850edb8e7ec) |
-| 2 | pass with mocks | 92 | 0.28 | 14.5 | 4 | 4 | [run](https://argusic.com/run/8e898b48-3082-47de-aa0e-91c0eb4ad34a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 25.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/16de40a7-6e16-4580-87c1-9850edb8e7ec) |
+| 2 | pass with mocks | 92 | 0.28 | 14.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8e898b48-3082-47de-aa0e-91c0eb4ad34a) |
 
 ## What was observed on a clean machine
 

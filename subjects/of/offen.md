@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/offen
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13 to 38.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 37 | 38.2 | 6 | 6 | [run](https://argusic.com/run/bbe24165-6271-4a91-a006-ba9316769132) |
-| 2 | pass | 100 | 15 | 13 | 2 | 2 | [run](https://argusic.com/run/11dc2eb3-35c4-4131-b143-32e79cfe94b4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 37 | 38.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/bbe24165-6271-4a91-a006-ba9316769132) |
+| 2 | pass | 100 | 15 | 13 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/11dc2eb3-35c4-4131-b143-32e79cfe94b4) |
 
 ## What was observed on a clean machine
 

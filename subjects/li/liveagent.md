@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/liveagent
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 32.4 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/ef4f74f6-d22a-43f7-b18f-ef161ed06f44) |
-| 2 | pass | 100 | 28 | 32.4 | 7 | 7 | [run](https://argusic.com/run/1b327766-c87a-4562-8d76-d3943be6c9aa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ef4f74f6-d22a-43f7-b18f-ef161ed06f44) |
+| 2 | pass | 100 | 28 | 32.4 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/1b327766-c87a-4562-8d76-d3943be6c9aa) |
 
 ## What was observed on a clean machine
 

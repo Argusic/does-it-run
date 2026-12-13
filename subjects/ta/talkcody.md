@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/talkcody
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 24.3 to 32.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 87 | 25 | 24.3 | 4 | 3 | [run](https://argusic.com/run/043fdf66-2b27-4d68-8d75-a1eb6fff210b) |
-| 2 | pass with mocks | 92 | 3 | 32.3 | 6 | 6 | [run](https://argusic.com/run/db69421a-745f-41ab-abdc-c62206b002df) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 87 | 25 | 24.3 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/043fdf66-2b27-4d68-8d75-a1eb6fff210b) |
+| 2 | pass with mocks | 92 | 3 | 32.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/db69421a-745f-41ab-abdc-c62206b002df) |
 
 ## What was observed on a clean machine
 

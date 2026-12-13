@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/blades
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 14 to 16.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 17 | 16.9 | 2 | 2 | [run](https://argusic.com/run/6bab584d-f73b-4e71-bc94-26ae2b5a7c3c) |
-| 2 | fail | 80 | 0.8 | 14 | 0 | 0 | [run](https://argusic.com/run/44104d08-618a-41ed-834a-20a4396cd370) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 17 | 16.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6bab584d-f73b-4e71-bc94-26ae2b5a7c3c) |
+| 2 | fail | 80 | 0.8 | 14 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/44104d08-618a-41ed-834a-20a4396cd370) |
 
 ## What was observed on a clean machine
 

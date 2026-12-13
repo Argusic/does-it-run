@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/yogurt
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 17.2 to 19.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 17.2 | 0 | 0 | [run](https://argusic.com/run/a34cdbb0-e173-4ee6-9db5-9e01d73a7d14) |
-| 2 | fail | 20 | n/a | 19.1 | 0 | 0 | [run](https://argusic.com/run/0e9337d7-8fa1-43de-8cff-589812812fb6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 17.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a34cdbb0-e173-4ee6-9db5-9e01d73a7d14) |
+| 2 | fail | 20 | n/a | 19.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0e9337d7-8fa1-43de-8cff-589812812fb6) |
 
 ## What was observed on a clean machine
 

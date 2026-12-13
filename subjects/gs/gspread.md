@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/gspread
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 2 to 47.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.05 | 2 | 0 | 0 | [run](https://argusic.com/run/ae05ae78-5306-46cd-86ab-080dba7a528c) |
-| 2 | pass with mocks | 92 | 0.3 | 3.8 | 0 | 0 | [run](https://argusic.com/run/924db2dc-7576-4e8a-8630-f7a0186a71b6) |
-| 3 | pass with mocks | 92 | 4 | 47.5 | 2 | 2 | [run](https://argusic.com/run/da1e7246-acaf-4847-ba45-84871833005f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.05 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ae05ae78-5306-46cd-86ab-080dba7a528c) |
+| 2 | pass with mocks | 92 | 0.3 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/924db2dc-7576-4e8a-8630-f7a0186a71b6) |
+| 3 | pass with mocks | 92 | 4 | 47.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/da1e7246-acaf-4847-ba45-84871833005f) |
 
 ## What was observed on a clean machine
 

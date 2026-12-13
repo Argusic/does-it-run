@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gain
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.4 to 1.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 1.1 | 0 | 0 | [run](https://argusic.com/run/5d05d394-a026-4fcf-99c8-aff17a1ce5d7) |
-| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | [run](https://argusic.com/run/f30f4c20-98ed-4797-8bcf-95a5924f5ddc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5d05d394-a026-4fcf-99c8-aff17a1ce5d7) |
+| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f30f4c20-98ed-4797-8bcf-95a5924f5ddc) |
 
 ## What was observed on a clean machine
 

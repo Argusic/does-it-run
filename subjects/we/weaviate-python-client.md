@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/weaviate-python-client
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.1 to 9.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 9.6 | 2 | 2 | [run](https://argusic.com/run/be2b8d50-3653-4513-b4d5-3de9762eb2dd) |
-| 2 | pass with mocks | 92 | 2 | 7.1 | 0 | 0 | [run](https://argusic.com/run/5628ae72-4873-4d51-aaee-30dc5395ca3a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 9.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/be2b8d50-3653-4513-b4d5-3de9762eb2dd) |
+| 2 | pass with mocks | 92 | 2 | 7.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5628ae72-4873-4d51-aaee-30dc5395ca3a) |
 
 ## What was observed on a clean machine
 

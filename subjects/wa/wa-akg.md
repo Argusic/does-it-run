@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wa-akg
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 7.4 to 12.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 12.2 | 6 | 6 | [run](https://argusic.com/run/705c00e2-e89f-4944-9dff-600afb165059) |
-| 2 | fail | 80 | 7 | 7.4 | 3 | 3 | [run](https://argusic.com/run/530effac-6f7b-4fb9-a4f3-dd0053c74a22) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 12.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/705c00e2-e89f-4944-9dff-600afb165059) |
+| 2 | fail | 80 | 7 | 7.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/530effac-6f7b-4fb9-a4f3-dd0053c74a22) |
 
 ## What was observed on a clean machine
 

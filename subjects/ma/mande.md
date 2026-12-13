@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mande
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 0.3 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4 | 4.2 | 5 | 5 | [run](https://argusic.com/run/2cee5c24-e81f-42d5-8bde-54f970ff3a7b) |
-| 2 | fail | 20 | n/a | 0.3 | 0 | 0 | [run](https://argusic.com/run/19e95291-af77-495e-be28-2f8e475189de) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4 | 4.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2cee5c24-e81f-42d5-8bde-54f970ff3a7b) |
+| 2 | fail | 20 | n/a | 0.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/19e95291-af77-495e-be28-2f8e475189de) |
 
 ## What was observed on a clean machine
 

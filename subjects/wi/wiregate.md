@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wiregate
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.5 to 11.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 11.2 | 5 | 5 | [run](https://argusic.com/run/0493b453-0039-40bf-9b59-ff6d76a3800c) |
-| 2 | pass | 100 | 2 | 3.5 | 6 | 6 | [run](https://argusic.com/run/eec8022b-f5d5-4ba0-bbbe-057d58585aea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9 | 11.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0493b453-0039-40bf-9b59-ff6d76a3800c) |
+| 2 | pass | 100 | 2 | 3.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/eec8022b-f5d5-4ba0-bbbe-057d58585aea) |
 
 ## What was observed on a clean machine
 

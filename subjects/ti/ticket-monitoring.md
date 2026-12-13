@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ticket-monitoring
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 43.6 to 48.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 60 | 43.6 | 1 | 1 | [run](https://argusic.com/run/63d8d285-3085-472e-9467-7b1403a3d41d) |
-| 2 | pass | 100 | 5 | 48.6 | 3 | 3 | [run](https://argusic.com/run/c65ff4e6-ec66-47b8-a796-0fe8ac231e9a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 60 | 43.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/63d8d285-3085-472e-9467-7b1403a3d41d) |
+| 2 | pass | 100 | 5 | 48.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c65ff4e6-ec66-47b8-a796-0fe8ac231e9a) |
 
 ## What was observed on a clean machine
 

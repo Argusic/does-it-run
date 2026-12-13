@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/freehire
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 28.7 to 46.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 44 | 46.1 | 5 | 4 | [run](https://argusic.com/run/826e9b2f-a20d-4b28-b586-b1248bf1f311) |
-| 2 | pass with mocks | 92 | 22 | 28.7 | 2 | 2 | [run](https://argusic.com/run/f2c90700-a2de-4f2a-903d-a8b39b5966cb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 44 | 46.1 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/826e9b2f-a20d-4b28-b586-b1248bf1f311) |
+| 2 | pass with mocks | 92 | 22 | 28.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f2c90700-a2de-4f2a-903d-a8b39b5966cb) |
 
 ## What was observed on a clean machine
 

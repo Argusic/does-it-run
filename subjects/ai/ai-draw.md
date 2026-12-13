@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-draw
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.4 to 6.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6.5 | 2 | 2 | [run](https://argusic.com/run/4904524d-301b-4ae4-a136-a489fd1faa6f) |
-| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | [run](https://argusic.com/run/a9b2a2a4-73c9-41ab-bf5d-bc82e3806e45) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 6.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4904524d-301b-4ae4-a136-a489fd1faa6f) |
+| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a9b2a2a4-73c9-41ab-bf5d-bc82e3806e45) |
 
 ## What was observed on a clean machine
 

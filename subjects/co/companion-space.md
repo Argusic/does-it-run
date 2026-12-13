@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/companion-space
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.6 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 6.6 | 0 | 0 | [run](https://argusic.com/run/cb986f3d-e8a1-4b9f-8e8f-c730c98e724c) |
-| 2 | pass | 100 | 8 | 7.2 | 0 | 0 | [run](https://argusic.com/run/512df257-b5e7-478d-9eb3-c678bcc2eaf5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 6.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cb986f3d-e8a1-4b9f-8e8f-c730c98e724c) |
+| 2 | pass | 100 | 8 | 7.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/512df257-b5e7-478d-9eb3-c678bcc2eaf5) |
 
 ## What was observed on a clean machine
 

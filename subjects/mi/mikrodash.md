@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mikrodash
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 10 to 42.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 42 | 42.2 | 5 | 5 | [run](https://argusic.com/run/2b0487d8-eb46-4d29-aa08-2b8578e9c12e) |
-| 2 | pass | 100 | 5 | 10 | 1 | 1 | [run](https://argusic.com/run/8b85bcd2-cd5f-4bde-8153-d7c2e3040081) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 42 | 42.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2b0487d8-eb46-4d29-aa08-2b8578e9c12e) |
+| 2 | pass | 100 | 5 | 10 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8b85bcd2-cd5f-4bde-8153-d7c2e3040081) |
 
 ## What was observed on a clean machine
 

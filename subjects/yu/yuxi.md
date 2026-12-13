@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/yuxi
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 19.6 to 39.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 34 | 39.8 | 3 | 3 | [run](https://argusic.com/run/d5cec6ed-66f9-45ad-8694-ca136c1c8911) |
-| 2 | pass with mocks | 92 | 5.2 | 19.6 | 3 | 3 | [run](https://argusic.com/run/6870f275-dfcd-492d-a1bd-c94ab701b91d) |
-| 3 | pass | 100 | 9.7 | 24.6 | 3 | 3 | [run](https://argusic.com/run/790acf85-d359-4a42-9344-1324de4f1474) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 34 | 39.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d5cec6ed-66f9-45ad-8694-ca136c1c8911) |
+| 2 | pass with mocks | 92 | 5.2 | 19.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6870f275-dfcd-492d-a1bd-c94ab701b91d) |
+| 3 | pass | 100 | 9.7 | 24.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/790acf85-d359-4a42-9344-1324de4f1474) |
 
 ## What was observed on a clean machine
 

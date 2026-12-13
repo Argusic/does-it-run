@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/waku-agent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.8 to 7.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 7.1 | 1 | 1 | [run](https://argusic.com/run/5c1ffcd1-128a-49ac-8b3a-eecf4c93e1dd) |
-| 2 | pass | 100 | 18 | 5.8 | 2 | 2 | [run](https://argusic.com/run/6fad75e6-f36d-49d8-b1cc-c28de33d4a28) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 7.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5c1ffcd1-128a-49ac-8b3a-eecf4c93e1dd) |
+| 2 | pass | 100 | 18 | 5.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6fad75e6-f36d-49d8-b1cc-c28de33d4a28) |
 
 ## What was observed on a clean machine
 

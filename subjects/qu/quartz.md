@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/quartz
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.5 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.5 | 0 | 0 | [run](https://argusic.com/run/3e0d1890-7f5b-4b9b-b25a-e45ce15c1831) |
-| 2 | pass | 100 | 3 | 4.2 | 1 | 1 | [run](https://argusic.com/run/7ed6d3a2-bbc7-4166-a6e4-ff1585085964) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3e0d1890-7f5b-4b9b-b25a-e45ce15c1831) |
+| 2 | pass | 100 | 3 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7ed6d3a2-bbc7-4166-a6e4-ff1585085964) |
 
 ## What was observed on a clean machine
 

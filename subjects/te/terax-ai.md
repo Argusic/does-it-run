@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/terax-ai
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.8 to 16.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 7 | 6.8 | 5 | 4 | [run](https://argusic.com/run/83df2c51-dbf6-463b-9063-4a2fb6062070) |
-| 2 | pass | 95 | 16 | 16.9 | 4 | 3 | [run](https://argusic.com/run/1cdf938f-690e-480c-805b-64c49e2d85cf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 7 | 6.8 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/83df2c51-dbf6-463b-9063-4a2fb6062070) |
+| 2 | pass | 95 | 16 | 16.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1cdf938f-690e-480c-805b-64c49e2d85cf) |
 
 ## What was observed on a clean machine
 

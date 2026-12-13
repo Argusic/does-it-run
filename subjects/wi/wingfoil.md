@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wingfoil
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.5 to 8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 2 | 8 | 1 | 0 | [run](https://argusic.com/run/ea65cb9b-cf68-454a-abf6-ea1647138e93) |
-| 2 | fail | 20 | n/a | 3.5 | 0 | 0 | [run](https://argusic.com/run/d4472a10-2a0a-45a6-8c41-bc8d9fc555cc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 2 | 8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ea65cb9b-cf68-454a-abf6-ea1647138e93) |
+| 2 | fail | 20 | n/a | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d4472a10-2a0a-45a6-8c41-bc8d9fc555cc) |
 
 ## What was observed on a clean machine
 

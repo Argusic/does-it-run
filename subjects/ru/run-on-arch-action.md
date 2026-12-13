@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/run-on-arch-action
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 5.2 to 9.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 5.2 | 3 | 3 | [run](https://argusic.com/run/14551b4a-3f9e-4b6a-b03b-1144f723a426) |
-| 2 | pass with mocks | 92 | 1 | 9.3 | 3 | 3 | [run](https://argusic.com/run/ceebfd79-a35e-40b4-8a7d-f877838e222f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 5.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/14551b4a-3f9e-4b6a-b03b-1144f723a426) |
+| 2 | pass with mocks | 92 | 1 | 9.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ceebfd79-a35e-40b4-8a7d-f877838e222f) |
 
 ## What was observed on a clean machine
 

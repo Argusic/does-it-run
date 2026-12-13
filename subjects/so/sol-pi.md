@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sol-pi
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.2 to 3.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 3.2 | 2 | 2 | [run](https://argusic.com/run/c732acf6-d548-4a5f-951d-48142fdc48c2) |
-| 2 | pass with mocks | 92 | 3 | 3.4 | 1 | 1 | [run](https://argusic.com/run/27f4f56c-d247-4461-9cb4-2b9f0f1ee8b2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 3.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c732acf6-d548-4a5f-951d-48142fdc48c2) |
+| 2 | pass with mocks | 92 | 3 | 3.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/27f4f56c-d247-4461-9cb4-2b9f0f1ee8b2) |
 
 ## What was observed on a clean machine
 

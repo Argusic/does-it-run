@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/musicbox
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.5 to 17.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 38 | 17.2 | 7 | 7 | [run](https://argusic.com/run/a97e8ba3-5d57-41ae-93e5-c62630687b31) |
-| 2 | pass with mocks | 92 | 4 | 4.5 | 6 | 6 | [run](https://argusic.com/run/658edf35-42b2-459a-9844-3d89ebb14f0b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 38 | 17.2 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/a97e8ba3-5d57-41ae-93e5-c62630687b31) |
+| 2 | pass with mocks | 92 | 4 | 4.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/658edf35-42b2-459a-9844-3d89ebb14f0b) |
 
 ## What was observed on a clean machine
 

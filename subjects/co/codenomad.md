@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codenomad
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 19.5 to 39.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 20 | 19.5 | 1 | 0 | [run](https://argusic.com/run/375780e6-08ab-4075-9230-928d6ab77849) |
-| 2 | pass | 100 | 32 | 39.4 | 2 | 2 | [run](https://argusic.com/run/65173db8-bb05-4967-affb-e7d7d958336f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 20 | 19.5 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/375780e6-08ab-4075-9230-928d6ab77849) |
+| 2 | pass | 100 | 32 | 39.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/65173db8-bb05-4967-affb-e7d7d958336f) |
 
 ## What was observed on a clean machine
 

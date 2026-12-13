@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openoutreach
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 2.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6.5 | 1.8 | 0 | 0 | [run](https://argusic.com/run/10d07c2a-ab15-4e72-8ad5-4ccd46ce81aa) |
-| 2 | pass | 100 | 22 | 2.1 | 2 | 2 | [run](https://argusic.com/run/937abf27-969d-4eb3-9240-dadb75c25c69) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6.5 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/10d07c2a-ab15-4e72-8ad5-4ccd46ce81aa) |
+| 2 | pass | 100 | 22 | 2.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/937abf27-969d-4eb3-9240-dadb75c25c69) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jiratui
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.7 to 33.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.07 | 33.7 | 0 | 0 | [run](https://argusic.com/run/2b56c680-0b85-4582-9e85-65bcd8fc20c0) |
-| 2 | pass with mocks | 92 | 0.5 | 6.7 | 1 | 1 | [run](https://argusic.com/run/f57fc042-18b7-434d-bdd3-a069922d912e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.07 | 33.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2b56c680-0b85-4582-9e85-65bcd8fc20c0) |
+| 2 | pass with mocks | 92 | 0.5 | 6.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f57fc042-18b7-434d-bdd3-a069922d912e) |
 
 ## What was observed on a clean machine
 

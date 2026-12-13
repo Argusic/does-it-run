@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flashrank
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 1.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 1.7 | 3 | 3 | [run](https://argusic.com/run/13ef3d5c-fe6e-4b57-ae4e-ca7310007504) |
-| 2 | pass | 100 | 2.5 | 1.5 | 1 | 1 | [run](https://argusic.com/run/51847412-7d6c-414c-8658-d4f6e7ee0f2b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 1.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/13ef3d5c-fe6e-4b57-ae4e-ca7310007504) |
+| 2 | pass | 100 | 2.5 | 1.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/51847412-7d6c-414c-8658-d4f6e7ee0f2b) |
 
 ## What was observed on a clean machine
 

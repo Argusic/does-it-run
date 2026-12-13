@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nylon
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11.9 to 22.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 11.9 | 0 | 0 | [run](https://argusic.com/run/253c1ee6-6c90-4010-b049-b9909a8e102c) |
-| 2 | pass | 100 | 46 | 22.2 | 3 | 3 | [run](https://argusic.com/run/76258f98-13f3-40fb-8067-6dec1a13d8d0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 11.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/253c1ee6-6c90-4010-b049-b9909a8e102c) |
+| 2 | pass | 100 | 46 | 22.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/76258f98-13f3-40fb-8067-6dec1a13d8d0) |
 
 ## What was observed on a clean machine
 

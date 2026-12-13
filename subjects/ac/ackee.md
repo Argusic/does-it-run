@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/ackee
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 4 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 10.8 | 2 | 2 | [run](https://argusic.com/run/bcb0030f-094a-4183-b4c6-2020aa8d30c7) |
-| 2 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/9a1799d9-fbf2-447c-935e-29a47dbcf539) |
-| 3 | pass | 100 | 2 | 4 | 2 | 2 | [run](https://argusic.com/run/035dfa99-6c43-482f-947a-7ad23c1287fd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 10.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bcb0030f-094a-4183-b4c6-2020aa8d30c7) |
+| 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9a1799d9-fbf2-447c-935e-29a47dbcf539) |
+| 3 | pass | 100 | 2 | 4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/035dfa99-6c43-482f-947a-7ad23c1287fd) |
 
 ## What was observed on a clean machine
 

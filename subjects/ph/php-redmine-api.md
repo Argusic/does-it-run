@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/php-redmine-api
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.3 to 10.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 10.7 | 0 | 0 | [run](https://argusic.com/run/a4c36fcd-fad9-406a-8e57-ed37143f483c) |
-| 2 | pass | 100 | 10 | 6.3 | 3 | 3 | [run](https://argusic.com/run/6123452f-8ff4-4a16-8355-b1edbb661e55) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 10.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a4c36fcd-fad9-406a-8e57-ed37143f483c) |
+| 2 | pass | 100 | 10 | 6.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6123452f-8ff4-4a16-8355-b1edbb661e55) |
 
 ## What was observed on a clean machine
 

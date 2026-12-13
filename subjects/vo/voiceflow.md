@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/voiceflow
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.5 to 22.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 22.5 | 5 | 5 | [run](https://argusic.com/run/1187eb48-6414-40b2-bb93-5ee3492c32fd) |
-| 2 | pass | 100 | 10 | 10.5 | 6 | 6 | [run](https://argusic.com/run/50a0afb3-ea84-42df-8d4b-da1e90874b89) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 22 | 22.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1187eb48-6414-40b2-bb93-5ee3492c32fd) |
+| 2 | pass | 100 | 10 | 10.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/50a0afb3-ea84-42df-8d4b-da1e90874b89) |
 
 ## What was observed on a clean machine
 

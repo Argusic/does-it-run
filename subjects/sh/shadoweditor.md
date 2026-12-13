@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shadoweditor
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.3 to 10.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 10.8 | 7 | 7 | [run](https://argusic.com/run/e59e9da4-5738-4826-a3aa-74e00237b4aa) |
-| 2 | pass | 100 | 8 | 7.3 | 3 | 3 | [run](https://argusic.com/run/d71cbf9a-beab-4ebc-9381-f2b556fecd88) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 10.8 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/e59e9da4-5738-4826-a3aa-74e00237b4aa) |
+| 2 | pass | 100 | 8 | 7.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d71cbf9a-beab-4ebc-9381-f2b556fecd88) |
 
 ## What was observed on a clean machine
 

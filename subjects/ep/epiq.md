@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/epiq
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11.2 to 42.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 42.9 | 0 | 0 | [run](https://argusic.com/run/7948b2f0-55ad-4bf2-a841-97e35452be2a) |
-| 2 | pass | 100 | 15 | 11.2 | 1 | 1 | [run](https://argusic.com/run/e10d1045-9b83-4713-a80c-e2c087282ab8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 42.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7948b2f0-55ad-4bf2-a841-97e35452be2a) |
+| 2 | pass | 100 | 15 | 11.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e10d1045-9b83-4713-a80c-e2c087282ab8) |
 
 ## What was observed on a clean machine
 

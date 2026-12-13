@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homeassistant-espscreen
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 24.4 to 84 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 64 | 84 | 6 | 6 | [run](https://argusic.com/run/bd4b8016-c087-48af-b758-85233f2baeda) |
-| 2 | pass | 100 | 48 | 24.4 | 4 | 4 | [run](https://argusic.com/run/eabc4c21-613c-4fc3-a819-22b81a9fe5d7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 64 | 84 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/bd4b8016-c087-48af-b758-85233f2baeda) |
+| 2 | pass | 100 | 48 | 24.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/eabc4c21-613c-4fc3-a819-22b81a9fe5d7) |
 
 ## What was observed on a clean machine
 

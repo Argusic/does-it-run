@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/django-lfs
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.6 to 60.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 18.6 | 7 | 7 | [run](https://argusic.com/run/e9ab1792-1765-428f-995e-3070be40e303) |
-| 2 | pass | 100 | 10 | 60.6 | 11 | 11 | [run](https://argusic.com/run/bc039c96-f3aa-4bca-a02a-d79c4595dca6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 18.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/e9ab1792-1765-428f-995e-3070be40e303) |
+| 2 | pass | 100 | 10 | 60.6 | 11 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/bc039c96-f3aa-4bca-a02a-d79c4595dca6) |
 
 ## What was observed on a clean machine
 

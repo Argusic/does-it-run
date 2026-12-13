@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chromedp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 10.3 to 45.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4.5 | 10.3 | 1 | 1 | [run](https://argusic.com/run/894283de-7413-4724-bf30-f9e047fd4f4b) |
-| 2 | pass | 95 | 25 | 45.6 | 4 | 3 | [run](https://argusic.com/run/80b0cc57-d24c-4fea-b84b-47db1e72b57f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4.5 | 10.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/894283de-7413-4724-bf30-f9e047fd4f4b) |
+| 2 | pass | 95 | 25 | 45.6 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/80b0cc57-d24c-4fea-b84b-47db1e72b57f) |
 
 ## What was observed on a clean machine
 

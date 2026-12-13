@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/earshot
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 18.2 to 32 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 32 | 1 | 1 | [run](https://argusic.com/run/9146a1e0-e3f0-495f-9ac2-99f6b9861d09) |
-| 2 | pass | 100 | 1 | 18.2 | 1 | 1 | [run](https://argusic.com/run/c4554c46-84a1-4ebd-a778-ae4717728136) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 32 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9146a1e0-e3f0-495f-9ac2-99f6b9861d09) |
+| 2 | pass | 100 | 1 | 18.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c4554c46-84a1-4ebd-a778-ae4717728136) |
 
 ## What was observed on a clean machine
 

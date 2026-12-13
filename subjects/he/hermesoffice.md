@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hermesoffice
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.1 to 27.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 27.1 | 3 | 3 | [run](https://argusic.com/run/4525886b-ea6d-4af2-bc77-5fab06229df7) |
-| 2 | pass | 100 | 2 | 18.1 | 3 | 3 | [run](https://argusic.com/run/caf84206-2386-423c-b25e-4e952f1a6b1f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 27.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4525886b-ea6d-4af2-bc77-5fab06229df7) |
+| 2 | pass | 100 | 2 | 18.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/caf84206-2386-423c-b25e-4e952f1a6b1f) |
 
 ## What was observed on a clean machine
 

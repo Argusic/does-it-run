@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/uptime-kuma
 - Worker type: cpu
 - Test depth: run with mocked services, real run, no run possible
 - Valid runs: 3; wall time 0.5 to 10.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 87 | 9 | 10.4 | 4 | 3 | [run](https://argusic.com/run/3460b213-ab89-4f65-85c4-a48afd95acc6) |
-| 2 | pass | 85 | 25 | 10.3 | 4 | 1 | [run](https://argusic.com/run/cc1b9e01-4ac2-4d37-935d-4c4f9791d7f9) |
-| 3 | fail | 20 | n/a | 0.5 | 0 | 0 | [run](https://argusic.com/run/f1e4c274-da16-4ce1-b8d7-7278995744f0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 87 | 9 | 10.4 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3460b213-ab89-4f65-85c4-a48afd95acc6) |
+| 2 | pass | 85 | 25 | 10.3 | 4 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cc1b9e01-4ac2-4d37-935d-4c4f9791d7f9) |
+| 3 | fail | 20 | n/a | 0.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f1e4c274-da16-4ce1-b8d7-7278995744f0) |
 
 ## What was observed on a clean machine
 

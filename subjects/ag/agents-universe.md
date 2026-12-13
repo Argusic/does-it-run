@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agents-universe
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 5.7 to 36.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 55 | 36.6 | 3 | 3 | [run](https://argusic.com/run/57845659-6dff-4f84-9779-a8f490ddfeef) |
-| 2 | fail | 20 | n/a | 5.7 | 0 | 0 | [run](https://argusic.com/run/f3518bc9-efa4-4f6d-b565-2802455a4fea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 55 | 36.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/57845659-6dff-4f84-9779-a8f490ddfeef) |
+| 2 | fail | 20 | n/a | 5.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f3518bc9-efa4-4f6d-b565-2802455a4fea) |
 
 ## What was observed on a clean machine
 

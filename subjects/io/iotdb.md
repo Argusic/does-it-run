@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/iotdb
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 41.1 to 76.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 43 | 44.1 | 5 | 5 | [run](https://argusic.com/run/1fd8efb9-1105-4945-99ae-5ac04764d037) |
-| 2 | pass | 100 | 75 | 76.6 | 5 | 5 | [run](https://argusic.com/run/2512796c-2b87-4d2c-86a4-1052d06f8c6e) |
-| 3 | pass | 100 | 37 | 41.1 | 4 | 4 | [run](https://argusic.com/run/73f3d61b-4d1a-4ffb-ad97-829791896842) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 43 | 44.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1fd8efb9-1105-4945-99ae-5ac04764d037) |
+| 2 | pass | 100 | 75 | 76.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2512796c-2b87-4d2c-86a4-1052d06f8c6e) |
+| 3 | pass | 100 | 37 | 41.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/73f3d61b-4d1a-4ffb-ad97-829791896842) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ecapture
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 20 to 26.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 17 | 20 | 4 | 4 | [run](https://argusic.com/run/389e1113-bfe5-47c9-b90a-2a48ed50434d) |
-| 2 | fail | 80 | 26 | 26.2 | 6 | 6 | [run](https://argusic.com/run/d09dfc49-ebdd-48a2-aec0-af22fc305863) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 17 | 20 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/389e1113-bfe5-47c9-b90a-2a48ed50434d) |
+| 2 | fail | 80 | 26 | 26.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/d09dfc49-ebdd-48a2-aec0-af22fc305863) |
 
 ## What was observed on a clean machine
 

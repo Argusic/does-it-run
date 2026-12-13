@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/amneziawg-installer
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 36.1 to 60.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 70 | 60 | 60.4 | 2 | 1 | [run](https://argusic.com/run/05db43fb-0f83-42cd-a310-d24deb1394ae) |
-| 2 | pass | 100 | 8 | 36.1 | 2 | 2 | [run](https://argusic.com/run/e22b34cf-afa5-4df6-9880-7055165d9721) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 70 | 60 | 60.4 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/05db43fb-0f83-42cd-a310-d24deb1394ae) |
+| 2 | pass | 100 | 8 | 36.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e22b34cf-afa5-4df6-9880-7055165d9721) |
 
 ## What was observed on a clean machine
 

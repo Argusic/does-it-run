@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/eclaire
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 21.3 to 58.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 92 | 46 | 58.3 | 5 | 3 | [run](https://argusic.com/run/af035824-9621-42aa-9e89-ba7d752e59b5) |
-| 2 | pass | 100 | 2 | 21.3 | 4 | 4 | [run](https://argusic.com/run/19c230c8-fde3-41f1-90c5-9aed2b14e840) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 92 | 46 | 58.3 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/af035824-9621-42aa-9e89-ba7d752e59b5) |
+| 2 | pass | 100 | 2 | 21.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/19c230c8-fde3-41f1-90c5-9aed2b14e840) |
 
 ## What was observed on a clean machine
 

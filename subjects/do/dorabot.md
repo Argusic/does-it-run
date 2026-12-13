@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dorabot
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.3 to 28.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 78.67 | 1.2 | 28.9 | 3 | 1 | [run](https://argusic.com/run/9745e7d0-cadf-4c5c-b6c2-5f6c8ddd92cb) |
-| 2 | pass with mocks | 92 | 15 | 4.3 | 2 | 2 | [run](https://argusic.com/run/06a31a7d-88a8-4958-aaef-39ddd2eb7b4f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 78.67 | 1.2 | 28.9 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9745e7d0-cadf-4c5c-b6c2-5f6c8ddd92cb) |
+| 2 | pass with mocks | 92 | 15 | 4.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/06a31a7d-88a8-4958-aaef-39ddd2eb7b4f) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/awl
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.1 to 8.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 8.9 | 2 | 2 | [run](https://argusic.com/run/8259a161-2716-4135-8906-1562aef4092f) |
-| 2 | pass | 100 | 7 | 7.1 | 3 | 3 | [run](https://argusic.com/run/4a4fd8a6-0c59-4ff0-bf0e-7f18366e09fa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 8.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8259a161-2716-4135-8906-1562aef4092f) |
+| 2 | pass | 100 | 7 | 7.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4a4fd8a6-0c59-4ff0-bf0e-7f18366e09fa) |
 
 ## What was observed on a clean machine
 

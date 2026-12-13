@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/glas
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 14.2 to 89 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 89 | 0 | 0 | [run](https://argusic.com/run/ebd6107e-7b2b-4217-bfd8-0156d5b5c488) |
-| 2 | fail | 20 | n/a | 14.2 | 0 | 0 | [run](https://argusic.com/run/bdbb1aee-7fd8-419e-815c-ad9b924400dd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 89 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ebd6107e-7b2b-4217-bfd8-0156d5b5c488) |
+| 2 | fail | 20 | n/a | 14.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bdbb1aee-7fd8-419e-815c-ad9b924400dd) |
 
 ## What was observed on a clean machine
 

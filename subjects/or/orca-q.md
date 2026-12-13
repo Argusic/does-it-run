@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/orca-q
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.5 to 37.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 37.8 | 6 | 6 | [run](https://argusic.com/run/8df0a743-52cc-4ef7-b8e1-399847fd8202) |
-| 2 | pass | 100 | 6.5 | 14.5 | 4 | 4 | [run](https://argusic.com/run/bd7bccdf-8026-45ac-935f-10a98b7f7169) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 37.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/8df0a743-52cc-4ef7-b8e1-399847fd8202) |
+| 2 | pass | 100 | 6.5 | 14.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/bd7bccdf-8026-45ac-935f-10a98b7f7169) |
 
 ## What was observed on a clean machine
 

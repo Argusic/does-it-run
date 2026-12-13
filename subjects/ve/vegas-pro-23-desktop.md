@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/vegas-pro-23-desktop
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 2 to 2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2 | 1 | 1 | [run](https://argusic.com/run/5eb93135-1a81-4fe9-bec7-4905efdf289e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5eb93135-1a81-4fe9-bec7-4905efdf289e) |
 
 ## What was observed on a clean machine
 

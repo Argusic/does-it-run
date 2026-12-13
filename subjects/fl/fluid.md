@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fluid
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 7.6 to 56.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 7.6 | 3 | 3 | [run](https://argusic.com/run/761110c7-32c3-449b-8a74-4f7b38f041bb) |
-| 2 | fail | 30 | 25.1 | 56.3 | 1 | 0 | [run](https://argusic.com/run/9a16d0d6-5e22-404e-925c-bc88486147a8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 7.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/761110c7-32c3-449b-8a74-4f7b38f041bb) |
+| 2 | fail | 30 | 25.1 | 56.3 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9a16d0d6-5e22-404e-925c-bc88486147a8) |
 
 ## What was observed on a clean machine
 

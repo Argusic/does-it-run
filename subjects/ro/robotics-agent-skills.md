@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/robotics-agent-skills
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.5 to 9.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 9.8 | 3 | 3 | [run](https://argusic.com/run/9065543e-804d-4a75-9ccd-146bba6e1d90) |
-| 2 | pass with mocks | 92 | 0.2 | 7.5 | 0 | 0 | [run](https://argusic.com/run/a7c5505c-6e10-4f19-8831-19708ef85ffb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 9.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9065543e-804d-4a75-9ccd-146bba6e1d90) |
+| 2 | pass with mocks | 92 | 0.2 | 7.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a7c5505c-6e10-4f19-8831-19708ef85ffb) |
 
 ## What was observed on a clean machine
 

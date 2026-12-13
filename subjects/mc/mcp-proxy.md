@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-proxy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.9 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 3.2 | 1 | 1 | [run](https://argusic.com/run/23ca4565-c187-4577-b97f-d948c5787c55) |
-| 2 | pass | 100 | 0.17 | 2.9 | 2 | 2 | [run](https://argusic.com/run/18be831a-6bea-4837-a671-e4e98129277d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 3.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/23ca4565-c187-4577-b97f-d948c5787c55) |
+| 2 | pass | 100 | 0.17 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/18be831a-6bea-4837-a671-e4e98129277d) |
 
 ## What was observed on a clean machine
 

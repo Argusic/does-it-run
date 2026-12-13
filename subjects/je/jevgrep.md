@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jevgrep
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.5 to 6.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 6.2 | 3 | 3 | [run](https://argusic.com/run/be8e4ad6-111d-446a-bcef-c52168f94390) |
-| 2 | pass | 100 | 25 | 4.5 | 3 | 3 | [run](https://argusic.com/run/de7e93a9-1974-408e-a09d-e60128b47783) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 6.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/be8e4ad6-111d-446a-bcef-c52168f94390) |
+| 2 | pass | 100 | 25 | 4.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/de7e93a9-1974-408e-a09d-e60128b47783) |
 
 ## What was observed on a clean machine
 

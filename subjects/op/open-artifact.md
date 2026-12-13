@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/open-artifact
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 28.9 to 31.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 28.9 | 2 | 2 | [run](https://argusic.com/run/66d7b5a9-3c11-4e22-9178-c0b655736f9b) |
-| 2 | pass | 100 | 3 | 31.1 | 2 | 2 | [run](https://argusic.com/run/b1bd663f-73ee-419c-bb1c-01d347163f9e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 28.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/66d7b5a9-3c11-4e22-9178-c0b655736f9b) |
+| 2 | pass | 100 | 3 | 31.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b1bd663f-73ee-419c-bb1c-01d347163f9e) |
 
 ## What was observed on a clean machine
 

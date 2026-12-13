@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/universal-remote-card
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 1.3 to 2.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.5 | 1.3 | 1 | 1 | [run](https://argusic.com/run/2cdf7bf9-28d1-46f5-8d31-1af35396ec31) |
-| 2 | fail | 80 | 5 | 2.1 | 1 | 1 | [run](https://argusic.com/run/71f2a579-af77-42a5-b94e-ea7ad49e76fb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.5 | 1.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2cdf7bf9-28d1-46f5-8d31-1af35396ec31) |
+| 2 | fail | 80 | 5 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/71f2a579-af77-42a5-b94e-ea7ad49e76fb) |
 
 ## What was observed on a clean machine
 

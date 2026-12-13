@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/funzzy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.6 to 9.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 8.6 | 1 | 1 | [run](https://argusic.com/run/8baab45a-cd9e-443b-8080-428b894d0782) |
-| 2 | pass | 100 | 1.5 | 9.6 | 3 | 3 | [run](https://argusic.com/run/2204821e-3639-4027-834e-aec67ad0578d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 8.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8baab45a-cd9e-443b-8080-428b894d0782) |
+| 2 | pass | 100 | 1.5 | 9.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2204821e-3639-4027-834e-aec67ad0578d) |
 
 ## What was observed on a clean machine
 

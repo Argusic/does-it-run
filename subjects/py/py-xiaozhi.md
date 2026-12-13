@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/py-xiaozhi
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.2 to 16 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 16 | 6 | 6 | [run](https://argusic.com/run/0d3113c6-0ff0-44a1-b872-23b4e200e63f) |
-| 2 | pass | 100 | 6 | 4.2 | 4 | 4 | [run](https://argusic.com/run/8f450794-571e-40c2-8c1e-b0404b0860a3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 16 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0d3113c6-0ff0-44a1-b872-23b4e200e63f) |
+| 2 | pass | 100 | 6 | 4.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8f450794-571e-40c2-8c1e-b0404b0860a3) |
 
 ## What was observed on a clean machine
 

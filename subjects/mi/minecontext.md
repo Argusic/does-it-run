@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/minecontext
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 13.1 to 17.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 16 | 17.9 | 1 | 1 | [run](https://argusic.com/run/c5b6e048-59a6-4502-86b2-e261f060278e) |
-| 2 | fail | 80 | 7.5 | 13.1 | 1 | 1 | [run](https://argusic.com/run/745ba7af-89be-49ce-8859-683fb72fffde) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 16 | 17.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c5b6e048-59a6-4502-86b2-e261f060278e) |
+| 2 | fail | 80 | 7.5 | 13.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/745ba7af-89be-49ce-8859-683fb72fffde) |
 
 ## What was observed on a clean machine
 

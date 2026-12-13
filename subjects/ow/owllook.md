@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/owllook
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 13.8 to 15 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14.7 | 15 | 7 | 7 | [run](https://argusic.com/run/e81a175a-e946-46a0-8956-658174061653) |
-| 2 | pass with mocks | 92 | 6 | 13.8 | 12 | 12 | [run](https://argusic.com/run/b37bcb81-8093-4104-b439-b6627af02ca1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14.7 | 15 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/e81a175a-e946-46a0-8956-658174061653) |
+| 2 | pass with mocks | 92 | 6 | 13.8 | 12 | 12 | standard | not yet reviewed | [run](https://argusic.com/run/b37bcb81-8093-4104-b439-b6627af02ca1) |
 
 ## What was observed on a clean machine
 

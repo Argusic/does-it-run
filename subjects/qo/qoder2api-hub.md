@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qoder2api-hub
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.1 to 3.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 2.1 | 0 | 0 | [run](https://argusic.com/run/ce469214-40cf-426b-80a3-5be2b7845eab) |
-| 2 | pass with mocks | 92 | 0.5 | 3.8 | 0 | 0 | [run](https://argusic.com/run/7e628c4b-963b-4637-b1d6-32fbdf9f2944) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ce469214-40cf-426b-80a3-5be2b7845eab) |
+| 2 | pass with mocks | 92 | 0.5 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7e628c4b-963b-4637-b1d6-32fbdf9f2944) |
 
 ## What was observed on a clean machine
 

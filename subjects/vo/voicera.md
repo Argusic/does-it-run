@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/voicera
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.8 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 8 | 8.1 | 4 | 4 | [run](https://argusic.com/run/3199c83b-4cf9-4c73-bab5-69e2f859ff68) |
-| 2 | fail | 50 | 25 | 4.8 | 5 | 5 | [run](https://argusic.com/run/a9ce1b06-3012-42d1-aee8-2b7904c9a87c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 8 | 8.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3199c83b-4cf9-4c73-bab5-69e2f859ff68) |
+| 2 | fail | 50 | 25 | 4.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a9ce1b06-3012-42d1-aee8-2b7904c9a87c) |
 
 ## What was observed on a clean machine
 

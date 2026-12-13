@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ratel
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 32 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 32 | 32 | 3 | 0 | [run](https://argusic.com/run/fe365999-c1e8-4f98-a3cb-a2774ca853d3) |
-| 2 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/28079daa-7701-4cfd-906d-1ded6b243836) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 32 | 32 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fe365999-c1e8-4f98-a3cb-a2774ca853d3) |
+| 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/28079daa-7701-4cfd-906d-1ded6b243836) |
 
 ## What was observed on a clean machine
 

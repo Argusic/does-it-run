@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lazyskills
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.5 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 3.5 | 0 | 0 | [run](https://argusic.com/run/f598ee04-08b8-4d5c-9947-9922179d0b30) |
-| 2 | pass | 100 | 2 | 7.8 | 1 | 1 | [run](https://argusic.com/run/d6e874f1-6f9a-492a-bf16-b2adb8021a1b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f598ee04-08b8-4d5c-9947-9922179d0b30) |
+| 2 | pass | 100 | 2 | 7.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d6e874f1-6f9a-492a-bf16-b2adb8021a1b) |
 
 ## What was observed on a clean machine
 

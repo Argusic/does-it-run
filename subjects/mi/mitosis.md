@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mitosis
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 25 to 30.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 0.87 | 30.3 | 5 | 0 | [run](https://argusic.com/run/8073f39a-b46c-4a0e-a3a4-3e82afea388a) |
-| 2 | pass | 80 | 1.6 | 25 | 1 | 0 | [run](https://argusic.com/run/65c1d999-fc2f-4a41-80cb-2169b1ddf95a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 0.87 | 30.3 | 5 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8073f39a-b46c-4a0e-a3a4-3e82afea388a) |
+| 2 | pass | 80 | 1.6 | 25 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/65c1d999-fc2f-4a41-80cb-2169b1ddf95a) |
 
 ## What was observed on a clean machine
 

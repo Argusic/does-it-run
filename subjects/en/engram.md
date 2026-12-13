@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/engram
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 5.2 to 28.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 5.2 | 0 | 0 | [run](https://argusic.com/run/8a5e7f87-50aa-4c5f-bc34-4f5a2873f985) |
-| 2 | pass | 100 | 2 | 28.5 | 1 | 1 | [run](https://argusic.com/run/510cd7c7-f2d2-4c8e-9696-c25918195fba) |
-| 3 | pass | 100 | 5 | 7.9 | 1 | 1 | [run](https://argusic.com/run/e6fcebf7-8ea7-4c34-b1b3-67a2d3a1f32b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8a5e7f87-50aa-4c5f-bc34-4f5a2873f985) |
+| 2 | pass | 100 | 2 | 28.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/510cd7c7-f2d2-4c8e-9696-c25918195fba) |
+| 3 | pass | 100 | 5 | 7.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e6fcebf7-8ea7-4c34-b1b3-67a2d3a1f32b) |
 
 ## What was observed on a clean machine
 

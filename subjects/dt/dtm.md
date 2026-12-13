@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dtm
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 12.6 to 20.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 20.3 | 1 | 1 | [run](https://argusic.com/run/1eaa2c53-0418-4135-ac9d-7cab738cab82) |
-| 2 | pass with mocks | 92 | 11 | 12.6 | 2 | 2 | [run](https://argusic.com/run/a162630f-a572-4ed4-b659-3990aa5b557f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 20.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1eaa2c53-0418-4135-ac9d-7cab738cab82) |
+| 2 | pass with mocks | 92 | 11 | 12.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a162630f-a572-4ed4-b659-3990aa5b557f) |
 
 ## What was observed on a clean machine
 

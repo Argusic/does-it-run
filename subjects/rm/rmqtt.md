@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rmqtt
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 20 to 24.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 24 | 24.8 | 4 | 4 | [run](https://argusic.com/run/70b55c6d-f5b6-4bbd-b3c4-c9ba88c6df5c) |
-| 2 | pass | 100 | 9 | 20 | 4 | 4 | [run](https://argusic.com/run/d5e9deb3-b93a-4602-a9a1-2f360e2890a3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 24 | 24.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/70b55c6d-f5b6-4bbd-b3c4-c9ba88c6df5c) |
+| 2 | pass | 100 | 9 | 20 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d5e9deb3-b93a-4602-a9a1-2f360e2890a3) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kaogong-shuati
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.2 to 22.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 8.2 | 5 | 5 | [run](https://argusic.com/run/41884793-c980-4e14-986f-891f06dfbf82) |
-| 2 | pass | 100 | 21 | 22.1 | 5 | 5 | [run](https://argusic.com/run/379525b2-df9e-4edf-a2af-45714aed5c43) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 8.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/41884793-c980-4e14-986f-891f06dfbf82) |
+| 2 | pass | 100 | 21 | 22.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/379525b2-df9e-4edf-a2af-45714aed5c43) |
 
 ## What was observed on a clean machine
 

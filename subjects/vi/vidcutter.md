@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vidcutter
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.8 to 14.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 20 | 14.8 | 6 | 6 | [run](https://argusic.com/run/da24434b-2424-4a46-9def-1fe7d2f7354d) |
-| 2 | pass | 100 | 12 | 11.8 | 12 | 12 | [run](https://argusic.com/run/a62ca65e-8b0e-46ab-b21d-042c0e15448b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 20 | 14.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/da24434b-2424-4a46-9def-1fe7d2f7354d) |
+| 2 | pass | 100 | 12 | 11.8 | 12 | 12 | standard | not yet reviewed | [run](https://argusic.com/run/a62ca65e-8b0e-46ab-b21d-042c0e15448b) |
 
 ## What was observed on a clean machine
 

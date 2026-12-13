@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/stronghold
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 1.6 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 3 | 1.6 | 1 | 1 | [run](https://argusic.com/run/c7e72a5d-8338-43e1-a17d-ae88f5127612) |
-| 2 | pass with mocks | 92 | 1.5 | 2.5 | 2 | 2 | [run](https://argusic.com/run/043faeab-e62b-4bbf-8089-2629ff48b7e8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 3 | 1.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c7e72a5d-8338-43e1-a17d-ae88f5127612) |
+| 2 | pass with mocks | 92 | 1.5 | 2.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/043faeab-e62b-4bbf-8089-2629ff48b7e8) |
 
 ## What was observed on a clean machine
 

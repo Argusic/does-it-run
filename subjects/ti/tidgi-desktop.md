@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tidgi-desktop
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7 to 16.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 7 | 3 | 3 | [run](https://argusic.com/run/08e64f52-3aa1-4c55-b51a-441fa3c4f1c9) |
-| 2 | pass | 100 | 5 | 16.7 | 5 | 5 | [run](https://argusic.com/run/c7a65fa4-8654-49af-a0a7-81ccdc8cc679) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/08e64f52-3aa1-4c55-b51a-441fa3c4f1c9) |
+| 2 | pass | 100 | 5 | 16.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c7a65fa4-8654-49af-a0a7-81ccdc8cc679) |
 
 ## What was observed on a clean machine
 

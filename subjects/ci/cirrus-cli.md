@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cirrus-cli
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 40.3 to 42.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 40.3 | 0 | 0 | [run](https://argusic.com/run/3bc5122c-1396-4ebc-a325-fd937da8158e) |
-| 2 | pass with mocks | 92 | 12 | 42.6 | 2 | 2 | [run](https://argusic.com/run/7c7c4a8e-5020-4956-a7c7-f124a34e4f33) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 40.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3bc5122c-1396-4ebc-a325-fd937da8158e) |
+| 2 | pass with mocks | 92 | 12 | 42.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7c7c4a8e-5020-4956-a7c7-f124a34e4f33) |
 
 ## What was observed on a clean machine
 

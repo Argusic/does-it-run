@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dingo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.5 to 15.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 10.5 | 4 | 4 | [run](https://argusic.com/run/807efefe-9256-4f1d-b6f9-ceae38b474a2) |
-| 2 | pass | 100 | 14.6 | 15.7 | 6 | 6 | [run](https://argusic.com/run/159ed7ae-edb2-40af-b08f-6da138275919) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 10.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/807efefe-9256-4f1d-b6f9-ceae38b474a2) |
+| 2 | pass | 100 | 14.6 | 15.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/159ed7ae-edb2-40af-b08f-6da138275919) |
 
 ## What was observed on a clean machine
 

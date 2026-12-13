@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xgplayer
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.5 to 15.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.1 | 7.5 | 2 | 2 | [run](https://argusic.com/run/481b9fa9-d147-4e6a-8c45-611b1136f9a4) |
-| 2 | pass | 100 | 0.4 | 15.9 | 2 | 2 | [run](https://argusic.com/run/7bdc09cf-f18a-40c4-9033-b809f65e981b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.1 | 7.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/481b9fa9-d147-4e6a-8c45-611b1136f9a4) |
+| 2 | pass | 100 | 0.4 | 15.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7bdc09cf-f18a-40c4-9033-b809f65e981b) |
 
 ## What was observed on a clean machine
 

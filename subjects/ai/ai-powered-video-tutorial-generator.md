@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-powered-video-tutorial-g
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 22 to 34 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 7 | 34 | 5 | 4 | [run](https://argusic.com/run/1b4f94f8-65ec-4551-84ee-dcab0eb2796d) |
-| 2 | pass | 100 | 15 | 22 | 4 | 4 | [run](https://argusic.com/run/8a9c6c5f-4abc-4504-a1a7-3c5bc77ecbde) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 7 | 34 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1b4f94f8-65ec-4551-84ee-dcab0eb2796d) |
+| 2 | pass | 100 | 15 | 22 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8a9c6c5f-4abc-4504-a1a7-3c5bc77ecbde) |
 
 ## What was observed on a clean machine
 

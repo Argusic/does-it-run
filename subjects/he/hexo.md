@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hexo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.2 to 35.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 18.2 | 2 | 2 | [run](https://argusic.com/run/71e2b51f-4fbd-4500-adaa-f3600681f770) |
-| 2 | pass | 100 | 33 | 35.1 | 3 | 3 | [run](https://argusic.com/run/0425c463-48e3-4a03-91f2-b2246208b59f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 18.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/71e2b51f-4fbd-4500-adaa-f3600681f770) |
+| 2 | pass | 100 | 33 | 35.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0425c463-48e3-4a03-91f2-b2246208b59f) |
 
 ## What was observed on a clean machine
 

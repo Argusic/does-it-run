@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/imap-backup
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 6.9 to 48 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 48 | 0 | 0 | [run](https://argusic.com/run/5aa21869-64e2-47f5-95e2-fe6f0c06bf3b) |
-| 2 | pass with mocks | 92 | 3 | 6.9 | 2 | 2 | [run](https://argusic.com/run/0317e8f6-b367-4a4e-a48e-9c4341dce7a8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 48 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5aa21869-64e2-47f5-95e2-fe6f0c06bf3b) |
+| 2 | pass with mocks | 92 | 3 | 6.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0317e8f6-b367-4a4e-a48e-9c4341dce7a8) |
 
 ## What was observed on a clean machine
 

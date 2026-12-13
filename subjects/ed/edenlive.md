@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/edenlive
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 10.4 to 12.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 84 | 28 | 12.9 | 5 | 3 | [run](https://argusic.com/run/4507c9b1-13cc-494f-89ab-b11d0b874d9d) |
-| 2 | pass with mocks | 85.33 | 12 | 10.4 | 3 | 2 | [run](https://argusic.com/run/5131bd92-915b-42ca-80c3-f65fe94976d2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 84 | 28 | 12.9 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4507c9b1-13cc-494f-89ab-b11d0b874d9d) |
+| 2 | pass with mocks | 85.33 | 12 | 10.4 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5131bd92-915b-42ca-80c3-f65fe94976d2) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai4j
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 18.7 to 29.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 18.7 | 0 | 0 | [run](https://argusic.com/run/19af3482-a9f8-497b-856b-ca646dd1c35b) |
-| 2 | pass | 100 | 25 | 29.3 | 0 | 0 | [run](https://argusic.com/run/c1accbc6-8067-4806-8d84-0b648bc42140) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 18.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/19af3482-a9f8-497b-856b-ca646dd1c35b) |
+| 2 | pass | 100 | 25 | 29.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c1accbc6-8067-4806-8d84-0b648bc42140) |
 
 ## What was observed on a clean machine
 

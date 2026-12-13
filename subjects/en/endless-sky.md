@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/endless-sky
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 4; wall time 14.8 to 58.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 52.9 | 0 | 0 | [run](https://argusic.com/run/a6d932c7-7742-43b4-9d15-0bf9d64ed014) |
-| 1 | fail | 80 | 51 | 58.9 | 7 | 7 | [run](https://argusic.com/run/b351934a-bc96-4655-a40b-8c23671974e5) |
-| 2 | timeout | none | 42 | 46.5 | 2 | 2 | [run](https://argusic.com/run/174fd8a2-d2ff-42e2-ba6f-7cad52dcec50) |
-| 2 | fail | 20 | n/a | 14.8 | 0 | 0 | [run](https://argusic.com/run/7b4dd308-911e-4d54-b68a-0c6f95422742) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 52.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a6d932c7-7742-43b4-9d15-0bf9d64ed014) |
+| 1 | fail | 80 | 51 | 58.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/b351934a-bc96-4655-a40b-8c23671974e5) |
+| 2 | timeout | none | 42 | 46.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/174fd8a2-d2ff-42e2-ba6f-7cad52dcec50) |
+| 2 | fail | 20 | n/a | 14.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7b4dd308-911e-4d54-b68a-0c6f95422742) |
 
 ## What was observed on a clean machine
 

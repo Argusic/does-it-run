@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/arcadedb
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 70.5 to 85.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 85.2 | 3 | 3 | [run](https://argusic.com/run/423a65fc-edd4-4a84-9b5b-ae07b49a4f5a) |
-| 2 | fail | 20 | n/a | 70.5 | 0 | 0 | [run](https://argusic.com/run/bdefedd8-3847-4424-a187-47dd99f9201b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 85.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/423a65fc-edd4-4a84-9b5b-ae07b49a4f5a) |
+| 2 | fail | 20 | n/a | 70.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bdefedd8-3847-4424-a187-47dd99f9201b) |
 
 ## What was observed on a clean machine
 

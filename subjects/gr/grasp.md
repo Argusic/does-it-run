@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/grasp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.2 to 18.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 92 | 17 | 18.2 | 5 | 3 | [run](https://argusic.com/run/4050ffe1-1e88-410f-9647-a4d71ecec99f) |
-| 2 | pass | 100 | 15 | 8.2 | 2 | 2 | [run](https://argusic.com/run/e3c77b23-15b9-40ad-a617-8c8199b38077) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 92 | 17 | 18.2 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4050ffe1-1e88-410f-9647-a4d71ecec99f) |
+| 2 | pass | 100 | 15 | 8.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e3c77b23-15b9-40ad-a617-8c8199b38077) |
 
 ## What was observed on a clean machine
 

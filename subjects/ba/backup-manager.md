@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/backup-manager
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.2 to 2.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 2.4 | 0 | 0 | [run](https://argusic.com/run/785093b3-07ba-4a02-af01-570fdaee8eca) |
-| 2 | pass | 100 | 1.1 | 1.2 | 2 | 2 | [run](https://argusic.com/run/efc6625c-4542-41a7-b1e8-96cfc9704ae8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/785093b3-07ba-4a02-af01-570fdaee8eca) |
+| 2 | pass | 100 | 1.1 | 1.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/efc6625c-4542-41a7-b1e8-96cfc9704ae8) |
 
 ## What was observed on a clean machine
 

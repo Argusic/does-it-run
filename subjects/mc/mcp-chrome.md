@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/mcp-chrome
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 11.7 to 42.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.3 | 0 | 0 | [run](https://argusic.com/run/3b503a2d-27fc-4d41-8163-f0bed817345e) |
-| 1 | pass with mocks | 92 | 8 | 11.7 | 3 | 3 | [run](https://argusic.com/run/19319c8c-d84f-48eb-90f8-fe72512a74b0) |
-| 2 | timeout | none | n/a | 42.4 | 0 | 0 | [run](https://argusic.com/run/669a96be-db5b-4b84-8502-3c4a521afedd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3b503a2d-27fc-4d41-8163-f0bed817345e) |
+| 1 | pass with mocks | 92 | 8 | 11.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/19319c8c-d84f-48eb-90f8-fe72512a74b0) |
+| 2 | timeout | none | n/a | 42.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/669a96be-db5b-4b84-8502-3c4a521afedd) |
 
 ## What was observed on a clean machine
 

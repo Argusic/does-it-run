@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/piko
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6 to 6.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6.5 | 6 | 0 | 0 | [run](https://argusic.com/run/af9301de-c542-4135-b352-d8222df8e68b) |
-| 2 | pass | 100 | 26 | 6.3 | 2 | 2 | [run](https://argusic.com/run/e16c0617-e912-4067-9dfb-4107f5252832) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6.5 | 6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/af9301de-c542-4135-b352-d8222df8e68b) |
+| 2 | pass | 100 | 26 | 6.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e16c0617-e912-4067-9dfb-4107f5252832) |
 
 ## What was observed on a clean machine
 

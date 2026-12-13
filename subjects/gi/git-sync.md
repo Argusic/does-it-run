@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/git-sync
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.7 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 3.7 | 0 | 0 | [run](https://argusic.com/run/bb139b95-4c42-4f77-8fc6-17fc9beb1967) |
-| 2 | pass | 100 | 5 | 5.8 | 0 | 0 | [run](https://argusic.com/run/e804d66c-0a7c-4aba-ba37-429de0a707b2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bb139b95-4c42-4f77-8fc6-17fc9beb1967) |
+| 2 | pass | 100 | 5 | 5.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e804d66c-0a7c-4aba-ba37-429de0a707b2) |
 
 ## What was observed on a clean machine
 

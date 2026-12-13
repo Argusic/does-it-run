@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cadcraft
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 80 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/411c4815-f062-458d-85f4-17e763d1ab1f) |
-| 2 | fail | 20 | n/a | 80 | 0 | 0 | [run](https://argusic.com/run/39e90583-7a33-4038-ab72-4f6505f2daf0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/411c4815-f062-458d-85f4-17e763d1ab1f) |
+| 2 | fail | 20 | n/a | 80 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/39e90583-7a33-4038-ab72-4f6505f2daf0) |
 
 ## What was observed on a clean machine
 

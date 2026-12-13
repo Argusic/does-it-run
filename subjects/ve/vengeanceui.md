@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/vengeanceui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 6.5 to 13.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 12.4 | 0 | 0 | [run](https://argusic.com/run/0e7b4e46-29dc-4c49-ab92-08a2e1440e65) |
-| 1 | pass | 100 | 2 | 6.5 | 1 | 1 | [run](https://argusic.com/run/c6bb0cde-a8d4-4f72-a36d-6985d6f9b921) |
-| 2 | pass | 100 | 1.5 | 13.4 | 1 | 1 | [run](https://argusic.com/run/95b43a6f-e9a3-4138-9792-a40632bfa9fb) |
-| 3 | pass | 100 | 2 | 11 | 3 | 3 | [run](https://argusic.com/run/77fb1399-effc-463d-94eb-a3f8f2d4ef50) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 12.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0e7b4e46-29dc-4c49-ab92-08a2e1440e65) |
+| 1 | pass | 100 | 2 | 6.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c6bb0cde-a8d4-4f72-a36d-6985d6f9b921) |
+| 2 | pass | 100 | 1.5 | 13.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/95b43a6f-e9a3-4138-9792-a40632bfa9fb) |
+| 3 | pass | 100 | 2 | 11 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/77fb1399-effc-463d-94eb-a3f8f2d4ef50) |
 
 ## What was observed on a clean machine
 

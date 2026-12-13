@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obsidian-mind
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.4 to 71.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 3.4 | 1 | 1 | [run](https://argusic.com/run/f0749bb9-7368-4b0d-8ad4-e44acdff44f2) |
-| 2 | pass | 100 | 45 | 71.3 | 2 | 2 | [run](https://argusic.com/run/0653c479-0e75-4734-88c7-1b784eb897d0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 3.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f0749bb9-7368-4b0d-8ad4-e44acdff44f2) |
+| 2 | pass | 100 | 45 | 71.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0653c479-0e75-4734-88c7-1b784eb897d0) |
 
 ## What was observed on a clean machine
 

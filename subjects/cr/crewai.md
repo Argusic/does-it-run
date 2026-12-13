@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/crewai
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 19.1 to 59 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 19.1 | 0 | 0 | [run](https://argusic.com/run/8c797de3-dc77-47c5-bc09-e6e2b2dbdd07) |
-| 2 | pass | 100 | 15 | 59 | 5 | 5 | [run](https://argusic.com/run/37d80ecd-1722-4cad-9287-2ae7e6b430ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 19.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8c797de3-dc77-47c5-bc09-e6e2b2dbdd07) |
+| 2 | pass | 100 | 15 | 59 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/37d80ecd-1722-4cad-9287-2ae7e6b430ea) |
 
 ## What was observed on a clean machine
 

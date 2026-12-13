@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/otari
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 20.3 to 40.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.3 | 20.3 | 2 | 2 | [run](https://argusic.com/run/32ad4d21-d634-4f4f-8017-885f057491bb) |
-| 2 | pass with mocks | 92 | 0.4 | 40.8 | 0 | 0 | [run](https://argusic.com/run/d432f242-d813-4513-a7ba-202f0f406efd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.3 | 20.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/32ad4d21-d634-4f4f-8017-885f057491bb) |
+| 2 | pass with mocks | 92 | 0.4 | 40.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d432f242-d813-4513-a7ba-202f0f406efd) |
 
 ## What was observed on a clean machine
 

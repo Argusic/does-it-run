@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/turbokv
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 7.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 4.6 | 1 | 1 | [run](https://argusic.com/run/fc0faf21-6186-427e-9f4f-38294cbd2ffa) |
-| 2 | pass | 100 | 6 | 7.3 | 1 | 1 | [run](https://argusic.com/run/6dcf0e93-52dc-4b59-8371-4c020d760e3c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 4.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fc0faf21-6186-427e-9f4f-38294cbd2ffa) |
+| 2 | pass | 100 | 6 | 7.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6dcf0e93-52dc-4b59-8371-4c020d760e3c) |
 
 ## What was observed on a clean machine
 

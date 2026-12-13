@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/metamcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.5 to 10.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 10.8 | 3 | 3 | [run](https://argusic.com/run/5076bf16-8634-46a4-8961-885bb176b1f4) |
-| 2 | pass | 100 | 8 | 9.5 | 2 | 2 | [run](https://argusic.com/run/e127ed7a-2d62-432b-876c-c5ebf67bc8d1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 10.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5076bf16-8634-46a4-8961-885bb176b1f4) |
+| 2 | pass | 100 | 8 | 9.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e127ed7a-2d62-432b-876c-c5ebf67bc8d1) |
 
 ## What was observed on a clean machine
 

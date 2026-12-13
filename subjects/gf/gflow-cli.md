@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gflow-cli
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 22.2 to 27.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 27.3 | 0 | 0 | [run](https://argusic.com/run/a9e49985-13cf-4c06-954f-2f2793aa81d5) |
-| 2 | pass | 100 | 2.5 | 22.2 | 1 | 1 | [run](https://argusic.com/run/d067afca-521c-4bb4-a830-e0db5bbbe7e2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 27.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a9e49985-13cf-4c06-954f-2f2793aa81d5) |
+| 2 | pass | 100 | 2.5 | 22.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d067afca-521c-4bb4-a830-e0db5bbbe7e2) |
 
 ## What was observed on a clean machine
 

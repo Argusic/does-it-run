@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/erda
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 23.1 to 38.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 39 | 38.9 | 3 | 3 | [run](https://argusic.com/run/126e2741-6509-4991-ac88-78a1fbea086f) |
-| 2 | pass | 100 | 23 | 23.1 | 7 | 7 | [run](https://argusic.com/run/1071d099-c084-4916-b40c-efa2f36af397) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 39 | 38.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/126e2741-6509-4991-ac88-78a1fbea086f) |
+| 2 | pass | 100 | 23 | 23.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/1071d099-c084-4916-b40c-efa2f36af397) |
 
 ## What was observed on a clean machine
 

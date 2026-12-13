@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/switchyard
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 9.7 to 15.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 9.7 | 1 | 1 | [run](https://argusic.com/run/758b827a-c803-442b-9291-2638574b3da7) |
-| 2 | pass | 100 | 13 | 15.7 | 4 | 4 | [run](https://argusic.com/run/abfc69ed-0257-4a94-b81f-87527a7f0af1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 9.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/758b827a-c803-442b-9291-2638574b3da7) |
+| 2 | pass | 100 | 13 | 15.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/abfc69ed-0257-4a94-b81f-87527a7f0af1) |
 
 ## What was observed on a clean machine
 

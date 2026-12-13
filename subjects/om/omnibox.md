@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/omnibox
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 33.2 to 40.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 75.33 | 35 | 33.2 | 6 | 1 | [run](https://argusic.com/run/1863638e-e001-4f8f-a8f7-531414b4bb53) |
-| 2 | pass with mocks | 92 | 18 | 40.9 | 3 | 3 | [run](https://argusic.com/run/8c361d8f-d501-4020-92b2-cc081a1cb93b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 75.33 | 35 | 33.2 | 6 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1863638e-e001-4f8f-a8f7-531414b4bb53) |
+| 2 | pass with mocks | 92 | 18 | 40.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8c361d8f-d501-4020-92b2-cc081a1cb93b) |
 
 ## What was observed on a clean machine
 

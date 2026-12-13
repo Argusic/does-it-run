@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/caswaf
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 12.8 to 13.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 13.3 | 5 | 5 | [run](https://argusic.com/run/b7b5d94b-44a9-46a8-a57c-e9c37db56db8) |
-| 2 | fail | 20 | n/a | 12.8 | 0 | 0 | [run](https://argusic.com/run/38462bd8-1217-49b4-9621-777bedc4b16e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 13 | 13.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b7b5d94b-44a9-46a8-a57c-e9c37db56db8) |
+| 2 | fail | 20 | n/a | 12.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/38462bd8-1217-49b4-9621-777bedc4b16e) |
 
 ## What was observed on a clean machine
 

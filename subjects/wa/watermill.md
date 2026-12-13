@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/watermill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 20.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.3 | 0 | 0 | [run](https://argusic.com/run/9f6eb7f2-869c-4e52-9a14-5247af0dac11) |
-| 2 | pass | 100 | 27 | 20.6 | 3 | 3 | [run](https://argusic.com/run/a5477a57-31fc-45e3-8047-9eb964b2fe9e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9f6eb7f2-869c-4e52-9a14-5247af0dac11) |
+| 2 | pass | 100 | 27 | 20.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a5477a57-31fc-45e3-8047-9eb964b2fe9e) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zapfast
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 64 to 75.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 74 | 75.3 | 4 | 4 | [run](https://argusic.com/run/803a3e57-1ad9-493c-a3bd-753e2861da06) |
-| 2 | pass with mocks | 92 | 63 | 64 | 5 | 5 | [run](https://argusic.com/run/9242f2a5-92b4-4089-96b2-7966485aee19) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 74 | 75.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/803a3e57-1ad9-493c-a3bd-753e2861da06) |
+| 2 | pass with mocks | 92 | 63 | 64 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/9242f2a5-92b4-4089-96b2-7966485aee19) |
 
 ## What was observed on a clean machine
 

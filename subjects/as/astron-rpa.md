@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/astron-rpa
 - Worker type: cpu
 - Test depth: real run, run with mocked services, no run possible
 - Valid runs: 3; wall time 9.1 to 22.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 14 | 22.1 | 11 | 11 | [run](https://argusic.com/run/3c2fc22e-4410-4f0b-80e4-ab503dfd4b9a) |
-| 2 | pass with mocks | 84.73 | 12 | 9.1 | 11 | 7 | [run](https://argusic.com/run/bd51cbd1-7ce9-4832-bc5e-e068585b79d2) |
-| 3 | fail | 80 | 22 | 9.8 | 11 | 11 | [run](https://argusic.com/run/03b42d69-76f6-4d73-9a94-6e36fee73057) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 14 | 22.1 | 11 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/3c2fc22e-4410-4f0b-80e4-ab503dfd4b9a) |
+| 2 | pass with mocks | 84.73 | 12 | 9.1 | 11 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/bd51cbd1-7ce9-4832-bc5e-e068585b79d2) |
+| 3 | fail | 80 | 22 | 9.8 | 11 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/03b42d69-76f6-4d73-9a94-6e36fee73057) |
 
 ## What was observed on a clean machine
 

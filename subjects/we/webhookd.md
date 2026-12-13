@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/webhookd
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.1 to 4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 4 | 2 | 2 | [run](https://argusic.com/run/871454be-f42a-4916-bfa3-68a6d5c044b9) |
-| 2 | pass | 100 | 2.5 | 2.1 | 2 | 2 | [run](https://argusic.com/run/230c8759-e70c-4847-945a-82a06a72b3b3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/871454be-f42a-4916-bfa3-68a6d5c044b9) |
+| 2 | pass | 100 | 2.5 | 2.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/230c8759-e70c-4847-945a-82a06a72b3b3) |
 
 ## What was observed on a clean machine
 

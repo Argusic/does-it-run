@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/node-hue-api
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 28.7 to 53.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 1 | 53.8 | 1 | 0 | [run](https://argusic.com/run/2cd46330-ff01-4f64-9bbd-3179ddf31044) |
-| 2 | pass with mocks | 92 | 0.5 | 28.7 | 4 | 4 | [run](https://argusic.com/run/431366e4-1320-473e-a974-b6043cf90531) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 1 | 53.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2cd46330-ff01-4f64-9bbd-3179ddf31044) |
+| 2 | pass with mocks | 92 | 0.5 | 28.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/431366e4-1320-473e-a974-b6043cf90531) |
 
 ## What was observed on a clean machine
 

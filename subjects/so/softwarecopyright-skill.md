@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/softwarecopyright-skill
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.4 to 10.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 10.9 | 1 | 1 | [run](https://argusic.com/run/37167176-b197-4a1e-b595-127450f1d3c9) |
-| 2 | pass | 100 | 0.5 | 1.4 | 1 | 1 | [run](https://argusic.com/run/942d5148-7169-4a80-bbe2-7dfc59ebf2a3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10 | 10.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/37167176-b197-4a1e-b595-127450f1d3c9) |
+| 2 | pass | 100 | 0.5 | 1.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/942d5148-7169-4a80-bbe2-7dfc59ebf2a3) |
 
 ## What was observed on a clean machine
 

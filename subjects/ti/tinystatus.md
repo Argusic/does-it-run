@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tinystatus
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.3 to 2.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.14 | 2.4 | 0 | 0 | [run](https://argusic.com/run/85a60c75-17c9-49aa-8c67-2406077235d8) |
-| 2 | pass | 100 | 2 | 2.3 | 0 | 0 | [run](https://argusic.com/run/42ed14e6-27a3-481e-a99f-d4b27f1bdd27) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.14 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/85a60c75-17c9-49aa-8c67-2406077235d8) |
+| 2 | pass | 100 | 2 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/42ed14e6-27a3-481e-a99f-d4b27f1bdd27) |
 
 ## What was observed on a clean machine
 

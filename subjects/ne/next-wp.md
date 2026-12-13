@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/next-wp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.3 to 5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.25 | 5 | 3 | 3 | [run](https://argusic.com/run/97def588-7887-4183-8433-ede7f53c0f99) |
-| 2 | pass | 100 | 0.5 | 2.3 | 2 | 2 | [run](https://argusic.com/run/464cab6d-760e-4075-bbd5-4d24bf871446) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.25 | 5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/97def588-7887-4183-8433-ede7f53c0f99) |
+| 2 | pass | 100 | 0.5 | 2.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/464cab6d-760e-4075-bbd5-4d24bf871446) |
 
 ## What was observed on a clean machine
 

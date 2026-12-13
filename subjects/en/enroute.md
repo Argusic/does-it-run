@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/enroute
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.4 to 10.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 9.4 | 2 | 2 | [run](https://argusic.com/run/be470dd8-4e7e-4331-8d3b-5421dc59c2ba) |
-| 2 | pass | 100 | 33 | 10.8 | 1 | 1 | [run](https://argusic.com/run/68b91e59-d611-4415-a065-bb7beca0fec5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 9.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/be470dd8-4e7e-4331-8d3b-5421dc59c2ba) |
+| 2 | pass | 100 | 33 | 10.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/68b91e59-d611-4415-a065-bb7beca0fec5) |
 
 ## What was observed on a clean machine
 

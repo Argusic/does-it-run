@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rust-blender-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 7.3 to 11.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 7.3 | 0 | 0 | [run](https://argusic.com/run/f6f32077-31da-47db-9e13-7ed97459a1e9) |
-| 2 | pass | 100 | 8 | 11.9 | 0 | 0 | [run](https://argusic.com/run/e85e3797-2e56-4493-aa06-6dca88e12796) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 7.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f6f32077-31da-47db-9e13-7ed97459a1e9) |
+| 2 | pass | 100 | 8 | 11.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e85e3797-2e56-4493-aa06-6dca88e12796) |
 
 ## What was observed on a clean machine
 

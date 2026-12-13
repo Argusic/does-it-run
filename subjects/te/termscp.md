@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/termscp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8.9 to 43.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 8 | 8.9 | 2 | 1 | [run](https://argusic.com/run/48a3494d-cfb1-4138-88de-11f4088991e4) |
-| 2 | pass | 100 | 43 | 43.4 | 2 | 2 | [run](https://argusic.com/run/ecfaf53d-b7ca-4b89-aa25-e9e8d0aaa191) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 8 | 8.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/48a3494d-cfb1-4138-88de-11f4088991e4) |
+| 2 | pass | 100 | 43 | 43.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ecfaf53d-b7ca-4b89-aa25-e9e8d0aaa191) |
 
 ## What was observed on a clean machine
 

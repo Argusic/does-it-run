@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/next-devtools-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.6 to 13.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 13.1 | 3 | 3 | [run](https://argusic.com/run/0ab4db53-afcf-470f-acfa-ac9c0122f3e2) |
-| 2 | pass | 100 | 3.8 | 3.6 | 3 | 3 | [run](https://argusic.com/run/7bc55b4a-8be3-4d51-8aba-44648a6095e8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 13.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0ab4db53-afcf-470f-acfa-ac9c0122f3e2) |
+| 2 | pass | 100 | 3.8 | 3.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7bc55b4a-8be3-4d51-8aba-44648a6095e8) |
 
 ## What was observed on a clean machine
 

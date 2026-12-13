@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/harbor
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.2 to 16.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass with mocks | 82 | 12 | 16.5 | 4 | 2 | [run](https://argusic.com/run/79ab4810-9469-4cb1-99b3-4815fbcb51e8) |
-| 2 | fail | 50 | 10 | 8.2 | 1 | 1 | [run](https://argusic.com/run/d4f88a2d-73bb-4bdd-b578-62c156beb0e8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass with mocks | 82 | 12 | 16.5 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/79ab4810-9469-4cb1-99b3-4815fbcb51e8) |
+| 2 | fail | 50 | 10 | 8.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d4f88a2d-73bb-4bdd-b578-62c156beb0e8) |
 
 ## What was observed on a clean machine
 

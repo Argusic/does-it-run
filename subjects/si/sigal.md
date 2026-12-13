@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sigal
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.9 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 9.7 | 1 | 1 | [run](https://argusic.com/run/4f516e9a-1e79-4477-925f-303e12d4bca4) |
-| 2 | pass | 100 | 2 | 1.9 | 1 | 1 | [run](https://argusic.com/run/821edd2d-0a2b-43c7-8cd1-ed898788f6c7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 9.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4f516e9a-1e79-4477-925f-303e12d4bca4) |
+| 2 | pass | 100 | 2 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/821edd2d-0a2b-43c7-8cd1-ed898788f6c7) |
 
 ## What was observed on a clean machine
 

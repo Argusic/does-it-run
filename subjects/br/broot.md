@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/broot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 3.5 to 24 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 21 | 24 | 5 | 5 | [run](https://argusic.com/run/97fd6af1-4115-4466-bff7-40873f9eb0d8) |
-| 2 | pass | 100 | 3 | 8.2 | 2 | 2 | [run](https://argusic.com/run/8c7ed2d2-4819-4a70-ac11-cd8603148c31) |
-| 3 | pass | 100 | 5 | 3.5 | 0 | 0 | [run](https://argusic.com/run/66a53582-2b24-4cbd-84b8-0d295512b75f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 21 | 24 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/97fd6af1-4115-4466-bff7-40873f9eb0d8) |
+| 2 | pass | 100 | 3 | 8.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8c7ed2d2-4819-4a70-ac11-cd8603148c31) |
+| 3 | pass | 100 | 5 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/66a53582-2b24-4cbd-84b8-0d295512b75f) |
 
 ## What was observed on a clean machine
 

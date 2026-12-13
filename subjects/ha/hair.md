@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hair
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 24.4 to 48.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 24.4 | 1 | 1 | [run](https://argusic.com/run/91becadf-0ab5-464f-8742-412f08bd2265) |
-| 2 | pass with mocks | 92 | 0.4 | 48.8 | 3 | 3 | [run](https://argusic.com/run/58321062-f40e-4035-8fff-ff84718c0600) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 24.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/91becadf-0ab5-464f-8742-412f08bd2265) |
+| 2 | pass with mocks | 92 | 0.4 | 48.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/58321062-f40e-4035-8fff-ff84718c0600) |
 
 ## What was observed on a clean machine
 

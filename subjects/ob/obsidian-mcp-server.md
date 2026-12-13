@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obsidian-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 2.4 to 3.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 2.4 | 0 | 0 | [run](https://argusic.com/run/3ddba323-ef50-4002-b858-acc47a2a87fc) |
-| 2 | fail | 20 | n/a | 3.5 | 0 | 0 | [run](https://argusic.com/run/1bf2800b-f9b3-4687-a519-196953485613) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3ddba323-ef50-4002-b858-acc47a2a87fc) |
+| 2 | fail | 20 | n/a | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1bf2800b-f9b3-4687-a519-196953485613) |
 
 ## What was observed on a clean machine
 

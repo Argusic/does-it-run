@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wireguard-webadmin
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.1 to 22.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 22.7 | 11 | 11 | [run](https://argusic.com/run/7560fb43-3676-4e8b-993c-89231bb3a879) |
-| 2 | pass with mocks | 92 | 15 | 4.1 | 3 | 3 | [run](https://argusic.com/run/37bdb407-239a-47d5-88fb-3cce0da37d28) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 22 | 22.7 | 11 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/7560fb43-3676-4e8b-993c-89231bb3a879) |
+| 2 | pass with mocks | 92 | 15 | 4.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/37bdb407-239a-47d5-88fb-3cce0da37d28) |
 
 ## What was observed on a clean machine
 

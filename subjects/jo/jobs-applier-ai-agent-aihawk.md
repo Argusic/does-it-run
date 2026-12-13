@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jobs-applier-ai-agent-aihaw
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.4 to 51.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.45 | 4.4 | 0 | 0 | [run](https://argusic.com/run/212d759e-a896-4c74-96d4-90bce989fe16) |
-| 2 | pass with mocks | 92 | 4 | 51.1 | 2 | 2 | [run](https://argusic.com/run/407996a8-ad6a-4b6c-ae46-43b30ab39e12) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.45 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/212d759e-a896-4c74-96d4-90bce989fe16) |
+| 2 | pass with mocks | 92 | 4 | 51.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/407996a8-ad6a-4b6c-ae46-43b30ab39e12) |
 
 ## What was observed on a clean machine
 

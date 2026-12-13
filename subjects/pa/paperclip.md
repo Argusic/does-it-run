@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/paperclip
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 20.8 to 85 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 34 | 37.8 | 2 | 0 | [run](https://argusic.com/run/4a78ddc0-8344-4d6b-8eb9-bb8e475986af) |
-| 2 | pass | 100 | 20.1 | 20.8 | 4 | 4 | [run](https://argusic.com/run/a05da906-395f-4e70-adbc-3c7dfbd9727c) |
-| 3 | pass | 96 | 8 | 85 | 5 | 4 | [run](https://argusic.com/run/3126611b-6edc-4167-9f9f-a266cd0297ab) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 34 | 37.8 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4a78ddc0-8344-4d6b-8eb9-bb8e475986af) |
+| 2 | pass | 100 | 20.1 | 20.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a05da906-395f-4e70-adbc-3c7dfbd9727c) |
+| 3 | pass | 96 | 8 | 85 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3126611b-6edc-4167-9f9f-a266cd0297ab) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ovine
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 15.7 to 34.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 15.7 | 3 | 3 | [run](https://argusic.com/run/ee67bc89-c291-4195-b97f-f1d10c7db048) |
-| 2 | fail | 20 | n/a | 34.1 | 0 | 0 | [run](https://argusic.com/run/82a14134-cd9a-4f2a-aaa3-ae3f27b6f424) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 15.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ee67bc89-c291-4195-b97f-f1d10c7db048) |
+| 2 | fail | 20 | n/a | 34.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/82a14134-cd9a-4f2a-aaa3-ae3f27b6f424) |
 
 ## What was observed on a clean machine
 

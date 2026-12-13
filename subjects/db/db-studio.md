@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/db-studio
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.4 to 20.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 15.4 | 8 | 8 | [run](https://argusic.com/run/2d2cdb72-7157-4b5c-a0d7-9a7adcd6a759) |
-| 2 | pass | 100 | 4.5 | 20.9 | 5 | 5 | [run](https://argusic.com/run/35d4bee3-e47e-481f-84b5-0ab51154b96e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 15.4 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/2d2cdb72-7157-4b5c-a0d7-9a7adcd6a759) |
+| 2 | pass | 100 | 4.5 | 20.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/35d4bee3-e47e-481f-84b5-0ab51154b96e) |
 
 ## What was observed on a clean machine
 

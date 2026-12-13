@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spreadsheet-architect
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7 to 13 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 13 | 3 | 3 | [run](https://argusic.com/run/70d6f499-dd98-479d-ae7b-8b295f6fd8ba) |
-| 2 | pass | 100 | 5.2 | 7 | 3 | 3 | [run](https://argusic.com/run/e022eae7-baec-4e5a-b9c7-c8f1a9133a71) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 13 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/70d6f499-dd98-479d-ae7b-8b295f6fd8ba) |
+| 2 | pass | 100 | 5.2 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e022eae7-baec-4e5a-b9c7-c8f1a9133a71) |
 
 ## What was observed on a clean machine
 

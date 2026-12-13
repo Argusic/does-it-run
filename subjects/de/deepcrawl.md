@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deepcrawl
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.3 to 33.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 18 | 33.2 | 6 | 4 | [run](https://argusic.com/run/58951d8c-32ee-4104-afc4-6119e0718701) |
-| 2 | pass | 100 | 1.5 | 15.3 | 4 | 4 | [run](https://argusic.com/run/225fd884-280a-4a53-99c1-0227f3045195) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 18 | 33.2 | 6 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/58951d8c-32ee-4104-afc4-6119e0718701) |
+| 2 | pass | 100 | 1.5 | 15.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/225fd884-280a-4a53-99c1-0227f3045195) |
 
 ## What was observed on a clean machine
 

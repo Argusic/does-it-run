@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codex-dream-skin
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.7 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 30 | 15 | 4.7 | 2 | 0 | [run](https://argusic.com/run/80556f29-32be-4d9e-b052-0938fb52dfda) |
-| 2 | fail | 50 | 0 | 5.8 | 0 | 0 | [run](https://argusic.com/run/4d86ca9b-0152-4c15-8194-1fda6e28fad2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 30 | 15 | 4.7 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/80556f29-32be-4d9e-b052-0938fb52dfda) |
+| 2 | fail | 50 | 0 | 5.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4d86ca9b-0152-4c15-8194-1fda6e28fad2) |
 
 ## What was observed on a clean machine
 

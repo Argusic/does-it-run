@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kopia
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 20.6 to 29.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 34 | 29.4 | 2 | 2 | [run](https://argusic.com/run/32c42219-1183-460c-abcc-a9880077ebcc) |
-| 2 | pass | 93.33 | 12 | 20.6 | 9 | 6 | [run](https://argusic.com/run/2275ede7-455d-4231-be2f-785958957036) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 34 | 29.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/32c42219-1183-460c-abcc-a9880077ebcc) |
+| 2 | pass | 93.33 | 12 | 20.6 | 9 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/2275ede7-455d-4231-be2f-785958957036) |
 
 ## What was observed on a clean machine
 

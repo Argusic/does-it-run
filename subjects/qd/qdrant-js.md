@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qdrant-js
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.4 to 5.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 5.4 | 4 | 4 | [run](https://argusic.com/run/7bfa9cbb-7ca4-4a27-9df6-c44d34b27e88) |
-| 2 | pass | 100 | 1.5 | 5.5 | 3 | 3 | [run](https://argusic.com/run/bb5710db-56bc-4899-bbdd-21abe527b544) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 5.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7bfa9cbb-7ca4-4a27-9df6-c44d34b27e88) |
+| 2 | pass | 100 | 1.5 | 5.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bb5710db-56bc-4899-bbdd-21abe527b544) |
 
 ## What was observed on a clean machine
 

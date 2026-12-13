@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cnequity
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 31.4 to 50.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 31.4 | 5 | 5 | [run](https://argusic.com/run/2fd049f4-b5dd-49a0-9878-ce058860e808) |
-| 2 | fail | 20 | n/a | 50.2 | 0 | 0 | [run](https://argusic.com/run/145bed7c-c42d-48ee-bd17-7e31a5aa1548) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 31.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2fd049f4-b5dd-49a0-9878-ce058860e808) |
+| 2 | fail | 20 | n/a | 50.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/145bed7c-c42d-48ee-bd17-7e31a5aa1548) |
 
 ## What was observed on a clean machine
 

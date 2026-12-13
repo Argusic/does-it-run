@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obsidian-time-ruler
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.3 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 3 | 3.3 | 4 | 4 | [run](https://argusic.com/run/8a7c9148-e972-43bd-8acb-bf40250a0f66) |
-| 2 | fail | 80 | 3 | 4.8 | 3 | 3 | [run](https://argusic.com/run/15da6aac-efea-4161-875f-25f78c4ae622) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 3 | 3.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8a7c9148-e972-43bd-8acb-bf40250a0f66) |
+| 2 | fail | 80 | 3 | 4.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/15da6aac-efea-4161-875f-25f78c4ae622) |
 
 ## What was observed on a clean machine
 

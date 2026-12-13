@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/freellmapi
 - Worker type: cpu
 - Test depth: run with mocked services, real run, no run possible
 - Valid runs: 3; wall time 6.4 to 31.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 9.9 | 1 | 1 | [run](https://argusic.com/run/6b6ab6f4-9bfc-4b30-b1ca-eb425751bd0d) |
-| 2 | pass | 100 | 33 | 31.2 | 2 | 2 | [run](https://argusic.com/run/c7d53941-eae2-4d82-ab22-65a2504bc639) |
-| 3 | fail | 20 | n/a | 6.4 | 0 | 0 | [run](https://argusic.com/run/30fced1e-035c-4917-90c1-cc0b989424fa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 9.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6b6ab6f4-9bfc-4b30-b1ca-eb425751bd0d) |
+| 2 | pass | 100 | 33 | 31.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c7d53941-eae2-4d82-ab22-65a2504bc639) |
+| 3 | fail | 20 | n/a | 6.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/30fced1e-035c-4917-90c1-cc0b989424fa) |
 
 ## What was observed on a clean machine
 

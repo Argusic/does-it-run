@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-safe-pipeline
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.5 to 15.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 15.9 | 3 | 3 | [run](https://argusic.com/run/ef6fd517-1ba8-40eb-a0c9-059427799acb) |
-| 2 | pass | 100 | 4 | 3.5 | 2 | 2 | [run](https://argusic.com/run/b9077702-18ff-435e-bac6-5aaf396c6dfa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 15.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ef6fd517-1ba8-40eb-a0c9-059427799acb) |
+| 2 | pass | 100 | 4 | 3.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b9077702-18ff-435e-bac6-5aaf396c6dfa) |
 
 ## What was observed on a clean machine
 

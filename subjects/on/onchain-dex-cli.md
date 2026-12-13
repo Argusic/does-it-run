@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/onchain-dex-cli
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.9 to 9.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 8.9 | 2 | 2 | [run](https://argusic.com/run/dded64ab-e45e-448a-87f7-215ab2ecf856) |
-| 2 | pass with mocks | 92 | 1 | 9.4 | 0 | 0 | [run](https://argusic.com/run/2f35f215-c29a-4b22-8b40-667d09528006) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 8.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dded64ab-e45e-448a-87f7-215ab2ecf856) |
+| 2 | pass with mocks | 92 | 1 | 9.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2f35f215-c29a-4b22-8b40-667d09528006) |
 
 ## What was observed on a clean machine
 

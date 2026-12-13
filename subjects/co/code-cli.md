@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/code-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 34.8 to 75.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 75.8 | 4 | 4 | [run](https://argusic.com/run/99f592ee-db0f-407c-a9f9-688adcfeec16) |
-| 2 | pass | 93.33 | 35 | 34.8 | 3 | 2 | [run](https://argusic.com/run/4a5e795a-84f8-4f9b-b45b-9b5fc7f9958a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 75.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/99f592ee-db0f-407c-a9f9-688adcfeec16) |
+| 2 | pass | 93.33 | 35 | 34.8 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4a5e795a-84f8-4f9b-b45b-9b5fc7f9958a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ttyplot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.1 to 17.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 17.2 | 4 | 4 | [run](https://argusic.com/run/5f231590-85cd-424f-b138-eb8abcf7a9d2) |
-| 2 | pass | 100 | 2 | 4.1 | 1 | 1 | [run](https://argusic.com/run/0819d81c-063b-4d36-b33c-ae3c3f27dc83) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 17.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5f231590-85cd-424f-b138-eb8abcf7a9d2) |
+| 2 | pass | 100 | 2 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0819d81c-063b-4d36-b33c-ae3c3f27dc83) |
 
 ## What was observed on a clean machine
 

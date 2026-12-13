@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/digarr
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 4.6 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 7.8 | 3 | 3 | [run](https://argusic.com/run/3df5973b-de4a-43a8-96dc-417b10a5dc59) |
-| 2 | fail | 20 | n/a | 4.6 | 0 | 0 | [run](https://argusic.com/run/501b07d9-a213-4e66-bf0b-e0f4f6eefcb1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 7.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3df5973b-de4a-43a8-96dc-417b10a5dc59) |
+| 2 | fail | 20 | n/a | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/501b07d9-a213-4e66-bf0b-e0f4f6eefcb1) |
 
 ## What was observed on a clean machine
 

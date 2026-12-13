@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sandbase-harness
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 6.2 to 40.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 20 | 40.6 | 3 | 3 | [run](https://argusic.com/run/998e7ba3-882c-40b8-b1e9-f5afa27ec1cf) |
-| 2 | pass | 100 | 2 | 6.2 | 3 | 3 | [run](https://argusic.com/run/f4debc3e-2496-48cc-8063-4a0492529cb0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 20 | 40.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/998e7ba3-882c-40b8-b1e9-f5afa27ec1cf) |
+| 2 | pass | 100 | 2 | 6.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f4debc3e-2496-48cc-8063-4a0492529cb0) |
 
 ## What was observed on a clean machine
 

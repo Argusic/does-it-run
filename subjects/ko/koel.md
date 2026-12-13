@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/koel
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 21.1 to 27.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 27.5 | 5 | 5 | [run](https://argusic.com/run/04bd2166-4d92-48db-9054-85a4f00ffaad) |
-| 2 | pass | 100 | 8 | 21.1 | 5 | 5 | [run](https://argusic.com/run/4e35a205-c7f6-4d80-b99c-66b60219b6b3) |
-| 3 | pass | 96.36 | 45.1 | 26.9 | 11 | 9 | [run](https://argusic.com/run/7a4e4bf2-0dec-44c2-bddf-68fc91b613b3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 27.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/04bd2166-4d92-48db-9054-85a4f00ffaad) |
+| 2 | pass | 100 | 8 | 21.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/4e35a205-c7f6-4d80-b99c-66b60219b6b3) |
+| 3 | pass | 96.36 | 45.1 | 26.9 | 11 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/7a4e4bf2-0dec-44c2-bddf-68fc91b613b3) |
 
 ## What was observed on a clean machine
 

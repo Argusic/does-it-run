@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/excel-mcp-server
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.8 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.35 | 3.8 | 2 | 2 | [run](https://argusic.com/run/5efba375-8932-4ab3-8c8f-af10729eb02f) |
-| 2 | fail | 20 | n/a | 4.6 | 0 | 0 | [run](https://argusic.com/run/e195d379-4db1-493a-bf13-60ec68b01bfd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.35 | 3.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5efba375-8932-4ab3-8c8f-af10729eb02f) |
+| 2 | fail | 20 | n/a | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e195d379-4db1-493a-bf13-60ec68b01bfd) |
 
 ## What was observed on a clean machine
 

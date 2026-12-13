@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rea-games
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.4 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 86.67 | 0.6 | 1.4 | 3 | 1 | [run](https://argusic.com/run/d0a9569a-f0e9-4c7b-b0df-d46f184a1f50) |
-| 2 | pass | 100 | 0 | 3.2 | 1 | 1 | [run](https://argusic.com/run/62a6d9d1-1597-4bf7-b579-4e44807dae72) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 86.67 | 0.6 | 1.4 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d0a9569a-f0e9-4c7b-b0df-d46f184a1f50) |
+| 2 | pass | 100 | 0 | 3.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/62a6d9d1-1597-4bf7-b579-4e44807dae72) |
 
 ## What was observed on a clean machine
 

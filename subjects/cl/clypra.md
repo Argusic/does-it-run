@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/clypra
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 42 to 63.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/67c5880e-eb0b-4a79-aa00-d3499a7d3355) |
-| 1 | pass | 100 | 62 | 63.3 | 7 | 7 | [run](https://argusic.com/run/fad1baec-86e8-45b5-b219-acc3ad5d2adf) |
-| 2 | timeout | none | 9 | 44.5 | 6 | 6 | [run](https://argusic.com/run/731d1611-cc5c-4e53-b494-3936d6198ebb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/67c5880e-eb0b-4a79-aa00-d3499a7d3355) |
+| 1 | pass | 100 | 62 | 63.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/fad1baec-86e8-45b5-b219-acc3ad5d2adf) |
+| 2 | timeout | none | 9 | 44.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/731d1611-cc5c-4e53-b494-3936d6198ebb) |
 
 ## What was observed on a clean machine
 

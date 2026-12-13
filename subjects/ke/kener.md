@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/kener
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 13.5 to 38.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20.5 | 24.2 | 5 | 5 | [run](https://argusic.com/run/b8f5d798-4ebb-427a-ab1f-a84925ef43ff) |
-| 2 | pass | 100 | 35 | 38.9 | 3 | 3 | [run](https://argusic.com/run/2d4f8aac-bd67-40d9-a1e4-adf67aa7df21) |
-| 3 | pass | 100 | 12 | 13.5 | 5 | 5 | [run](https://argusic.com/run/974598cd-4af6-4e2f-b8d6-134de3c49978) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20.5 | 24.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b8f5d798-4ebb-427a-ab1f-a84925ef43ff) |
+| 2 | pass | 100 | 35 | 38.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2d4f8aac-bd67-40d9-a1e4-adf67aa7df21) |
+| 3 | pass | 100 | 12 | 13.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/974598cd-4af6-4e2f-b8d6-134de3c49978) |
 
 ## What was observed on a clean machine
 

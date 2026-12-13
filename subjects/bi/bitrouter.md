@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bitrouter
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 2 to 36.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 2 | 0 | 0 | [run](https://argusic.com/run/54f42f6d-ca52-49d0-bef7-59896485ad9d) |
-| 2 | fail | 20 | n/a | 36.8 | 0 | 0 | [run](https://argusic.com/run/906f606f-c81a-4b04-a020-2f6fb18bc6e4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/54f42f6d-ca52-49d0-bef7-59896485ad9d) |
+| 2 | fail | 20 | n/a | 36.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/906f606f-c81a-4b04-a020-2f6fb18bc6e4) |
 
 ## What was observed on a clean machine
 

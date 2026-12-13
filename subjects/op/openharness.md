@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openharness
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 47.6 to 54.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 45 | 47.6 | 7 | 7 | [run](https://argusic.com/run/ea4195d9-1bb1-4647-b9d0-a56e883020eb) |
-| 2 | pass with mocks | 82 | 58 | 54.6 | 8 | 4 | [run](https://argusic.com/run/a3b9feee-4edb-4546-8ed3-5b047676676a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 45 | 47.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/ea4195d9-1bb1-4647-b9d0-a56e883020eb) |
+| 2 | pass with mocks | 82 | 58 | 54.6 | 8 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a3b9feee-4edb-4546-8ed3-5b047676676a) |
 
 ## What was observed on a clean machine
 

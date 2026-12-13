@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openadapt
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 20.3 to 63.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 0.25 | 20.3 | 2 | 0 | [run](https://argusic.com/run/fcb5557e-e207-4a6e-95f6-942942892c1d) |
-| 2 | pass | 100 | 0.4 | 63.6 | 3 | 3 | [run](https://argusic.com/run/ecc32657-20a7-4ee5-a6f8-25e22122374f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 0.25 | 20.3 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fcb5557e-e207-4a6e-95f6-942942892c1d) |
+| 2 | pass | 100 | 0.4 | 63.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ecc32657-20a7-4ee5-a6f8-25e22122374f) |
 
 ## What was observed on a clean machine
 

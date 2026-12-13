@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opensre
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.9 to 44.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 43 | 44.1 | 1 | 1 | [run](https://argusic.com/run/e30854dd-c8de-41d1-a66e-2b21d9ba8eb5) |
-| 2 | pass | 100 | 1.4 | 4.9 | 0 | 0 | [run](https://argusic.com/run/789d4044-0609-4407-9f0d-b39d5026192e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 43 | 44.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e30854dd-c8de-41d1-a66e-2b21d9ba8eb5) |
+| 2 | pass | 100 | 1.4 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/789d4044-0609-4407-9f0d-b39d5026192e) |
 
 ## What was observed on a clean machine
 

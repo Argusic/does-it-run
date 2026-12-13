@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/full-stack-fastapi-template
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.1 to 11.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 7.1 | 4 | 4 | [run](https://argusic.com/run/912dadce-7353-4e30-b4c6-282355003438) |
-| 2 | pass with mocks | 92 | 11 | 11.7 | 4 | 4 | [run](https://argusic.com/run/7b3a31ac-424b-4c02-b932-6a17153669ad) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 7.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/912dadce-7353-4e30-b4c6-282355003438) |
+| 2 | pass with mocks | 92 | 11 | 11.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7b3a31ac-424b-4c02-b932-6a17153669ad) |
 
 ## What was observed on a clean machine
 

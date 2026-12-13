@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fastmod
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.9 to 7.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 7.4 | 1 | 1 | [run](https://argusic.com/run/6c25b545-3f2b-46ee-af39-28e9df21b331) |
-| 2 | pass | 100 | 4 | 1.9 | 3 | 3 | [run](https://argusic.com/run/fc8bab1d-fe3b-406b-89f7-5e4bce8214bb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 7.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6c25b545-3f2b-46ee-af39-28e9df21b331) |
+| 2 | pass | 100 | 4 | 1.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fc8bab1d-fe3b-406b-89f7-5e4bce8214bb) |
 
 ## What was observed on a clean machine
 

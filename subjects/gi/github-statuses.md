@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/github-statuses
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 13.9 to 13.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 5 | 13.9 | 0 | 0 | [run](https://argusic.com/run/feec3b5d-94f6-488a-a94a-13e0dcc0dce7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 5 | 13.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/feec3b5d-94f6-488a-a94a-13e0dcc0dce7) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vibecode-pro-max-kit
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.5 to 27.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 40 | 17.5 | 5 | 5 | [run](https://argusic.com/run/592be4e1-c53c-4540-89da-bdf2de8f5c39) |
-| 2 | pass | 100 | 8 | 27.8 | 3 | 3 | [run](https://argusic.com/run/32c108e4-b46b-4e35-9e10-9657bf7fe886) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 40 | 17.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/592be4e1-c53c-4540-89da-bdf2de8f5c39) |
+| 2 | pass | 100 | 8 | 27.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/32c108e4-b46b-4e35-9e10-9657bf7fe886) |
 
 ## What was observed on a clean machine
 

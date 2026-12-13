@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-memory
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 85.3 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 60 | 85.3 | 4 | 4 | [run](https://argusic.com/run/66b4137f-49a9-4d1f-86f3-fffcbc55cd72) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/bff9f40a-98c8-4a4f-8db5-c55b7ee1f824) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 60 | 85.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/66b4137f-49a9-4d1f-86f3-fffcbc55cd72) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bff9f40a-98c8-4a4f-8db5-c55b7ee1f824) |
 
 ## What was observed on a clean machine
 

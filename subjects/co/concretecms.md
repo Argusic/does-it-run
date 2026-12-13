@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/concretecms
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 14.8 to 33 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 16 | 14.8 | 3 | 3 | [run](https://argusic.com/run/ed255a4d-85b7-49d0-b429-e6a1e5a2cae6) |
-| 2 | pass | 100 | 32.4 | 33 | 8 | 8 | [run](https://argusic.com/run/65477cbf-712b-4365-be91-91dc37a26395) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 16 | 14.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ed255a4d-85b7-49d0-b429-e6a1e5a2cae6) |
+| 2 | pass | 100 | 32.4 | 33 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/65477cbf-712b-4365-be91-91dc37a26395) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/playwright-recaptcha
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 6.7 to 11.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 6.7 | 1 | 1 | [run](https://argusic.com/run/fbbbd408-9783-4961-84c1-9e18b4a90a96) |
-| 2 | pass with mocks | 92 | 10 | 11.9 | 2 | 2 | [run](https://argusic.com/run/07a961a3-da1b-4239-bf65-6dab17702e75) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 6.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fbbbd408-9783-4961-84c1-9e18b4a90a96) |
+| 2 | pass with mocks | 92 | 10 | 11.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/07a961a3-da1b-4239-bf65-6dab17702e75) |
 
 ## What was observed on a clean machine
 

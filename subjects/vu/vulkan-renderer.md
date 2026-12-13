@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vulkan-renderer
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 21 to 47.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 38 | 47.2 | 3 | 3 | [run](https://argusic.com/run/00fc9c9c-c5b9-4a9d-9d8c-46f77a558510) |
-| 2 | pass | 100 | 21 | 21 | 6 | 6 | [run](https://argusic.com/run/c42c64e2-c365-4353-86e7-5b6bf7836cc3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 38 | 47.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/00fc9c9c-c5b9-4a9d-9d8c-46f77a558510) |
+| 2 | pass | 100 | 21 | 21 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c42c64e2-c365-4353-86e7-5b6bf7836cc3) |
 
 ## What was observed on a clean machine
 

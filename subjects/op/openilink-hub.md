@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openilink-hub
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.4 to 14.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 24.5 | 7.4 | 4 | 4 | [run](https://argusic.com/run/1f735d7b-6aed-46cc-af2f-79844fe2095e) |
-| 2 | pass | 100 | 13 | 14.1 | 3 | 3 | [run](https://argusic.com/run/c4a0ccc9-00d8-4491-9eb0-862430471999) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 24.5 | 7.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1f735d7b-6aed-46cc-af2f-79844fe2095e) |
+| 2 | pass | 100 | 13 | 14.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c4a0ccc9-00d8-4491-9eb0-862430471999) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shopifyautoauth
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 0.9 to 1.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 1.3 | 0 | 0 | [run](https://argusic.com/run/ef3c39f3-3583-4de2-ada2-a95e7db41420) |
-| 2 | pass | 100 | 2 | 0.9 | 0 | 0 | [run](https://argusic.com/run/d5abd810-271b-4c6b-8a63-3b6a71af1040) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ef3c39f3-3583-4de2-ada2-a95e7db41420) |
+| 2 | pass | 100 | 2 | 0.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d5abd810-271b-4c6b-8a63-3b6a71af1040) |
 
 ## What was observed on a clean machine
 

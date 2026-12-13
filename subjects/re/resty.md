@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/resty
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.9 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 5.3 | 1 | 1 | [run](https://argusic.com/run/266f1a50-0265-46f5-b9cb-a9e48602dc71) |
-| 2 | pass | 100 | 4 | 3.9 | 1 | 1 | [run](https://argusic.com/run/c6329fb9-cd44-45ed-8827-2ec81812e24d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/266f1a50-0265-46f5-b9cb-a9e48602dc71) |
+| 2 | pass | 100 | 4 | 3.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c6329fb9-cd44-45ed-8827-2ec81812e24d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/coolify-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.4 to 11.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10.2 | 11.3 | 2 | 2 | [run](https://argusic.com/run/98e35606-2441-4c4b-a0fb-0a608c18b607) |
-| 2 | pass with mocks | 92 | 3 | 3.4 | 1 | 1 | [run](https://argusic.com/run/e4a58019-252a-43b4-9734-f00ad40d019b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10.2 | 11.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/98e35606-2441-4c4b-a0fb-0a608c18b607) |
+| 2 | pass with mocks | 92 | 3 | 3.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e4a58019-252a-43b4-9734-f00ad40d019b) |
 
 ## What was observed on a clean machine
 

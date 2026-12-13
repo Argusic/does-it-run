@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/decodo
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 1.2 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0 | 9.1 | 0 | 0 | [run](https://argusic.com/run/535e3f47-230f-4d68-b7b6-f107e0c58004) |
-| 2 | fail | 20 | n/a | 1.2 | 0 | 0 | [run](https://argusic.com/run/a387c2af-1925-463a-bf64-afe5eb5a897e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0 | 9.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/535e3f47-230f-4d68-b7b6-f107e0c58004) |
+| 2 | fail | 20 | n/a | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a387c2af-1925-463a-bf64-afe5eb5a897e) |
 
 ## What was observed on a clean machine
 

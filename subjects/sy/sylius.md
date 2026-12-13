@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sylius
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 23.8 to 42.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 23.8 | 3 | 3 | [run](https://argusic.com/run/45dadb57-5d9e-4f8f-8221-33e9accab981) |
-| 2 | pass | 100 | 32 | 42.6 | 5 | 5 | [run](https://argusic.com/run/3cd1e5ae-7b88-4bc3-87a3-aa5148d436da) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 23.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/45dadb57-5d9e-4f8f-8221-33e9accab981) |
+| 2 | pass | 100 | 32 | 42.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3cd1e5ae-7b88-4bc3-87a3-aa5148d436da) |
 
 ## What was observed on a clean machine
 

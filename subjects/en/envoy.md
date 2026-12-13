@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/envoy
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.3 to 23.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 2 | 23.7 | 12 | 6 | [run](https://argusic.com/run/f4c75e2f-319b-48ec-a127-9b0e3189b77d) |
-| 2 | fail | 20 | n/a | 3.3 | 0 | 0 | [run](https://argusic.com/run/e4096ff4-1f92-41ae-a56f-4fbfd77ac031) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 2 | 23.7 | 12 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/f4c75e2f-319b-48ec-a127-9b0e3189b77d) |
+| 2 | fail | 20 | n/a | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e4096ff4-1f92-41ae-a56f-4fbfd77ac031) |
 
 ## What was observed on a clean machine
 

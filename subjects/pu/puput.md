@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/puput
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 11.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 11.1 | 3 | 3 | [run](https://argusic.com/run/792ab2de-06ab-46db-b1ac-d3f50b4da914) |
-| 2 | pass | 100 | 0.4 | 1.5 | 0 | 0 | [run](https://argusic.com/run/97152bc8-cc94-4f29-bb41-bad70973da70) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 11.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/792ab2de-06ab-46db-b1ac-d3f50b4da914) |
+| 2 | pass | 100 | 0.4 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/97152bc8-cc94-4f29-bb41-bad70973da70) |
 
 ## What was observed on a clean machine
 

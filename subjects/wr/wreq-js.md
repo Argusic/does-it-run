@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wreq-js
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.3 to 28.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 27 | 28.2 | 6 | 6 | [run](https://argusic.com/run/80fbe0de-4e60-447f-bef8-075e6ab75e1f) |
-| 2 | pass | 100 | 4 | 5.3 | 4 | 4 | [run](https://argusic.com/run/3d2ae3a1-03da-4af6-9966-88166ab5dac8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 27 | 28.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/80fbe0de-4e60-447f-bef8-075e6ab75e1f) |
+| 2 | pass | 100 | 4 | 5.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3d2ae3a1-03da-4af6-9966-88166ab5dac8) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jellyfin-plugin-skin-manage
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.4 to 13.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 13.7 | 3 | 3 | [run](https://argusic.com/run/8bb16b1c-004e-4679-9cb4-54df25e39d54) |
-| 2 | pass with mocks | 92 | 8 | 3.4 | 3 | 3 | [run](https://argusic.com/run/823e217e-73f1-439e-a0ab-884be851bb06) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 13.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8bb16b1c-004e-4679-9cb4-54df25e39d54) |
+| 2 | pass with mocks | 92 | 8 | 3.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/823e217e-73f1-439e-a0ab-884be851bb06) |
 
 ## What was observed on a clean machine
 

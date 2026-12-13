@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pymilvus
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.9 to 36 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 34 | 36 | 3 | 3 | [run](https://argusic.com/run/533d1346-7477-46ae-a94a-d500cd52dd88) |
-| 2 | pass | 100 | 0.05 | 5.9 | 1 | 1 | [run](https://argusic.com/run/e62a593f-a9ba-4f0f-aa47-9c5e5fee5c3b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 34 | 36 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/533d1346-7477-46ae-a94a-d500cd52dd88) |
+| 2 | pass | 100 | 0.05 | 5.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e62a593f-a9ba-4f0f-aa47-9c5e5fee5c3b) |
 
 ## What was observed on a clean machine
 

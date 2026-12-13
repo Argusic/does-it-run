@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/paozhu
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.6 to 27 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 55 | 17.6 | 5 | 5 | [run](https://argusic.com/run/7e592936-2198-47c9-9b1c-9ed2d443c456) |
-| 2 | pass | 100 | 26 | 27 | 5 | 5 | [run](https://argusic.com/run/ea7b0231-7774-45fc-b88a-9c83b5d2b1a9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 55 | 17.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7e592936-2198-47c9-9b1c-9ed2d443c456) |
+| 2 | pass | 100 | 26 | 27 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ea7b0231-7774-45fc-b88a-9c83b5d2b1a9) |
 
 ## What was observed on a clean machine
 

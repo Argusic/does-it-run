@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/minicode
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.4 to 5.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 5.1 | 0 | 0 | [run](https://argusic.com/run/42e5ba50-9f07-4fc7-a491-abd7bcaabeee) |
-| 2 | pass with mocks | 92 | 0.2 | 1.4 | 0 | 0 | [run](https://argusic.com/run/2a5376d9-1515-4d1d-aa4f-c309779499b6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/42e5ba50-9f07-4fc7-a491-abd7bcaabeee) |
+| 2 | pass with mocks | 92 | 0.2 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2a5376d9-1515-4d1d-aa4f-c309779499b6) |
 
 ## What was observed on a clean machine
 

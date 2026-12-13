@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nesta
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.7 to 11.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 8 | 9.7 | 3 | 2 | [run](https://argusic.com/run/c8459dd4-b46d-4d2a-8c7e-cae211a57948) |
-| 2 | pass | 100 | 28 | 11.6 | 4 | 4 | [run](https://argusic.com/run/0dab3eb9-15d3-425e-ad67-656a4ddde8a6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 8 | 9.7 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c8459dd4-b46d-4d2a-8c7e-cae211a57948) |
+| 2 | pass | 100 | 28 | 11.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0dab3eb9-15d3-425e-ad67-656a4ddde8a6) |
 
 ## What was observed on a clean machine
 

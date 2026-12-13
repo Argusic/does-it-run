@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/archon
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services, real run
 - Valid runs: 3; wall time 33.4 to 42 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/fd1a7b91-1a97-47a4-8cb4-7d85d6985bae) |
-| 2 | pass with mocks | 92 | 3.2 | 33.4 | 2 | 2 | [run](https://argusic.com/run/5a3eee0f-e07b-4af8-bab5-e204f053565a) |
-| 3 | pass | 100 | 34 | 36.4 | 3 | 3 | [run](https://argusic.com/run/6b65b2a1-2ce6-4ad1-ad99-114247cc218e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fd1a7b91-1a97-47a4-8cb4-7d85d6985bae) |
+| 2 | pass with mocks | 92 | 3.2 | 33.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5a3eee0f-e07b-4af8-bab5-e204f053565a) |
+| 3 | pass | 100 | 34 | 36.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6b65b2a1-2ce6-4ad1-ad99-114247cc218e) |
 
 ## What was observed on a clean machine
 

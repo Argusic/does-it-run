@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nonecap-js
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.7 to 1.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 1.2 | 0 | 0 | [run](https://argusic.com/run/1946875f-b97d-4a27-89ef-bce7b638a226) |
-| 2 | fail | 80 | 0.05 | 0.7 | 0 | 0 | [run](https://argusic.com/run/23f6b0d4-2f5a-458e-86b6-b22079e84231) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1946875f-b97d-4a27-89ef-bce7b638a226) |
+| 2 | fail | 80 | 0.05 | 0.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/23f6b0d4-2f5a-458e-86b6-b22079e84231) |
 
 ## What was observed on a clean machine
 

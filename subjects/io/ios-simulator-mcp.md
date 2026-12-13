@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ios-simulator-mcp
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 2.1 to 5.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.5 | 2.1 | 2 | 2 | [run](https://argusic.com/run/5f89fe11-8d11-45ba-9db8-da01c2a33fa7) |
-| 2 | pass with mocks | 92 | 0.5 | 5.2 | 1 | 1 | [run](https://argusic.com/run/d115f25a-c186-4ca1-a834-c865392b378e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.5 | 2.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5f89fe11-8d11-45ba-9db8-da01c2a33fa7) |
+| 2 | pass with mocks | 92 | 0.5 | 5.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d115f25a-c186-4ca1-a834-c865392b378e) |
 
 ## What was observed on a clean machine
 

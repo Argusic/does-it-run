@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/yt-short-clipper
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 24.8 to 25.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 24.8 | 0 | 0 | [run](https://argusic.com/run/a7ad21a6-15a9-4a3a-9642-a9758b07d89d) |
-| 2 | pass with mocks | 92 | 25 | 25.5 | 9 | 9 | [run](https://argusic.com/run/0fbd3333-1585-4633-bc2c-216cf63a6599) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 24.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a7ad21a6-15a9-4a3a-9642-a9758b07d89d) |
+| 2 | pass with mocks | 92 | 25 | 25.5 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/0fbd3333-1585-4633-bc2c-216cf63a6599) |
 
 ## What was observed on a clean machine
 

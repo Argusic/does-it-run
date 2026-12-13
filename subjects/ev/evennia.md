@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/evennia
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 36.5 to 95.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 2 | 95.3 | 3 | 3 | [run](https://argusic.com/run/37365c5a-afa1-464e-9054-c437bd99c94d) |
-| 2 | pass | 100 | 8 | 36.5 | 0 | 0 | [run](https://argusic.com/run/e2d361bc-1497-455f-93a2-bb6efd636df6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 2 | 95.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/37365c5a-afa1-464e-9054-c437bd99c94d) |
+| 2 | pass | 100 | 8 | 36.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e2d361bc-1497-455f-93a2-bb6efd636df6) |
 
 ## What was observed on a clean machine
 

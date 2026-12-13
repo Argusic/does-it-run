@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gluetun
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.1 to 11.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 95 | 9 | 11.3 | 4 | 3 | [run](https://argusic.com/run/2179956a-b25d-4bc9-864b-d8b60efbbfd0) |
-| 2 | pass with mocks | 92 | 2 | 4.1 | 1 | 1 | [run](https://argusic.com/run/a6dd7c24-0904-4ff5-a278-7707583b0bc0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 95 | 9 | 11.3 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2179956a-b25d-4bc9-864b-d8b60efbbfd0) |
+| 2 | pass with mocks | 92 | 2 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a6dd7c24-0904-4ff5-a278-7707583b0bc0) |
 
 ## What was observed on a clean machine
 

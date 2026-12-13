@@ -1,6 +1,6 @@
 # douyin-to-obsidian
 
-**Verdict: runs with mocks.** Argusic Score 72 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 76 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/llm-xiaoye/douyin-to-obsidian, licensed MIT, written in Python.
 
@@ -12,15 +12,16 @@ Evidence and recordings: https://argusic.com/subject/douyin-to-obsidian
 - Test commit: `eba5f7482585f180f867024f400b5680ab9950f7`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 3 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Test depth: run with mocked services, no run possible
+- Valid runs: 2; wall time 2.2 to 3 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 4 | 3 | 3 | 0 | [run](https://argusic.com/run/944cfefa-7529-451c-9d6f-3490f4a20c55) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 4 | 3 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/944cfefa-7529-451c-9d6f-3490f4a20c55) |
+| 2 | fail | 80 | 8 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/67f372b8-ea32-4659-8ca9-5557ad5cdff4) |
 
 ## What was observed on a clean machine
 

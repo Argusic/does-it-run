@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/liwan
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 29.3 to 42 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/d234cdbb-608b-4624-a6ec-32252a0d078c) |
-| 2 | pass | 100 | 29 | 29.3 | 0 | 0 | [run](https://argusic.com/run/912d38a6-dc91-419b-a6f0-7fcbda6a7209) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d234cdbb-608b-4624-a6ec-32252a0d078c) |
+| 2 | pass | 100 | 29 | 29.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/912d38a6-dc91-419b-a6f0-7fcbda6a7209) |
 
 ## What was observed on a clean machine
 

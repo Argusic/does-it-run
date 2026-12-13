@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/launchstack
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 26.4 to 33.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.5 | 26.4 | 3 | 3 | [run](https://argusic.com/run/216cced6-98f7-4566-bcab-0a813a6ee9fd) |
-| 2 | pass | 100 | 45 | 33.2 | 5 | 5 | [run](https://argusic.com/run/a75994bb-3b3c-493a-a0f0-114b97c17eca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.5 | 26.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/216cced6-98f7-4566-bcab-0a813a6ee9fd) |
+| 2 | pass | 100 | 45 | 33.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a75994bb-3b3c-493a-a0f0-114b97c17eca) |
 
 ## What was observed on a clean machine
 

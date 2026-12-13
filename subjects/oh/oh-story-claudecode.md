@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/oh-story-claudecode
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.9 to 20.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 15.9 | 1 | 1 | [run](https://argusic.com/run/2c65353b-2e34-4bcd-912d-3ebd4380e319) |
-| 2 | pass | 96 | 22 | 20.1 | 5 | 4 | [run](https://argusic.com/run/6de2537c-ffc4-42f1-a853-4f1b7f748c7d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 15.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2c65353b-2e34-4bcd-912d-3ebd4380e319) |
+| 2 | pass | 96 | 22 | 20.1 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6de2537c-ffc4-42f1-a853-4f1b7f748c7d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jfinal-cms
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 10.5 to 23.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 10 | 10.5 | 7 | 7 | [run](https://argusic.com/run/940d3390-cf9f-43b3-a769-aa359e803a8d) |
-| 2 | fail | 20 | n/a | 23.9 | 0 | 0 | [run](https://argusic.com/run/bb330ae6-017f-498f-b9a2-60676bced259) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 10 | 10.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/940d3390-cf9f-43b3-a769-aa359e803a8d) |
+| 2 | fail | 20 | n/a | 23.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bb330ae6-017f-498f-b9a2-60676bced259) |
 
 ## What was observed on a clean machine
 

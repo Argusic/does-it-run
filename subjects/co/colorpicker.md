@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/colorpicker
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 2.5 to 4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1.2 | 2.5 | 0 | 0 | [run](https://argusic.com/run/60785d4c-5d3d-48aa-8236-ab16fa97c799) |
-| 2 | fail | 80 | 0.1 | 4 | 0 | 0 | [run](https://argusic.com/run/2d4a815c-2f7a-455d-88bc-6770d568055a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1.2 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/60785d4c-5d3d-48aa-8236-ab16fa97c799) |
+| 2 | fail | 80 | 0.1 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2d4a815c-2f7a-455d-88bc-6770d568055a) |
 
 ## What was observed on a clean machine
 

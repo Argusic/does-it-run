@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opengap
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.9 to 5.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.02 | 5.2 | 1 | 1 | [run](https://argusic.com/run/e421e32f-8225-41e9-ba19-e6b3860189f4) |
-| 2 | pass | 100 | 0.5 | 1.9 | 0 | 0 | [run](https://argusic.com/run/4c983cb8-7770-4686-8a51-22b79f576826) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.02 | 5.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e421e32f-8225-41e9-ba19-e6b3860189f4) |
+| 2 | pass | 100 | 0.5 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4c983cb8-7770-4686-8a51-22b79f576826) |
 
 ## What was observed on a clean machine
 

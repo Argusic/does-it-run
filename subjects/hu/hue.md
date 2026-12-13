@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hue
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.8 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9 | 2.8 | 3 | 3 | [run](https://argusic.com/run/5a0f6522-ad23-4421-948c-2de2fabc6497) |
-| 2 | pass | 100 | 0.5 | 4.1 | 0 | 0 | [run](https://argusic.com/run/108144e3-dfe9-4984-8fb2-925df6703021) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 9 | 2.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5a0f6522-ad23-4421-948c-2de2fabc6497) |
+| 2 | pass | 100 | 0.5 | 4.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/108144e3-dfe9-4984-8fb2-925df6703021) |
 
 ## What was observed on a clean machine
 

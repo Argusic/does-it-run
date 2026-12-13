@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/misakanet
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.2 to 17.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 16.2 | 3 | 3 | [run](https://argusic.com/run/7b1eb92f-fc4f-46aa-83aa-f712f2287e3f) |
-| 2 | pass | 100 | 9.5 | 17.2 | 4 | 4 | [run](https://argusic.com/run/02e32466-2560-4726-9647-a2c7ec127824) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 16.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7b1eb92f-fc4f-46aa-83aa-f712f2287e3f) |
+| 2 | pass | 100 | 9.5 | 17.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/02e32466-2560-4726-9647-a2c7ec127824) |
 
 ## What was observed on a clean machine
 

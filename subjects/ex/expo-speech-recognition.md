@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/expo-speech-recognition
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 5.2 to 53.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 53.4 | 2 | 2 | [run](https://argusic.com/run/24f91d47-d7d4-40c7-8d52-9cc2cc48e3fb) |
-| 2 | fail | 80 | 2 | 5.2 | 1 | 1 | [run](https://argusic.com/run/6f980a00-960a-4619-a35d-d490110375c2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 53.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/24f91d47-d7d4-40c7-8d52-9cc2cc48e3fb) |
+| 2 | fail | 80 | 2 | 5.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6f980a00-960a-4619-a35d-d490110375c2) |
 
 ## What was observed on a clean machine
 

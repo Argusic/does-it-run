@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/android-ad-cleaner
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.3 to 5.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 5.1 | 4 | 4 | [run](https://argusic.com/run/37ce83ac-dc32-4e62-87e9-c883d78d7229) |
-| 2 | pass with mocks | 92 | 2 | 2.3 | 1 | 1 | [run](https://argusic.com/run/d8957a37-155a-4f08-8583-91442501783f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 5.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/37ce83ac-dc32-4e62-87e9-c883d78d7229) |
+| 2 | pass with mocks | 92 | 2 | 2.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d8957a37-155a-4f08-8583-91442501783f) |
 
 ## What was observed on a clean machine
 

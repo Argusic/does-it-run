@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/second-brain-cloudflare
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 7.5 to 18.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 7.5 | 2 | 2 | [run](https://argusic.com/run/e7d684ba-d640-4f0f-a5e2-77d47afe900a) |
-| 2 | fail | 20 | n/a | 18.7 | 0 | 0 | [run](https://argusic.com/run/82feb3d0-492a-4a4c-a2a1-2b37e7832b0f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 7.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e7d684ba-d640-4f0f-a5e2-77d47afe900a) |
+| 2 | fail | 20 | n/a | 18.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/82feb3d0-492a-4a4c-a2a1-2b37e7832b0f) |
 
 ## What was observed on a clean machine
 

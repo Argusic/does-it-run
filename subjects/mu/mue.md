@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/mue
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 3.7 to 10.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 4 | 3.7 | 0 | 0 | [run](https://argusic.com/run/114df059-f8ef-457e-aabb-6909567e025b) |
-| 2 | fail | 80 | 5 | 4.5 | 2 | 2 | [run](https://argusic.com/run/62783a83-ad36-48d3-a09f-ebd278078175) |
-| 2 | pass with mocks | 92 | 8 | 10.1 | 3 | 3 | [run](https://argusic.com/run/c22c98ea-81f3-4183-ac24-36a9e1b13801) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 4 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/114df059-f8ef-457e-aabb-6909567e025b) |
+| 2 | fail | 80 | 5 | 4.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/62783a83-ad36-48d3-a09f-ebd278078175) |
+| 2 | pass with mocks | 92 | 8 | 10.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c22c98ea-81f3-4183-ac24-36a9e1b13801) |
 
 ## What was observed on a clean machine
 

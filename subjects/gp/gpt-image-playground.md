@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gpt-image-playground
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 14.4 to 17 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 17 | 1 | 1 | [run](https://argusic.com/run/b4829a0b-07c3-4013-91ec-ee45ead44eea) |
-| 2 | pass with mocks | 92 | 0.5 | 14.4 | 3 | 3 | [run](https://argusic.com/run/ef910e9e-7d8f-44c5-9b30-c9ef68eb16aa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 17 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b4829a0b-07c3-4013-91ec-ee45ead44eea) |
+| 2 | pass with mocks | 92 | 0.5 | 14.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ef910e9e-7d8f-44c5-9b30-c9ef68eb16aa) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bivac
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.9 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 1.9 | 0 | 0 | [run](https://argusic.com/run/8d42603b-9d34-45f0-8ce0-623ad6341438) |
-| 2 | pass | 100 | 9 | 9.1 | 1 | 1 | [run](https://argusic.com/run/47ccd541-f5c1-4db3-a205-3d4b97f53245) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8d42603b-9d34-45f0-8ce0-623ad6341438) |
+| 2 | pass | 100 | 9 | 9.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/47ccd541-f5c1-4db3-a205-3d4b97f53245) |
 
 ## What was observed on a clean machine
 

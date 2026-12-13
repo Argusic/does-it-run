@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/otel-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.9 to 2.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.3 | 1 | 1 | [run](https://argusic.com/run/8cd4f2b0-9d72-466e-943d-dea633f4daa4) |
-| 2 | pass | 100 | 1 | 1.9 | 1 | 1 | [run](https://argusic.com/run/836db3f6-d3d2-4902-a6ea-6f4234693a18) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8cd4f2b0-9d72-466e-943d-dea633f4daa4) |
+| 2 | pass | 100 | 1 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/836db3f6-d3d2-4902-a6ea-6f4234693a18) |
 
 ## What was observed on a clean machine
 

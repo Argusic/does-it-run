@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/awesome-mcp-servers
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.1 to 5.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 5.1 | 0 | 0 | [run](https://argusic.com/run/9a569afd-858b-493c-b14d-4fd71ee4831b) |
-| 2 | pass | 100 | 0.5 | 1.1 | 0 | 0 | [run](https://argusic.com/run/fe679493-a15c-4ab1-98b6-96b7cdc6b933) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9a569afd-858b-493c-b14d-4fd71ee4831b) |
+| 2 | pass | 100 | 0.5 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fe679493-a15c-4ab1-98b6-96b7cdc6b933) |
 
 ## What was observed on a clean machine
 

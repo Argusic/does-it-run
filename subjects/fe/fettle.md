@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fettle
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 6.8 to 11.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.5 | 6.8 | 1 | 1 | [run](https://argusic.com/run/cdd22712-a61d-4377-beac-534e68bee4cd) |
-| 2 | pass | 90 | 10 | 11.6 | 2 | 1 | [run](https://argusic.com/run/5630a7ec-78f8-4443-adf7-7becea13a0f8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.5 | 6.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cdd22712-a61d-4377-beac-534e68bee4cd) |
+| 2 | pass | 90 | 10 | 11.6 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5630a7ec-78f8-4443-adf7-7becea13a0f8) |
 
 ## What was observed on a clean machine
 

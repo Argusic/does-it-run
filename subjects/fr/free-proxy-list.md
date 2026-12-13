@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/free-proxy-list
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.8 to 32.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 6.8 | 2 | 2 | [run](https://argusic.com/run/a4f0453a-77c2-4cda-ac74-a8ccf10b6d65) |
-| 2 | pass | 100 | 4 | 32.7 | 2 | 2 | [run](https://argusic.com/run/22dff71d-29f4-4d32-85ee-64fdcc9f4b0a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 6.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a4f0453a-77c2-4cda-ac74-a8ccf10b6d65) |
+| 2 | pass | 100 | 4 | 32.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/22dff71d-29f4-4d32-85ee-64fdcc9f4b0a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spider
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.4 to 56.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 56.1 | 0 | 0 | [run](https://argusic.com/run/a8cbd15d-85f6-4bf6-8690-da9d1e352835) |
-| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | [run](https://argusic.com/run/f1e6b4f7-961d-4ab9-a002-28c51f2741c5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 56.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a8cbd15d-85f6-4bf6-8690-da9d1e352835) |
+| 2 | fail | 20 | n/a | 0.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f1e6b4f7-961d-4ab9-a002-28c51f2741c5) |
 
 ## What was observed on a clean machine
 

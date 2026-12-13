@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/audar-asr-v1
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 15.5 to 26.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26.2 | 26.9 | 7 | 7 | [run](https://argusic.com/run/842802a6-c3e7-4afd-92a9-504fe998e70d) |
-| 2 | fail | 20 | n/a | 15.5 | 0 | 0 | [run](https://argusic.com/run/4a8e0a5f-8924-45f7-9d68-4952547d9611) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26.2 | 26.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/842802a6-c3e7-4afd-92a9-504fe998e70d) |
+| 2 | fail | 20 | n/a | 15.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4a8e0a5f-8924-45f7-9d68-4952547d9611) |
 
 ## What was observed on a clean machine
 

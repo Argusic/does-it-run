@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/modelcontextprotocol
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.8 to 2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 2 | 0 | 0 | [run](https://argusic.com/run/9b88d460-b3ff-4d23-9d68-dee099505f17) |
-| 2 | pass with mocks | 92 | 0.5 | 1.8 | 0 | 0 | [run](https://argusic.com/run/6eb99df9-c053-45aa-9022-267973e268c0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9b88d460-b3ff-4d23-9d68-dee099505f17) |
+| 2 | pass with mocks | 92 | 0.5 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6eb99df9-c053-45aa-9022-267973e268c0) |
 
 ## What was observed on a clean machine
 

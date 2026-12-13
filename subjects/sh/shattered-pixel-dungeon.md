@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/shattered-pixel-dungeon
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 4.7 to 11.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 6 | 0 | 0 | [run](https://argusic.com/run/db06bd7b-2ea9-4db5-9986-cd76558dd552) |
-| 2 | pass | 100 | 4 | 11.7 | 0 | 0 | [run](https://argusic.com/run/579a7ecd-9869-4e98-a510-06ee4c84b109) |
-| 3 | fail | 80 | 7 | 4.7 | 2 | 2 | [run](https://argusic.com/run/235aa94a-0dbd-4f6f-b4e3-6cbc0dd2693a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/db06bd7b-2ea9-4db5-9986-cd76558dd552) |
+| 2 | pass | 100 | 4 | 11.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/579a7ecd-9869-4e98-a510-06ee4c84b109) |
+| 3 | fail | 80 | 7 | 4.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/235aa94a-0dbd-4f6f-b4e3-6cbc0dd2693a) |
 
 ## What was observed on a clean machine
 

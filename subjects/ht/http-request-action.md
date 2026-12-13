@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/http-request-action
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.3 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 5.8 | 4 | 4 | [run](https://argusic.com/run/6e28fb61-1d39-4cf8-92bd-edf340f5944f) |
-| 2 | pass with mocks | 92 | 3 | 4.3 | 1 | 1 | [run](https://argusic.com/run/774f85af-a793-49dc-9577-a7cfe679e01c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 5.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6e28fb61-1d39-4cf8-92bd-edf340f5944f) |
+| 2 | pass with mocks | 92 | 3 | 4.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/774f85af-a793-49dc-9577-a7cfe679e01c) |
 
 ## What was observed on a clean machine
 

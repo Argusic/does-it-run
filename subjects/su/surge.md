@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/surge
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.2 to 20.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 20.5 | 0 | 0 | [run](https://argusic.com/run/9459cc84-2e3b-410a-b5e0-f7721908ad78) |
-| 2 | pass | 100 | 1.5 | 4.2 | 0 | 0 | [run](https://argusic.com/run/96782805-3d4d-4351-b712-01fa502f7679) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 20.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9459cc84-2e3b-410a-b5e0-f7721908ad78) |
+| 2 | pass | 100 | 1.5 | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/96782805-3d4d-4351-b712-01fa502f7679) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tstack
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 0.9 to 18.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.1 | 18.1 | 2 | 2 | [run](https://argusic.com/run/8ebbda36-4bb5-4486-b187-9463e4fee793) |
-| 2 | pass with mocks | 92 | 1 | 0.9 | 0 | 0 | [run](https://argusic.com/run/6c51182c-c7bd-4469-ba99-3b69bedeb4f2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.1 | 18.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8ebbda36-4bb5-4486-b187-9463e4fee793) |
+| 2 | pass with mocks | 92 | 1 | 0.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6c51182c-c7bd-4469-ba99-3b69bedeb4f2) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/powerlevel10k
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.3 to 6.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 4.3 | 2 | 2 | [run](https://argusic.com/run/71b683b5-5c12-4b06-b7c8-555b2f881c54) |
-| 2 | pass | 100 | 5 | 6.6 | 3 | 3 | [run](https://argusic.com/run/4042124b-5536-4ef5-834a-46d6e17cc141) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 4.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/71b683b5-5c12-4b06-b7c8-555b2f881c54) |
+| 2 | pass | 100 | 5 | 6.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4042124b-5536-4ef5-834a-46d6e17cc141) |
 
 ## What was observed on a clean machine
 

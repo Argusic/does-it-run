@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/quantumproxies-io
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 5 to 6.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 6.4 | 0 | 0 | [run](https://argusic.com/run/55275a0b-bca4-43fc-9a57-f8768ea85766) |
-| 2 | pass with mocks | 82 | 1 | 5 | 4 | 2 | [run](https://argusic.com/run/a01ff67b-5103-4d8d-a331-7b5be26de06d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 6.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/55275a0b-bca4-43fc-9a57-f8768ea85766) |
+| 2 | pass with mocks | 82 | 1 | 5 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a01ff67b-5103-4d8d-a331-7b5be26de06d) |
 
 ## What was observed on a clean machine
 

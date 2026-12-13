@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/firecrawl-mcp-server
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 4 to 24.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 86.67 | 3 | 24.3 | 3 | 1 | [run](https://argusic.com/run/2861ff44-6a5b-4574-83f0-6473e36cfac7) |
-| 2 | pass with mocks | 92 | 1.2 | 4 | 2 | 2 | [run](https://argusic.com/run/6b9e2315-e1a5-49f0-b1a9-53e707f46754) |
-| 3 | pass with mocks | 92 | 12 | 9.7 | 2 | 2 | [run](https://argusic.com/run/f33b5311-aa1e-42ea-9e0e-f1d398c924bf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 86.67 | 3 | 24.3 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2861ff44-6a5b-4574-83f0-6473e36cfac7) |
+| 2 | pass with mocks | 92 | 1.2 | 4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6b9e2315-e1a5-49f0-b1a9-53e707f46754) |
+| 3 | pass with mocks | 92 | 12 | 9.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f33b5311-aa1e-42ea-9e0e-f1d398c924bf) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/react-email-editor
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 4 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.6 | 4.2 | 2 | 2 | [run](https://argusic.com/run/b6661dfd-fe9b-4afc-b949-6603ee0f0c9b) |
-| 2 | pass with mocks | 92 | 5 | 4.1 | 2 | 2 | [run](https://argusic.com/run/6f7d3105-6699-4bd6-9172-0fd0f322d3e3) |
-| 3 | pass | 100 | 3 | 4 | 3 | 3 | [run](https://argusic.com/run/fc47cb80-f4b4-45b4-a30a-1bcfc778c94e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.6 | 4.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b6661dfd-fe9b-4afc-b949-6603ee0f0c9b) |
+| 2 | pass with mocks | 92 | 5 | 4.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6f7d3105-6699-4bd6-9172-0fd0f322d3e3) |
+| 3 | pass | 100 | 3 | 4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fc47cb80-f4b4-45b4-a30a-1bcfc778c94e) |
 
 ## What was observed on a clean machine
 

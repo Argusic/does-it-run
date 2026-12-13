@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/crawlab
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 17.3 to 67 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 17.3 | 4 | 4 | [run](https://argusic.com/run/37b06031-8945-4e93-8122-4746c3660ffa) |
-| 2 | pass | 100 | 66 | 67 | 14 | 14 | [run](https://argusic.com/run/4abbafe0-c242-4291-aa9d-88e4fa11f62c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 17.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/37b06031-8945-4e93-8122-4746c3660ffa) |
+| 2 | pass | 100 | 66 | 67 | 14 | 14 | standard | not yet reviewed | [run](https://argusic.com/run/4abbafe0-c242-4291-aa9d-88e4fa11f62c) |
 
 ## What was observed on a clean machine
 

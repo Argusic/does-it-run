@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mapwarper
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 23.4 to 36.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 36.5 | 14 | 14 | [run](https://argusic.com/run/23426acc-5603-4147-9fff-2e10c62062da) |
-| 2 | fail | 20 | n/a | 23.4 | 0 | 0 | [run](https://argusic.com/run/9d84fddb-0644-4a74-8ab1-7d4fc035ab49) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 30 | 36.5 | 14 | 14 | standard | not yet reviewed | [run](https://argusic.com/run/23426acc-5603-4147-9fff-2e10c62062da) |
+| 2 | fail | 20 | n/a | 23.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9d84fddb-0644-4a74-8ab1-7d4fc035ab49) |
 
 ## What was observed on a clean machine
 

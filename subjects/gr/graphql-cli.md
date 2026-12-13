@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/graphql-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.3 to 15 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 15 | 4 | 4 | [run](https://argusic.com/run/c265282d-8b6d-4d1d-a328-2d11990d4f26) |
-| 2 | pass | 100 | 18 | 7.3 | 2 | 2 | [run](https://argusic.com/run/09e1cb2e-d9b9-49c1-8ae0-51c17b27a7a3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 15 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c265282d-8b6d-4d1d-a328-2d11990d4f26) |
+| 2 | pass | 100 | 18 | 7.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/09e1cb2e-d9b9-49c1-8ae0-51c17b27a7a3) |
 
 ## What was observed on a clean machine
 

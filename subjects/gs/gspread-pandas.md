@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gspread-pandas
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.3 to 1.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 1.5 | 0 | 0 | [run](https://argusic.com/run/963817af-f231-4c4a-aaf1-196ee4475c6c) |
-| 2 | pass with mocks | 92 | 1.5 | 1.3 | 0 | 0 | [run](https://argusic.com/run/23b9cf41-3592-4814-b7a4-4eb357d68cb6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/963817af-f231-4c4a-aaf1-196ee4475c6c) |
+| 2 | pass with mocks | 92 | 1.5 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/23b9cf41-3592-4814-b7a4-4eb357d68cb6) |
 
 ## What was observed on a clean machine
 

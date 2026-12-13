@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/acl
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.2 to 9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 2 | 9 | 2 | 1 | [run](https://argusic.com/run/5d5a6c5b-4a2c-480c-9e88-8a7cb388f8e7) |
-| 2 | pass | 100 | 5 | 8.2 | 1 | 1 | [run](https://argusic.com/run/33a92ee6-4462-49b7-a11b-19786b828553) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 2 | 9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5d5a6c5b-4a2c-480c-9e88-8a7cb388f8e7) |
+| 2 | pass | 100 | 5 | 8.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/33a92ee6-4462-49b7-a11b-19786b828553) |
 
 ## What was observed on a clean machine
 

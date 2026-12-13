@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hermes-desktop
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 19.6 to 19.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 25 | 19.6 | 3 | 3 | [run](https://argusic.com/run/07489770-ffb5-43a7-8d7f-9ed3e15aac85) |
-| 2 | pass with mocks | 92 | 19 | 19.7 | 6 | 6 | [run](https://argusic.com/run/25a5fc6f-d4ec-4188-879e-991e88c7db33) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 25 | 19.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/07489770-ffb5-43a7-8d7f-9ed3e15aac85) |
+| 2 | pass with mocks | 92 | 19 | 19.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/25a5fc6f-d4ec-4188-879e-991e88c7db33) |
 
 ## What was observed on a clean machine
 

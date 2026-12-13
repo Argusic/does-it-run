@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/codeburn
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 8.4 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 8.6 | 1 | 1 | [run](https://argusic.com/run/1582c114-76e6-43b0-9237-c78ec36e8d3e) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/e041dd47-ced5-4a1e-8d80-957f6e956239) |
-| 3 | pass | 100 | 9 | 8.4 | 2 | 2 | [run](https://argusic.com/run/f1f81b12-ca44-4ee9-b806-b57bc25523db) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 8.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1582c114-76e6-43b0-9237-c78ec36e8d3e) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e041dd47-ced5-4a1e-8d80-957f6e956239) |
+| 3 | pass | 100 | 9 | 8.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f1f81b12-ca44-4ee9-b806-b57bc25523db) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zensical
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.7 to 22.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 22.4 | 6 | 6 | [run](https://argusic.com/run/132a555d-7766-43e0-882b-b51041b39d78) |
-| 2 | pass | 96.67 | 38 | 15.7 | 6 | 5 | [run](https://argusic.com/run/1d8955a0-fa31-40ba-9f56-83d133715762) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 22.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/132a555d-7766-43e0-882b-b51041b39d78) |
+| 2 | pass | 96.67 | 38 | 15.7 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1d8955a0-fa31-40ba-9f56-83d133715762) |
 
 ## What was observed on a clean machine
 

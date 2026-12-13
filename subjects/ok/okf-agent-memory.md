@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/okf-agent-memory
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.7 to 9.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7.5 | 9.3 | 0 | 0 | [run](https://argusic.com/run/5213f01a-f266-4964-b091-dc120c336870) |
-| 2 | pass | 100 | 3 | 3.7 | 0 | 0 | [run](https://argusic.com/run/ac03461a-22f1-4c6b-9b13-db1049a528a5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7.5 | 9.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5213f01a-f266-4964-b091-dc120c336870) |
+| 2 | pass | 100 | 3 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ac03461a-22f1-4c6b-9b13-db1049a528a5) |
 
 ## What was observed on a clean machine
 

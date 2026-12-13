@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spidr
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 20.4 to 32.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 33 | 20.4 | 3 | 3 | [run](https://argusic.com/run/76974e41-cd7a-4cc1-9d6a-a3b0c58f63f2) |
-| 2 | pass with mocks | 92 | 24 | 32.5 | 3 | 3 | [run](https://argusic.com/run/a01ee129-eb71-47b8-9c50-7ccf519ab6bf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 33 | 20.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/76974e41-cd7a-4cc1-9d6a-a3b0c58f63f2) |
+| 2 | pass with mocks | 92 | 24 | 32.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a01ee129-eb71-47b8-9c50-7ccf519ab6bf) |
 
 ## What was observed on a clean machine
 

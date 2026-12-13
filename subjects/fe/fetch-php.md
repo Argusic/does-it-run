@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fetch-php
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.3 to 34.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 32 | 34.9 | 7 | 7 | [run](https://argusic.com/run/f239f546-bf62-40f3-90ee-b2f123226f65) |
-| 2 | pass | 100 | 15 | 2.3 | 1 | 1 | [run](https://argusic.com/run/1cc4017e-977c-43db-9ed3-120acd33c97a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 32 | 34.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/f239f546-bf62-40f3-90ee-b2f123226f65) |
+| 2 | pass | 100 | 15 | 2.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1cc4017e-977c-43db-9ed3-120acd33c97a) |
 
 ## What was observed on a clean machine
 

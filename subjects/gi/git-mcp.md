@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/git-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 6.6 to 20.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 12.9 | 2 | 2 | [run](https://argusic.com/run/14c254f6-6692-4b23-a0c7-706ab7068aa9) |
-| 2 | pass | 100 | 1 | 20.4 | 1 | 1 | [run](https://argusic.com/run/7dcaaf56-6c4a-4e6e-84bb-66d10683b146) |
-| 3 | pass | 100 | 10 | 6.6 | 0 | 0 | [run](https://argusic.com/run/fd2d660d-e2b5-4928-9293-144b22fa33c7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 12.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/14c254f6-6692-4b23-a0c7-706ab7068aa9) |
+| 2 | pass | 100 | 1 | 20.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7dcaaf56-6c4a-4e6e-84bb-66d10683b146) |
+| 3 | pass | 100 | 10 | 6.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fd2d660d-e2b5-4928-9293-144b22fa33c7) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/clara
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 48.3 to 76.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 48.3 | 3 | 3 | [run](https://argusic.com/run/c385e5fb-2acd-4478-9228-ae59420bd7d8) |
-| 2 | pass | 100 | 0.15 | 76.6 | 1 | 1 | [run](https://argusic.com/run/fefc01d6-cc54-4a53-a4b0-45bdb060a2fc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 48.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c385e5fb-2acd-4478-9228-ae59420bd7d8) |
+| 2 | pass | 100 | 0.15 | 76.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fefc01d6-cc54-4a53-a4b0-45bdb060a2fc) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wg-manager
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.3 to 16.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 16.5 | 9 | 9 | [run](https://argusic.com/run/e65797ea-62cc-4ccc-8019-4289740193bd) |
-| 2 | pass | 100 | 5 | 5.3 | 5 | 5 | [run](https://argusic.com/run/da4c5765-0acb-4a81-839e-02ac12bd685c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 16.5 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/e65797ea-62cc-4ccc-8019-4289740193bd) |
+| 2 | pass | 100 | 5 | 5.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/da4c5765-0acb-4a81-839e-02ac12bd685c) |
 
 ## What was observed on a clean machine
 

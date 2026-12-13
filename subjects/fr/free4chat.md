@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/free4chat
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.3 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 5.3 | 1 | 1 | [run](https://argusic.com/run/8749b6a0-c4a9-4db2-8693-296b093210e7) |
-| 2 | pass | 100 | 27 | 13.6 | 7 | 7 | [run](https://argusic.com/run/9c586f26-791b-4244-93d2-914646281f06) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8749b6a0-c4a9-4db2-8693-296b093210e7) |
+| 2 | pass | 100 | 27 | 13.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/9c586f26-791b-4244-93d2-914646281f06) |
 
 ## What was observed on a clean machine
 

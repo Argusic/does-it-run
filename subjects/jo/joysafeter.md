@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/joysafeter
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11 to 15.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 10 | 11 | 2 | 2 | [run](https://argusic.com/run/30f48319-c75c-406f-87e9-8338453f7c2a) |
-| 2 | pass | 100 | 15 | 15.8 | 2 | 2 | [run](https://argusic.com/run/38ec8d04-d026-49e6-9a39-f7d48f08928f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 10 | 11 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/30f48319-c75c-406f-87e9-8338453f7c2a) |
+| 2 | pass | 100 | 15 | 15.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/38ec8d04-d026-49e6-9a39-f7d48f08928f) |
 
 ## What was observed on a clean machine
 

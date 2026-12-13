@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/whisper-ctranslate2
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.4 to 22.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 6 | 22.5 | 3 | 2 | [run](https://argusic.com/run/fa827a7f-169c-434e-a833-65414d0c8c7f) |
-| 2 | pass | 100 | 5 | 1.4 | 2 | 2 | [run](https://argusic.com/run/a94a21d9-a9c5-420f-96dc-a6a96cea2b72) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 6 | 22.5 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fa827a7f-169c-434e-a833-65414d0c8c7f) |
+| 2 | pass | 100 | 5 | 1.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a94a21d9-a9c5-420f-96dc-a6a96cea2b72) |
 
 ## What was observed on a clean machine
 

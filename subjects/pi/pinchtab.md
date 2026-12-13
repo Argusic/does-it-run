@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pinchtab
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 18.8 to 40.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 42 | 40.8 | 3 | 3 | [run](https://argusic.com/run/e2a5ffd2-8f75-4e46-8385-061d93662b7f) |
-| 2 | pass | 96.67 | 11 | 18.8 | 6 | 5 | [run](https://argusic.com/run/821363ff-acdc-4d6f-89dc-446b65d6124e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 42 | 40.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e2a5ffd2-8f75-4e46-8385-061d93662b7f) |
+| 2 | pass | 96.67 | 11 | 18.8 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/821363ff-acdc-4d6f-89dc-446b65d6124e) |
 
 ## What was observed on a clean machine
 

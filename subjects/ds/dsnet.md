@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dsnet
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.2 to 3.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 3.7 | 3 | 3 | [run](https://argusic.com/run/5102c720-01dc-47bc-9681-ed69fc491c21) |
-| 2 | pass | 90 | 4 | 3.2 | 2 | 1 | [run](https://argusic.com/run/5d26ba8a-fa94-40aa-b8a9-35f9974a083a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 3.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5102c720-01dc-47bc-9681-ed69fc491c21) |
+| 2 | pass | 90 | 4 | 3.2 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5d26ba8a-fa94-40aa-b8a9-35f9974a083a) |
 
 ## What was observed on a clean machine
 

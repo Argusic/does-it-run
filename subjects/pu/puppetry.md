@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/puppetry
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.9 to 21.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 14.9 | 2 | 2 | [run](https://argusic.com/run/b4f8eaa5-b998-4328-81bb-ca75e6a5751d) |
-| 2 | pass | 100 | 4 | 21.1 | 2 | 2 | [run](https://argusic.com/run/d9a8439d-226a-43a2-baec-15fbeafb3a86) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 14.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b4f8eaa5-b998-4328-81bb-ca75e6a5751d) |
+| 2 | pass | 100 | 4 | 21.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d9a8439d-226a-43a2-baec-15fbeafb3a86) |
 
 ## What was observed on a clean machine
 

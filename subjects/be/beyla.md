@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/beyla
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 43.7 to 52.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 52.5 | 0 | 0 | [run](https://argusic.com/run/6e02efbf-261e-4d2b-b19e-8eadd2cc54e0) |
-| 2 | fail | 20 | 42 | 43.7 | 5 | 5 | [run](https://argusic.com/run/1c2ab596-ecaa-42c1-8b48-51be136da71f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 52.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6e02efbf-261e-4d2b-b19e-8eadd2cc54e0) |
+| 2 | fail | 20 | 42 | 43.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1c2ab596-ecaa-42c1-8b48-51be136da71f) |
 
 ## What was observed on a clean machine
 

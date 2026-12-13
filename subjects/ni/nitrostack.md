@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nitrostack
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 53.1 to 75.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 53.1 | 0 | 0 | [run](https://argusic.com/run/c47e198e-2966-4c0b-a4fb-f402028beec7) |
-| 2 | pass | 100 | 1 | 75.1 | 2 | 2 | [run](https://argusic.com/run/3b14b158-7f07-4592-a146-77ba0a38959c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 53.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c47e198e-2966-4c0b-a4fb-f402028beec7) |
+| 2 | pass | 100 | 1 | 75.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3b14b158-7f07-4592-a146-77ba0a38959c) |
 
 ## What was observed on a clean machine
 

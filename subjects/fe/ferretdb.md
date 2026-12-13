@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ferretdb
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 9.8 to 11.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 3.2 | 9.8 | 5 | 5 | [run](https://argusic.com/run/fd33bd1a-04d0-4cb8-9133-2e1f0a0e2d4a) |
-| 2 | fail | 80 | 9 | 11.1 | 5 | 5 | [run](https://argusic.com/run/81d9f3a3-1fef-47c6-a770-ab76a443c35e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 3.2 | 9.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/fd33bd1a-04d0-4cb8-9133-2e1f0a0e2d4a) |
+| 2 | fail | 80 | 9 | 11.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/81d9f3a3-1fef-47c6-a770-ab76a443c35e) |
 
 ## What was observed on a clean machine
 

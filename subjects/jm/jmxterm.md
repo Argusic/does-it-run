@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jmxterm
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.1 to 3.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 2.1 | 1 | 1 | [run](https://argusic.com/run/c99773a3-b0e1-45a3-b0a3-de82d2a0d200) |
-| 2 | pass | 100 | 2 | 3.3 | 0 | 0 | [run](https://argusic.com/run/b1c9548d-ca1b-4c03-b052-35c5bd47a23c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c99773a3-b0e1-45a3-b0a3-de82d2a0d200) |
+| 2 | pass | 100 | 2 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b1c9548d-ca1b-4c03-b052-35c5bd47a23c) |
 
 ## What was observed on a clean machine
 

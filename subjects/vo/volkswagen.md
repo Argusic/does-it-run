@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/volkswagen
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.5 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.12 | 13.6 | 2 | 2 | [run](https://argusic.com/run/4fb70f30-e0da-40c5-a020-de20d509ae5e) |
-| 2 | pass | 100 | 0.13 | 2.5 | 5 | 5 | [run](https://argusic.com/run/f2737f78-e7e6-470f-99dc-9e84beab55d0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.12 | 13.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4fb70f30-e0da-40c5-a020-de20d509ae5e) |
+| 2 | pass | 100 | 0.13 | 2.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f2737f78-e7e6-470f-99dc-9e84beab55d0) |
 
 ## What was observed on a clean machine
 

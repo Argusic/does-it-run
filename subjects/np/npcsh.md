@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/npcsh
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 16.6 to 17.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 16.6 | 3 | 3 | [run](https://argusic.com/run/7fcbb7e4-dd98-4757-a745-29e31de0cf75) |
-| 2 | pass | 100 | 16 | 17.4 | 4 | 4 | [run](https://argusic.com/run/6054c8b8-deb1-4e38-a0cc-bcf5235f4ac9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 16.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7fcbb7e4-dd98-4757-a745-29e31de0cf75) |
+| 2 | pass | 100 | 16 | 17.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6054c8b8-deb1-4e38-a0cc-bcf5235f4ac9) |
 
 ## What was observed on a clean machine
 

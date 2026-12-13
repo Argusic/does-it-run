@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/evernote-backup
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 0.8 to 2.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.1 | 2.1 | 2 | 2 | [run](https://argusic.com/run/5b852b69-5945-48e7-b508-dc03b955bd6d) |
-| 2 | pass with mocks | 92 | 2.2 | 0.8 | 0 | 0 | [run](https://argusic.com/run/5c867c2f-582c-4269-92bf-e720caa14ee7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.1 | 2.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5b852b69-5945-48e7-b508-dc03b955bd6d) |
+| 2 | pass with mocks | 92 | 2.2 | 0.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5c867c2f-582c-4269-92bf-e720caa14ee7) |
 
 ## What was observed on a clean machine
 

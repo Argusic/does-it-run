@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/textbee
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 23.6 to 24.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 24.1 | 5 | 5 | [run](https://argusic.com/run/a18a6ffc-560b-417a-808a-3bd8db876bf2) |
-| 2 | pass | 100 | 20 | 23.6 | 4 | 4 | [run](https://argusic.com/run/b7473d9c-43e2-479b-b4a5-3754e3d68ed0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 24.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a18a6ffc-560b-417a-808a-3bd8db876bf2) |
+| 2 | pass | 100 | 20 | 23.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b7473d9c-43e2-479b-b4a5-3754e3d68ed0) |
 
 ## What was observed on a clean machine
 

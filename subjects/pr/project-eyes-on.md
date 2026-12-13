@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/project-eyes-on
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 2.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 1.8 | 0 | 0 | [run](https://argusic.com/run/e76ae20a-b3cd-420d-91c2-7d6f94ae22e1) |
-| 2 | pass | 100 | 0.1 | 2.4 | 0 | 0 | [run](https://argusic.com/run/46db334d-616b-4f90-b782-d9e6149df604) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e76ae20a-b3cd-420d-91c2-7d6f94ae22e1) |
+| 2 | pass | 100 | 0.1 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/46db334d-616b-4f90-b782-d9e6149df604) |
 
 ## What was observed on a clean machine
 

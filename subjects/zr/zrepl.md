@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zrepl
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 9.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 9.6 | 0 | 0 | [run](https://argusic.com/run/16ed1f45-6c46-4539-a7fc-30d5ebed3095) |
-| 2 | pass | 100 | 6 | 4.6 | 1 | 1 | [run](https://argusic.com/run/1fae6239-a3e5-4211-b002-262dae33389e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 9.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/16ed1f45-6c46-4539-a7fc-30d5ebed3095) |
+| 2 | pass | 100 | 6 | 4.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1fae6239-a3e5-4211-b002-262dae33389e) |
 
 ## What was observed on a clean machine
 

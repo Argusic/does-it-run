@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sway
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 26.5 to 45.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 26.5 | 0 | 0 | [run](https://argusic.com/run/716b6dca-5c7f-411b-bc73-d7d8e273a0b0) |
-| 2 | pass | 100 | 10 | 45.1 | 1 | 1 | [run](https://argusic.com/run/4db2c50e-4ac7-46b7-b8a0-d0a1f1ab0a02) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 26.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/716b6dca-5c7f-411b-bc73-d7d8e273a0b0) |
+| 2 | pass | 100 | 10 | 45.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4db2c50e-4ac7-46b7-b8a0-d0a1f1ab0a02) |
 
 ## What was observed on a clean machine
 

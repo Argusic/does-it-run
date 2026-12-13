@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/panel-graphic-walker
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.2 to 9.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 9.8 | 4 | 4 | [run](https://argusic.com/run/0343f600-73f6-4a7c-ab51-2c923e52110b) |
-| 2 | pass | 100 | 18 | 9.2 | 5 | 5 | [run](https://argusic.com/run/dc76da3d-eb6a-4f52-aa6d-c048060d1b09) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 9.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0343f600-73f6-4a7c-ab51-2c923e52110b) |
+| 2 | pass | 100 | 18 | 9.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dc76da3d-eb6a-4f52-aa6d-c048060d1b09) |
 
 ## What was observed on a clean machine
 

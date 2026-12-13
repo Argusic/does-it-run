@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aspeak
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.4 to 9.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4.2 | 9.5 | 2 | 2 | [run](https://argusic.com/run/c9d9586c-1563-4dbc-a6e3-d63421975f83) |
-| 2 | pass with mocks | 92 | 3 | 6.4 | 1 | 1 | [run](https://argusic.com/run/370c0723-6438-4619-95fb-99f11a94e882) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4.2 | 9.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c9d9586c-1563-4dbc-a6e3-d63421975f83) |
+| 2 | pass with mocks | 92 | 3 | 6.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/370c0723-6438-4619-95fb-99f11a94e882) |
 
 ## What was observed on a clean machine
 

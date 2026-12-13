@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/runjam
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 9.1 to 16 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 16 | 3 | 3 | [run](https://argusic.com/run/5904b4b7-dc72-42de-9439-5f976ed2bb58) |
-| 2 | fail | 70 | 8 | 9.1 | 2 | 1 | [run](https://argusic.com/run/b1dbe870-b512-477f-aa52-0650d578cb65) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 16 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5904b4b7-dc72-42de-9439-5f976ed2bb58) |
+| 2 | fail | 70 | 8 | 9.1 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b1dbe870-b512-477f-aa52-0650d578cb65) |
 
 ## What was observed on a clean machine
 

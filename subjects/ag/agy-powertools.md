@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agy-powertools
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.9 to 14.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.9 | 1 | 1 | [run](https://argusic.com/run/c7547095-1c94-4a77-972d-68b17449444a) |
-| 2 | pass with mocks | 92 | 15 | 14.9 | 2 | 2 | [run](https://argusic.com/run/9a378684-d7b4-4367-a2ab-910a1a1583f5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c7547095-1c94-4a77-972d-68b17449444a) |
+| 2 | pass with mocks | 92 | 15 | 14.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9a378684-d7b4-4367-a2ab-910a1a1583f5) |
 
 ## What was observed on a clean machine
 

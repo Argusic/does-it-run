@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/octopus-si-os
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 26.9 to 35.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 78.67 | 15 | 26.9 | 3 | 1 | [run](https://argusic.com/run/ec2f5a4f-0aaf-4471-b49e-12d874fe7552) |
-| 2 | pass with mocks | 92 | 45 | 35.7 | 6 | 6 | [run](https://argusic.com/run/6546fc3f-f4fd-4cac-9297-c4fd37ce3268) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 78.67 | 15 | 26.9 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ec2f5a4f-0aaf-4471-b49e-12d874fe7552) |
+| 2 | pass with mocks | 92 | 45 | 35.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/6546fc3f-f4fd-4cac-9297-c4fd37ce3268) |
 
 ## What was observed on a clean machine
 

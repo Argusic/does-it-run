@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/memory-os
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.1 to 35.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 8.1 | 3 | 3 | [run](https://argusic.com/run/9a5c4a80-c986-4aad-b49e-02a5af7bf280) |
-| 2 | pass with mocks | 92 | 3 | 35.2 | 5 | 5 | [run](https://argusic.com/run/8cdf3bee-d3a6-43c2-97f9-a021776fc758) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 8.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9a5c4a80-c986-4aad-b49e-02a5af7bf280) |
+| 2 | pass with mocks | 92 | 3 | 35.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/8cdf3bee-d3a6-43c2-97f9-a021776fc758) |
 
 ## What was observed on a clean machine
 

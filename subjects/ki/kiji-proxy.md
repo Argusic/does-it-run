@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kiji-proxy
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11.8 to 27.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 27.3 | 9 | 9 | [run](https://argusic.com/run/f1dc16a5-6bcb-4001-9e08-cb302d547777) |
-| 2 | pass with mocks | 92 | 10 | 11.8 | 7 | 7 | [run](https://argusic.com/run/20a16c0d-e8cd-4cfe-852f-bdf4795aad07) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 27.3 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/f1dc16a5-6bcb-4001-9e08-cb302d547777) |
+| 2 | pass with mocks | 92 | 10 | 11.8 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/20a16c0d-e8cd-4cfe-852f-bdf4795aad07) |
 
 ## What was observed on a clean machine
 

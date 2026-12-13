@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/doriax
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 29.6 to 32.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 29.6 | 0 | 0 | [run](https://argusic.com/run/42bb1b72-cc26-4a54-bc79-5dc605e5db41) |
-| 2 | pass | 100 | 32 | 32.6 | 6 | 6 | [run](https://argusic.com/run/b5ed1534-94f8-4aee-8898-f1a8884afb4c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 29.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/42bb1b72-cc26-4a54-bc79-5dc605e5db41) |
+| 2 | pass | 100 | 32 | 32.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/b5ed1534-94f8-4aee-8898-f1a8884afb4c) |
 
 ## What was observed on a clean machine
 

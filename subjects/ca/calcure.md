@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/calcure
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.8 to 5.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 4.8 | 1 | 1 | [run](https://argusic.com/run/ef41bcd4-d160-4fbf-8361-aaa00e08e2aa) |
-| 2 | pass | 100 | 1 | 5.5 | 0 | 0 | [run](https://argusic.com/run/d15f01f0-fa25-48d4-89dc-0d95a5cb26a8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 4.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ef41bcd4-d160-4fbf-8361-aaa00e08e2aa) |
+| 2 | pass | 100 | 1 | 5.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d15f01f0-fa25-48d4-89dc-0d95a5cb26a8) |
 
 ## What was observed on a clean machine
 

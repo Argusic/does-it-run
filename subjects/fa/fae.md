@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fae
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 22.3 to 59 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 97.14 | 92 | 59 | 7 | 6 | [run](https://argusic.com/run/17028dd7-740f-4802-9064-91e536741c86) |
-| 2 | fail | 20 | n/a | 22.3 | 0 | 0 | [run](https://argusic.com/run/a494a961-def2-4f70-b2bc-c020009e9687) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 97.14 | 92 | 59 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/17028dd7-740f-4802-9064-91e536741c86) |
+| 2 | fail | 20 | n/a | 22.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a494a961-def2-4f70-b2bc-c020009e9687) |
 
 ## What was observed on a clean machine
 

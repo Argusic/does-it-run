@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/franz
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 3.9 to 9.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 3.9 | 1 | 1 | [run](https://argusic.com/run/34aeffb5-9276-46c3-b617-a3be1c79042c) |
-| 2 | pass | 100 | 1.5 | 7.5 | 3 | 3 | [run](https://argusic.com/run/cff46fcc-b183-4cbd-a223-76b71cfc9e68) |
-| 3 | pass | 100 | 8 | 9.6 | 3 | 3 | [run](https://argusic.com/run/98db214f-b54b-43e4-856a-b34fe055ae07) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 3.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/34aeffb5-9276-46c3-b617-a3be1c79042c) |
+| 2 | pass | 100 | 1.5 | 7.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cff46fcc-b183-4cbd-a223-76b71cfc9e68) |
+| 3 | pass | 100 | 8 | 9.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/98db214f-b54b-43e4-856a-b34fe055ae07) |
 
 ## What was observed on a clean machine
 

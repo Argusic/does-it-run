@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tensorfold
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 29.5 to 29.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 29.5 | 1 | 1 | [run](https://argusic.com/run/f83952ce-b690-4e7b-9f39-6b0d9c3e6b5e) |
-| 2 | pass with mocks | 92 | 1.5 | 29.5 | 3 | 3 | [run](https://argusic.com/run/36f49f73-6773-47aa-a7ca-1de4309d8df3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 29.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f83952ce-b690-4e7b-9f39-6b0d9c3e6b5e) |
+| 2 | pass with mocks | 92 | 1.5 | 29.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/36f49f73-6773-47aa-a7ca-1de4309d8df3) |
 
 ## What was observed on a clean machine
 

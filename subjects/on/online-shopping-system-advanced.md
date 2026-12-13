@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/online-shopping-system-adva
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 21.5 to 44.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 22 | 44.5 | 4 | 4 | [run](https://argusic.com/run/e9fe88cc-e288-45c0-ac43-151e546c234b) |
-| 2 | pass | 100 | 21 | 21.5 | 6 | 6 | [run](https://argusic.com/run/71207686-6706-48d7-9ee2-cd13796a6a00) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 22 | 44.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e9fe88cc-e288-45c0-ac43-151e546c234b) |
+| 2 | pass | 100 | 21 | 21.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/71207686-6706-48d7-9ee2-cd13796a6a00) |
 
 ## What was observed on a clean machine
 

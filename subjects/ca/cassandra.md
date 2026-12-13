@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cassandra
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 10.6 | 2 | 2 | [run](https://argusic.com/run/dcbd140d-284f-4627-a9e6-b5dfd2be990e) |
-| 2 | pass | 100 | 12 | 10 | 3 | 3 | [run](https://argusic.com/run/97db6a0c-b8b6-459a-8543-86cdd314359f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 10.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dcbd140d-284f-4627-a9e6-b5dfd2be990e) |
+| 2 | pass | 100 | 12 | 10 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/97db6a0c-b8b6-459a-8543-86cdd314359f) |
 
 ## What was observed on a clean machine
 

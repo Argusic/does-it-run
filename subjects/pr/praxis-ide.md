@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/praxis-ide
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 8.1 to 24.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 24.7 | 0 | 0 | [run](https://argusic.com/run/48e3e95c-f0e6-4ad8-a0de-23cde4c45668) |
-| 2 | pass | 100 | 4 | 8.1 | 1 | 1 | [run](https://argusic.com/run/22245244-8ade-4717-8b53-e8011d6c95bc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 24.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/48e3e95c-f0e6-4ad8-a0de-23cde4c45668) |
+| 2 | pass | 100 | 4 | 8.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/22245244-8ade-4717-8b53-e8011d6c95bc) |
 
 ## What was observed on a clean machine
 

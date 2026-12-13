@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/better-curl-saul
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.5 to 7.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 11 | 5.5 | 3 | 3 | [run](https://argusic.com/run/ef7f7f34-af36-42f1-a963-c0ddb8938c11) |
-| 2 | pass | 100 | 3 | 7.1 | 2 | 2 | [run](https://argusic.com/run/9ba3594e-7ed1-40d5-8224-b61b28b4e1f0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 11 | 5.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ef7f7f34-af36-42f1-a963-c0ddb8938c11) |
+| 2 | pass | 100 | 3 | 7.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9ba3594e-7ed1-40d5-8224-b61b28b4e1f0) |
 
 ## What was observed on a clean machine
 

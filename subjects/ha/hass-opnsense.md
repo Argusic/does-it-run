@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hass-opnsense
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 1.9 to 2.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.5 | 2.8 | 1 | 1 | [run](https://argusic.com/run/fd708797-5cb5-4da8-92a7-5bd28ac23ef9) |
-| 2 | fail | 80 | 2.5 | 1.9 | 0 | 0 | [run](https://argusic.com/run/543c3213-7605-4e95-a530-da73d9f78c5d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.5 | 2.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fd708797-5cb5-4da8-92a7-5bd28ac23ef9) |
+| 2 | fail | 80 | 2.5 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/543c3213-7605-4e95-a530-da73d9f78c5d) |
 
 ## What was observed on a clean machine
 

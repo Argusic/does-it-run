@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/omarchy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 64.4 to 73.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 89.33 | 0 | 73.8 | 15 | 7 | [run](https://argusic.com/run/6fa724c2-dba9-4618-aebe-51c0b4184ecd) |
-| 2 | pass | 86.67 | 62 | 64.4 | 6 | 2 | [run](https://argusic.com/run/abefe539-fc3b-4607-bb16-72df1e719628) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 89.33 | 0 | 73.8 | 15 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/6fa724c2-dba9-4618-aebe-51c0b4184ecd) |
+| 2 | pass | 86.67 | 62 | 64.4 | 6 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/abefe539-fc3b-4607-bb16-72df1e719628) |
 
 ## What was observed on a clean machine
 

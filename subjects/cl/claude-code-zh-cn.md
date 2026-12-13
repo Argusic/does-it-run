@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-code-zh-cn
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 10.5 to 17.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.7 | 17.8 | 1 | 1 | [run](https://argusic.com/run/99b7c274-f247-4c3c-94d5-6a566259c9f2) |
-| 2 | pass | 100 | 0.5 | 10.5 | 2 | 2 | [run](https://argusic.com/run/169a847d-4541-47c3-99e1-175e42ac4f65) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.7 | 17.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/99b7c274-f247-4c3c-94d5-6a566259c9f2) |
+| 2 | pass | 100 | 0.5 | 10.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/169a847d-4541-47c3-99e1-175e42ac4f65) |
 
 ## What was observed on a clean machine
 

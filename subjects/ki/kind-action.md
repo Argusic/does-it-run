@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kind-action
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 1.5 to 19.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 18 | 19.1 | 1 | 1 | [run](https://argusic.com/run/a4a7eb12-601a-43be-bcd7-f275c1eccfe7) |
-| 2 | pass with mocks | 72 | 2 | 1.5 | 2 | 0 | [run](https://argusic.com/run/78a4cb39-a074-43ab-9641-564782eb9003) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 18 | 19.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a4a7eb12-601a-43be-bcd7-f275c1eccfe7) |
+| 2 | pass with mocks | 72 | 2 | 1.5 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/78a4cb39-a074-43ab-9641-564782eb9003) |
 
 ## What was observed on a clean machine
 

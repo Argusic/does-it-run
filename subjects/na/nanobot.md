@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nanobot
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 28.4 to 29.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.2 | 28.4 | 0 | 0 | [run](https://argusic.com/run/b105bfe9-e105-42cc-9199-f174872c5c39) |
-| 2 | pass with mocks | 92 | 25 | 29.3 | 5 | 5 | [run](https://argusic.com/run/214406aa-0fb8-445b-bcb7-2b88443858ec) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.2 | 28.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b105bfe9-e105-42cc-9199-f174872c5c39) |
+| 2 | pass with mocks | 92 | 25 | 29.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/214406aa-0fb8-445b-bcb7-2b88443858ec) |
 
 ## What was observed on a clean machine
 

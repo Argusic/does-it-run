@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/humanize-text
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.1 to 10.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.5 | 10.3 | 2 | 2 | [run](https://argusic.com/run/a2f775de-44c1-414c-aca4-e8cea783ac80) |
-| 2 | pass with mocks | 92 | 1 | 7.1 | 3 | 3 | [run](https://argusic.com/run/f2f06ec9-fcd5-4126-8d00-619a09fd0582) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.5 | 10.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a2f775de-44c1-414c-aca4-e8cea783ac80) |
+| 2 | pass with mocks | 92 | 1 | 7.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f2f06ec9-fcd5-4126-8d00-619a09fd0582) |
 
 ## What was observed on a clean machine
 

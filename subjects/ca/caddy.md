@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/caddy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 3.4 to 6.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 3.4 | 3 | 3 | [run](https://argusic.com/run/55426dbf-e406-486f-9036-4f276414fb6c) |
-| 1 | pass | 100 | 2.5 | 5.2 | 0 | 0 | [run](https://argusic.com/run/0f759c53-53d3-4cfd-af58-695e7898ca29) |
-| 2 | pass | 90 | 6 | 6.3 | 2 | 1 | [run](https://argusic.com/run/fc2f1286-8852-4973-b490-e2920e351609) |
-| 3 | pass | 100 | 5 | 6.1 | 1 | 1 | [run](https://argusic.com/run/fee45826-7b6f-44de-bdac-c4b28ddede11) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 3.4 | 3 | 3 | calibration | not yet reviewed | [run](https://argusic.com/run/55426dbf-e406-486f-9036-4f276414fb6c) |
+| 1 | pass | 100 | 2.5 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0f759c53-53d3-4cfd-af58-695e7898ca29) |
+| 2 | pass | 90 | 6 | 6.3 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fc2f1286-8852-4973-b490-e2920e351609) |
+| 3 | pass | 100 | 5 | 6.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fee45826-7b6f-44de-bdac-c4b28ddede11) |
 
 ## What was observed on a clean machine
 

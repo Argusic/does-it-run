@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/espconnect
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.2 to 3.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 3.2 | 1 | 1 | [run](https://argusic.com/run/03ecb7e1-feec-498f-bc7d-7824db9f6a24) |
-| 2 | pass | 100 | 0.3 | 3.4 | 0 | 0 | [run](https://argusic.com/run/7b487827-cfdb-48a6-98d7-c9da7b345e0c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 22 | 3.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/03ecb7e1-feec-498f-bc7d-7824db9f6a24) |
+| 2 | pass | 100 | 0.3 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7b487827-cfdb-48a6-98d7-c9da7b345e0c) |
 
 ## What was observed on a clean machine
 

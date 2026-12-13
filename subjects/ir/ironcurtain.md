@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ironcurtain
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 16.7 to 24.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 16 | 16.7 | 4 | 2 | [run](https://argusic.com/run/a195b3aa-5cb9-4aa6-9bb4-0405cd4328ff) |
-| 2 | pass with mocks | 82 | 25 | 24.4 | 4 | 2 | [run](https://argusic.com/run/b19f370e-ab3b-45db-af05-5b1632a6612b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 16 | 16.7 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a195b3aa-5cb9-4aa6-9bb4-0405cd4328ff) |
+| 2 | pass with mocks | 82 | 25 | 24.4 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b19f370e-ab3b-45db-af05-5b1632a6612b) |
 
 ## What was observed on a clean machine
 

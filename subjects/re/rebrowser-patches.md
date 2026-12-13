@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rebrowser-patches
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2.4 to 8.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 2.4 | 0 | 0 | [run](https://argusic.com/run/b4edb4bb-c054-4cab-88f1-2a08152d9bc2) |
-| 2 | pass | 100 | 8 | 8.4 | 3 | 3 | [run](https://argusic.com/run/88b79a01-3d55-4784-843b-13381b0b2273) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b4edb4bb-c054-4cab-88f1-2a08152d9bc2) |
+| 2 | pass | 100 | 8 | 8.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/88b79a01-3d55-4784-843b-13381b0b2273) |
 
 ## What was observed on a clean machine
 

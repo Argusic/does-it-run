@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lux
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11 to 11.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.7 | 11.4 | 3 | 3 | [run](https://argusic.com/run/f43ee46c-5b24-4616-892f-fe00ef19f08b) |
-| 2 | pass | 100 | 4.5 | 11 | 2 | 2 | [run](https://argusic.com/run/122e0b1a-50cf-4ce2-8099-a6c16f77bf0c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.7 | 11.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f43ee46c-5b24-4616-892f-fe00ef19f08b) |
+| 2 | pass | 100 | 4.5 | 11 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/122e0b1a-50cf-4ce2-8099-a6c16f77bf0c) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deeptide
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 5.5 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 10 | 3 | 3 | [run](https://argusic.com/run/c72d1cd2-1b8a-465e-92b3-77cd93731cf4) |
-| 2 | fail | 80 | 5 | 5.5 | 2 | 2 | [run](https://argusic.com/run/cece692d-bdde-4eff-8ab1-604d835d2c9f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10 | 10 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c72d1cd2-1b8a-465e-92b3-77cd93731cf4) |
+| 2 | fail | 80 | 5 | 5.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cece692d-bdde-4eff-8ab1-604d835d2c9f) |
 
 ## What was observed on a clean machine
 

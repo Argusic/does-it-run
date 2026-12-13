@@ -2,7 +2,7 @@
 
 **Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/HeyOkay/HaloBattery, licensed MIT, written in Python.
+Project: https://github.com/HeyOkay/HaloBattery, licensed GPL-3.0, written in C#.
 
 Evidence and recordings: https://argusic.com/subject/halobattery
 
@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/halobattery
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6 to 18.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 18.9 | 3 | 3 | [run](https://argusic.com/run/960c9a43-4fc7-4a51-92a5-19543cf5a93c) |
-| 2 | pass with mocks | 92 | 6 | 6 | 2 | 2 | [run](https://argusic.com/run/b8d9b8a9-b0e9-4680-9b4a-4c921c261af6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 18.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/960c9a43-4fc7-4a51-92a5-19543cf5a93c) |
+| 2 | pass with mocks | 92 | 6 | 6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b8d9b8a9-b0e9-4680-9b4a-4c921c261af6) |
 
 ## What was observed on a clean machine
 

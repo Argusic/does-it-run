@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gluesql
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.8 to 19.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.1 | 10.8 | 1 | 1 | [run](https://argusic.com/run/af6c2cdb-47d9-4f6d-b15b-f8eeb2a9f6bf) |
-| 2 | pass | 100 | 2.1 | 19.1 | 1 | 1 | [run](https://argusic.com/run/530cd7e8-aa6b-4fb8-99d4-97a8db0f0826) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.1 | 10.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/af6c2cdb-47d9-4f6d-b15b-f8eeb2a9f6bf) |
+| 2 | pass | 100 | 2.1 | 19.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/530cd7e8-aa6b-4fb8-99d4-97a8db0f0826) |
 
 ## What was observed on a clean machine
 

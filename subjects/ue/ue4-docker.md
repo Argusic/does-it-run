@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ue4-docker
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.9 to 15.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 6.9 | 2 | 2 | [run](https://argusic.com/run/2dafa866-91ca-47ba-a795-affb598472d2) |
-| 2 | pass with mocks | 92 | 0.13 | 15.5 | 4 | 4 | [run](https://argusic.com/run/c70155df-32fe-45e8-a320-5829ea9a555f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 6.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2dafa866-91ca-47ba-a795-affb598472d2) |
+| 2 | pass with mocks | 92 | 0.13 | 15.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c70155df-32fe-45e8-a320-5829ea9a555f) |
 
 ## What was observed on a clean machine
 

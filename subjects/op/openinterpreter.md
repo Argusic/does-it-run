@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/openinterpreter
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 42 to 71.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/44792fd6-2652-4b44-bfd5-8ad0863b7b4e) |
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/03fc97ab-0379-4c76-8c50-4c6138ea12ab) |
-| 1 | pass with mocks | 92 | 49 | 71.1 | 8 | 8 | [run](https://argusic.com/run/ba66ed13-3fe9-45fd-bb7c-c09300490b54) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/44792fd6-2652-4b44-bfd5-8ad0863b7b4e) |
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/03fc97ab-0379-4c76-8c50-4c6138ea12ab) |
+| 1 | pass with mocks | 92 | 49 | 71.1 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/ba66ed13-3fe9-45fd-bb7c-c09300490b54) |
 
 ## What was observed on a clean machine
 

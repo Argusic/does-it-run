@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/osmtogeojson
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 0.9 to 1.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 1.1 | 0 | 0 | [run](https://argusic.com/run/7c0ef4d6-7d84-41f8-9a44-30ea1c2d2e92) |
-| 2 | pass | 100 | 0.15 | 0.9 | 0 | 0 | [run](https://argusic.com/run/efb3b50d-2c82-4941-a4e9-6ef42e47f5a1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7c0ef4d6-7d84-41f8-9a44-30ea1c2d2e92) |
+| 2 | pass | 100 | 0.15 | 0.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/efb3b50d-2c82-4941-a4e9-6ef42e47f5a1) |
 
 ## What was observed on a clean machine
 

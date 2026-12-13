@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/devo
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 39 to 68.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 67 | 68.7 | 1 | 1 | [run](https://argusic.com/run/7343821a-a611-46cd-a30e-05bd2b28498c) |
-| 2 | fail | 20 | n/a | 39 | 0 | 0 | [run](https://argusic.com/run/f9237f91-e5b4-41a0-a7cf-620cfe121e5c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 67 | 68.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7343821a-a611-46cd-a30e-05bd2b28498c) |
+| 2 | fail | 20 | n/a | 39 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f9237f91-e5b4-41a0-a7cf-620cfe121e5c) |
 
 ## What was observed on a clean machine
 

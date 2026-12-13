@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/majordomo
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 15 to 42.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 13 | 15 | 5 | 5 | [run](https://argusic.com/run/ec48a65a-773c-4b12-b7af-5d8ae4a21f90) |
-| 2 | pass | 100 | 41 | 42.5 | 6 | 6 | [run](https://argusic.com/run/03537d7f-bf03-41c2-85ee-d5592d319c72) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 13 | 15 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ec48a65a-773c-4b12-b7af-5d8ae4a21f90) |
+| 2 | pass | 100 | 41 | 42.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/03537d7f-bf03-41c2-85ee-d5592d319c72) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/quickwit
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 35.9 to 77.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 35.9 | 6 | 6 | [run](https://argusic.com/run/e221a32c-34d0-4ff8-bd2d-e4396d0402a6) |
-| 2 | fail | 20 | n/a | 77.1 | 0 | 0 | [run](https://argusic.com/run/cf266882-2b96-4475-945f-ccff1990eb28) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 35.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e221a32c-34d0-4ff8-bd2d-e4396d0402a6) |
+| 2 | fail | 20 | n/a | 77.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cf266882-2b96-4475-945f-ccff1990eb28) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/yao-meta-skill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 20.6 to 43.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 20.6 | 4 | 4 | [run](https://argusic.com/run/4f0dc180-56b2-4088-8b27-ad05eb54baeb) |
-| 2 | pass | 100 | 0.04 | 43.1 | 11 | 11 | [run](https://argusic.com/run/29095b3d-3f9c-429f-80cf-05c23f3dc891) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 20.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4f0dc180-56b2-4088-8b27-ad05eb54baeb) |
+| 2 | pass | 100 | 0.04 | 43.1 | 11 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/29095b3d-3f9c-429f-80cf-05c23f3dc891) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pstack
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 5.9 to 13.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.4 | 5.9 | 4 | 4 | [run](https://argusic.com/run/84574fa7-9e60-4b16-86c3-394a9c2becfc) |
-| 2 | pass with mocks | 85.33 | 0.5 | 13.7 | 3 | 2 | [run](https://argusic.com/run/de2b805b-ce24-4682-8652-075f69996e83) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.4 | 5.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/84574fa7-9e60-4b16-86c3-394a9c2becfc) |
+| 2 | pass with mocks | 85.33 | 0.5 | 13.7 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/de2b805b-ce24-4682-8652-075f69996e83) |
 
 ## What was observed on a clean machine
 

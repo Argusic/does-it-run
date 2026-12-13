@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/figma-context-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 3.1 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass with mocks | 92 | 2 | 8.1 | 1 | 1 | [run](https://argusic.com/run/0ff0d6af-221e-448e-8edc-98f4e9881620) |
-| 2 | pass | 100 | 6.2 | 3.6 | 3 | 3 | [run](https://argusic.com/run/ed1434ac-4774-4eee-bd83-e900c0b26988) |
-| 3 | pass with mocks | 92 | 3 | 3.1 | 4 | 4 | [run](https://argusic.com/run/f74c7c08-995a-488b-847a-4c505202f9c0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass with mocks | 92 | 2 | 8.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0ff0d6af-221e-448e-8edc-98f4e9881620) |
+| 2 | pass | 100 | 6.2 | 3.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ed1434ac-4774-4eee-bd83-e900c0b26988) |
+| 3 | pass with mocks | 92 | 3 | 3.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f74c7c08-995a-488b-847a-4c505202f9c0) |
 
 ## What was observed on a clean machine
 

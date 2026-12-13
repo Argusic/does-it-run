@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/algoliasearch-client-go
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 4.1 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.1 | 4.1 | 3 | 3 | [run](https://argusic.com/run/81a2ae52-49b0-4274-a8dd-7636c9f701a8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.1 | 4.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/81a2ae52-49b0-4274-a8dd-7636c9f701a8) |
 
 ## What was observed on a clean machine
 

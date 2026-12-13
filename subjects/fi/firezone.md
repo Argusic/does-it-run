@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/firezone
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 9.1 to 20 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 20 | 20 | 6 | 6 | [run](https://argusic.com/run/234ec0a8-8ade-47c0-b882-065ea5276ff8) |
-| 2 | pass | 80 | 2 | 9.1 | 1 | 0 | [run](https://argusic.com/run/3afff426-e3df-44d2-87d2-b9cedb4ebf90) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 20 | 20 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/234ec0a8-8ade-47c0-b882-065ea5276ff8) |
+| 2 | pass | 80 | 2 | 9.1 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3afff426-e3df-44d2-87d2-b9cedb4ebf90) |
 
 ## What was observed on a clean machine
 

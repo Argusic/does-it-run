@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hive
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 20.4 to 21.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 0.3 | 20.4 | 2 | 1 | [run](https://argusic.com/run/3ac0b964-30ea-408d-9fce-b293f12f10d2) |
-| 2 | pass | 97.5 | 17 | 21.1 | 8 | 7 | [run](https://argusic.com/run/a5cf63d5-5f27-49f5-8124-88cb51b48998) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 0.3 | 20.4 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3ac0b964-30ea-408d-9fce-b293f12f10d2) |
+| 2 | pass | 97.5 | 17 | 21.1 | 8 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/a5cf63d5-5f27-49f5-8124-88cb51b48998) |
 
 ## What was observed on a clean machine
 

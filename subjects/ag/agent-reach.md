@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/agent-reach
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 2.4 to 7.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.63 | 7.5 | 0 | 0 | [run](https://argusic.com/run/cd70c5bd-065a-4631-8816-747f82f301ef) |
-| 2 | pass | 100 | 0.25 | 2.5 | 0 | 0 | [run](https://argusic.com/run/d8315dc6-730a-4b62-89a9-3bdb590b3d81) |
-| 3 | pass with mocks | 92 | 0.5 | 2.4 | 0 | 0 | [run](https://argusic.com/run/b4831858-dd14-4125-8084-a743e4186e8d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.63 | 7.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cd70c5bd-065a-4631-8816-747f82f301ef) |
+| 2 | pass | 100 | 0.25 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d8315dc6-730a-4b62-89a9-3bdb590b3d81) |
+| 3 | pass with mocks | 92 | 0.5 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b4831858-dd14-4125-8084-a743e4186e8d) |
 
 ## What was observed on a clean machine
 

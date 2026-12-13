@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pdfcraft
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 37.2 to 66.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 37.2 | 0 | 0 | [run](https://argusic.com/run/10469caf-a431-435a-84e2-f91536a344e1) |
-| 2 | fail | 20 | n/a | 66.5 | 0 | 0 | [run](https://argusic.com/run/b1a1156a-e710-4166-a204-d643ffe001c5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 37.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/10469caf-a431-435a-84e2-f91536a344e1) |
+| 2 | fail | 20 | n/a | 66.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b1a1156a-e710-4166-a204-d643ffe001c5) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/figwright
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.6 to 8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 5.6 | 1 | 1 | [run](https://argusic.com/run/e256a832-8793-472f-9746-00b74ae61b3b) |
-| 2 | pass | 100 | 8 | 8 | 0 | 0 | [run](https://argusic.com/run/cf7460f9-517a-4739-87da-10891ca64573) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 5.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e256a832-8793-472f-9746-00b74ae61b3b) |
+| 2 | pass | 100 | 8 | 8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cf7460f9-517a-4739-87da-10891ca64573) |
 
 ## What was observed on a clean machine
 

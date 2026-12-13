@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lancedb
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 84.4 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/c4adeed5-dc29-4108-a0f6-2edc5f4c94e1) |
-| 2 | pass | 96 | 22 | 84.4 | 5 | 4 | [run](https://argusic.com/run/1320747e-791f-4546-b6a3-8b887832656c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c4adeed5-dc29-4108-a0f6-2edc5f4c94e1) |
+| 2 | pass | 96 | 22 | 84.4 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1320747e-791f-4546-b6a3-8b887832656c) |
 
 ## What was observed on a clean machine
 

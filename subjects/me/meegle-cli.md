@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/meegle-cli
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.9 to 13.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 3.9 | 0 | 0 | [run](https://argusic.com/run/39a66821-6745-46cb-ab32-786cd28aeb61) |
-| 2 | pass with mocks | 92 | 0.8 | 13.4 | 2 | 2 | [run](https://argusic.com/run/61c712b8-b76f-4221-b32c-41c80bbf01d6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 3.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/39a66821-6745-46cb-ab32-786cd28aeb61) |
+| 2 | pass with mocks | 92 | 0.8 | 13.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/61c712b8-b76f-4221-b32c-41c80bbf01d6) |
 
 ## What was observed on a clean machine
 

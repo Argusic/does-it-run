@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/life-distributable
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.1 to 11.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 11.7 | 3 | 3 | [run](https://argusic.com/run/b8af42a6-90b3-404b-bc5e-2311f3af03de) |
-| 2 | pass | 100 | 13 | 7.1 | 1 | 1 | [run](https://argusic.com/run/24b6094a-a0e1-4bd5-ab3e-12bac2035e58) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 11.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b8af42a6-90b3-404b-bc5e-2311f3af03de) |
+| 2 | pass | 100 | 13 | 7.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/24b6094a-a0e1-4bd5-ab3e-12bac2035e58) |
 
 ## What was observed on a clean machine
 

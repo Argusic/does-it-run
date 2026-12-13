@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/reqwest
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 37.1 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/4cb17980-d026-4944-8bb4-ede3e1c54806) |
-| 2 | pass | 100 | 0.7 | 37.1 | 1 | 1 | [run](https://argusic.com/run/35539d6c-13ac-46b9-9c97-a8789a774dc8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4cb17980-d026-4944-8bb4-ede3e1c54806) |
+| 2 | pass | 100 | 0.7 | 37.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/35539d6c-13ac-46b9-9c97-a8789a774dc8) |
 
 ## What was observed on a clean machine
 

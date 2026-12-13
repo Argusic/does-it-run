@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vocello
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 12.3 to 39.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 17 | 12.3 | 5 | 4 | [run](https://argusic.com/run/90fa36c1-be38-4d76-90ad-20269495b75a) |
-| 2 | pass with mocks | 92 | 65 | 39.5 | 3 | 3 | [run](https://argusic.com/run/d9429000-ca56-4473-a072-d4e9a46591db) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 17 | 12.3 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/90fa36c1-be38-4d76-90ad-20269495b75a) |
+| 2 | pass with mocks | 92 | 65 | 39.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d9429000-ca56-4473-a072-d4e9a46591db) |
 
 ## What was observed on a clean machine
 

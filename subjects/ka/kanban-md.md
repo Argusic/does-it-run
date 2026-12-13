@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kanban-md
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.5 to 6.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 6.4 | 2 | 2 | [run](https://argusic.com/run/dffcd2d5-5296-4619-a73d-6ed420c99a4d) |
-| 2 | pass | 100 | 3 | 4.5 | 0 | 0 | [run](https://argusic.com/run/afff64e1-e66c-4bdb-baba-e308a3713328) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 6.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dffcd2d5-5296-4619-a73d-6ed420c99a4d) |
+| 2 | pass | 100 | 3 | 4.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/afff64e1-e66c-4bdb-baba-e308a3713328) |
 
 ## What was observed on a clean machine
 

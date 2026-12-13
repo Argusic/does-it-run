@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/elevenlabs-js
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 19.3 to 95.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 2 | 95.1 | 3 | 3 | [run](https://argusic.com/run/9f356638-4e50-4df3-9c18-ac46e43b1616) |
-| 2 | pass with mocks | 92 | 4 | 19.3 | 5 | 5 | [run](https://argusic.com/run/b9913229-19c4-4cf9-9217-f0b5d6706c5f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 2 | 95.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9f356638-4e50-4df3-9c18-ac46e43b1616) |
+| 2 | pass with mocks | 92 | 4 | 19.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b9913229-19c4-4cf9-9217-f0b5d6706c5f) |
 
 ## What was observed on a clean machine
 

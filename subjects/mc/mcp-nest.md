@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-nest
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3 to 12.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 12.1 | 1 | 1 | [run](https://argusic.com/run/43f12865-1467-4100-90cb-dcefa3833ce4) |
-| 2 | pass | 100 | 1 | 3 | 1 | 1 | [run](https://argusic.com/run/0f7c6a39-be9e-4f6f-a41d-13f63b79e215) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 12.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/43f12865-1467-4100-90cb-dcefa3833ce4) |
+| 2 | pass | 100 | 1 | 3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0f7c6a39-be9e-4f6f-a41d-13f63b79e215) |
 
 ## What was observed on a clean machine
 

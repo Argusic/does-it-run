@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/maptoposter
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 5.9 to 9.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 9.5 | 0 | 0 | [run](https://argusic.com/run/b9cef8dd-3c85-4157-bb8e-df8a77e6cdaa) |
-| 2 | pass | 100 | 2 | 5.9 | 0 | 0 | [run](https://argusic.com/run/24828632-6775-451d-8656-f58d3a1403df) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 9.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b9cef8dd-3c85-4157-bb8e-df8a77e6cdaa) |
+| 2 | pass | 100 | 2 | 5.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/24828632-6775-451d-8656-f58d3a1403df) |
 
 ## What was observed on a clean machine
 

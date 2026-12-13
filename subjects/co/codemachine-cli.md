@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codemachine-cli
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.7 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 70 | 5 | 3.7 | 2 | 1 | [run](https://argusic.com/run/cd949ee4-6a59-40f2-9fdc-3124d8abc317) |
-| 2 | fail | 80 | 3 | 4.8 | 0 | 0 | [run](https://argusic.com/run/c001f0fc-895a-4c2f-bc08-a6819c56922e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 70 | 5 | 3.7 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cd949ee4-6a59-40f2-9fdc-3124d8abc317) |
+| 2 | fail | 80 | 3 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c001f0fc-895a-4c2f-bc08-a6819c56922e) |
 
 ## What was observed on a clean machine
 

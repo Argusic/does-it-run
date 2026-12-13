@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/webai2api
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.6 to 6.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6.25 | 6.7 | 3 | 3 | [run](https://argusic.com/run/93cf51bd-90d2-46d0-afa7-80cdf0227939) |
-| 2 | pass | 100 | 4 | 5.6 | 3 | 3 | [run](https://argusic.com/run/5c956d8f-b8f9-48f6-b7d9-299b7b3a5428) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6.25 | 6.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/93cf51bd-90d2-46d0-afa7-80cdf0227939) |
+| 2 | pass | 100 | 4 | 5.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5c956d8f-b8f9-48f6-b7d9-299b7b3a5428) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/peekaping
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 15.7 to 17.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 17.5 | 0 | 0 | [run](https://argusic.com/run/d531e1d1-f868-4976-b501-92743e350f76) |
-| 2 | pass | 100 | 22 | 15.7 | 6 | 6 | [run](https://argusic.com/run/29b32613-4c7f-41a8-9c03-5067133e16fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 17.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d531e1d1-f868-4976-b501-92743e350f76) |
+| 2 | pass | 100 | 22 | 15.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/29b32613-4c7f-41a8-9c03-5067133e16fe) |
 
 ## What was observed on a clean machine
 

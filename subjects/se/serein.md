@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/serein
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 5.1 to 86.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 97.5 | 40 | 86.6 | 8 | 7 | [run](https://argusic.com/run/f98f2054-41bd-4ec8-9417-865338e11448) |
-| 2 | fail | 20 | n/a | 5.1 | 0 | 0 | [run](https://argusic.com/run/df4eb5ca-8c32-4535-a3e0-8bf9efde0d59) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 97.5 | 40 | 86.6 | 8 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/f98f2054-41bd-4ec8-9417-865338e11448) |
+| 2 | fail | 20 | n/a | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/df4eb5ca-8c32-4535-a3e0-8bf9efde0d59) |
 
 ## What was observed on a clean machine
 

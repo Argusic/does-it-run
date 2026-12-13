@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/domain-locker
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.7 to 15.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 15.3 | 3 | 3 | [run](https://argusic.com/run/3cf70fa2-e81e-452c-a98f-14a927cc03eb) |
-| 2 | pass | 100 | 5.5 | 8.7 | 1 | 1 | [run](https://argusic.com/run/66ebc4b8-9c58-4da9-90d1-84cb0f288ad2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 15.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3cf70fa2-e81e-452c-a98f-14a927cc03eb) |
+| 2 | pass | 100 | 5.5 | 8.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/66ebc4b8-9c58-4da9-90d1-84cb0f288ad2) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/relevanceai
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 0.7 to 1.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 1.2 | 0 | 0 | [run](https://argusic.com/run/732bc1d8-dffb-4764-8f8a-d84197b62805) |
-| 2 | pass with mocks | 92 | 0.2 | 0.7 | 0 | 0 | [run](https://argusic.com/run/c52b14d2-30b7-4ca2-855a-88fe28a9d416) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/732bc1d8-dffb-4764-8f8a-d84197b62805) |
+| 2 | pass with mocks | 92 | 0.2 | 0.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c52b14d2-30b7-4ca2-855a-88fe28a9d416) |
 
 ## What was observed on a clean machine
 

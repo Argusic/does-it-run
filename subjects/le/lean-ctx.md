@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/lean-ctx
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 55.1 to 97.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 62 | 64.8 | 2 | 2 | [run](https://argusic.com/run/c90d3f9f-7dfd-4a62-9412-f8816a3e4334) |
-| 2 | timeout | none | n/a | 97.1 | 0 | 0 | [run](https://argusic.com/run/ad1266a5-fe59-44b3-aa2b-46382d9a9d5a) |
-| 3 | fail | 20 | n/a | 55.1 | 0 | 0 | [run](https://argusic.com/run/460c52d5-4682-41e2-93ca-aff9dc680289) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 62 | 64.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c90d3f9f-7dfd-4a62-9412-f8816a3e4334) |
+| 2 | timeout | none | n/a | 97.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ad1266a5-fe59-44b3-aa2b-46382d9a9d5a) |
+| 3 | fail | 20 | n/a | 55.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/460c52d5-4682-41e2-93ca-aff9dc680289) |
 
 ## What was observed on a clean machine
 

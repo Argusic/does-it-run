@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/centra-gideon-agent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 47.4 to 47.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | n/a | 47.4 | 4 | 4 | [run](https://argusic.com/run/18a509e0-b06c-486a-b792-be05073dab57) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | n/a | 47.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/18a509e0-b06c-486a-b792-be05073dab57) |
 
 ## What was observed on a clean machine
 

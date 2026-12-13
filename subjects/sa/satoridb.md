@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/satoridb
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 30.5 to 41.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 41.4 | 4 | 4 | [run](https://argusic.com/run/f46f0fed-e310-4308-9d9d-396673bc7aea) |
-| 2 | fail | 20 | n/a | 30.5 | 0 | 0 | [run](https://argusic.com/run/feb9374a-ff63-48fb-aab4-6ba09c87ea78) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 41.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f46f0fed-e310-4308-9d9d-396673bc7aea) |
+| 2 | fail | 20 | n/a | 30.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/feb9374a-ff63-48fb-aab4-6ba09c87ea78) |
 
 ## What was observed on a clean machine
 

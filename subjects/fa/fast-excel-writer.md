@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fast-excel-writer
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.1 to 11.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 11.2 | 0 | 0 | [run](https://argusic.com/run/e5640985-0464-4e85-a935-bd47c2dab911) |
-| 2 | pass with mocks | 92 | 28 | 8.1 | 3 | 3 | [run](https://argusic.com/run/d7353904-533a-4d6c-afc7-3eb29da86805) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 11.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e5640985-0464-4e85-a935-bd47c2dab911) |
+| 2 | pass with mocks | 92 | 28 | 8.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d7353904-533a-4d6c-afc7-3eb29da86805) |
 
 ## What was observed on a clean machine
 

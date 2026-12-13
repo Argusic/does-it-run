@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-trend-studio
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 3.4 to 5.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 3.4 | 0 | 0 | [run](https://argusic.com/run/06237fea-5f3a-47d8-9ac2-ae6a94fedb12) |
-| 2 | pass | 100 | 0.5 | 5.5 | 3 | 3 | [run](https://argusic.com/run/b94a5557-9fc0-4e05-842c-b2410e64de16) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/06237fea-5f3a-47d8-9ac2-ae6a94fedb12) |
+| 2 | pass | 100 | 0.5 | 5.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b94a5557-9fc0-4e05-842c-b2410e64de16) |
 
 ## What was observed on a clean machine
 

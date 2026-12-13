@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/localtext2voice
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 17.1 to 31.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 17.1 | 0 | 0 | [run](https://argusic.com/run/21c85106-c041-40d6-b008-cc2b9f999508) |
-| 2 | pass | 96 | 5 | 31.2 | 5 | 4 | [run](https://argusic.com/run/8ccb4cdb-8852-4520-97d7-6088cd9c4d23) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 17.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/21c85106-c041-40d6-b008-cc2b9f999508) |
+| 2 | pass | 96 | 5 | 31.2 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8ccb4cdb-8852-4520-97d7-6088cd9c4d23) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/littlejs
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10 to 40.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.25 | 40.8 | 5 | 5 | [run](https://argusic.com/run/cbd77144-e7cd-4fdb-aa01-4bbde9c63bd5) |
-| 2 | pass | 100 | 0.3 | 10 | 6 | 6 | [run](https://argusic.com/run/ca41cc86-a0a0-4a9b-b1df-5b3c5728b685) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.25 | 40.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/cbd77144-e7cd-4fdb-aa01-4bbde9c63bd5) |
+| 2 | pass | 100 | 0.3 | 10 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/ca41cc86-a0a0-4a9b-b1df-5b3c5728b685) |
 
 ## What was observed on a clean machine
 

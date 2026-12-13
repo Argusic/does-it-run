@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rabitq-library
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 10.8 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 12.3 | 0 | 0 | [run](https://argusic.com/run/248917bc-b423-4513-a755-a39d28cf60fb) |
-| 2 | pass | 100 | 10 | 10.8 | 3 | 3 | [run](https://argusic.com/run/78f6072a-225b-41f0-b5c1-8cc078e31bd0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 12.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/248917bc-b423-4513-a755-a39d28cf60fb) |
+| 2 | pass | 100 | 10 | 10.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/78f6072a-225b-41f0-b5c1-8cc078e31bd0) |
 
 ## What was observed on a clean machine
 

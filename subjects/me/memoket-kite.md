@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/memoket-kite
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.8 to 16.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 16 | 16.7 | 3 | 3 | [run](https://argusic.com/run/98ee7f69-bad1-4c2f-a625-0dcdaf5d9c79) |
-| 2 | pass with mocks | 92 | 0.5 | 1.8 | 0 | 0 | [run](https://argusic.com/run/83a05223-6ae3-429b-a969-e25f9ce5b4af) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 16 | 16.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/98ee7f69-bad1-4c2f-a625-0dcdaf5d9c79) |
+| 2 | pass with mocks | 92 | 0.5 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/83a05223-6ae3-429b-a969-e25f9ce5b4af) |
 
 ## What was observed on a clean machine
 

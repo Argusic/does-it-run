@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/aerospike-client-nodejs
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 1; wall time 15.1 to 15.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 15.1 to 15.8 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14 | 15.1 | 8 | 8 | [run](https://argusic.com/run/05c6a230-305b-45d6-ab5d-e903adf1a2d5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 14 | 15.1 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/05c6a230-305b-45d6-ab5d-e903adf1a2d5) |
+| 2 | pass with mocks | 92 | 25 | 15.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/842d13aa-1e0b-4e1a-acdf-92becfcf644b) |
 
 ## What was observed on a clean machine
 
@@ -34,5 +35,13 @@ Attempt 1:
 - 0.5 min: `ESM-only chai v6 incompatible with require()`
 - 0.5 min: `ESM-only p-throttle v8 incompatible with require()`
 - 0.3 min: `ESM-only chai-as-promised v8 incompatible with require()`
+
+Attempt 2:
+
+- 4 min: `zlib.h not found during C client build`
+- 2 min: `yaml.h not found during C client build`
+- 5 min: `Static libz.a not PIC, linker failed when building .node shared object`
+- 3 min: `Test suite requires running Aerospike server - none available`
+- 5 min: `Mocha test dependencies (chai@6, p-throttle@8) are ESM-only, incompatible with CommonJS test code`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

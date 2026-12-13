@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/watermelondb
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.2 to 36.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.7 | 4.2 | 2 | 2 | [run](https://argusic.com/run/d41bb8c1-b234-4958-bc61-aa76b2062e49) |
-| 2 | pass | 100 | 31 | 36.5 | 1 | 1 | [run](https://argusic.com/run/e3c35b73-6ab6-4388-954d-2d1a8dc5affb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.7 | 4.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d41bb8c1-b234-4958-bc61-aa76b2062e49) |
+| 2 | pass | 100 | 31 | 36.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e3c35b73-6ab6-4388-954d-2d1a8dc5affb) |
 
 ## What was observed on a clean machine
 

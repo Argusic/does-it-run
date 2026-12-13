@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/krakend-ce
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.7 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 4.1 | 2 | 2 | [run](https://argusic.com/run/3670ed6e-4bcd-449f-818c-907c869c6e5c) |
-| 2 | pass | 100 | 12 | 3.7 | 2 | 2 | [run](https://argusic.com/run/8c9b97f2-94e7-43ec-ae55-f0647da3278b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 4.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3670ed6e-4bcd-449f-818c-907c869c6e5c) |
+| 2 | pass | 100 | 12 | 3.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8c9b97f2-94e7-43ec-ae55-f0647da3278b) |
 
 ## What was observed on a clean machine
 

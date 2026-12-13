@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/clawcodex
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 50.9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 50.9 | 3 | 3 | [run](https://argusic.com/run/e09cc91c-83b1-433d-820f-8d8be3616b6e) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/73a10d4a-ced0-4efa-95b9-707c92d8608c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 50.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e09cc91c-83b1-433d-820f-8d8be3616b6e) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/73a10d4a-ced0-4efa-95b9-707c92d8608c) |
 
 ## What was observed on a clean machine
 

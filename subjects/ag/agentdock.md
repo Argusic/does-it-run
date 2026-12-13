@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agentdock
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.3 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.3 | 0 | 0 | [run](https://argusic.com/run/aed8aaa8-9be7-4e2a-8c13-005e4b7bdf77) |
-| 2 | pass | 100 | 12 | 8.1 | 1 | 1 | [run](https://argusic.com/run/eecdc9fe-f0f7-41e6-9a6c-212fdd4d653e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/aed8aaa8-9be7-4e2a-8c13-005e4b7bdf77) |
+| 2 | pass | 100 | 12 | 8.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/eecdc9fe-f0f7-41e6-9a6c-212fdd4d653e) |
 
 ## What was observed on a clean machine
 

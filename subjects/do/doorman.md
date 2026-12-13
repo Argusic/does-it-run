@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/doorman
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 28.4 to 40.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 25 | 28.4 | 3 | 3 | [run](https://argusic.com/run/0f812b4b-9751-40ac-882e-fc03511f46d5) |
-| 2 | fail | 20 | n/a | 40.7 | 0 | 0 | [run](https://argusic.com/run/41e56d4e-48da-4015-ace8-1b4c3c860735) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 25 | 28.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0f812b4b-9751-40ac-882e-fc03511f46d5) |
+| 2 | fail | 20 | n/a | 40.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/41e56d4e-48da-4015-ace8-1b4c3c860735) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/skplayer
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 1.9 to 11.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 11.8 | 4 | 4 | [run](https://argusic.com/run/791dd489-6005-4a62-a7e3-c6ff3e78eec5) |
-| 2 | fail | 80 | 3 | 1.9 | 1 | 1 | [run](https://argusic.com/run/d0e15bc6-9ef4-4f4b-818d-3e5b8649a0b3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11 | 11.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/791dd489-6005-4a62-a7e3-c6ff3e78eec5) |
+| 2 | fail | 80 | 3 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d0e15bc6-9ef4-4f4b-818d-3e5b8649a0b3) |
 
 ## What was observed on a clean machine
 

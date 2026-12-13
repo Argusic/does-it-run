@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/raven
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 10.2 to 35 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14 | 10.2 | 0 | 0 | [run](https://argusic.com/run/22e6329d-c907-44d5-8557-27522b3081bd) |
-| 2 | pass with mocks | 85.33 | 0.5 | 35 | 3 | 2 | [run](https://argusic.com/run/7b808596-995b-4da6-9acd-9d962b4d2966) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 14 | 10.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/22e6329d-c907-44d5-8557-27522b3081bd) |
+| 2 | pass with mocks | 85.33 | 0.5 | 35 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7b808596-995b-4da6-9acd-9d962b4d2966) |
 
 ## What was observed on a clean machine
 

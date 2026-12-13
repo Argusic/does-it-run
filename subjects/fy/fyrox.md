@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fyrox
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 19.5 to 53.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10.2 | 19.5 | 2 | 2 | [run](https://argusic.com/run/d4b48f26-74bc-4b0f-87de-02e01746373e) |
-| 2 | pass | 100 | 45 | 53.5 | 5 | 5 | [run](https://argusic.com/run/405de831-8684-479b-900d-2144453950ba) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10.2 | 19.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d4b48f26-74bc-4b0f-87de-02e01746373e) |
+| 2 | pass | 100 | 45 | 53.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/405de831-8684-479b-900d-2144453950ba) |
 
 ## What was observed on a clean machine
 

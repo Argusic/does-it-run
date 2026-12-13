@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scriptc
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 25.9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 25.9 | 4 | 4 | [run](https://argusic.com/run/402e85d4-32d9-4b51-b8d9-582730e88c44) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/c260a2aa-962e-4b97-a5f6-d183dd3231b3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 25.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/402e85d4-32d9-4b51-b8d9-582730e88c44) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c260a2aa-962e-4b97-a5f6-d183dd3231b3) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/armory
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.4 to 2.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.8 | 0 | 0 | [run](https://argusic.com/run/150eeefa-7778-42c9-a59e-68cb340e9617) |
-| 2 | pass | 100 | 1.5 | 2.4 | 1 | 1 | [run](https://argusic.com/run/b108a560-7887-4a6d-bc27-f320527fb1b4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/150eeefa-7778-42c9-a59e-68cb340e9617) |
+| 2 | pass | 100 | 1.5 | 2.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b108a560-7887-4a6d-bc27-f320527fb1b4) |
 
 ## What was observed on a clean machine
 

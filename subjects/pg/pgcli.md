@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pgcli
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.7 to 5.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 5.2 | 3 | 3 | [run](https://argusic.com/run/bdc55d40-7f1e-46e1-bd18-539642adfb34) |
-| 2 | pass with mocks | 92 | 0.5 | 2.7 | 1 | 1 | [run](https://argusic.com/run/a73243d5-7c34-4aaf-be9d-65a063ffadfe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 5.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bdc55d40-7f1e-46e1-bd18-539642adfb34) |
+| 2 | pass with mocks | 92 | 0.5 | 2.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a73243d5-7c34-4aaf-be9d-65a063ffadfe) |
 
 ## What was observed on a clean machine
 

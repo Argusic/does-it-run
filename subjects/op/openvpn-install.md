@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openvpn-install
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 10.7 to 14.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 2.1 | 10.7 | 2 | 2 | [run](https://argusic.com/run/b33ed095-3014-4df0-aa38-9d2eca79f449) |
-| 2 | fail | 20 | 0 | 14.2 | 4 | 4 | [run](https://argusic.com/run/cc11a3ea-a3be-49c8-b0ae-6cf1f2e4ccee) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 2.1 | 10.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b33ed095-3014-4df0-aa38-9d2eca79f449) |
+| 2 | fail | 20 | 0 | 14.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/cc11a3ea-a3be-49c8-b0ae-6cf1f2e4ccee) |
 
 ## What was observed on a clean machine
 

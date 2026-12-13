@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mysti
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.7 to 5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.7 | 1 | 1 | [run](https://argusic.com/run/c7fabc6c-f7ae-4a14-9c6e-ec12446d5ec2) |
-| 2 | pass with mocks | 92 | 5 | 5 | 1 | 1 | [run](https://argusic.com/run/bc02d75c-a7a0-4c90-930c-98e6a81defce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c7fabc6c-f7ae-4a14-9c6e-ec12446d5ec2) |
+| 2 | pass with mocks | 92 | 5 | 5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bc02d75c-a7a0-4c90-930c-98e6a81defce) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/miu
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 7 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 4 | 7.2 | 2 | 0 | [run](https://argusic.com/run/3d6c53bc-376b-4497-9d2e-3e74feb1d261) |
-| 2 | pass | 100 | 5.2 | 7 | 0 | 0 | [run](https://argusic.com/run/1011889b-9f6d-474e-9223-f2f1ab29446b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 4 | 7.2 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3d6c53bc-376b-4497-9d2e-3e74feb1d261) |
+| 2 | pass | 100 | 5.2 | 7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1011889b-9f6d-474e-9223-f2f1ab29446b) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tui-consolelauncher
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 9.2 to 10.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 10.7 | 10.9 | 3 | 3 | [run](https://argusic.com/run/019aa47c-cbb7-4c0e-b7b2-04cafbee2d68) |
-| 2 | fail | 80 | 8 | 9.2 | 3 | 3 | [run](https://argusic.com/run/0fde8bba-10ef-4547-b1e5-4778a0cd5899) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 10.7 | 10.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/019aa47c-cbb7-4c0e-b7b2-04cafbee2d68) |
+| 2 | fail | 80 | 8 | 9.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0fde8bba-10ef-4547-b1e5-4778a0cd5899) |
 
 ## What was observed on a clean machine
 

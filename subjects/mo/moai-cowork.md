@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/moai-cowork
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.5 to 5.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 2.5 | 1 | 1 | [run](https://argusic.com/run/14dcbf20-5994-4e94-a184-97849b70496d) |
-| 2 | pass | 100 | 5 | 5.2 | 3 | 3 | [run](https://argusic.com/run/016e5f51-9319-4987-8a5e-f1249dec52c8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/14dcbf20-5994-4e94-a184-97849b70496d) |
+| 2 | pass | 100 | 5 | 5.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/016e5f51-9319-4987-8a5e-f1249dec52c8) |
 
 ## What was observed on a clean machine
 

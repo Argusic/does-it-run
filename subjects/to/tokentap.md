@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tokentap
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.4 to 2.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 2.4 | 1 | 1 | [run](https://argusic.com/run/c7425f58-1be7-4295-8262-09946a4d5285) |
-| 2 | pass | 100 | 2 | 2.6 | 0 | 0 | [run](https://argusic.com/run/bd9ab053-c2b1-43e1-a673-cc7e4536e3a7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 2.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c7425f58-1be7-4295-8262-09946a4d5285) |
+| 2 | pass | 100 | 2 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bd9ab053-c2b1-43e1-a673-cc7e4536e3a7) |
 
 ## What was observed on a clean machine
 

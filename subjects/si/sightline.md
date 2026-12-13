@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sightline
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 3 to 12 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 3 | 0 | 0 | [run](https://argusic.com/run/e4f34964-be10-423b-9dc7-2f2a854b70ca) |
-| 2 | pass | 100 | 18 | 12 | 3 | 3 | [run](https://argusic.com/run/5b047706-54b9-432a-b925-a4a515ad1637) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e4f34964-be10-423b-9dc7-2f2a854b70ca) |
+| 2 | pass | 100 | 18 | 12 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5b047706-54b9-432a-b925-a4a515ad1637) |
 
 ## What was observed on a clean machine
 

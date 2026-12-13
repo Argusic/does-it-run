@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/anysearch-skill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 0.8 to 1.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.2 | 1.8 | 0 | 0 | [run](https://argusic.com/run/e4fd31ca-ddb8-43fb-9678-a02b83e40e19) |
-| 2 | pass | 100 | 3 | 0.8 | 0 | 0 | [run](https://argusic.com/run/e685a4a2-2437-4e57-b35a-6afff9891004) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.2 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e4fd31ca-ddb8-43fb-9678-a02b83e40e19) |
+| 2 | pass | 100 | 3 | 0.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e685a4a2-2437-4e57-b35a-6afff9891004) |
 
 ## What was observed on a clean machine
 

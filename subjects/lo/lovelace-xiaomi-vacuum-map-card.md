@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lovelace-xiaomi-vacuum-map-
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.6 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 2 | 3.6 | 1 | 1 | [run](https://argusic.com/run/45d0186c-c236-4e6e-95a7-464e1bce1de2) |
-| 2 | fail | 80 | 0.2 | 4.2 | 1 | 1 | [run](https://argusic.com/run/988faee1-df3a-4b47-96ac-9b2f2804f07e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 2 | 3.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/45d0186c-c236-4e6e-95a7-464e1bce1de2) |
+| 2 | fail | 80 | 0.2 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/988faee1-df3a-4b47-96ac-9b2f2804f07e) |
 
 ## What was observed on a clean machine
 

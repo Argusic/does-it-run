@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/trail-code
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.6 to 86.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 86.6 | 3 | 3 | [run](https://argusic.com/run/ca111e71-0d8e-404d-af22-9d08529d252c) |
-| 2 | pass | 100 | 2.5 | 10.6 | 2 | 2 | [run](https://argusic.com/run/effdcd0d-9a93-43b7-b08b-11ed0cb6099f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 86.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ca111e71-0d8e-404d-af22-9d08529d252c) |
+| 2 | pass | 100 | 2.5 | 10.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/effdcd0d-9a93-43b7-b08b-11ed0cb6099f) |
 
 ## What was observed on a clean machine
 

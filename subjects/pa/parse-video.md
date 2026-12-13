@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/parse-video
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.4 to 19.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 58 | 19.7 | 3 | 3 | [run](https://argusic.com/run/e3713b40-8e64-405c-a972-0320f6ade356) |
-| 2 | pass | 100 | 5 | 3.4 | 0 | 0 | [run](https://argusic.com/run/bcead164-86dd-45fd-8c63-f4833fd98d9a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 58 | 19.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e3713b40-8e64-405c-a972-0320f6ade356) |
+| 2 | pass | 100 | 5 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bcead164-86dd-45fd-8c63-f4833fd98d9a) |
 
 ## What was observed on a clean machine
 

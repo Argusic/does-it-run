@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fast-android-networking
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 7 to 23.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23 | 23.9 | 4 | 4 | [run](https://argusic.com/run/4a6b0d59-f946-4e81-93c8-6571f3d8eaf3) |
-| 2 | fail | 80 | 15 | 7 | 3 | 3 | [run](https://argusic.com/run/e3ca2c5f-fcba-4d59-97c1-50fa69d9c85a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 23 | 23.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4a6b0d59-f946-4e81-93c8-6571f3d8eaf3) |
+| 2 | fail | 80 | 15 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e3ca2c5f-fcba-4d59-97c1-50fa69d9c85a) |
 
 ## What was observed on a clean machine
 

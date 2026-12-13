@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mysql
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.8 to 11.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9.48 | 11.8 | 2 | 2 | [run](https://argusic.com/run/54b2b8e2-0aa1-4c69-8520-e6a27fb2236f) |
-| 2 | pass | 100 | 6 | 5.8 | 4 | 4 | [run](https://argusic.com/run/b0f56b90-dc66-4636-b7af-a329649ddc73) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 9.48 | 11.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/54b2b8e2-0aa1-4c69-8520-e6a27fb2236f) |
+| 2 | pass | 100 | 6 | 5.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b0f56b90-dc66-4636-b7af-a329649ddc73) |
 
 ## What was observed on a clean machine
 

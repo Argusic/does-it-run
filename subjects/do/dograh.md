@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dograh
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 32.2 to 57 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 80 | 57 | 6 | 6 | [run](https://argusic.com/run/3965453b-77d8-4773-b8ab-2d5278245da7) |
-| 2 | pass with mocks | 84 | 30 | 32.2 | 5 | 3 | [run](https://argusic.com/run/f8b7e4c0-ae50-4e9e-adae-5d3b8b7ef033) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 80 | 57 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/3965453b-77d8-4773-b8ab-2d5278245da7) |
+| 2 | pass with mocks | 84 | 30 | 32.2 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f8b7e4c0-ae50-4e9e-adae-5d3b8b7ef033) |
 
 ## What was observed on a clean machine
 

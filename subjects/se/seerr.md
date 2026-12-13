@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/seerr
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 8.7 to 16.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 16.1 | 0 | 0 | [run](https://argusic.com/run/2a323ec2-ef00-479b-a4e0-21845b28bb01) |
-| 2 | pass | 100 | 2.5 | 8.7 | 0 | 0 | [run](https://argusic.com/run/ca9fbb10-a018-43bf-978d-76ed8b8fa6cf) |
-| 3 | pass with mocks | 92 | 13 | 14.2 | 1 | 1 | [run](https://argusic.com/run/654873c5-0a4e-46be-870d-233cc8e831c1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 30 | 16.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2a323ec2-ef00-479b-a4e0-21845b28bb01) |
+| 2 | pass | 100 | 2.5 | 8.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ca9fbb10-a018-43bf-978d-76ed8b8fa6cf) |
+| 3 | pass with mocks | 92 | 13 | 14.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/654873c5-0a4e-46be-870d-233cc8e831c1) |
 
 ## What was observed on a clean machine
 

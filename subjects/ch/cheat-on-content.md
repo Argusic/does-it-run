@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cheat-on-content
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.9 to 4.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4.15 | 4.7 | 0 | 0 | [run](https://argusic.com/run/acf3f96c-d63b-40c7-bd51-69d04e4ec9e2) |
-| 2 | pass | 100 | 2 | 2.9 | 2 | 2 | [run](https://argusic.com/run/abd9b69a-6fb2-4429-8b3b-21a8f7c4bc44) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4.15 | 4.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/acf3f96c-d63b-40c7-bd51-69d04e4ec9e2) |
+| 2 | pass | 100 | 2 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/abd9b69a-6fb2-4429-8b3b-21a8f7c4bc44) |
 
 ## What was observed on a clean machine
 

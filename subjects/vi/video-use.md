@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/video-use
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.7 to 8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 8 | 3 | 3 | [run](https://argusic.com/run/08e6ec35-9556-466f-89b5-c57d68fa4084) |
-| 2 | pass | 100 | 0.5 | 4.7 | 1 | 1 | [run](https://argusic.com/run/6c18c722-1d02-4f25-ab12-45cf8c0d3a31) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/08e6ec35-9556-466f-89b5-c57d68fa4084) |
+| 2 | pass | 100 | 0.5 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6c18c722-1d02-4f25-ab12-45cf8c0d3a31) |
 
 ## What was observed on a clean machine
 

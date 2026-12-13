@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/whisper-flow
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.3 to 18 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 18 | 2 | 2 | [run](https://argusic.com/run/42930b5f-1d19-4704-9292-f709576d97e0) |
-| 2 | pass | 100 | 13 | 6.3 | 1 | 1 | [run](https://argusic.com/run/9e4df849-0be0-4e53-b2b3-df4eefc040f7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 18 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/42930b5f-1d19-4704-9292-f709576d97e0) |
+| 2 | pass | 100 | 13 | 6.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9e4df849-0be0-4e53-b2b3-df4eefc040f7) |
 
 ## What was observed on a clean machine
 

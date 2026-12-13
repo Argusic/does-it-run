@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/miflora
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.3 to 1.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 1.3 | 2 | 2 | [run](https://argusic.com/run/31b16645-4335-4998-ad50-297abdd775fa) |
-| 2 | pass with mocks | 92 | 1.2 | 1.4 | 3 | 3 | [run](https://argusic.com/run/bca2a16c-ef9e-4284-a583-e454a472375f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 1.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/31b16645-4335-4998-ad50-297abdd775fa) |
+| 2 | pass with mocks | 92 | 1.2 | 1.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bca2a16c-ef9e-4284-a583-e454a472375f) |
 
 ## What was observed on a clean machine
 

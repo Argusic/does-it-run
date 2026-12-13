@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lunar
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 21.8 to 36 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 21 | 21.8 | 1 | 0 | [run](https://argusic.com/run/01d35a52-f3cc-4ce7-9540-c1b3b8dc7417) |
-| 2 | pass | 100 | 9 | 36 | 3 | 3 | [run](https://argusic.com/run/52b3779f-6d34-4718-9604-7fd50dbbdbb9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 21 | 21.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01d35a52-f3cc-4ce7-9540-c1b3b8dc7417) |
+| 2 | pass | 100 | 9 | 36 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/52b3779f-6d34-4718-9604-7fd50dbbdbb9) |
 
 ## What was observed on a clean machine
 

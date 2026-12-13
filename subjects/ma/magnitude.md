@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/magnitude
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 26.4 to 32.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 25 | 26.4 | 3 | 2 | [run](https://argusic.com/run/ada227d7-74d1-475a-b317-7124e57a4642) |
-| 2 | pass | 100 | 32 | 32.5 | 2 | 2 | [run](https://argusic.com/run/7575f7ba-8ec6-47b5-a1e9-982ca38dc4e9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 25 | 26.4 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ada227d7-74d1-475a-b317-7124e57a4642) |
+| 2 | pass | 100 | 32 | 32.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7575f7ba-8ec6-47b5-a1e9-982ca38dc4e9) |
 
 ## What was observed on a clean machine
 

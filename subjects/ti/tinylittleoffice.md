@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tinylittleoffice
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 18.5 to 20.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 20.4 | 0 | 0 | [run](https://argusic.com/run/a1047b6f-dde4-47a2-8df9-21d7142c5432) |
-| 2 | fail | 20 | n/a | 18.5 | 0 | 0 | [run](https://argusic.com/run/fed2ea48-3a78-4519-8257-7898857e9187) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 20.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a1047b6f-dde4-47a2-8df9-21d7142c5432) |
+| 2 | fail | 20 | n/a | 18.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fed2ea48-3a78-4519-8257-7898857e9187) |
 
 ## What was observed on a clean machine
 

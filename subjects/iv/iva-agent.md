@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/iva-agent
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 27.3 to 63.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 94 | 35 | 63.8 | 10 | 7 | [run](https://argusic.com/run/f03efc80-09ce-4a7e-a655-c80e60860584) |
-| 2 | fail | 20 | n/a | 27.3 | 0 | 0 | [run](https://argusic.com/run/a97aad7d-2d0a-4b04-b0fe-8b15dc24f1c2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 94 | 35 | 63.8 | 10 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/f03efc80-09ce-4a7e-a655-c80e60860584) |
+| 2 | fail | 20 | n/a | 27.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a97aad7d-2d0a-4b04-b0fe-8b15dc24f1c2) |
 
 ## What was observed on a clean machine
 

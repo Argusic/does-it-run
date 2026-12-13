@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/no-ai-slop
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.3 to 2.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 2.2 | 1 | 1 | [run](https://argusic.com/run/ccc982f3-f41f-466c-99fa-77cc4884fb6a) |
-| 2 | pass | 100 | 6 | 1.3 | 1 | 1 | [run](https://argusic.com/run/670be6af-99f8-4339-802a-504b44c05071) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 2.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ccc982f3-f41f-466c-99fa-77cc4884fb6a) |
+| 2 | pass | 100 | 6 | 1.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/670be6af-99f8-4339-802a-504b44c05071) |
 
 ## What was observed on a clean machine
 

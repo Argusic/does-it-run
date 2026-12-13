@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vapi-network
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.5 to 12.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 12.1 | 1 | 1 | [run](https://argusic.com/run/e30ee3c1-4881-4f84-bef1-75ebee2b89ef) |
-| 2 | pass with mocks | 92 | 10 | 7.5 | 1 | 1 | [run](https://argusic.com/run/94989f41-80dd-4acc-9915-400210ba529d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 12.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e30ee3c1-4881-4f84-bef1-75ebee2b89ef) |
+| 2 | pass with mocks | 92 | 10 | 7.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/94989f41-80dd-4acc-9915-400210ba529d) |
 
 ## What was observed on a clean machine
 

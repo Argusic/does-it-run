@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vectordbbench
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 21.6 to 36.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 36.3 | 0 | 0 | [run](https://argusic.com/run/0248766f-27e5-4f5b-8c8b-ee82aad0b0ef) |
-| 2 | pass | 100 | 12 | 21.6 | 6 | 6 | [run](https://argusic.com/run/12e16962-0090-445a-8fa4-f894ed68502e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 36.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0248766f-27e5-4f5b-8c8b-ee82aad0b0ef) |
+| 2 | pass | 100 | 12 | 21.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/12e16962-0090-445a-8fa4-f894ed68502e) |
 
 ## What was observed on a clean machine
 

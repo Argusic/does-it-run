@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hunk
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.8 to 36.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 3 | 36.8 | 1 | 0 | [run](https://argusic.com/run/0d4dbe81-6ad7-49f5-a7a8-5abc81c9e0f3) |
-| 2 | pass | 100 | 2 | 18.8 | 4 | 4 | [run](https://argusic.com/run/8282aaea-bf8d-4703-a197-0b36f210b3e5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 3 | 36.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0d4dbe81-6ad7-49f5-a7a8-5abc81c9e0f3) |
+| 2 | pass | 100 | 2 | 18.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8282aaea-bf8d-4703-a197-0b36f210b3e5) |
 
 ## What was observed on a clean machine
 

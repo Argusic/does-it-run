@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vscode-restclient
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 7.4 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 4.5 | 7.4 | 1 | 1 | [run](https://argusic.com/run/6a683ab8-cf01-4ef0-80eb-147798f7a373) |
-| 2 | fail | 80 | 10 | 12.3 | 1 | 1 | [run](https://argusic.com/run/508e88ed-7687-45d5-a8fc-63e99a22ca2f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 4.5 | 7.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6a683ab8-cf01-4ef0-80eb-147798f7a373) |
+| 2 | fail | 80 | 10 | 12.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/508e88ed-7687-45d5-a8fc-63e99a22ca2f) |
 
 ## What was observed on a clean machine
 

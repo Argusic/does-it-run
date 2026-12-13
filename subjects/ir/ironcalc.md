@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/ironcalc
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 7.1 to 22.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 9.5 | 0 | 0 | [run](https://argusic.com/run/058c497b-7446-4088-aa3c-ecf60d1968ba) |
-| 2 | pass | 100 | 8 | 22.4 | 0 | 0 | [run](https://argusic.com/run/812b3629-572d-4093-bad1-78cda105d329) |
-| 3 | pass | 100 | 6 | 7.1 | 0 | 0 | [run](https://argusic.com/run/5a48f902-fa32-41ff-97f7-6eac1cb5c00d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 9.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/058c497b-7446-4088-aa3c-ecf60d1968ba) |
+| 2 | pass | 100 | 8 | 22.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/812b3629-572d-4093-bad1-78cda105d329) |
+| 3 | pass | 100 | 6 | 7.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5a48f902-fa32-41ff-97f7-6eac1cb5c00d) |
 
 ## What was observed on a clean machine
 

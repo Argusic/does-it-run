@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/higress
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 14.9 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/d928bb9d-7731-4d26-8cb8-11f36b01565d) |
-| 2 | fail | 80 | 13 | 14.9 | 3 | 3 | [run](https://argusic.com/run/e90ed70e-bb4e-470e-8f4d-42a2cc3849ec) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d928bb9d-7731-4d26-8cb8-11f36b01565d) |
+| 2 | fail | 80 | 13 | 14.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e90ed70e-bb4e-470e-8f4d-42a2cc3849ec) |
 
 ## What was observed on a clean machine
 

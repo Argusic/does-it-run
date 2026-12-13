@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/leon
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.5 to 9.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 6.5 | 3 | 3 | [run](https://argusic.com/run/748a9b05-ef70-4d5b-ac6d-8521b248a1b8) |
-| 2 | pass | 100 | 8 | 9.5 | 4 | 4 | [run](https://argusic.com/run/87d49b9b-37fb-46e3-b107-cf9034365a43) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 6.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/748a9b05-ef70-4d5b-ac6d-8521b248a1b8) |
+| 2 | pass | 100 | 8 | 9.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/87d49b9b-37fb-46e3-b107-cf9034365a43) |
 
 ## What was observed on a clean machine
 

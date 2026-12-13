@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wordops
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 12.8 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 88.67 | 23 | 12.8 | 6 | 5 | [run](https://argusic.com/run/6fed0866-22d5-44d7-a764-898bea2392ee) |
-| 2 | fail | 80 | 13.4 | 13.6 | 8 | 8 | [run](https://argusic.com/run/470a9ca1-84e9-4205-9ba0-b1fe09e5a4b6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 88.67 | 23 | 12.8 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6fed0866-22d5-44d7-a764-898bea2392ee) |
+| 2 | fail | 80 | 13.4 | 13.6 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/470a9ca1-84e9-4205-9ba0-b1fe09e5a4b6) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/commerceplate
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 9.9 to 10.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 9.9 | 3 | 3 | [run](https://argusic.com/run/a3b16407-0181-49a4-be7e-11b1ed71e1f1) |
-| 2 | pass with mocks | 92 | 2 | 10.2 | 2 | 2 | [run](https://argusic.com/run/0fa29718-56d5-4df9-85df-340787fb92a5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 9.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a3b16407-0181-49a4-be7e-11b1ed71e1f1) |
+| 2 | pass with mocks | 92 | 2 | 10.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0fa29718-56d5-4df9-85df-340787fb92a5) |
 
 ## What was observed on a clean machine
 

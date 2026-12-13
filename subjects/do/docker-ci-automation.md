@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/docker-ci-automation
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 2.4 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 1 | 13.6 | 2 | 2 | [run](https://argusic.com/run/7b8efcdc-9856-4e9a-94d4-6a823ba7d0ac) |
-| 2 | fail | 50 | 0 | 2.4 | 0 | 0 | [run](https://argusic.com/run/311b017e-d8f1-4086-a70b-30faba70fc98) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 1 | 13.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7b8efcdc-9856-4e9a-94d4-6a823ba7d0ac) |
+| 2 | fail | 50 | 0 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/311b017e-d8f1-4086-a70b-30faba70fc98) |
 
 ## What was observed on a clean machine
 

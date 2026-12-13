@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/pitupitu
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 7.8 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 7.8 | 3 | 3 | [run](https://argusic.com/run/ac0bd044-7a65-4f50-9526-7c29c24410d2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 7.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ac0bd044-7a65-4f50-9526-7c29c24410d2) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gotenbergbundle
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.1 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4 | 9.1 | 7 | 7 | [run](https://argusic.com/run/5d861e0e-e8be-4920-b79e-d6ab09612462) |
-| 2 | pass with mocks | 92 | 5 | 2.1 | 3 | 3 | [run](https://argusic.com/run/782cd5d2-e0a8-4dad-a461-be4bedb11cac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4 | 9.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/5d861e0e-e8be-4920-b79e-d6ab09612462) |
+| 2 | pass with mocks | 92 | 5 | 2.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/782cd5d2-e0a8-4dad-a461-be4bedb11cac) |
 
 ## What was observed on a clean machine
 

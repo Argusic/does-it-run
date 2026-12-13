@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gollum
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 7.5 to 16.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 17 | 16.2 | 3 | 3 | [run](https://argusic.com/run/20cc72b0-0290-4fad-8666-30a4d7d8ab72) |
-| 2 | fail | 20 | n/a | 7.5 | 0 | 0 | [run](https://argusic.com/run/4c97520b-a138-483a-9b8b-ebbd9625a231) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 17 | 16.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/20cc72b0-0290-4fad-8666-30a4d7d8ab72) |
+| 2 | fail | 20 | n/a | 7.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4c97520b-a138-483a-9b8b-ebbd9625a231) |
 
 ## What was observed on a clean machine
 

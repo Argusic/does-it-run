@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bridgetown
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.5 to 19 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15.05 | 16.5 | 4 | 4 | [run](https://argusic.com/run/f474d86f-1d7a-4e7c-9a28-449bdfadf123) |
-| 2 | pass | 100 | 22 | 19 | 4 | 4 | [run](https://argusic.com/run/f63088a7-10c6-4b53-a8b2-c167e453b4da) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15.05 | 16.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f474d86f-1d7a-4e7c-9a28-449bdfadf123) |
+| 2 | pass | 100 | 22 | 19 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f63088a7-10c6-4b53-a8b2-c167e453b4da) |
 
 ## What was observed on a clean machine
 

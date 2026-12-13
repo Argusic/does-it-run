@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/grok-cli
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 8.5 to 13.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7.9 | 8.5 | 2 | 2 | [run](https://argusic.com/run/6664b951-16a8-4a97-8c98-e06ec9071490) |
-| 2 | pass with mocks | 92 | 14 | 13.8 | 4 | 4 | [run](https://argusic.com/run/8407e206-eb14-4208-95c7-8aca38d8e657) |
-| 3 | pass with mocks | 92 | 8 | 8.7 | 3 | 3 | [run](https://argusic.com/run/6ac79a23-1866-4096-808f-888379336284) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7.9 | 8.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6664b951-16a8-4a97-8c98-e06ec9071490) |
+| 2 | pass with mocks | 92 | 14 | 13.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8407e206-eb14-4208-95c7-8aca38d8e657) |
+| 3 | pass with mocks | 92 | 8 | 8.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6ac79a23-1866-4096-808f-888379336284) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/powerplatform-build-tools
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.4 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 7.4 | 3 | 3 | [run](https://argusic.com/run/807ba96f-b582-4cf4-8969-059222d6d8e6) |
-| 2 | pass with mocks | 92 | 2 | 8.1 | 4 | 4 | [run](https://argusic.com/run/3228938e-b7b1-4f72-9604-d7bd31e4e087) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 7.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/807ba96f-b582-4cf4-8969-059222d6d8e6) |
+| 2 | pass with mocks | 92 | 2 | 8.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3228938e-b7b1-4f72-9604-d7bd31e4e087) |
 
 ## What was observed on a clean machine
 

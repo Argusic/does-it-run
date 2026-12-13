@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sudocode
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 10.2 to 35.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 35.6 | 8 | 8 | [run](https://argusic.com/run/9d0a518e-462c-4ba1-8fd1-06cd5739ac91) |
-| 2 | fail | 20 | n/a | 10.2 | 0 | 0 | [run](https://argusic.com/run/151562f4-1d35-4127-b57e-d663c9cfb489) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 35.6 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/9d0a518e-462c-4ba1-8fd1-06cd5739ac91) |
+| 2 | fail | 20 | n/a | 10.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/151562f4-1d35-4127-b57e-d663c9cfb489) |
 
 ## What was observed on a clean machine
 

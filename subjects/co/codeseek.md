@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codeseek
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.9 to 15.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 14.9 | 2 | 2 | [run](https://argusic.com/run/7e13045b-fac5-4f3d-950e-026d0be7db6d) |
-| 2 | pass | 100 | 38 | 15.5 | 4 | 4 | [run](https://argusic.com/run/20511446-0e4d-4ab5-886e-2701ec08ff8d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 14.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7e13045b-fac5-4f3d-950e-026d0be7db6d) |
+| 2 | pass | 100 | 38 | 15.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/20511446-0e4d-4ab5-886e-2701ec08ff8d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/herdr-auto-title
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.4 to 6.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 6.4 | 0 | 0 | [run](https://argusic.com/run/1186abde-d759-45f4-9e35-04ceba3f179a) |
-| 2 | pass | 100 | 3 | 3.4 | 0 | 0 | [run](https://argusic.com/run/85450b1e-aae8-43b0-a45e-371496562e69) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 6.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1186abde-d759-45f4-9e35-04ceba3f179a) |
+| 2 | pass | 100 | 3 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/85450b1e-aae8-43b0-a45e-371496562e69) |
 
 ## What was observed on a clean machine
 

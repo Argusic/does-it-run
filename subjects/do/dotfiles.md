@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dotfiles
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 4.4 to 6.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 4.4 | 0 | 0 | [run](https://argusic.com/run/6bf2a689-5821-4049-88e9-29c3cc8bb4f0) |
-| 2 | fail | 70 | 5 | 6.4 | 2 | 1 | [run](https://argusic.com/run/6d136c66-d45a-4895-8bb7-47252bfc1b55) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6bf2a689-5821-4049-88e9-29c3cc8bb4f0) |
+| 2 | fail | 70 | 5 | 6.4 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6d136c66-d45a-4895-8bb7-47252bfc1b55) |
 
 ## What was observed on a clean machine
 

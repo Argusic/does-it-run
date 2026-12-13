@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/waha
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 24.8 to 61.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 61.7 | 7 | 7 | [run](https://argusic.com/run/72e203bc-d527-4039-b8e6-d903b85163cc) |
-| 2 | pass with mocks | 92 | 24 | 24.8 | 4 | 4 | [run](https://argusic.com/run/d88afa7c-83be-4ea3-8970-770981a329cc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 61.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/72e203bc-d527-4039-b8e6-d903b85163cc) |
+| 2 | pass with mocks | 92 | 24 | 24.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d88afa7c-83be-4ea3-8970-770981a329cc) |
 
 ## What was observed on a clean machine
 

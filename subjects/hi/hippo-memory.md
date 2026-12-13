@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hippo-memory
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.1 to 7.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 7.1 | 3 | 3 | [run](https://argusic.com/run/66c5ff2f-896c-4555-b24a-eefe9db2ae71) |
-| 2 | pass | 100 | 8 | 7.1 | 1 | 1 | [run](https://argusic.com/run/70a4d7a9-c1e8-4fd4-b9ec-3a3ce70ab3e1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 7.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/66c5ff2f-896c-4555-b24a-eefe9db2ae71) |
+| 2 | pass | 100 | 8 | 7.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/70a4d7a9-c1e8-4fd4-b9ec-3a3ce70ab3e1) |
 
 ## What was observed on a clean machine
 

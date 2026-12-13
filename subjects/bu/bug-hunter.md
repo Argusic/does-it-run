@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bug-hunter
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.2 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 5.3 | 0 | 0 | [run](https://argusic.com/run/dbcaf9d2-c3ce-46b3-b94f-26916cbf6e05) |
-| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | [run](https://argusic.com/run/c737ac2f-d5b3-4e5a-ab46-01d9d8297055) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/dbcaf9d2-c3ce-46b3-b94f-26916cbf6e05) |
+| 2 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c737ac2f-d5b3-4e5a-ab46-01d9d8297055) |
 
 ## What was observed on a clean machine
 

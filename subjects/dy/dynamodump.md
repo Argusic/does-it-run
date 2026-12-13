@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dynamodump
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 10.8 to 17.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 17.8 | 8 | 8 | [run](https://argusic.com/run/412d0f85-93e0-4fd4-9674-f53bbda01dca) |
-| 2 | pass with mocks | 92 | 7 | 10.8 | 3 | 3 | [run](https://argusic.com/run/0711f537-16dd-4b87-924f-e8c3080ba8eb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 17.8 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/412d0f85-93e0-4fd4-9674-f53bbda01dca) |
+| 2 | pass with mocks | 92 | 7 | 10.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0711f537-16dd-4b87-924f-e8c3080ba8eb) |
 
 ## What was observed on a clean machine
 

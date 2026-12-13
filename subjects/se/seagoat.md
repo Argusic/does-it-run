@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/seagoat
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 29.9 to 86.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 29.9 | 1 | 1 | [run](https://argusic.com/run/c04ac6a9-c1db-410d-9716-0d9e566b641d) |
-| 2 | fail | 20 | n/a | 86.5 | 0 | 0 | [run](https://argusic.com/run/2a16968a-5a3c-4393-9ea5-a4ce39542941) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 29.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c04ac6a9-c1db-410d-9716-0d9e566b641d) |
+| 2 | fail | 20 | n/a | 86.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2a16968a-5a3c-4393-9ea5-a4ce39542941) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/devrescue
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.5 to 3.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 3.5 | 1 | 1 | [run](https://argusic.com/run/3116aab4-8292-48fe-9926-244b6d10abdc) |
-| 2 | pass | 100 | 45 | 3.7 | 1 | 1 | [run](https://argusic.com/run/c8855ae6-0594-447e-a1cb-f19354b109e9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 3.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3116aab4-8292-48fe-9926-244b6d10abdc) |
+| 2 | pass | 100 | 45 | 3.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c8855ae6-0594-447e-a1cb-f19354b109e9) |
 
 ## What was observed on a clean machine
 

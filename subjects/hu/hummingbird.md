@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hummingbird
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 36.9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/3f4aa884-040e-46fa-9f3c-29a679510f78) |
-| 2 | pass | 100 | 30 | 36.9 | 5 | 5 | [run](https://argusic.com/run/a185ccb0-41de-4fa0-b55d-12bc6dd502cf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3f4aa884-040e-46fa-9f3c-29a679510f78) |
+| 2 | pass | 100 | 30 | 36.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a185ccb0-41de-4fa0-b55d-12bc6dd502cf) |
 
 ## What was observed on a clean machine
 

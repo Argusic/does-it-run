@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tokenhub
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 36.5 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/6a1c7fc9-069c-43bf-9a4c-c8226a15b7d6) |
-| 2 | pass | 100 | 36.3 | 36.5 | 5 | 5 | [run](https://argusic.com/run/1fd3ab1f-dee4-4b2e-8a5b-de43edb2acb4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6a1c7fc9-069c-43bf-9a4c-c8226a15b7d6) |
+| 2 | pass | 100 | 36.3 | 36.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1fd3ab1f-dee4-4b2e-8a5b-de43edb2acb4) |
 
 ## What was observed on a clean machine
 

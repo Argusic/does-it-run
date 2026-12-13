@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ceryx
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 23.3 to 26.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 26.1 | 5 | 5 | [run](https://argusic.com/run/ce20a2a1-d440-4578-b14e-121e513d0003) |
-| 2 | pass | 100 | 30 | 23.3 | 5 | 5 | [run](https://argusic.com/run/b11d8793-ec90-4874-81d9-e7473a57f728) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 26.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ce20a2a1-d440-4578-b14e-121e513d0003) |
+| 2 | pass | 100 | 30 | 23.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b11d8793-ec90-4874-81d9-e7473a57f728) |
 
 ## What was observed on a clean machine
 

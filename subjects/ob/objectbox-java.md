@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/objectbox-java
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 9.1 to 13.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 13.5 | 3 | 3 | [run](https://argusic.com/run/02584933-4cc2-42e2-b046-da474dd0cfb9) |
-| 2 | pass | 100 | 15 | 9.1 | 2 | 2 | [run](https://argusic.com/run/ab40693e-d2fa-4cdd-b3ad-30dd5b37fe52) |
-| 3 | pass | 100 | 8 | 10.3 | 2 | 2 | [run](https://argusic.com/run/f04e8eff-8c7a-46c5-9df5-de01829244f9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 13.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/02584933-4cc2-42e2-b046-da474dd0cfb9) |
+| 2 | pass | 100 | 15 | 9.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ab40693e-d2fa-4cdd-b3ad-30dd5b37fe52) |
+| 3 | pass | 100 | 8 | 10.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f04e8eff-8c7a-46c5-9df5-de01829244f9) |
 
 ## What was observed on a clean machine
 

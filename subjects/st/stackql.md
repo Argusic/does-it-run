@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/stackql
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 38.3 to 61.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10.6 | 38.3 | 6 | 6 | [run](https://argusic.com/run/7d8af1d4-9885-4957-935d-edf5f979651e) |
-| 2 | pass with mocks | 92 | 60 | 61.3 | 5 | 5 | [run](https://argusic.com/run/ec23f412-4157-4160-9bdd-f2f08320100a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10.6 | 38.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7d8af1d4-9885-4957-935d-edf5f979651e) |
+| 2 | pass with mocks | 92 | 60 | 61.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ec23f412-4157-4160-9bdd-f2f08320100a) |
 
 ## What was observed on a clean machine
 

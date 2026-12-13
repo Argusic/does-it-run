@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tugtainer
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.7 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 8.5 | 4 | 4 | [run](https://argusic.com/run/d1c85b03-4774-4c6c-a512-d0018d4e1b00) |
-| 2 | pass with mocks | 92 | 2 | 7.7 | 0 | 0 | [run](https://argusic.com/run/f52e47bb-46a1-4cc1-9177-711255b1bfbe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 8.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d1c85b03-4774-4c6c-a512-d0018d4e1b00) |
+| 2 | pass with mocks | 92 | 2 | 7.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f52e47bb-46a1-4cc1-9177-711255b1bfbe) |
 
 ## What was observed on a clean machine
 

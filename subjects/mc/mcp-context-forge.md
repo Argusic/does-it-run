@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/mcp-context-forge
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 32.4 to 52.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 8 | 52.2 | 1 | 1 | [run](https://argusic.com/run/ab0ecb1d-b8cc-43a5-bb3a-d15f6d411806) |
-| 2 | timeout | none | 3.5 | 47.9 | 0 | 0 | [run](https://argusic.com/run/5a30c4a0-5c52-45f5-bf51-4992c87fc6b9) |
-| 2 | pass | 100 | 33 | 32.4 | 2 | 2 | [run](https://argusic.com/run/82fa0ed3-29f4-4888-b32e-abe27e0da0ad) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 8 | 52.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ab0ecb1d-b8cc-43a5-bb3a-d15f6d411806) |
+| 2 | timeout | none | 3.5 | 47.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5a30c4a0-5c52-45f5-bf51-4992c87fc6b9) |
+| 2 | pass | 100 | 33 | 32.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/82fa0ed3-29f4-4888-b32e-abe27e0da0ad) |
 
 ## What was observed on a clean machine
 

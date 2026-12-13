@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zero-breach-toolkit
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2 to 69.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 69.9 | 1 | 1 | [run](https://argusic.com/run/f4e8c1c4-2ee7-4c8a-9ef8-3a6f6ab425ac) |
-| 2 | pass | 100 | 1 | 2 | 0 | 0 | [run](https://argusic.com/run/52f1f90f-5c9e-4440-a480-ae6d1251ee3d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 69.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f4e8c1c4-2ee7-4c8a-9ef8-3a6f6ab425ac) |
+| 2 | pass | 100 | 1 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/52f1f90f-5c9e-4440-a480-ae6d1251ee3d) |
 
 ## What was observed on a clean machine
 

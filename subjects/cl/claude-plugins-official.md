@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-plugins-official
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.1 to 59.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 59.2 | 0 | 0 | [run](https://argusic.com/run/c25ed6fd-b8a8-4fd9-b1b6-05a32ee6ae22) |
-| 2 | pass | 100 | 6 | 6.1 | 3 | 3 | [run](https://argusic.com/run/2507681f-4658-488e-bfc8-f0721402cbc5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 59.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c25ed6fd-b8a8-4fd9-b1b6-05a32ee6ae22) |
+| 2 | pass | 100 | 6 | 6.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2507681f-4658-488e-bfc8-f0721402cbc5) |
 
 ## What was observed on a clean machine
 

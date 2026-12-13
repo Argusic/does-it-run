@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hiroute
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 42.7 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 42.7 | 0 | 0 | [run](https://argusic.com/run/5486017e-6134-4da8-b52c-6c31f887df11) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/411d3659-0533-457a-8f68-f62cffa9abff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 42.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5486017e-6134-4da8-b52c-6c31f887df11) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/411d3659-0533-457a-8f68-f62cffa9abff) |
 
 ## What was observed on a clean machine
 

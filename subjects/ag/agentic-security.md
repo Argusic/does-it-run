@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agentic-security
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6 to 18.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 18.8 | 7 | 7 | [run](https://argusic.com/run/607f882e-60d0-40c2-a308-be2918abfc75) |
-| 2 | pass | 100 | 6 | 6 | 6 | 6 | [run](https://argusic.com/run/457ea4f0-16a9-4752-bb25-1312da3ccfa5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 18.8 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/607f882e-60d0-40c2-a308-be2918abfc75) |
+| 2 | pass | 100 | 6 | 6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/457ea4f0-16a9-4752-bb25-1312da3ccfa5) |
 
 ## What was observed on a clean machine
 

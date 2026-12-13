@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ngx-wig
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.4 to 7.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 95 | 8 | 7.7 | 4 | 3 | [run](https://argusic.com/run/354082b2-c828-4d7f-8967-9c6d8f49d006) |
-| 2 | pass | 100 | 5 | 3.4 | 3 | 3 | [run](https://argusic.com/run/bc2b3711-1d7c-40c9-9e7b-78d219d2a723) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 95 | 8 | 7.7 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/354082b2-c828-4d7f-8967-9c6d8f49d006) |
+| 2 | pass | 100 | 5 | 3.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bc2b3711-1d7c-40c9-9e7b-78d219d2a723) |
 
 ## What was observed on a clean machine
 

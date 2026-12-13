@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/puml-for-markdown
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 1.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 1.6 | 1 | 1 | [run](https://argusic.com/run/399c4145-31f8-4503-9b89-19c8d047bab0) |
-| 2 | pass | 100 | 0.12 | 1.5 | 0 | 0 | [run](https://argusic.com/run/bffb7c44-45ba-4f41-b4bd-f6bd54738ace) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 1.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/399c4145-31f8-4503-9b89-19c8d047bab0) |
+| 2 | pass | 100 | 0.12 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bffb7c44-45ba-4f41-b4bd-f6bd54738ace) |
 
 ## What was observed on a clean machine
 

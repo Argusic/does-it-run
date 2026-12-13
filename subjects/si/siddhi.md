@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/siddhi
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/4aa24a61-e699-434f-bac6-34152fed047b) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/6ef4dc50-6755-498d-8b19-1d1bae6a64c6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4aa24a61-e699-434f-bac6-34152fed047b) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ef4dc50-6755-498d-8b19-1d1bae6a64c6) |
 
 ## What was observed on a clean machine
 

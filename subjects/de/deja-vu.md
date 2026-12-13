@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deja-vu
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 59.2 to 77.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 59.2 | 4 | 4 | [run](https://argusic.com/run/e8bd4d36-38c7-4ec6-93f1-d2b05c6109ad) |
-| 2 | pass | 100 | 32 | 77.4 | 4 | 4 | [run](https://argusic.com/run/a0b41c1f-e1d1-4460-9779-10a955bf2050) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 59.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e8bd4d36-38c7-4ec6-93f1-d2b05c6109ad) |
+| 2 | pass | 100 | 32 | 77.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a0b41c1f-e1d1-4460-9779-10a955bf2050) |
 
 ## What was observed on a clean machine
 

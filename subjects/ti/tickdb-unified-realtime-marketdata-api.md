@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tickdb-unified-realtime-mar
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.2 to 3.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.2 | 2 | 2 | [run](https://argusic.com/run/3806653e-f171-437e-888c-79b4e7c8482f) |
-| 2 | pass with mocks | 92 | 4 | 3.6 | 2 | 2 | [run](https://argusic.com/run/f319a517-35c8-450b-9245-cdaf0bed5bca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3806653e-f171-437e-888c-79b4e7c8482f) |
+| 2 | pass with mocks | 92 | 4 | 3.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f319a517-35c8-450b-9245-cdaf0bed5bca) |
 
 ## What was observed on a clean machine
 

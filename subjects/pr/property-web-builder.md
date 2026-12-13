@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/property-web-builder
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1.7 to 53.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 1.7 | 0 | 0 | [run](https://argusic.com/run/2e332e2e-bc9a-47bd-b617-702e41adb42f) |
-| 2 | pass | 100 | 34 | 53.5 | 7 | 7 | [run](https://argusic.com/run/e2859991-1c4f-4d8f-aad6-2bba162a7918) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2e332e2e-bc9a-47bd-b617-702e41adb42f) |
+| 2 | pass | 100 | 34 | 53.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/e2859991-1c4f-4d8f-aad6-2bba162a7918) |
 
 ## What was observed on a clean machine
 

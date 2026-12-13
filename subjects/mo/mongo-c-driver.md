@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mongo-c-driver
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 21.1 to 22.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 15 | 22.8 | 3 | 2 | [run](https://argusic.com/run/24bb47aa-e758-42ad-969b-467d2fdc065d) |
-| 2 | fail | 20 | n/a | 21.1 | 0 | 0 | [run](https://argusic.com/run/527d3d0f-1033-4d30-9326-c65970f426ec) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 15 | 22.8 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/24bb47aa-e758-42ad-969b-467d2fdc065d) |
+| 2 | fail | 20 | n/a | 21.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/527d3d0f-1033-4d30-9326-c65970f426ec) |
 
 ## What was observed on a clean machine
 

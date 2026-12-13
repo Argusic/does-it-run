@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codex-keysmith
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.8 to 10.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 9 | 10.8 | 1 | 0 | [run](https://argusic.com/run/3f793ef0-b61d-4b44-8798-c7aca8f1c710) |
-| 2 | pass | 100 | 2 | 6.8 | 2 | 2 | [run](https://argusic.com/run/561d1e03-1e94-4976-ac3a-8cd54525adf6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 9 | 10.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3f793ef0-b61d-4b44-8798-c7aca8f1c710) |
+| 2 | pass | 100 | 2 | 6.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/561d1e03-1e94-4976-ac3a-8cd54525adf6) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/patter
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 17.5 to 41.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 5 | 17.5 | 3 | 3 | [run](https://argusic.com/run/743b0e19-56d1-45bf-829f-fbc246895c5c) |
-| 2 | pass with mocks | 92 | 5 | 41.3 | 3 | 3 | [run](https://argusic.com/run/ed1a1270-463f-48b0-b7bd-3b51d49d5841) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 5 | 17.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/743b0e19-56d1-45bf-829f-fbc246895c5c) |
+| 2 | pass with mocks | 92 | 5 | 41.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ed1a1270-463f-48b0-b7bd-3b51d49d5841) |
 
 ## What was observed on a clean machine
 

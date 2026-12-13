@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zero2agent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.1 to 6.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 6 | 6.5 | 5 | 0 | [run](https://argusic.com/run/1e9ba9ab-2f98-4844-bbab-1820f5bf2ee7) |
-| 2 | pass | 80 | 0.1 | 1.1 | 1 | 0 | [run](https://argusic.com/run/817f124c-eac6-40dc-a57e-43ac5526bbe9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 6 | 6.5 | 5 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1e9ba9ab-2f98-4844-bbab-1820f5bf2ee7) |
+| 2 | pass | 80 | 0.1 | 1.1 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/817f124c-eac6-40dc-a57e-43ac5526bbe9) |
 
 ## What was observed on a clean machine
 

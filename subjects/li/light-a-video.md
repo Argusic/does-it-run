@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/light-a-video
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 8.3 to 18.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 38 | 8.3 | 3 | 3 | [run](https://argusic.com/run/15d31870-5480-4966-a8bc-db52650eb32a) |
-| 2 | fail | 20 | n/a | 18.5 | 0 | 0 | [run](https://argusic.com/run/109e04ca-32b7-4be5-82ce-41ed1d4f9c65) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 38 | 8.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/15d31870-5480-4966-a8bc-db52650eb32a) |
+| 2 | fail | 20 | n/a | 18.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/109e04ca-32b7-4be5-82ce-41ed1d4f9c65) |
 
 ## What was observed on a clean machine
 

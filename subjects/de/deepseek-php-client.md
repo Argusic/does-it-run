@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deepseek-php-client
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.8 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 3 | 4 | 4 | [run](https://argusic.com/run/7fcf8699-7317-448a-a154-f0d1c7761c62) |
-| 2 | pass with mocks | 92 | 4 | 1.8 | 4 | 4 | [run](https://argusic.com/run/63aa230d-20e8-4e24-9d58-31ee1aa7b764) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7fcf8699-7317-448a-a154-f0d1c7761c62) |
+| 2 | pass with mocks | 92 | 4 | 1.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/63aa230d-20e8-4e24-9d58-31ee1aa7b764) |
 
 ## What was observed on a clean machine
 

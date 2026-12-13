@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-code-hooks
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.3 to 5.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.3 | 2 | 2 | [run](https://argusic.com/run/41ac9ef1-277f-4d7f-9494-d0c8641e0367) |
-| 2 | pass | 100 | 1.5 | 5.9 | 1 | 1 | [run](https://argusic.com/run/ddf44459-8502-4b1d-9a35-4adb8405dfdd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/41ac9ef1-277f-4d7f-9494-d0c8641e0367) |
+| 2 | pass | 100 | 1.5 | 5.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ddf44459-8502-4b1d-9a35-4adb8405dfdd) |
 
 ## What was observed on a clean machine
 

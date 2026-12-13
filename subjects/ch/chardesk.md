@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chardesk
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/cc03d0c0-df4e-45c5-8531-adac63d3d0ce) |
-| 2 | pass | 100 | 2 | 6 | 1 | 1 | [run](https://argusic.com/run/2cc57ef4-16b9-4a06-a267-e6ce1f05e8aa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cc03d0c0-df4e-45c5-8531-adac63d3d0ce) |
+| 2 | pass | 100 | 2 | 6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2cc57ef4-16b9-4a06-a267-e6ce1f05e8aa) |
 
 ## What was observed on a clean machine
 

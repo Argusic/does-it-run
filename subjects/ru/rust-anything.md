@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rust-anything
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 9.7 to 13.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 41 | 13.8 | 2 | 2 | [run](https://argusic.com/run/7448318f-cfcb-4d87-93a8-558984832bb5) |
-| 2 | pass | 100 | 21 | 9.7 | 4 | 4 | [run](https://argusic.com/run/80f5bcf3-77ef-47fb-95d8-8d13832b3cfa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 41 | 13.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7448318f-cfcb-4d87-93a8-558984832bb5) |
+| 2 | pass | 100 | 21 | 9.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/80f5bcf3-77ef-47fb-95d8-8d13832b3cfa) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/castafiore
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 6.1 to 6.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 2 | 6.1 | 0 | 0 | [run](https://argusic.com/run/d22ce24b-b333-452d-a478-935499985312) |
-| 2 | fail | 80 | 1.5 | 6.7 | 0 | 0 | [run](https://argusic.com/run/684c4f4c-1dbf-4a6c-8df3-b15ff7a8db55) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 2 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d22ce24b-b333-452d-a478-935499985312) |
+| 2 | fail | 80 | 1.5 | 6.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/684c4f4c-1dbf-4a6c-8df3-b15ff7a8db55) |
 
 ## What was observed on a clean machine
 

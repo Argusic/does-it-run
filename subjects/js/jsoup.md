@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jsoup
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2.5 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 2.9 | 0 | 0 | [run](https://argusic.com/run/5a8b1233-1178-472b-8a7f-dcb20ab6d5ed) |
-| 2 | pass | 100 | 1.5 | 2.5 | 0 | 0 | [run](https://argusic.com/run/6baeb396-e36d-4173-a46f-8caa8a1d285e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5a8b1233-1178-472b-8a7f-dcb20ab6d5ed) |
+| 2 | pass | 100 | 1.5 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6baeb396-e36d-4173-a46f-8caa8a1d285e) |
 
 ## What was observed on a clean machine
 

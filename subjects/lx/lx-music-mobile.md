@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/lx-music-mobile
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 3; wall time 11.3 to 23.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 85.33 | 1.5 | 13.8 | 3 | 2 | [run](https://argusic.com/run/f6a0bb3a-6c09-4a77-a18a-308cc07b772a) |
-| 2 | pass with mocks | 92 | 3 | 23.5 | 5 | 5 | [run](https://argusic.com/run/96641936-885f-4a4d-8019-8260990e9f2d) |
-| 3 | fail | 70 | 2 | 11.3 | 2 | 1 | [run](https://argusic.com/run/0c822c23-78dd-45bd-a06f-a34c4b1d77ee) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 85.33 | 1.5 | 13.8 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f6a0bb3a-6c09-4a77-a18a-308cc07b772a) |
+| 2 | pass with mocks | 92 | 3 | 23.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/96641936-885f-4a4d-8019-8260990e9f2d) |
+| 3 | fail | 70 | 2 | 11.3 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0c822c23-78dd-45bd-a06f-a34c4b1d77ee) |
 
 ## What was observed on a clean machine
 

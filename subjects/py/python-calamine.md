@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/python-calamine
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2 to 2.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 2.1 | 2 | 2 | [run](https://argusic.com/run/4a7edee4-edd3-49da-81d3-0cc9646b3bb3) |
-| 2 | pass | 100 | 4.7 | 2 | 0 | 0 | [run](https://argusic.com/run/7ee4af83-3e88-44e6-a000-f7e3c3b8595d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 2.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4a7edee4-edd3-49da-81d3-0cc9646b3bb3) |
+| 2 | pass | 100 | 4.7 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7ee4af83-3e88-44e6-a000-f7e3c3b8595d) |
 
 ## What was observed on a clean machine
 

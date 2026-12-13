@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/magic-nix-cache-action
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.6 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 6 | 7.8 | 1 | 1 | [run](https://argusic.com/run/8afded1f-db91-4cc8-bec9-fd7f9a2a2536) |
-| 2 | fail | 80 | 1.2 | 5.6 | 0 | 0 | [run](https://argusic.com/run/b540a9da-30a3-4375-9011-80ea8ffcbc3a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 6 | 7.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8afded1f-db91-4cc8-bec9-fd7f9a2a2536) |
+| 2 | fail | 80 | 1.2 | 5.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b540a9da-30a3-4375-9011-80ea8ffcbc3a) |
 
 ## What was observed on a clean machine
 

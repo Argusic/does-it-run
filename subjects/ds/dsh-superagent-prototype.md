@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dsh-superagent-prototype
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.6 to 69.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 8 | 8.6 | 3 | 3 | [run](https://argusic.com/run/4bbad1b4-3613-4503-9115-ccf9a35e01ea) |
-| 2 | pass with mocks | 92 | 4.2 | 69.3 | 1 | 1 | [run](https://argusic.com/run/d88bf388-7af1-4456-8ae1-f9faa82b6af1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 8 | 8.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4bbad1b4-3613-4503-9115-ccf9a35e01ea) |
+| 2 | pass with mocks | 92 | 4.2 | 69.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d88bf388-7af1-4456-8ae1-f9faa82b6af1) |
 
 ## What was observed on a clean machine
 

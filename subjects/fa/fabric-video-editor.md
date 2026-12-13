@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fabric-video-editor
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 4.8 to 26.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.17 | 4.8 | 0 | 0 | [run](https://argusic.com/run/af29de9a-bca3-4fe9-90ca-7b94f61a18bf) |
-| 2 | fail | 80 | 25.8 | 26.1 | 3 | 3 | [run](https://argusic.com/run/a42582a8-bac9-4f9a-9336-19f24726b5b3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.17 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/af29de9a-bca3-4fe9-90ca-7b94f61a18bf) |
+| 2 | fail | 80 | 25.8 | 26.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a42582a8-bac9-4f9a-9336-19f24726b5b3) |
 
 ## What was observed on a clean machine
 

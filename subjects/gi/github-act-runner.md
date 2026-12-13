@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/github-act-runner
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.9 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 77 | 3 | 7.8 | 4 | 1 | [run](https://argusic.com/run/b470a00e-c571-49b9-ac1a-c892063a36e3) |
-| 2 | pass | 100 | 3.6 | 1.9 | 0 | 0 | [run](https://argusic.com/run/fe7c781c-8b54-4f71-beee-2796a6a83562) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 77 | 3 | 7.8 | 4 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b470a00e-c571-49b9-ac1a-c892063a36e3) |
+| 2 | pass | 100 | 3.6 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fe7c781c-8b54-4f71-beee-2796a6a83562) |
 
 ## What was observed on a clean machine
 

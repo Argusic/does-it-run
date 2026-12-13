@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rushdb
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 43 to 80.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 80.1 | 0 | 0 | [run](https://argusic.com/run/2b993fcd-8eca-4776-8913-0289e404414b) |
-| 2 | pass | 100 | 43 | 43 | 1 | 1 | [run](https://argusic.com/run/b161ec87-e730-4677-83ba-f3d1fcef8b25) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 80.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2b993fcd-8eca-4776-8913-0289e404414b) |
+| 2 | pass | 100 | 43 | 43 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b161ec87-e730-4677-83ba-f3d1fcef8b25) |
 
 ## What was observed on a clean machine
 

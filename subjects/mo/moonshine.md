@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/moonshine
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 14.2 to 26.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 14.2 | 3 | 3 | [run](https://argusic.com/run/3b368ddf-dcc0-4cc9-bdde-4bebe8911612) |
-| 2 | pass with mocks | 92 | 22 | 26.7 | 4 | 4 | [run](https://argusic.com/run/63241da0-c0b3-4d9f-9a72-a059eafd648e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 14.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3b368ddf-dcc0-4cc9-bdde-4bebe8911612) |
+| 2 | pass with mocks | 92 | 22 | 26.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/63241da0-c0b3-4d9f-9a72-a059eafd648e) |
 
 ## What was observed on a clean machine
 

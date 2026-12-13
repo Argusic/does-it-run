@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/librespot-python
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 7.1 to 14.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 24 | 7.1 | 0 | 0 | [run](https://argusic.com/run/e377a165-0263-4b54-8595-6e2882cdf4de) |
-| 2 | fail | 80 | 0.5 | 14.5 | 2 | 2 | [run](https://argusic.com/run/e62a2e0f-59e5-448d-91e7-360c180592c8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 24 | 7.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e377a165-0263-4b54-8595-6e2882cdf4de) |
+| 2 | fail | 80 | 0.5 | 14.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e62a2e0f-59e5-448d-91e7-360c180592c8) |
 
 ## What was observed on a clean machine
 

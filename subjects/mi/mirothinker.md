@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mirothinker
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 11.6 to 37.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 11.6 | 1 | 1 | [run](https://argusic.com/run/5622df2f-e659-4666-a965-a5f5118e01b1) |
-| 2 | pass with mocks | 92 | 5 | 37.6 | 3 | 3 | [run](https://argusic.com/run/82166629-fc94-4f53-88ca-f843b2727a51) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 11.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5622df2f-e659-4666-a965-a5f5118e01b1) |
+| 2 | pass with mocks | 92 | 5 | 37.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/82166629-fc94-4f53-88ca-f843b2727a51) |
 
 ## What was observed on a clean machine
 

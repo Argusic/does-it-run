@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/browser-ai
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 4; wall time 5.4 to 23.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 23.9 | 2 | 2 | [run](https://argusic.com/run/19e8eed1-4f3d-4313-8915-cdbc30616f91) |
-| 1 | pass | 100 | 2 | 5.4 | 2 | 2 | [run](https://argusic.com/run/3d6b2b6b-7759-4b1c-a83e-155719e266e6) |
-| 2 | pass | 100 | 18 | 23 | 3 | 3 | [run](https://argusic.com/run/aeefd7d1-449c-43e7-93ca-fe87228718fc) |
-| 3 | pass with mocks | 92 | 1.75 | 22.7 | 5 | 5 | [run](https://argusic.com/run/326d0936-1e42-4ccd-bdfc-d7f50e0d4a88) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 23.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/19e8eed1-4f3d-4313-8915-cdbc30616f91) |
+| 1 | pass | 100 | 2 | 5.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3d6b2b6b-7759-4b1c-a83e-155719e266e6) |
+| 2 | pass | 100 | 18 | 23 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/aeefd7d1-449c-43e7-93ca-fe87228718fc) |
+| 3 | pass with mocks | 92 | 1.75 | 22.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/326d0936-1e42-4ccd-bdfc-d7f50e0d4a88) |
 
 ## What was observed on a clean machine
 

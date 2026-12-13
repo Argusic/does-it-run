@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/front-end-interview-handboo
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 6.6 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 10 | 4 | 4 | [run](https://argusic.com/run/3a74a1e6-2c2a-43ae-85ff-afcd3976232c) |
-| 2 | fail | 80 | 8 | 6.6 | 3 | 3 | [run](https://argusic.com/run/fa5ecb9b-fde6-4605-9a51-1105ae20e141) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 10 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3a74a1e6-2c2a-43ae-85ff-afcd3976232c) |
+| 2 | fail | 80 | 8 | 6.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fa5ecb9b-fde6-4605-9a51-1105ae20e141) |
 
 ## What was observed on a clean machine
 

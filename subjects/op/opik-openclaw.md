@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opik-openclaw
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2 to 4.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 4.9 | 1 | 1 | [run](https://argusic.com/run/b8847b52-e741-49bc-b9a7-ffd15df36dcc) |
-| 2 | pass with mocks | 92 | 0.25 | 2 | 1 | 1 | [run](https://argusic.com/run/81a664f0-9447-4667-8ca4-47b73e819514) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 4.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b8847b52-e741-49bc-b9a7-ffd15df36dcc) |
+| 2 | pass with mocks | 92 | 0.25 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/81a664f0-9447-4667-8ca4-47b73e819514) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/json-server
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 1.5 | 0 | 0 | [run](https://argusic.com/run/91987f1b-968f-471d-b846-26afb1825a79) |
-| 2 | pass | 90 | 0.25 | 2.9 | 2 | 1 | [run](https://argusic.com/run/29368019-8ac5-4e52-b154-41cd6316b393) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/91987f1b-968f-471d-b846-26afb1825a79) |
+| 2 | pass | 90 | 0.25 | 2.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/29368019-8ac5-4e52-b154-41cd6316b393) |
 
 ## What was observed on a clean machine
 

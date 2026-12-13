@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/annyang
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 10.9 to 34.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 10.9 | 1 | 1 | [run](https://argusic.com/run/ef984f05-9627-405e-8159-814a281a16d7) |
-| 2 | pass with mocks | 92 | 33 | 34.9 | 4 | 4 | [run](https://argusic.com/run/b351db1f-04bf-4adb-be2b-6e555bdb48f7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 10.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ef984f05-9627-405e-8159-814a281a16d7) |
+| 2 | pass with mocks | 92 | 33 | 34.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b351db1f-04bf-4adb-be2b-6e555bdb48f7) |
 
 ## What was observed on a clean machine
 

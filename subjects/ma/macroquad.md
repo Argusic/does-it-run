@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/macroquad
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 13.6 | 4 | 4 | [run](https://argusic.com/run/8ee7a351-9166-4602-bcdc-6ef119924355) |
-| 2 | pass | 90 | 3 | 3.3 | 2 | 1 | [run](https://argusic.com/run/07fd5e96-51f6-49cf-9709-66520f55be30) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 13.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8ee7a351-9166-4602-bcdc-6ef119924355) |
+| 2 | pass | 90 | 3 | 3.3 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/07fd5e96-51f6-49cf-9709-66520f55be30) |
 
 ## What was observed on a clean machine
 

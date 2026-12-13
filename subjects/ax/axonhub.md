@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/axonhub
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/f3d51907-19b3-462c-a98b-dfd07a2124f3) |
-| 2 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/9c15fbb1-9ffe-4ce3-8317-a34707bf8eb2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f3d51907-19b3-462c-a98b-dfd07a2124f3) |
+| 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9c15fbb1-9ffe-4ce3-8317-a34707bf8eb2) |
 
 ## What was observed on a clean machine
 

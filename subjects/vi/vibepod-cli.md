@@ -1,6 +1,6 @@
 # vibepod-cli
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/VibePod/vibepod-cli, licensed MIT, written in Python.
 
@@ -12,15 +12,16 @@ Evidence and recordings: https://argusic.com/subject/vibepod-cli
 - Test commit: `1abfb269ab2a48ff3fa96ad20313fc2e3ce25e5c`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 1.9 to 1.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Test depth: run with mocked services, real run
+- Valid runs: 2; wall time 1.9 to 7.6 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.15 | 1.9 | 0 | 0 | [run](https://argusic.com/run/6b9ad6aa-cae6-4420-a404-79d383fcd362) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.15 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6b9ad6aa-cae6-4420-a404-79d383fcd362) |
+| 2 | pass | 100 | 0.2 | 7.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/145847c0-0e57-4052-aa75-428da47f2ac4) |
 
 ## What was observed on a clean machine
 

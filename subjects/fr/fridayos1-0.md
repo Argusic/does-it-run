@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fridayos1-0
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.2 to 8.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 8.8 | 2 | 2 | [run](https://argusic.com/run/2b4d2c11-ec27-4786-af52-8bafcdefc8aa) |
-| 2 | pass with mocks | 92 | 12 | 5.2 | 7 | 7 | [run](https://argusic.com/run/72934191-8d02-493d-8784-3126cfb126c6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 30 | 8.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2b4d2c11-ec27-4786-af52-8bafcdefc8aa) |
+| 2 | pass with mocks | 92 | 12 | 5.2 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/72934191-8d02-493d-8784-3126cfb126c6) |
 
 ## What was observed on a clean machine
 

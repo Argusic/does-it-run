@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/project-butler
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.4 to 2.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 2.4 | 0 | 0 | [run](https://argusic.com/run/6ed07779-7f33-4993-8089-395c14a2c094) |
-| 2 | fail | 80 | 3 | 2.8 | 0 | 0 | [run](https://argusic.com/run/853a3f76-ce5c-4dc5-a69a-07e981424b6c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ed07779-7f33-4993-8089-395c14a2c094) |
+| 2 | fail | 80 | 3 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/853a3f76-ce5c-4dc5-a69a-07e981424b6c) |
 
 ## What was observed on a clean machine
 

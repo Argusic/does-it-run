@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/arroyo
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 43.6 to 49.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 49.6 | 0 | 0 | [run](https://argusic.com/run/cff9cfe9-61e2-413a-abbc-c4ca77f54761) |
-| 2 | pass | 100 | 25 | 43.6 | 8 | 8 | [run](https://argusic.com/run/e5576039-70fc-447d-8c3d-003c28d57f85) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 49.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cff9cfe9-61e2-413a-abbc-c4ca77f54761) |
+| 2 | pass | 100 | 25 | 43.6 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/e5576039-70fc-447d-8c3d-003c28d57f85) |
 
 ## What was observed on a clean machine
 

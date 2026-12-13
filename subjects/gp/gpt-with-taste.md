@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gpt-with-taste
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.3 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 1.3 | 2 | 2 | [run](https://argusic.com/run/02ed6cb3-ffa6-4304-81c5-ec663d858878) |
-| 2 | pass | 100 | 3 | 2.5 | 1 | 1 | [run](https://argusic.com/run/7bf23fb2-eb47-4fa3-84df-6a0f9a79cbc3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 1.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/02ed6cb3-ffa6-4304-81c5-ec663d858878) |
+| 2 | pass | 100 | 3 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7bf23fb2-eb47-4fa3-84df-6a0f9a79cbc3) |
 
 ## What was observed on a clean machine
 

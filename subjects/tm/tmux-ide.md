@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tmux-ide
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 10.5 to 37.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 10.5 | 0 | 0 | [run](https://argusic.com/run/d4f4405a-95e2-4cc0-927e-d207df1fa184) |
-| 2 | pass | 92 | 37 | 37.4 | 5 | 3 | [run](https://argusic.com/run/2796610b-6642-4db2-9cd1-a7f46d20fd79) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 10.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d4f4405a-95e2-4cc0-927e-d207df1fa184) |
+| 2 | pass | 92 | 37 | 37.4 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2796610b-6642-4db2-9cd1-a7f46d20fd79) |
 
 ## What was observed on a clean machine
 

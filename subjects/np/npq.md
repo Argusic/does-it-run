@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/npq
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 1.8 | 0 | 0 | [run](https://argusic.com/run/3ad84373-b6fe-4ad4-ad38-f4495314b418) |
-| 2 | pass | 100 | 0.2 | 2.5 | 0 | 0 | [run](https://argusic.com/run/03b56b9c-a9d2-4fd8-b82c-65febad85b6a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3ad84373-b6fe-4ad4-ad38-f4495314b418) |
+| 2 | pass | 100 | 0.2 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/03b56b9c-a9d2-4fd8-b82c-65febad85b6a) |
 
 ## What was observed on a clean machine
 

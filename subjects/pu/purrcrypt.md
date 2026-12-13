@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/purrcrypt
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.3 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 7.2 | 1 | 1 | [run](https://argusic.com/run/77fddc2c-af6e-44d3-ae87-8ad232f0a2b9) |
-| 2 | pass | 100 | 0.48 | 2.3 | 0 | 0 | [run](https://argusic.com/run/cf4ed26c-619b-4d31-8a1c-dfa4d659fb12) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 7.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/77fddc2c-af6e-44d3-ae87-8ad232f0a2b9) |
+| 2 | pass | 100 | 0.48 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cf4ed26c-619b-4d31-8a1c-dfa4d659fb12) |
 
 ## What was observed on a clean machine
 

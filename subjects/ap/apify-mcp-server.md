@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/apify-mcp-server
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 3.1 to 6.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.2 | 4.5 | 0 | 0 | [run](https://argusic.com/run/418ac168-2231-4bd7-a77a-c174d59dddd0) |
-| 2 | pass | 100 | 5 | 6.8 | 2 | 2 | [run](https://argusic.com/run/a8683a70-ca20-44d9-b5a4-807eefecdd35) |
-| 3 | fail | 20 | n/a | 3.1 | 0 | 0 | [run](https://argusic.com/run/60ee819d-da20-40ea-9ac2-9045812f6bd3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.2 | 4.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/418ac168-2231-4bd7-a77a-c174d59dddd0) |
+| 2 | pass | 100 | 5 | 6.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a8683a70-ca20-44d9-b5a4-807eefecdd35) |
+| 3 | fail | 20 | n/a | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/60ee819d-da20-40ea-9ac2-9045812f6bd3) |
 
 ## What was observed on a clean machine
 

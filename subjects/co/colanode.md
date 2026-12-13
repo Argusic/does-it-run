@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/colanode
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 10 to 30.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 28 | 30.4 | 3 | 3 | [run](https://argusic.com/run/4d45114a-a6cd-4dc1-99b6-5d23883ae1cb) |
-| 2 | pass | 100 | 3 | 10 | 3 | 3 | [run](https://argusic.com/run/ec17650c-7694-4f2c-9a14-ba574b5d1db7) |
-| 3 | pass | 100 | 4.1 | 14.9 | 2 | 2 | [run](https://argusic.com/run/52e6e0ce-8b69-4d1b-9e82-fa2db068d3a0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 28 | 30.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4d45114a-a6cd-4dc1-99b6-5d23883ae1cb) |
+| 2 | pass | 100 | 3 | 10 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ec17650c-7694-4f2c-9a14-ba574b5d1db7) |
+| 3 | pass | 100 | 4.1 | 14.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/52e6e0ce-8b69-4d1b-9e82-fa2db068d3a0) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lazywarden
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 9.1 to 32.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 32.1 | 5 | 5 | [run](https://argusic.com/run/233f68df-3f54-4e92-88ea-6855d1d4a52d) |
-| 2 | pass with mocks | 92 | 10 | 9.1 | 6 | 6 | [run](https://argusic.com/run/8ab6f3d4-7414-4a8b-8585-f6d9ddfcf10a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 32.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/233f68df-3f54-4e92-88ea-6855d1d4a52d) |
+| 2 | pass with mocks | 92 | 10 | 9.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/8ab6f3d4-7414-4a8b-8585-f6d9ddfcf10a) |
 
 ## What was observed on a clean machine
 

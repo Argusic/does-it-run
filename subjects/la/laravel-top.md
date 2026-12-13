@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/laravel-top
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.7 to 20.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 20.2 | 3 | 3 | [run](https://argusic.com/run/48d89b09-0f87-4185-b553-60d0da1db17a) |
-| 2 | pass with mocks | 92 | 0 | 3.7 | 2 | 2 | [run](https://argusic.com/run/33dcabae-2b51-4d6c-b48b-cd1c1cf74a3b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10 | 20.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/48d89b09-0f87-4185-b553-60d0da1db17a) |
+| 2 | pass with mocks | 92 | 0 | 3.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/33dcabae-2b51-4d6c-b48b-cd1c1cf74a3b) |
 
 ## What was observed on a clean machine
 

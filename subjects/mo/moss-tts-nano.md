@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/moss-tts-nano
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.8 to 33.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 15.8 | 0 | 0 | [run](https://argusic.com/run/abe639dc-a9a3-4270-a053-54610793642c) |
-| 2 | pass | 100 | 8 | 33.5 | 3 | 3 | [run](https://argusic.com/run/a4eff959-5c92-4a3a-aaeb-407e2e15cfbf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 15.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/abe639dc-a9a3-4270-a053-54610793642c) |
+| 2 | pass | 100 | 8 | 33.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a4eff959-5c92-4a3a-aaeb-407e2e15cfbf) |
 
 ## What was observed on a clean machine
 

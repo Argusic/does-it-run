@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/greeg
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.3 to 7.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 6.3 | 0 | 0 | [run](https://argusic.com/run/cdd3e816-a961-4ab0-8f6d-8eae1724c092) |
-| 2 | pass | 100 | 3 | 7.4 | 1 | 1 | [run](https://argusic.com/run/929fa442-22fe-479d-a79c-85e106d8f156) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 6.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cdd3e816-a961-4ab0-8f6d-8eae1724c092) |
+| 2 | pass | 100 | 3 | 7.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/929fa442-22fe-479d-a79c-85e106d8f156) |
 
 ## What was observed on a clean machine
 

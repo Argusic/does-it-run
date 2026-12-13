@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/riot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.2 to 12.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.2 | 0 | 0 | [run](https://argusic.com/run/cef61b75-2dca-4c9e-a800-22235af626f5) |
-| 2 | pass | 100 | 18 | 12.4 | 3 | 3 | [run](https://argusic.com/run/a8682e24-f590-4071-b357-dafa2e401107) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cef61b75-2dca-4c9e-a800-22235af626f5) |
+| 2 | pass | 100 | 18 | 12.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a8682e24-f590-4071-b357-dafa2e401107) |
 
 ## What was observed on a clean machine
 

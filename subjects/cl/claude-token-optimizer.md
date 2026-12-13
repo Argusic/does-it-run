@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-token-optimizer
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7 to 7.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 7.7 | 3 | 3 | [run](https://argusic.com/run/b502153d-f01b-43f2-989b-66094f011897) |
-| 2 | pass | 100 | 1.2 | 7 | 1 | 1 | [run](https://argusic.com/run/feb63186-d385-4e33-8fa0-4994ef51039a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 7.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b502153d-f01b-43f2-989b-66094f011897) |
+| 2 | pass | 100 | 1.2 | 7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/feb63186-d385-4e33-8fa0-4994ef51039a) |
 
 ## What was observed on a clean machine
 

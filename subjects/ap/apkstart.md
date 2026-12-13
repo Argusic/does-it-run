@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/apkstart
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.3 to 2.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 2.3 | 3 | 3 | [run](https://argusic.com/run/fb8cd821-3b20-42e4-a7a8-41df84ed2355) |
-| 2 | pass with mocks | 92 | 0.2 | 2.8 | 3 | 3 | [run](https://argusic.com/run/ac13c6f7-38b8-491d-b329-691ace049deb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 2.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fb8cd821-3b20-42e4-a7a8-41df84ed2355) |
+| 2 | pass with mocks | 92 | 0.2 | 2.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ac13c6f7-38b8-491d-b329-691ace049deb) |
 
 ## What was observed on a clean machine
 

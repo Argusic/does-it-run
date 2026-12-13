@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/simple-todo-c
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.3 to 23.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 23.1 | 4 | 4 | [run](https://argusic.com/run/f319e8df-abde-4d64-8157-9532e168b0c8) |
-| 2 | pass with mocks | 92 | 26 | 7.3 | 4 | 4 | [run](https://argusic.com/run/c69421cf-e0c4-4890-a957-e41abaf0f1d1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 22 | 23.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f319e8df-abde-4d64-8157-9532e168b0c8) |
+| 2 | pass with mocks | 92 | 26 | 7.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c69421cf-e0c4-4890-a957-e41abaf0f1d1) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kross-hugo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.4 to 10.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 10.2 | 3 | 3 | [run](https://argusic.com/run/02641299-6e71-4221-b984-3faa179df7fc) |
-| 2 | pass | 100 | 3 | 3.4 | 3 | 3 | [run](https://argusic.com/run/fb2fbe2a-7f30-45eb-862c-ebbe60e8eb62) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 10.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/02641299-6e71-4221-b984-3faa179df7fc) |
+| 2 | pass | 100 | 3 | 3.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fb2fbe2a-7f30-45eb-862c-ebbe60e8eb62) |
 
 ## What was observed on a clean machine
 

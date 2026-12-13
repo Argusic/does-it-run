@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ytermusic
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 40.3 to 66.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 43.33 | 16 | 40.3 | 6 | 4 | [run](https://argusic.com/run/c2d02193-3569-41df-a8e6-1135429cd812) |
-| 2 | pass | 100 | 27 | 66.2 | 4 | 4 | [run](https://argusic.com/run/5889c302-cc9c-40cc-9621-ae1a2650ef05) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 43.33 | 16 | 40.3 | 6 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c2d02193-3569-41df-a8e6-1135429cd812) |
+| 2 | pass | 100 | 27 | 66.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5889c302-cc9c-40cc-9621-ae1a2650ef05) |
 
 ## What was observed on a clean machine
 

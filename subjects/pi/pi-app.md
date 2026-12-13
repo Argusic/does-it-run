@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pi-app
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.5 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 5.5 | 2 | 2 | [run](https://argusic.com/run/ef90a854-91b1-4c13-9b68-dd493c0cf69d) |
-| 2 | pass | 100 | 22 | 7.2 | 0 | 0 | [run](https://argusic.com/run/a7104b03-5498-47c5-8081-bc1a4d7d37e2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 5.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ef90a854-91b1-4c13-9b68-dd493c0cf69d) |
+| 2 | pass | 100 | 22 | 7.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a7104b03-5498-47c5-8081-bc1a4d7d37e2) |
 
 ## What was observed on a clean machine
 

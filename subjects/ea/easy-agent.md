@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/easy-agent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 6 | 1 | 1 | [run](https://argusic.com/run/3e557cd1-8bd1-4ddb-aabf-a022be96355f) |
-| 2 | pass | 100 | 32 | 8.5 | 2 | 2 | [run](https://argusic.com/run/e708af20-c696-4cdf-a6dc-a49d343bab98) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11 | 6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3e557cd1-8bd1-4ddb-aabf-a022be96355f) |
+| 2 | pass | 100 | 32 | 8.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e708af20-c696-4cdf-a6dc-a49d343bab98) |
 
 ## What was observed on a clean machine
 

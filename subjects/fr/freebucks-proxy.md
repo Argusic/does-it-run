@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/freebucks-proxy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.8 to 5.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 5.9 | 0 | 0 | [run](https://argusic.com/run/0bdc7690-942b-4bf4-b800-130aa8bc788c) |
-| 2 | pass | 100 | 6 | 5.8 | 3 | 3 | [run](https://argusic.com/run/b542a2af-25dd-47c3-bbbe-38a505100aeb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 5.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0bdc7690-942b-4bf4-b800-130aa8bc788c) |
+| 2 | pass | 100 | 6 | 5.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b542a2af-25dd-47c3-bbbe-38a505100aeb) |
 
 ## What was observed on a clean machine
 

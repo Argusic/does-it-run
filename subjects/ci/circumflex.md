@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/circumflex
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.2 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6 | 1 | 1 | [run](https://argusic.com/run/30ee5cb6-d654-4597-8135-1dc76e548c92) |
-| 2 | pass | 100 | 1 | 5.2 | 0 | 0 | [run](https://argusic.com/run/6269954c-5677-4340-95c0-c7ba15b96f3b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/30ee5cb6-d654-4597-8135-1dc76e548c92) |
+| 2 | pass | 100 | 1 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6269954c-5677-4340-95c0-c7ba15b96f3b) |
 
 ## What was observed on a clean machine
 

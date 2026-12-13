@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/progressbar
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6 | 0 | 0 | [run](https://argusic.com/run/abf8e15a-e018-4587-ab8b-a149d4648e1d) |
-| 2 | pass | 100 | 3 | 5 | 0 | 0 | [run](https://argusic.com/run/b7aff78d-5ca6-4a2f-9bd6-338b7100234c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/abf8e15a-e018-4587-ab8b-a149d4648e1d) |
+| 2 | pass | 100 | 3 | 5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b7aff78d-5ca6-4a2f-9bd6-338b7100234c) |
 
 ## What was observed on a clean machine
 

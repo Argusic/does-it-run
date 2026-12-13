@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dockly
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.2 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13.2 | 7.2 | 2 | 2 | [run](https://argusic.com/run/e94527f1-d2fe-4193-a67e-5dee54821e78) |
-| 2 | pass with mocks | 92 | 2 | 3.2 | 2 | 2 | [run](https://argusic.com/run/7695572d-a302-47ac-bd1f-580c8a7723b6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 13.2 | 7.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e94527f1-d2fe-4193-a67e-5dee54821e78) |
+| 2 | pass with mocks | 92 | 2 | 3.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7695572d-a302-47ac-bd1f-580c8a7723b6) |
 
 ## What was observed on a clean machine
 

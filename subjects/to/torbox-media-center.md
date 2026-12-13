@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/torbox-media-center
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.4 to 8.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 8.8 | 2 | 2 | [run](https://argusic.com/run/a372f4e5-a305-4a96-8903-2e13c33ef1b9) |
-| 2 | pass with mocks | 92 | 1 | 2.4 | 0 | 0 | [run](https://argusic.com/run/f11a9e4c-a6d6-41b1-b37a-3def2e1f5b7c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 8.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a372f4e5-a305-4a96-8903-2e13c33ef1b9) |
+| 2 | pass with mocks | 92 | 1 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f11a9e4c-a6d6-41b1-b37a-3def2e1f5b7c) |
 
 ## What was observed on a clean machine
 

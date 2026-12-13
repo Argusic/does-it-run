@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lin-cms-vue
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.7 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 7.7 | 2 | 2 | [run](https://argusic.com/run/aacd61c4-39be-405a-a1cb-ec421b798107) |
-| 2 | pass | 100 | 0.5 | 8.1 | 2 | 2 | [run](https://argusic.com/run/dba9f42c-03ba-46ba-b966-8f54c68d77c8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 7.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/aacd61c4-39be-405a-a1cb-ec421b798107) |
+| 2 | pass | 100 | 0.5 | 8.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dba9f42c-03ba-46ba-b966-8f54c68d77c8) |
 
 ## What was observed on a clean machine
 

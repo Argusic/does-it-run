@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jadx-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.9 to 7.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 7.3 | 0 | 0 | [run](https://argusic.com/run/5ec451ce-9c25-4f92-9c94-551b51196937) |
-| 2 | pass with mocks | 92 | 1 | 2.9 | 0 | 0 | [run](https://argusic.com/run/0d9b0601-2526-42a6-aa1c-edaf38e2a98b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 7.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5ec451ce-9c25-4f92-9c94-551b51196937) |
+| 2 | pass with mocks | 92 | 1 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0d9b0601-2526-42a6-aa1c-edaf38e2a98b) |
 
 ## What was observed on a clean machine
 

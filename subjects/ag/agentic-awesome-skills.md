@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agentic-awesome-skills
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.6 to 21.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 7.6 | 2 | 2 | [run](https://argusic.com/run/0e383e89-d02b-4ab1-aed5-9a10ac63b1a0) |
-| 2 | pass | 91.43 | 19 | 21.4 | 7 | 4 | [run](https://argusic.com/run/753dd3c6-a52c-48da-99c7-f5e77d18ec2d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 7.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0e383e89-d02b-4ab1-aed5-9a10ac63b1a0) |
+| 2 | pass | 91.43 | 19 | 21.4 | 7 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/753dd3c6-a52c-48da-99c7-f5e77d18ec2d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/grist-static
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 13 to 28.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 28.6 | 0 | 0 | [run](https://argusic.com/run/85426cf4-88df-4304-81cc-97eb58090277) |
-| 2 | pass | 92 | 9 | 13 | 5 | 3 | [run](https://argusic.com/run/9105a3db-688f-448d-a45a-f4a3c4eb4dd8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 28.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/85426cf4-88df-4304-81cc-97eb58090277) |
+| 2 | pass | 92 | 9 | 13 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9105a3db-688f-448d-a45a-f4a3c4eb4dd8) |
 
 ## What was observed on a clean machine
 

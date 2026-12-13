@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jwt-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.6 to 3.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 3.9 | 0 | 0 | [run](https://argusic.com/run/3b7c12a4-53f5-4bc3-9f87-38632ca636ac) |
-| 2 | pass | 100 | 0.36 | 1.6 | 0 | 0 | [run](https://argusic.com/run/9afae50d-aee8-40b0-9432-da18003befc5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 3.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3b7c12a4-53f5-4bc3-9f87-38632ca636ac) |
+| 2 | pass | 100 | 0.36 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9afae50d-aee8-40b0-9432-da18003befc5) |
 
 ## What was observed on a clean machine
 

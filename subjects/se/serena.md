@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/serena
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 11.7 to 34.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.2 | 11.7 | 0 | 0 | [run](https://argusic.com/run/e182da1a-132c-4bef-be86-34669621d870) |
-| 2 | pass with mocks | 72 | 33 | 34.2 | 3 | 0 | [run](https://argusic.com/run/cf821ee1-aded-482b-8c5e-c1d708eba302) |
-| 3 | pass with mocks | 92 | 2.5 | 18.9 | 1 | 1 | [run](https://argusic.com/run/4e583e46-35af-41ae-9414-7712a0ee75ac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.2 | 11.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e182da1a-132c-4bef-be86-34669621d870) |
+| 2 | pass with mocks | 72 | 33 | 34.2 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cf821ee1-aded-482b-8c5e-c1d708eba302) |
+| 3 | pass with mocks | 92 | 2.5 | 18.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4e583e46-35af-41ae-9414-7712a0ee75ac) |
 
 ## What was observed on a clean machine
 

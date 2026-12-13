@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/databasement
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 64.5 to 65.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 50 | 64.5 | 5 | 5 | [run](https://argusic.com/run/cf044ae4-ca3d-423e-99f7-a73d8be60f13) |
-| 2 | pass | 96.67 | 30 | 65.7 | 6 | 5 | [run](https://argusic.com/run/3ddf2366-be6b-404a-9b41-d81dc1a75604) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 50 | 64.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/cf044ae4-ca3d-423e-99f7-a73d8be60f13) |
+| 2 | pass | 96.67 | 30 | 65.7 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3ddf2366-be6b-404a-9b41-d81dc1a75604) |
 
 ## What was observed on a clean machine
 

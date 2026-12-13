@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/phpspreadsheet
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 15.1 to 46.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 15.1 | 0 | 0 | [run](https://argusic.com/run/b47b1735-d71d-410f-a0d2-5ab047c8009e) |
-| 2 | pass | 100 | 35 | 36.3 | 5 | 5 | [run](https://argusic.com/run/7b0cb398-82c2-4481-911e-48c9c16751b6) |
-| 3 | pass | 100 | 37 | 46.4 | 7 | 7 | [run](https://argusic.com/run/fb4fd8da-cd27-4d93-98fd-128531250d5b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 15.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b47b1735-d71d-410f-a0d2-5ab047c8009e) |
+| 2 | pass | 100 | 35 | 36.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7b0cb398-82c2-4481-911e-48c9c16751b6) |
+| 3 | pass | 100 | 37 | 46.4 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/fb4fd8da-cd27-4d93-98fd-128531250d5b) |
 
 ## What was observed on a clean machine
 

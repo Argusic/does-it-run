@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/httprunner
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 34 to 86.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 34 | 0 | 0 | [run](https://argusic.com/run/5acebd3a-2666-41f3-a416-4d31c810945b) |
-| 2 | fail | 20 | n/a | 86.5 | 0 | 0 | [run](https://argusic.com/run/ec22056f-b1fc-43c5-ad14-289f97a71ba6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 34 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5acebd3a-2666-41f3-a416-4d31c810945b) |
+| 2 | fail | 20 | n/a | 86.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ec22056f-b1fc-43c5-ad14-289f97a71ba6) |
 
 ## What was observed on a clean machine
 

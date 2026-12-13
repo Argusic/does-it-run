@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/dspy-go
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 9.3 to 9.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 5.9 to 9.3 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 9.3 | 1 | 1 | [run](https://argusic.com/run/d33f757d-32e7-41aa-b12a-6ccdb19bf77c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 9.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d33f757d-32e7-41aa-b12a-6ccdb19bf77c) |
+| 2 | pass | 100 | 1.1 | 5.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/44745332-98f7-4a50-ae96-5f0ee861a2a2) |
 
 ## What was observed on a clean machine
 

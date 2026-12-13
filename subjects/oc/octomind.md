@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/octomind
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 69.5 to 74.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 8 | 74.7 | 2 | 2 | [run](https://argusic.com/run/5256c11a-d23f-422a-8b52-0f36bcc9b964) |
-| 2 | pass | 100 | 15 | 69.5 | 2 | 2 | [run](https://argusic.com/run/eb8b8073-0057-4e12-825f-cc9b8406b527) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 8 | 74.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5256c11a-d23f-422a-8b52-0f36bcc9b964) |
+| 2 | pass | 100 | 15 | 69.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/eb8b8073-0057-4e12-825f-cc9b8406b527) |
 
 ## What was observed on a clean machine
 

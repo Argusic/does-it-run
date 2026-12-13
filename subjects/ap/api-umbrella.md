@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/api-umbrella
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 12.5 to 27 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 12.5 | 0 | 0 | [run](https://argusic.com/run/e98d61f4-e335-414e-8116-f23debf37985) |
-| 2 | fail | 20 | 45 | 27 | 5 | 5 | [run](https://argusic.com/run/844d7f49-cf77-4e96-a5ec-1970cf4ceb68) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 12.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e98d61f4-e335-414e-8116-f23debf37985) |
+| 2 | fail | 20 | 45 | 27 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/844d7f49-cf77-4e96-a5ec-1970cf4ceb68) |
 
 ## What was observed on a clean machine
 

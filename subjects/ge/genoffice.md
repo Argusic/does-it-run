@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/genoffice
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 17 to 59.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 39.7 | 4 | 4 | [run](https://argusic.com/run/050c40a7-f7a5-4f39-b7bb-cded9c693935) |
-| 2 | pass | 100 | 15 | 17 | 3 | 3 | [run](https://argusic.com/run/55d8adbb-6378-46fc-8cd3-1c0c8604d2b4) |
-| 3 | pass | 100 | 1.5 | 59.5 | 5 | 5 | [run](https://argusic.com/run/f3676553-9571-4fe0-a4bd-36c7ba873e0b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 39.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/050c40a7-f7a5-4f39-b7bb-cded9c693935) |
+| 2 | pass | 100 | 15 | 17 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/55d8adbb-6378-46fc-8cd3-1c0c8604d2b4) |
+| 3 | pass | 100 | 1.5 | 59.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f3676553-9571-4fe0-a4bd-36c7ba873e0b) |
 
 ## What was observed on a clean machine
 

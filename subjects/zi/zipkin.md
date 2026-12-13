@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zipkin
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.1 to 10.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 8.1 | 3 | 3 | [run](https://argusic.com/run/bf3fb060-f562-4c1a-b70a-de4aed5ca3be) |
-| 2 | pass | 100 | 2 | 10.1 | 1 | 1 | [run](https://argusic.com/run/4f2bd6d0-3f64-4ae9-a087-398cac55b78e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 8.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bf3fb060-f562-4c1a-b70a-de4aed5ca3be) |
+| 2 | pass | 100 | 2 | 10.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4f2bd6d0-3f64-4ae9-a087-398cac55b78e) |
 
 ## What was observed on a clean machine
 

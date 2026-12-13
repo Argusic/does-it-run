@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/gopass
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 16.9 to 25.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 87 | 17 | 16.9 | 4 | 3 | [run](https://argusic.com/run/e1512d43-787e-4b69-abb9-87ec9e675caf) |
-| 2 | pass | 100 | 25 | 25.8 | 4 | 4 | [run](https://argusic.com/run/24c15fc6-55c3-47df-84cf-7d024e0538c3) |
-| 3 | pass | 100 | 16 | 18.3 | 5 | 5 | [run](https://argusic.com/run/0225d5a6-4954-45d9-abf7-96003db62bd7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 87 | 17 | 16.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e1512d43-787e-4b69-abb9-87ec9e675caf) |
+| 2 | pass | 100 | 25 | 25.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/24c15fc6-55c3-47df-84cf-7d024e0538c3) |
+| 3 | pass | 100 | 16 | 18.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0225d5a6-4954-45d9-abf7-96003db62bd7) |
 
 ## What was observed on a clean machine
 

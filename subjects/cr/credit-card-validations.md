@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/credit-card-validations
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 12.3 | 3 | 3 | [run](https://argusic.com/run/c7bfd96f-1266-42aa-bafa-d990e60c3e98) |
-| 2 | pass | 100 | 6 | 6 | 3 | 3 | [run](https://argusic.com/run/f4475c26-a0f4-4410-af39-847c69267470) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 12.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c7bfd96f-1266-42aa-bafa-d990e60c3e98) |
+| 2 | pass | 100 | 6 | 6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f4475c26-a0f4-4410-af39-847c69267470) |
 
 ## What was observed on a clean machine
 

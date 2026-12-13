@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/esphome-intercom
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 58.7 to 81.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 95 | 8 | 81.5 | 8 | 6 | [run](https://argusic.com/run/61e7743c-bade-47c8-90fb-73d8a31a8ef4) |
-| 2 | pass with mocks | 92 | 8.5 | 58.7 | 6 | 6 | [run](https://argusic.com/run/3fac7d50-3e64-4aa9-9ed1-6ed5a567b779) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 95 | 8 | 81.5 | 8 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/61e7743c-bade-47c8-90fb-73d8a31a8ef4) |
+| 2 | pass with mocks | 92 | 8.5 | 58.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/3fac7d50-3e64-4aa9-9ed1-6ed5a567b779) |
 
 ## What was observed on a clean machine
 

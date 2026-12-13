@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agentlas-os
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.5 to 9.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 9.5 | 0 | 0 | [run](https://argusic.com/run/3593c9eb-22da-4856-ac64-407be46fb6e6) |
-| 2 | pass | 100 | 6 | 6.5 | 2 | 2 | [run](https://argusic.com/run/ce1ddd9e-18e8-4d8d-b641-6156fd98af1f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 9.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3593c9eb-22da-4856-ac64-407be46fb6e6) |
+| 2 | pass | 100 | 6 | 6.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ce1ddd9e-18e8-4d8d-b641-6156fd98af1f) |
 
 ## What was observed on a clean machine
 

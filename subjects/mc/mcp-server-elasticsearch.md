@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-server-elasticsearch
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.4 to 11.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 11.1 | 3 | 3 | [run](https://argusic.com/run/43f48344-a570-46ae-be9c-8679f2b5cc31) |
-| 2 | pass with mocks | 92 | 6 | 6.4 | 0 | 0 | [run](https://argusic.com/run/44ee6879-face-4db0-90c8-3aef08a4265e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 11.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/43f48344-a570-46ae-be9c-8679f2b5cc31) |
+| 2 | pass with mocks | 92 | 6 | 6.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/44ee6879-face-4db0-90c8-3aef08a4265e) |
 
 ## What was observed on a clean machine
 

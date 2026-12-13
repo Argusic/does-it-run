@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ngx-scanner
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.2 to 10.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 10.1 | 6 | 6 | [run](https://argusic.com/run/f0f876a3-b692-4045-958a-4020aaf03454) |
-| 2 | pass | 100 | 7.5 | 9.2 | 5 | 5 | [run](https://argusic.com/run/04ce5ed1-4802-4d77-a9b6-081319dbb205) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 10.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/f0f876a3-b692-4045-958a-4020aaf03454) |
+| 2 | pass | 100 | 7.5 | 9.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/04ce5ed1-4802-4d77-a9b6-081319dbb205) |
 
 ## What was observed on a clean machine
 

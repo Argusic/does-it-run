@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vtcode
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 42.5 to 66.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 35 | 66.5 | 3 | 3 | [run](https://argusic.com/run/3f516f57-df1c-4080-899e-c8afedfa8e23) |
-| 2 | fail | 20 | n/a | 42.5 | 0 | 0 | [run](https://argusic.com/run/8a734e61-54d4-4f62-b3f4-beda44f835dc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 35 | 66.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3f516f57-df1c-4080-899e-c8afedfa8e23) |
+| 2 | fail | 20 | n/a | 42.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8a734e61-54d4-4f62-b3f4-beda44f835dc) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/life-kline
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.5 to 7.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 7.4 | 2 | 2 | [run](https://argusic.com/run/75a19bc2-fa20-40f9-a774-18dd6c39aa40) |
-| 2 | pass | 100 | 2 | 3.5 | 3 | 3 | [run](https://argusic.com/run/1072fe05-c06c-4a79-b3fc-d5e8392c6232) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 7.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/75a19bc2-fa20-40f9-a774-18dd6c39aa40) |
+| 2 | pass | 100 | 2 | 3.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1072fe05-c06c-4a79-b3fc-d5e8392c6232) |
 
 ## What was observed on a clean machine
 

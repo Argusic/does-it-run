@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hoprig
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 60.6 to 83.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 88 | 2 | 83.7 | 5 | 2 | [run](https://argusic.com/run/06804dcf-81da-4adf-98e2-49b6fbc2556d) |
-| 2 | pass | 100 | 0.2 | 60.6 | 4 | 4 | [run](https://argusic.com/run/93563cc9-dab2-41d8-86ba-2b37c210abd3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 88 | 2 | 83.7 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/06804dcf-81da-4adf-98e2-49b6fbc2556d) |
+| 2 | pass | 100 | 0.2 | 60.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/93563cc9-dab2-41d8-86ba-2b37c210abd3) |
 
 ## What was observed on a clean machine
 

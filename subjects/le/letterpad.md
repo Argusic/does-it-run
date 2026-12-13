@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/letterpad
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 23.5 to 39.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 50 | 39.1 | 4 | 4 | [run](https://argusic.com/run/b7b8e00e-b135-4364-a1d4-969186b1705c) |
-| 2 | pass | 100 | 28 | 23.5 | 8 | 8 | [run](https://argusic.com/run/65c34434-d6e7-40f4-bf02-14f9e54f0558) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 50 | 39.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b7b8e00e-b135-4364-a1d4-969186b1705c) |
+| 2 | pass | 100 | 28 | 23.5 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/65c34434-d6e7-40f4-bf02-14f9e54f0558) |
 
 ## What was observed on a clean machine
 

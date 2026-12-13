@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qbittorrent-api
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 12.5 to 14.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 14.4 | 3 | 3 | [run](https://argusic.com/run/31a0f395-35e9-4913-bc52-b143ae7941a5) |
-| 2 | pass with mocks | 92 | 1 | 12.5 | 5 | 5 | [run](https://argusic.com/run/ffc1bba5-ba5f-4cb7-b2f6-9a034436a3a0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 14.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/31a0f395-35e9-4913-bc52-b143ae7941a5) |
+| 2 | pass with mocks | 92 | 1 | 12.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ffc1bba5-ba5f-4cb7-b2f6-9a034436a3a0) |
 
 ## What was observed on a clean machine
 

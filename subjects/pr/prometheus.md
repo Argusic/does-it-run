@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/prometheus
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87.1 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/c9839ce9-ce62-46ea-b24e-b2bd4f2093d9) |
-| 2 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/4367828f-d37f-4ce6-af5d-46a75ee72fbf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c9839ce9-ce62-46ea-b24e-b2bd4f2093d9) |
+| 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4367828f-d37f-4ce6-af5d-46a75ee72fbf) |
 
 ## What was observed on a clean machine
 

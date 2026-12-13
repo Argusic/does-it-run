@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/youtube-automation-agent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.6 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 8.5 | 1 | 1 | [run](https://argusic.com/run/a5337e71-2574-4275-9be9-c0879463c25a) |
-| 2 | pass | 100 | 2 | 5.6 | 1 | 1 | [run](https://argusic.com/run/df72e2f5-5cc6-464d-b90c-45996ef31743) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 8.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a5337e71-2574-4275-9be9-c0879463c25a) |
+| 2 | pass | 100 | 2 | 5.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/df72e2f5-5cc6-464d-b90c-45996ef31743) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/freevideo
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3 to 8.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 40 | 5.5 | 8.3 | 4 | 2 | [run](https://argusic.com/run/30480d27-316d-4d65-b77f-30a001493292) |
-| 2 | pass with mocks | 92 | 10 | 3 | 0 | 0 | [run](https://argusic.com/run/187fbc8a-bd20-4623-8bb1-f561a0f778ad) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 40 | 5.5 | 8.3 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/30480d27-316d-4d65-b77f-30a001493292) |
+| 2 | pass with mocks | 92 | 10 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/187fbc8a-bd20-4623-8bb1-f561a0f778ad) |
 
 ## What was observed on a clean machine
 

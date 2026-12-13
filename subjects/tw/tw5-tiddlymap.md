@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tw5-tiddlymap
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 9.2 to 12.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 12.1 | 2 | 2 | [run](https://argusic.com/run/3c9f7aa9-a8e1-41b8-bdf7-168800a906bf) |
-| 2 | pass | 100 | 12 | 9.2 | 3 | 3 | [run](https://argusic.com/run/aba3e04b-b97f-4d3e-8cc9-ed81ee733701) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 12.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3c9f7aa9-a8e1-41b8-bdf7-168800a906bf) |
+| 2 | pass | 100 | 12 | 9.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/aba3e04b-b97f-4d3e-8cc9-ed81ee733701) |
 
 ## What was observed on a clean machine
 

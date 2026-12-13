@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/coco
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.5 to 11.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 5.5 | 1 | 1 | [run](https://argusic.com/run/7b8f74f0-b182-4be9-88a1-62c6d3d6830e) |
-| 2 | pass | 100 | 18 | 11.1 | 2 | 2 | [run](https://argusic.com/run/7a61c478-0ea9-4d67-b3b6-81d7280a165d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 5.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7b8f74f0-b182-4be9-88a1-62c6d3d6830e) |
+| 2 | pass | 100 | 18 | 11.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7a61c478-0ea9-4d67-b3b6-81d7280a165d) |
 
 ## What was observed on a clean machine
 

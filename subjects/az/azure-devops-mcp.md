@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/azure-devops-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3.1 to 6.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 3.1 | 1 | 1 | [run](https://argusic.com/run/bda6f15d-4639-4017-8f40-3aa8fa7ee3e5) |
-| 2 | pass | 100 | 6 | 6.4 | 3 | 3 | [run](https://argusic.com/run/df5b611f-cce3-47ae-8759-45ecbc64099e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 3.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bda6f15d-4639-4017-8f40-3aa8fa7ee3e5) |
+| 2 | pass | 100 | 6 | 6.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/df5b611f-cce3-47ae-8759-45ecbc64099e) |
 
 ## What was observed on a clean machine
 

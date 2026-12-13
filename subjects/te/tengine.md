@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tengine
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.3 to 12.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.3 | 12.7 | 4 | 4 | [run](https://argusic.com/run/eddae356-fe39-4387-9fee-683dba515ee8) |
-| 2 | pass | 92 | 7 | 8.3 | 5 | 3 | [run](https://argusic.com/run/7a808101-6250-42c1-af2c-96c03785343c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.3 | 12.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/eddae356-fe39-4387-9fee-683dba515ee8) |
+| 2 | pass | 92 | 7 | 8.3 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7a808101-6250-42c1-af2c-96c03785343c) |
 
 ## What was observed on a clean machine
 

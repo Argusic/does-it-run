@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aya
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.1 to 11 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.2 | 6.1 | 1 | 1 | [run](https://argusic.com/run/5e15fb57-fdc2-443a-8ed6-812745fd53dd) |
-| 2 | pass | 100 | 9.8 | 11 | 2 | 2 | [run](https://argusic.com/run/e8ae38a0-46a3-400a-870d-212fb1968804) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.2 | 6.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5e15fb57-fdc2-443a-8ed6-812745fd53dd) |
+| 2 | pass | 100 | 9.8 | 11 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e8ae38a0-46a3-400a-870d-212fb1968804) |
 
 ## What was observed on a clean machine
 

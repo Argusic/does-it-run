@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rtl8196e-gateway
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.8 to 5.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 2 | 5.7 | 2 | 1 | [run](https://argusic.com/run/c261f027-dbfe-4ad5-8e59-ebb3b1d3f77b) |
-| 2 | pass with mocks | 92 | 10 | 1.8 | 2 | 2 | [run](https://argusic.com/run/34503c08-3f8f-4234-af61-ff8ea68cbd16) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 2 | 5.7 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c261f027-dbfe-4ad5-8e59-ebb3b1d3f77b) |
+| 2 | pass with mocks | 92 | 10 | 1.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/34503c08-3f8f-4234-af61-ff8ea68cbd16) |
 
 ## What was observed on a clean machine
 

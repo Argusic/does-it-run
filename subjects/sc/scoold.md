@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scoold
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 21.5 to 34.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 33 | 34.9 | 6 | 6 | [run](https://argusic.com/run/e953d3b6-ebab-4332-afad-ffa8706c1a2c) |
-| 2 | fail | 20 | n/a | 21.5 | 0 | 0 | [run](https://argusic.com/run/73534a87-26a3-40bd-9fdc-20b82db72690) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 33 | 34.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e953d3b6-ebab-4332-afad-ffa8706c1a2c) |
+| 2 | fail | 20 | n/a | 21.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/73534a87-26a3-40bd-9fdc-20b82db72690) |
 
 ## What was observed on a clean machine
 

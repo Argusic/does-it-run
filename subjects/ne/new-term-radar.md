@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/new-term-radar
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 0.8 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 4.8 | 0 | 0 | [run](https://argusic.com/run/ed1ea376-1369-4bcb-bea9-297630824f9e) |
-| 2 | pass | 100 | 0.1 | 0.8 | 1 | 1 | [run](https://argusic.com/run/a53d8409-b4a7-4ef6-ad3c-a7a5f074c1ee) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ed1ea376-1369-4bcb-bea9-297630824f9e) |
+| 2 | pass | 100 | 0.1 | 0.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a53d8409-b4a7-4ef6-ad3c-a7a5f074c1ee) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wreq
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 34.7 to 49.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 49.7 | 0 | 0 | [run](https://argusic.com/run/3c673163-f449-4921-b20d-0420f8d333b1) |
-| 2 | pass | 100 | 10 | 34.7 | 3 | 3 | [run](https://argusic.com/run/310967ba-7b4c-467e-9f97-1fb91e51d781) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 49.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3c673163-f449-4921-b20d-0420f8d333b1) |
+| 2 | pass | 100 | 10 | 34.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/310967ba-7b4c-467e-9f97-1fb91e51d781) |
 
 ## What was observed on a clean machine
 

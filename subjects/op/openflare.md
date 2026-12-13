@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openflare
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 14.3 to 20.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 19 | 20.4 | 6 | 6 | [run](https://argusic.com/run/a1f1aed4-bad9-4027-ad81-c479320452df) |
-| 2 | pass | 100 | 28 | 14.3 | 5 | 5 | [run](https://argusic.com/run/de11ecd0-b578-42d2-80cc-db865dedbdc1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 19 | 20.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/a1f1aed4-bad9-4027-ad81-c479320452df) |
+| 2 | pass | 100 | 28 | 14.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/de11ecd0-b578-42d2-80cc-db865dedbdc1) |
 
 ## What was observed on a clean machine
 

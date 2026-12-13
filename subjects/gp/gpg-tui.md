@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gpg-tui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.9 to 35.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 35 | 35.2 | 1 | 1 | [run](https://argusic.com/run/887c535a-d4c2-4fc8-921d-ddd92aabce2b) |
-| 2 | pass | 100 | 18 | 18.9 | 6 | 6 | [run](https://argusic.com/run/63bb60b0-e9f6-45df-a004-fef1e88bf957) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 35 | 35.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/887c535a-d4c2-4fc8-921d-ddd92aabce2b) |
+| 2 | pass | 100 | 18 | 18.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/63bb60b0-e9f6-45df-a004-fef1e88bf957) |
 
 ## What was observed on a clean machine
 

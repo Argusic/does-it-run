@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/js-reverse-automation-skill
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.3 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.3 | 4.2 | 1 | 1 | [run](https://argusic.com/run/1fe17671-737b-4eff-804c-05b43f86c25e) |
-| 2 | pass with mocks | 92 | 5 | 2.3 | 1 | 1 | [run](https://argusic.com/run/ff74a97b-02d0-4500-b935-30b6c5b3441e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.3 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1fe17671-737b-4eff-804c-05b43f86c25e) |
+| 2 | pass with mocks | 92 | 5 | 2.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ff74a97b-02d0-4500-b935-30b6c5b3441e) |
 
 ## What was observed on a clean machine
 

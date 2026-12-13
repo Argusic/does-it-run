@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/speakoflow
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 25.1 to 60.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 24 | 25.1 | 1 | 1 | [run](https://argusic.com/run/1da35e8f-9347-45aa-aa27-4438e5f8fb42) |
-| 2 | fail | 40 | 77 | 60.2 | 2 | 1 | [run](https://argusic.com/run/4034c7e5-f8cd-49e3-b11a-aaf3830df600) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 24 | 25.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1da35e8f-9347-45aa-aa27-4438e5f8fb42) |
+| 2 | fail | 40 | 77 | 60.2 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4034c7e5-f8cd-49e3-b11a-aaf3830df600) |
 
 ## What was observed on a clean machine
 

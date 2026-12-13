@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/agent-chrome-relay
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 19.7 to 19.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 19.2 | 19.7 | 1 | 1 | [run](https://argusic.com/run/12c16b0b-c48d-4639-b73c-4a456de8c7b1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 19.2 | 19.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/12c16b0b-c48d-4639-b73c-4a456de8c7b1) |
 
 ## What was observed on a clean machine
 

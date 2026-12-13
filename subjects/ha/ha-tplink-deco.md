@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ha-tplink-deco
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 7 to 8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6.5 | 7 | 2 | 2 | [run](https://argusic.com/run/cdae2f49-e8a7-47dd-a205-9bc2f7bb517f) |
-| 2 | fail | 80 | 5 | 8 | 1 | 1 | [run](https://argusic.com/run/f80181a0-60b6-4a5a-a855-a913da78649a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6.5 | 7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cdae2f49-e8a7-47dd-a205-9bc2f7bb517f) |
+| 2 | fail | 80 | 5 | 8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f80181a0-60b6-4a5a-a855-a913da78649a) |
 
 ## What was observed on a clean machine
 

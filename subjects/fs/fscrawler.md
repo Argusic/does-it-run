@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fscrawler
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 26.7 to 81.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 26.7 | 0 | 0 | [run](https://argusic.com/run/316f1362-22b7-42a1-ba28-f45a363e6c77) |
-| 2 | pass | 100 | 55 | 81.5 | 2 | 2 | [run](https://argusic.com/run/908b45a6-196b-4c10-a1a1-814233bb4d78) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 26.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/316f1362-22b7-42a1-ba28-f45a363e6c77) |
+| 2 | pass | 100 | 55 | 81.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/908b45a6-196b-4c10-a1a1-814233bb4d78) |
 
 ## What was observed on a clean machine
 

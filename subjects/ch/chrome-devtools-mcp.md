@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/chrome-devtools-mcp
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 42 to 51.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/b2072085-dd8c-42c8-ada2-97967f155e23) |
-| 1 | pass | 100 | 44 | 51.2 | 6 | 6 | [run](https://argusic.com/run/6fcb4309-27e4-40a6-83ce-749b37139cde) |
-| 2 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/6423a0b3-b4df-4ca5-8c77-a16339e59aa3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b2072085-dd8c-42c8-ada2-97967f155e23) |
+| 1 | pass | 100 | 44 | 51.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/6fcb4309-27e4-40a6-83ce-749b37139cde) |
+| 2 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6423a0b3-b4df-4ca5-8c77-a16339e59aa3) |
 
 ## What was observed on a clean machine
 

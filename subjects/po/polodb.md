@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/polodb
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 35.6 to 75.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 35.6 | 5 | 5 | [run](https://argusic.com/run/121a95d4-dc55-46bb-b020-975ec491c800) |
-| 2 | pass | 100 | 74 | 75.6 | 4 | 4 | [run](https://argusic.com/run/75f20b46-1bad-4d56-b569-f7255df4fdda) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 35.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/121a95d4-dc55-46bb-b020-975ec491c800) |
+| 2 | pass | 100 | 74 | 75.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/75f20b46-1bad-4d56-b569-f7255df4fdda) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openclip
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.6 | 0 | 0 | [run](https://argusic.com/run/bc4bdc62-2c4e-4e73-bc64-8f90a58fe5a9) |
-| 2 | pass with mocks | 92 | 8 | 4 | 0 | 0 | [run](https://argusic.com/run/55c8fea3-7dcc-4306-b5cd-15244ab148d0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bc4bdc62-2c4e-4e73-bc64-8f90a58fe5a9) |
+| 2 | pass with mocks | 92 | 8 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/55c8fea3-7dcc-4306-b5cd-15244ab148d0) |
 
 ## What was observed on a clean machine
 

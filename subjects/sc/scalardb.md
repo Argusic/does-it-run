@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scalardb
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 17.3 to 27 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 16 | 17.3 | 1 | 1 | [run](https://argusic.com/run/98532274-2d00-44e9-8ba6-9b8b66d05aa6) |
-| 2 | pass | 100 | 27 | 27 | 4 | 4 | [run](https://argusic.com/run/dd953872-8bd4-4196-940b-4144ce77ac25) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 16 | 17.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/98532274-2d00-44e9-8ba6-9b8b66d05aa6) |
+| 2 | pass | 100 | 27 | 27 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/dd953872-8bd4-4196-940b-4144ce77ac25) |
 
 ## What was observed on a clean machine
 

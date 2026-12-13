@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obsidian-tasks
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.3 to 4.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 4.6 | 0 | 0 | [run](https://argusic.com/run/a8f33c40-380b-446e-be92-8e644c456a69) |
-| 2 | pass | 100 | 1 | 2.3 | 0 | 0 | [run](https://argusic.com/run/33a04151-720a-4209-b9b7-1e3618badc05) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a8f33c40-380b-446e-be92-8e644c456a69) |
+| 2 | pass | 100 | 1 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/33a04151-720a-4209-b9b7-1e3618badc05) |
 
 ## What was observed on a clean machine
 

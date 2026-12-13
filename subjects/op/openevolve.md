@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/openevolve
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 7.3 to 7.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.3 | 7.3 | 0 | 0 | [run](https://argusic.com/run/609213ac-0e3f-4ef5-a9c1-a4685a5ea676) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.3 | 7.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/609213ac-0e3f-4ef5-a9c1-a4685a5ea676) |
 
 ## What was observed on a clean machine
 

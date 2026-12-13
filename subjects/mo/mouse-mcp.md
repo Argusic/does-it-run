@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mouse-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.3 to 3.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 3.7 | 1 | 1 | [run](https://argusic.com/run/f76cc3d0-bf42-4d06-988a-71d110644ac6) |
-| 2 | pass with mocks | 92 | 1 | 3.3 | 1 | 1 | [run](https://argusic.com/run/cb28a274-3011-4496-9d97-4dea269f085f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 3.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f76cc3d0-bf42-4d06-988a-71d110644ac6) |
+| 2 | pass with mocks | 92 | 1 | 3.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cb28a274-3011-4496-9d97-4dea269f085f) |
 
 ## What was observed on a clean machine
 

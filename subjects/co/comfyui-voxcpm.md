@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/comfyui-voxcpm
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 3.8 to 8.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 3.8 | 0 | 0 | [run](https://argusic.com/run/b2b35f6e-6eae-428b-9137-0979669170bc) |
-| 2 | pass with mocks | 92 | 28 | 8.7 | 3 | 3 | [run](https://argusic.com/run/82250abe-e372-4ed9-aa1d-1eae00a2b7fb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b2b35f6e-6eae-428b-9137-0979669170bc) |
+| 2 | pass with mocks | 92 | 28 | 8.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/82250abe-e372-4ed9-aa1d-1eae00a2b7fb) |
 
 ## What was observed on a clean machine
 

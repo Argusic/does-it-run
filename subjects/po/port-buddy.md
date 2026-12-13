@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/port-buddy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.9 to 12.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 12.4 | 2 | 2 | [run](https://argusic.com/run/f0c4e45f-b1f9-43e3-af88-ad6f734094e4) |
-| 2 | pass | 100 | 2 | 6.9 | 1 | 1 | [run](https://argusic.com/run/132130d1-bc2a-419e-897c-183830d22331) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 12.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f0c4e45f-b1f9-43e3-af88-ad6f734094e4) |
+| 2 | pass | 100 | 2 | 6.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/132130d1-bc2a-419e-897c-183830d22331) |
 
 ## What was observed on a clean machine
 

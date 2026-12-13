@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lazy-bird
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.9 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 40 | 9.7 | 6 | 6 | [run](https://argusic.com/run/2e0b7e5c-390a-4aaf-b7b1-a2f3abd33f56) |
-| 2 | pass | 100 | 2 | 3.9 | 3 | 3 | [run](https://argusic.com/run/520605f5-73d7-443d-9a11-252902b36449) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 40 | 9.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/2e0b7e5c-390a-4aaf-b7b1-a2f3abd33f56) |
+| 2 | pass | 100 | 2 | 3.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/520605f5-73d7-443d-9a11-252902b36449) |
 
 ## What was observed on a clean machine
 

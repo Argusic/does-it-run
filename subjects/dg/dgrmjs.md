@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dgrmjs
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 1 to 3.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 3.4 | 0 | 0 | [run](https://argusic.com/run/5a60e6e3-33de-4fc9-967d-99340bf3ab6f) |
-| 2 | fail | 20 | n/a | 1 | 0 | 0 | [run](https://argusic.com/run/e0e84a4b-7bde-49da-a815-69fe6c4f4aa8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5a60e6e3-33de-4fc9-967d-99340bf3ab6f) |
+| 2 | fail | 20 | n/a | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e0e84a4b-7bde-49da-a815-69fe6c4f4aa8) |
 
 ## What was observed on a clean machine
 

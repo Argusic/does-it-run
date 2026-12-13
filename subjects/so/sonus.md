@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sonus
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 10.8 to 17.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 10.8 | 0 | 0 | [run](https://argusic.com/run/7171e92a-0d3d-4906-8616-3b8144b7cd20) |
-| 2 | pass with mocks | 92 | 17 | 17.2 | 5 | 5 | [run](https://argusic.com/run/430aacc7-57f7-4277-a67e-fe8ed4b1bbbe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 10.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7171e92a-0d3d-4906-8616-3b8144b7cd20) |
+| 2 | pass with mocks | 92 | 17 | 17.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/430aacc7-57f7-4277-a67e-fe8ed4b1bbbe) |
 
 ## What was observed on a clean machine
 

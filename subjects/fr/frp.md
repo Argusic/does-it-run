@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/frp
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.8 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 6 | 1 | 1 | [run](https://argusic.com/run/d1c3f059-6741-4ff2-a21d-d077370155fb) |
-| 2 | pass with mocks | 92 | 2 | 2.8 | 0 | 0 | [run](https://argusic.com/run/fdb5f921-20c0-4fd6-b7f5-aaab72cbe935) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d1c3f059-6741-4ff2-a21d-d077370155fb) |
+| 2 | pass with mocks | 92 | 2 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fdb5f921-20c0-4fd6-b7f5-aaab72cbe935) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/weftcut
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 25.6 to 31.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 31 | 31.1 | 8 | 8 | [run](https://argusic.com/run/5eea6c35-1a0b-46d2-a24a-b10b1f700a4f) |
-| 2 | pass | 100 | 26 | 25.6 | 6 | 6 | [run](https://argusic.com/run/3a56b4ab-28a5-4ec6-8273-2989e622e4b7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 31 | 31.1 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/5eea6c35-1a0b-46d2-a24a-b10b1f700a4f) |
+| 2 | pass | 100 | 26 | 25.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/3a56b4ab-28a5-4ec6-8273-2989e622e4b7) |
 
 ## What was observed on a clean machine
 

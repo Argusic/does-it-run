@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/velstore
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 18.6 to 58.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 18.6 | 0 | 0 | [run](https://argusic.com/run/6b0dcf43-a146-4ccb-8db2-872fa8000fc4) |
-| 2 | pass | 100 | 58 | 58.8 | 8 | 8 | [run](https://argusic.com/run/44099e7c-3f00-4629-9c20-bc3efb9a1599) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 18.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6b0dcf43-a146-4ccb-8db2-872fa8000fc4) |
+| 2 | pass | 100 | 58 | 58.8 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/44099e7c-3f00-4629-9c20-bc3efb9a1599) |
 
 ## What was observed on a clean machine
 

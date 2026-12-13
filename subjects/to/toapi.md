@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/toapi
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.6 to 2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.25 | 2 | 0 | 0 | [run](https://argusic.com/run/b71ce919-6422-4e34-a92c-ac3eda731967) |
-| 2 | pass | 100 | 2 | 1.6 | 0 | 0 | [run](https://argusic.com/run/afd79797-2baa-4e83-b4a2-5428469f6786) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.25 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b71ce919-6422-4e34-a92c-ac3eda731967) |
+| 2 | pass | 100 | 2 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/afd79797-2baa-4e83-b4a2-5428469f6786) |
 
 ## What was observed on a clean machine
 

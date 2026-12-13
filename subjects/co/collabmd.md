@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/collabmd
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.2 to 7.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 7.5 | 2 | 2 | [run](https://argusic.com/run/dbef2678-ee10-4516-a030-c3c18881f68c) |
-| 2 | pass | 100 | 18 | 5.2 | 1 | 1 | [run](https://argusic.com/run/3997b6c5-aef0-4d95-96a0-e4e12a45fc11) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 7.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dbef2678-ee10-4516-a030-c3c18881f68c) |
+| 2 | pass | 100 | 18 | 5.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3997b6c5-aef0-4d95-96a0-e4e12a45fc11) |
 
 ## What was observed on a clean machine
 

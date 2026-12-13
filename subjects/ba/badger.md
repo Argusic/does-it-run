@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/badger
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.3 to 19.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 11.3 | 4 | 4 | [run](https://argusic.com/run/b2b8b232-275e-454a-b6f9-9896d327fa5e) |
-| 2 | pass | 93.33 | 19 | 19.8 | 3 | 2 | [run](https://argusic.com/run/669265d5-f2b9-460c-ac14-2393fe2bb21f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 11.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b2b8b232-275e-454a-b6f9-9896d327fa5e) |
+| 2 | pass | 93.33 | 19 | 19.8 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/669265d5-f2b9-460c-ac14-2393fe2bb21f) |
 
 ## What was observed on a clean machine
 

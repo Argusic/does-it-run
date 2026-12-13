@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/colibri
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 24.1 to 37.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 28 | 24.1 | 0 | 0 | [run](https://argusic.com/run/0b6685eb-dee9-4edb-a843-bb35ae7cce18) |
-| 2 | fail | 60 | 29 | 29.9 | 4 | 0 | [run](https://argusic.com/run/9a10aba7-dfda-4958-a205-fe910e4a573a) |
-| 3 | fail | 60 | 30 | 37.6 | 1 | 0 | [run](https://argusic.com/run/19f16fbb-1b69-4172-96da-a52d4d6e44f7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 28 | 24.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0b6685eb-dee9-4edb-a843-bb35ae7cce18) |
+| 2 | fail | 60 | 29 | 29.9 | 4 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9a10aba7-dfda-4958-a205-fe910e4a573a) |
+| 3 | fail | 60 | 30 | 37.6 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/19f16fbb-1b69-4172-96da-a52d4d6e44f7) |
 
 ## What was observed on a clean machine
 

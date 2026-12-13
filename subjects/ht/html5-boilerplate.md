@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/html5-boilerplate
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.1 to 2.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.09 | 2.6 | 0 | 0 | [run](https://argusic.com/run/d8f67ca2-bbcd-4e50-97bb-dc410be98f80) |
-| 2 | pass | 100 | 0.1 | 1.1 | 1 | 1 | [run](https://argusic.com/run/65dd64e6-c1c0-4fa2-b5fd-fc0a14d70eac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.09 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d8f67ca2-bbcd-4e50-97bb-dc410be98f80) |
+| 2 | pass | 100 | 0.1 | 1.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/65dd64e6-c1c0-4fa2-b5fd-fc0a14d70eac) |
 
 ## What was observed on a clean machine
 

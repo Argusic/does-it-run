@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shopee-sdk
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7 to 59.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 59.1 | 0 | 0 | [run](https://argusic.com/run/078391ba-9cff-447a-b47b-0e367c3c1400) |
-| 2 | pass | 100 | 0.1 | 7 | 1 | 1 | [run](https://argusic.com/run/7cf8b899-cbaa-4e6d-8605-56bce1283d9a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 59.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/078391ba-9cff-447a-b47b-0e367c3c1400) |
+| 2 | pass | 100 | 0.1 | 7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7cf8b899-cbaa-4e6d-8605-56bce1283d9a) |
 
 ## What was observed on a clean machine
 

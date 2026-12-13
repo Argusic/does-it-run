@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/onnx-asr
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.2 to 69.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 12.2 | 2 | 2 | [run](https://argusic.com/run/cd51f163-935b-4fb3-a7fc-b04cd450564f) |
-| 2 | pass | 100 | 0.5 | 69.1 | 2 | 2 | [run](https://argusic.com/run/819786fd-1abd-4146-bf64-16de170d2ed1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 12.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cd51f163-935b-4fb3-a7fc-b04cd450564f) |
+| 2 | pass | 100 | 0.5 | 69.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/819786fd-1abd-4146-bf64-16de170d2ed1) |
 
 ## What was observed on a clean machine
 

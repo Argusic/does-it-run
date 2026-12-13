@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/transcribe-cpp
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.5 to 4.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 4.4 | 0 | 0 | [run](https://argusic.com/run/2d807f32-bd9e-4821-9692-fadb7961c367) |
-| 2 | fail | 80 | 3.5 | 3.5 | 0 | 0 | [run](https://argusic.com/run/c74f6473-c118-4a70-9d8e-16da6522213e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2d807f32-bd9e-4821-9692-fadb7961c367) |
+| 2 | fail | 80 | 3.5 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c74f6473-c118-4a70-9d8e-16da6522213e) |
 
 ## What was observed on a clean machine
 

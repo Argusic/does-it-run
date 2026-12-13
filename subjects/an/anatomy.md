@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/anatomy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.6 to 17.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 13.6 | 4 | 4 | [run](https://argusic.com/run/805a25cd-81e5-4609-ba8f-69e8eba76d65) |
-| 2 | pass | 100 | 65 | 17.1 | 4 | 4 | [run](https://argusic.com/run/233ec454-d7ae-4d9a-a70a-3bf894fe5606) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 13.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/805a25cd-81e5-4609-ba8f-69e8eba76d65) |
+| 2 | pass | 100 | 65 | 17.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/233ec454-d7ae-4d9a-a70a-3bf894fe5606) |
 
 ## What was observed on a clean machine
 

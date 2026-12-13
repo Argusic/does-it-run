@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nimbus
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.1 to 9.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 17 | 9.4 | 3 | 3 | [run](https://argusic.com/run/6e8a03c4-2cd2-498a-b5bc-bfff546a8183) |
-| 2 | pass | 100 | 27 | 8.1 | 2 | 2 | [run](https://argusic.com/run/d868fec7-ebff-4f6f-87b8-8a071b77f1e1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 17 | 9.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6e8a03c4-2cd2-498a-b5bc-bfff546a8183) |
+| 2 | pass | 100 | 27 | 8.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d868fec7-ebff-4f6f-87b8-8a071b77f1e1) |
 
 ## What was observed on a clean machine
 

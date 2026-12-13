@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/open-reverselab
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 2.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 1.8 | 3 | 3 | [run](https://argusic.com/run/a23d1372-08e0-4705-8707-28649e88f232) |
-| 2 | pass | 100 | 4 | 2.2 | 4 | 4 | [run](https://argusic.com/run/f277cc87-4a17-4c1d-a940-78b53ebd5093) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 1.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a23d1372-08e0-4705-8707-28649e88f232) |
+| 2 | pass | 100 | 4 | 2.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f277cc87-4a17-4c1d-a940-78b53ebd5093) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/u3d
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 30.3 to 50.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 50.9 | 3 | 3 | [run](https://argusic.com/run/7ad91a52-3198-439a-b720-25b2b488734f) |
-| 2 | pass | 100 | 45 | 30.3 | 3 | 3 | [run](https://argusic.com/run/46f47d20-219e-4182-a9cd-4611cfa44462) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 22 | 50.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7ad91a52-3198-439a-b720-25b2b488734f) |
+| 2 | pass | 100 | 45 | 30.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/46f47d20-219e-4182-a9cd-4611cfa44462) |
 
 ## What was observed on a clean machine
 

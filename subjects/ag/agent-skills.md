@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-skills
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 7 to 7.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 7 | 3 | 3 | [run](https://argusic.com/run/ae5b1e9c-34b7-4fff-8c50-e757fdddf988) |
-| 2 | fail | 20 | n/a | 7.1 | 0 | 0 | [run](https://argusic.com/run/d93ac9fb-4fe0-4ee0-a2b9-ae16b32f4182) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ae5b1e9c-34b7-4fff-8c50-e757fdddf988) |
+| 2 | fail | 20 | n/a | 7.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d93ac9fb-4fe0-4ee0-a2b9-ae16b32f4182) |
 
 ## What was observed on a clean machine
 

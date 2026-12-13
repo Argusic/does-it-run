@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mimo-code
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 18.3 to 37.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 18.3 | 0 | 0 | [run](https://argusic.com/run/f7d8d5f2-3ba2-4332-b4ce-56b878d757e1) |
-| 2 | pass | 100 | 5.3 | 37.4 | 6 | 6 | [run](https://argusic.com/run/76a951d1-41dd-4c6f-898d-dca7a5b35eea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 18.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f7d8d5f2-3ba2-4332-b4ce-56b878d757e1) |
+| 2 | pass | 100 | 5.3 | 37.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/76a951d1-41dd-4c6f-898d-dca7a5b35eea) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/google-workspace-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.6 to 30.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 2 | 30.8 | 1 | 0 | [run](https://argusic.com/run/15676ab7-82a8-4653-a25d-ada5d944ff82) |
-| 2 | pass | 100 | 0.5 | 4.6 | 0 | 0 | [run](https://argusic.com/run/b5467bf5-afe9-4961-8eb7-c3bf07bbb693) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 72 | 2 | 30.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/15676ab7-82a8-4653-a25d-ada5d944ff82) |
+| 2 | pass | 100 | 0.5 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b5467bf5-afe9-4961-8eb7-c3bf07bbb693) |
 
 ## What was observed on a clean machine
 

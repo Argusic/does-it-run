@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/laravel-schemaless-attribut
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 8.1 | 2 | 2 | [run](https://argusic.com/run/5ca2458d-7359-4f73-be7e-dbbbe36642b7) |
-| 2 | pass | 100 | 15 | 5 | 2 | 2 | [run](https://argusic.com/run/288edbc9-1826-4b40-a6c0-eb170c5dfcf6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 8.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5ca2458d-7359-4f73-be7e-dbbbe36642b7) |
+| 2 | pass | 100 | 15 | 5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/288edbc9-1826-4b40-a6c0-eb170c5dfcf6) |
 
 ## What was observed on a clean machine
 

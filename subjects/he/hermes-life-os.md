@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hermes-life-os
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2 to 2.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 2 | 3 | 3 | [run](https://argusic.com/run/801e73b8-e500-46bb-a704-4d4c009eb633) |
-| 2 | pass | 100 | 1.2 | 2.8 | 0 | 0 | [run](https://argusic.com/run/912f553d-4ffd-48fb-a13b-e87f5c8479bd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/801e73b8-e500-46bb-a704-4d4c009eb633) |
+| 2 | pass | 100 | 1.2 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/912f553d-4ffd-48fb-a13b-e87f5c8479bd) |
 
 ## What was observed on a clean machine
 

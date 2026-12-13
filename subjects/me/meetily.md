@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/meetily
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 32.1 to 61.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.8 | 0 | 0 | [run](https://argusic.com/run/d8d2db61-1eb5-460b-b1d7-1dfe25e4d396) |
-| 1 | pass with mocks | 92 | 58 | 61.1 | 6 | 6 | [run](https://argusic.com/run/d5e0ffd2-d66d-4d7c-bae5-2c5f1543e8fd) |
-| 2 | fail | 50 | 28 | 32.1 | 2 | 2 | [run](https://argusic.com/run/b78dd06d-109f-4781-aa5b-e0be1cfd9c4e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d8d2db61-1eb5-460b-b1d7-1dfe25e4d396) |
+| 1 | pass with mocks | 92 | 58 | 61.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/d5e0ffd2-d66d-4d7c-bae5-2c5f1543e8fd) |
+| 2 | fail | 50 | 28 | 32.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b78dd06d-109f-4781-aa5b-e0be1cfd9c4e) |
 
 ## What was observed on a clean machine
 

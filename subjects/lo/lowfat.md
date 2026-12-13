@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lowfat
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.3 to 5.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.2 | 5.4 | 0 | 0 | [run](https://argusic.com/run/a4ff7d71-aeeb-4216-b54e-9496f5263552) |
-| 2 | pass | 100 | 3 | 4.3 | 1 | 1 | [run](https://argusic.com/run/72d92a14-19e8-4adf-ae7a-41c6fd286294) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.2 | 5.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a4ff7d71-aeeb-4216-b54e-9496f5263552) |
+| 2 | pass | 100 | 3 | 4.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/72d92a14-19e8-4adf-ae7a-41c6fd286294) |
 
 ## What was observed on a clean machine
 

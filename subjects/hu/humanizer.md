@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/humanizer
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.1 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 4 | 4.8 | 2 | 2 | [run](https://argusic.com/run/7ff18492-b4a2-47f6-9b68-cd996142f464) |
-| 2 | fail | 80 | 2 | 3.1 | 0 | 0 | [run](https://argusic.com/run/a5c38561-1912-4cb9-88be-d8c5af62dc26) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 4 | 4.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7ff18492-b4a2-47f6-9b68-cd996142f464) |
+| 2 | fail | 80 | 2 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a5c38561-1912-4cb9-88be-d8c5af62dc26) |
 
 ## What was observed on a clean machine
 

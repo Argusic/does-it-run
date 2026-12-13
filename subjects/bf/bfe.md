@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bfe
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.2 to 6.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 6.2 | 1 | 1 | [run](https://argusic.com/run/95c38d98-4ed5-460e-bff6-6f637fbdfd74) |
-| 2 | pass | 100 | 7 | 6.9 | 1 | 1 | [run](https://argusic.com/run/5fb34040-2261-4950-99f2-a8d1eae6294b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 6.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/95c38d98-4ed5-460e-bff6-6f637fbdfd74) |
+| 2 | pass | 100 | 7 | 6.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5fb34040-2261-4950-99f2-a8d1eae6294b) |
 
 ## What was observed on a clean machine
 

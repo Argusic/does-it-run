@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/mcp-for-blender
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 1.7 to 3.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 2 | 0 | 0 | [run](https://argusic.com/run/c47d7786-3bf8-4054-99dd-2d5b7a5cbdb3) |
-| 2 | pass | 100 | 0.25 | 3.7 | 0 | 0 | [run](https://argusic.com/run/c8475f36-c389-4f4b-a95a-d33192725b42) |
-| 3 | pass | 100 | 2 | 1.7 | 0 | 0 | [run](https://argusic.com/run/f36a1b53-7ac7-4efa-a0d5-ac7cc8436199) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c47d7786-3bf8-4054-99dd-2d5b7a5cbdb3) |
+| 2 | pass | 100 | 0.25 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c8475f36-c389-4f4b-a95a-d33192725b42) |
+| 3 | pass | 100 | 2 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f36a1b53-7ac7-4efa-a0d5-ac7cc8436199) |
 
 ## What was observed on a clean machine
 

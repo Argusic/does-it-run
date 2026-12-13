@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/openclaw-nerve
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 13 to 13 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 13 | 1 | 1 | [run](https://argusic.com/run/679ff0b8-cc28-48b1-bb28-c40d45a461dd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 13 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/679ff0b8-cc28-48b1-bb28-c40d45a461dd) |
 
 ## What was observed on a clean machine
 

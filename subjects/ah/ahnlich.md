@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ahnlich
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 34.3 to 43.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 43.1 | 0 | 0 | [run](https://argusic.com/run/5e2c237b-92db-4ffe-95ae-f471a099ae0d) |
-| 2 | fail | 20 | n/a | 34.3 | 0 | 0 | [run](https://argusic.com/run/2533a44c-e81c-42cc-9936-4639059a1ab0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 43.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5e2c237b-92db-4ffe-95ae-f471a099ae0d) |
+| 2 | fail | 20 | n/a | 34.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2533a44c-e81c-42cc-9936-4639059a1ab0) |
 
 ## What was observed on a clean machine
 

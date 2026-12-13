@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hyper-fetch
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 24.9 to 41.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 24.9 | 4 | 4 | [run](https://argusic.com/run/48895cc2-9165-4c11-a5fd-a82b73ffe240) |
-| 2 | pass | 95 | 18 | 41.9 | 4 | 3 | [run](https://argusic.com/run/41e2f656-ec67-49c2-ac55-f4af21fd96ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26 | 24.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/48895cc2-9165-4c11-a5fd-a82b73ffe240) |
+| 2 | pass | 95 | 18 | 41.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/41e2f656-ec67-49c2-ac55-f4af21fd96ea) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/grok2api-egress-enhancement
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.2 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 4.2 | 0 | 0 | [run](https://argusic.com/run/75e44f18-0140-4016-8a7c-77b11442be86) |
-| 2 | pass | 100 | 3.5 | 5.3 | 0 | 0 | [run](https://argusic.com/run/efed74d7-a0bc-48b0-9cdf-c9ff5f111dc7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/75e44f18-0140-4016-8a7c-77b11442be86) |
+| 2 | pass | 100 | 3.5 | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/efed74d7-a0bc-48b0-9cdf-c9ff5f111dc7) |
 
 ## What was observed on a clean machine
 

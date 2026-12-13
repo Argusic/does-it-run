@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/claude-remotion-skill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 1 | 4.2 | 2 | 1 | [run](https://argusic.com/run/a7632f64-6405-47d0-91e6-808c476fa6fc) |
-| 2 | pass | 100 | 0.15 | 3 | 0 | 0 | [run](https://argusic.com/run/ca3fc500-a1a4-48c2-a85d-0938e4772614) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 1 | 4.2 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a7632f64-6405-47d0-91e6-808c476fa6fc) |
+| 2 | pass | 100 | 0.15 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ca3fc500-a1a4-48c2-a85d-0938e4772614) |
 
 ## What was observed on a clean machine
 

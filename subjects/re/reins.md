@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/reins
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.7 to 17.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 17.2 | 3 | 3 | [run](https://argusic.com/run/8b33ff1f-d38c-4e7e-9983-c68373e36822) |
-| 2 | pass | 100 | 18 | 6.7 | 4 | 4 | [run](https://argusic.com/run/496c8051-0ab3-4afd-a3b4-698bb555f6b4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 17.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8b33ff1f-d38c-4e7e-9983-c68373e36822) |
+| 2 | pass | 100 | 18 | 6.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/496c8051-0ab3-4afd-a3b4-698bb555f6b4) |
 
 ## What was observed on a clean machine
 

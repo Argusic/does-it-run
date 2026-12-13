@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kysely
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 6.9 to 9.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 6.9 | 2 | 2 | [run](https://argusic.com/run/fabf55f1-58fb-4232-a7ae-94a9339f3aba) |
-| 2 | fail | 20 | n/a | 9.9 | 0 | 0 | [run](https://argusic.com/run/c8de5b3e-4805-4a12-81f9-f4a9df2e1240) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 6.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fabf55f1-58fb-4232-a7ae-94a9339f3aba) |
+| 2 | fail | 20 | n/a | 9.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c8de5b3e-4805-4a12-81f9-f4a9df2e1240) |
 
 ## What was observed on a clean machine
 

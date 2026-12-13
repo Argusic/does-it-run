@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codemirror-editor-vue3
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.1 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 10.6 | 2 | 2 | [run](https://argusic.com/run/eba6232a-f1a2-4fe1-bf65-588843e82b20) |
-| 2 | fail | 80 | 4 | 3.1 | 4 | 4 | [run](https://argusic.com/run/c6e1b61d-5b5e-4dac-81a7-cf5ec1193b6f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 10.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/eba6232a-f1a2-4fe1-bf65-588843e82b20) |
+| 2 | fail | 80 | 4 | 3.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c6e1b61d-5b5e-4dac-81a7-cf5ec1193b6f) |
 
 ## What was observed on a clean machine
 

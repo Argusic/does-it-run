@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/httpdbg
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.9 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 7.2 | 2 | 2 | [run](https://argusic.com/run/f459c6ad-f03f-4722-854e-b49d4d9f230c) |
-| 2 | pass | 100 | 1.5 | 2.9 | 1 | 1 | [run](https://argusic.com/run/83e82157-2d48-4629-9722-112447ddc832) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 7.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f459c6ad-f03f-4722-854e-b49d4d9f230c) |
+| 2 | pass | 100 | 1.5 | 2.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/83e82157-2d48-4629-9722-112447ddc832) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/numaflow
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 11.1 to 39.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 39 | 39.7 | 5 | 5 | [run](https://argusic.com/run/34632f36-2b20-4d78-9db2-8590caeaddab) |
-| 2 | pass | 100 | 6 | 11.1 | 0 | 0 | [run](https://argusic.com/run/94baf779-bb48-48a3-a1ae-769f2b3b8619) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 39 | 39.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/34632f36-2b20-4d78-9db2-8590caeaddab) |
+| 2 | pass | 100 | 6 | 11.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/94baf779-bb48-48a3-a1ae-769f2b3b8619) |
 
 ## What was observed on a clean machine
 

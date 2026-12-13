@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/hikvision-client
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 0.9 to 2.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 2.6 | 0 | 0 | [run](https://argusic.com/run/6a3f2eb5-8bcc-4748-aa48-71e6b3813372) |
-| 2 | pass with mocks | 92 | 0.17 | 0.9 | 0 | 0 | [run](https://argusic.com/run/76d8df78-5743-48ef-9b6d-2b1328793729) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6a3f2eb5-8bcc-4748-aa48-71e6b3813372) |
+| 2 | pass with mocks | 92 | 0.17 | 0.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/76d8df78-5743-48ef-9b6d-2b1328793729) |
 
 ## What was observed on a clean machine
 

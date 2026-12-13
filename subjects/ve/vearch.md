@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vearch
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 15.1 to 59 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 90 | 59 | 6 | 6 | [run](https://argusic.com/run/4af1780f-c0d0-4167-81f7-b0d900544e7c) |
-| 2 | pass with mocks | 92 | 35 | 15.1 | 3 | 3 | [run](https://argusic.com/run/ff7d5616-0dfc-4eef-a88d-f473f2d401fc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 90 | 59 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/4af1780f-c0d0-4167-81f7-b0d900544e7c) |
+| 2 | pass with mocks | 92 | 35 | 15.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ff7d5616-0dfc-4eef-a88d-f473f2d401fc) |
 
 ## What was observed on a clean machine
 

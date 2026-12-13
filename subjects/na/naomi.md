@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/naomi
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.8 to 31.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 32 | 31.9 | 7 | 7 | [run](https://argusic.com/run/53847580-ff43-4e38-99d7-a69f84b6f91c) |
-| 2 | pass with mocks | 92 | 2 | 6.8 | 3 | 3 | [run](https://argusic.com/run/fef31048-e6a6-4a08-bc81-2630243fc18c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 32 | 31.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/53847580-ff43-4e38-99d7-a69f84b6f91c) |
+| 2 | pass with mocks | 92 | 2 | 6.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fef31048-e6a6-4a08-bc81-2630243fc18c) |
 
 ## What was observed on a clean machine
 

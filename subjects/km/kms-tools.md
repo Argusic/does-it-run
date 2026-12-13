@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kms-tools
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.4 to 11.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 11.1 | 3 | 3 | [run](https://argusic.com/run/05ee6565-35c0-464a-969d-87653b6e01dc) |
-| 2 | pass | 100 | 2 | 5.4 | 1 | 1 | [run](https://argusic.com/run/99985b6f-0b7e-44d4-a6bf-bfea778c6c42) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 11.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/05ee6565-35c0-464a-969d-87653b6e01dc) |
+| 2 | pass | 100 | 2 | 5.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/99985b6f-0b7e-44d4-a6bf-bfea778c6c42) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dbmate
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.9 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 10.6 | 1 | 1 | [run](https://argusic.com/run/c978936e-a654-4947-8dbb-2afdcf8c9e03) |
-| 2 | pass | 100 | 6 | 5.9 | 2 | 2 | [run](https://argusic.com/run/247d8765-f7c5-469e-a2ae-d2398812d290) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 10.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c978936e-a654-4947-8dbb-2afdcf8c9e03) |
+| 2 | pass | 100 | 6 | 5.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/247d8765-f7c5-469e-a2ae-d2398812d290) |
 
 ## What was observed on a clean machine
 

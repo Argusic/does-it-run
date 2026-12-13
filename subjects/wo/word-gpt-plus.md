@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/word-gpt-plus
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 4.2 to 31 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 31 | 4 | 4 | [run](https://argusic.com/run/847afb25-253e-411d-b5d8-5113a3658539) |
-| 2 | fail | 80 | 3 | 4.2 | 3 | 3 | [run](https://argusic.com/run/1e8d41d5-b9bc-4864-bffd-50fa90dbbe01) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 31 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/847afb25-253e-411d-b5d8-5113a3658539) |
+| 2 | fail | 80 | 3 | 4.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1e8d41d5-b9bc-4864-bffd-50fa90dbbe01) |
 
 ## What was observed on a clean machine
 

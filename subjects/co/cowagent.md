@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cowagent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.3 to 17.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 5.3 | 1 | 1 | [run](https://argusic.com/run/83ac5dec-c23b-4793-9cf3-4fd590b75fd6) |
-| 2 | pass | 100 | 3 | 17.4 | 1 | 1 | [run](https://argusic.com/run/54fe2a29-b76c-4320-8cba-05f717080a87) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/83ac5dec-c23b-4793-9cf3-4fd590b75fd6) |
+| 2 | pass | 100 | 3 | 17.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/54fe2a29-b76c-4320-8cba-05f717080a87) |
 
 ## What was observed on a clean machine
 

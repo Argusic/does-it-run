@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/omnara
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 43.4 to 56.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 55 | 56.9 | 0 | 0 | [run](https://argusic.com/run/6947485e-358c-4ac5-8559-5e9cabed2d7a) |
-| 2 | pass | 100 | 35 | 43.4 | 1 | 1 | [run](https://argusic.com/run/c1d979ea-5460-4166-bc46-42e1b151cd98) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 55 | 56.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6947485e-358c-4ac5-8559-5e9cabed2d7a) |
+| 2 | pass | 100 | 35 | 43.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c1d979ea-5460-4166-bc46-42e1b151cd98) |
 
 ## What was observed on a clean machine
 

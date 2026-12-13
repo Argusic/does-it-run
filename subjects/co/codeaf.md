@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codeaf
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 7.5 to 30.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26.8 | 30.5 | 3 | 3 | [run](https://argusic.com/run/9bcc555a-4827-4292-8677-a464af34f688) |
-| 2 | pass with mocks | 92 | 2 | 7.5 | 1 | 1 | [run](https://argusic.com/run/951cd404-41de-4961-a626-60c6835ed423) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 26.8 | 30.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9bcc555a-4827-4292-8677-a464af34f688) |
+| 2 | pass with mocks | 92 | 2 | 7.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/951cd404-41de-4961-a626-60c6835ed423) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/ripgrep
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 1.8 to 13 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 13 | 2 | 2 | [run](https://argusic.com/run/6d31dab9-a282-47fe-b157-fc0e54f29727) |
-| 2 | pass | 100 | 7.4 | 1.8 | 0 | 0 | [run](https://argusic.com/run/65339b30-b80b-48e7-bcae-8e4ad824dbdf) |
-| 3 | pass | 100 | 1.2 | 3.1 | 0 | 0 | [run](https://argusic.com/run/6ec0f4cc-c2f5-4b6f-a569-67271dd3b17d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 13 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6d31dab9-a282-47fe-b157-fc0e54f29727) |
+| 2 | pass | 100 | 7.4 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/65339b30-b80b-48e7-bcae-8e4ad824dbdf) |
+| 3 | pass | 100 | 1.2 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ec0f4cc-c2f5-4b6f-a569-67271dd3b17d) |
 
 ## What was observed on a clean machine
 

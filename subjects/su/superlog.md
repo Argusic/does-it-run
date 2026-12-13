@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/superlog
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 26.9 to 45.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.5 | 45.7 | 4 | 4 | [run](https://argusic.com/run/bc7ab21b-f019-4c87-a94e-eaae7d69db24) |
-| 2 | pass | 95 | 20 | 26.9 | 4 | 3 | [run](https://argusic.com/run/91779437-8c2a-49d3-9c38-6cc2dd0fe843) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.5 | 45.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/bc7ab21b-f019-4c87-a94e-eaae7d69db24) |
+| 2 | pass | 95 | 20 | 26.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/91779437-8c2a-49d3-9c38-6cc2dd0fe843) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opencode-telegram-bot
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 13.6 to 16.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 16.3 | 3 | 3 | [run](https://argusic.com/run/5256c496-b260-4802-b9c1-31898c09c1e8) |
-| 2 | pass with mocks | 92 | 8 | 13.6 | 3 | 3 | [run](https://argusic.com/run/b7f89b0b-4133-4a5b-bc72-4bde25be4d5c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 16.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5256c496-b260-4802-b9c1-31898c09c1e8) |
+| 2 | pass with mocks | 92 | 8 | 13.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b7f89b0b-4133-4a5b-bc72-4bde25be4d5c) |
 
 ## What was observed on a clean machine
 

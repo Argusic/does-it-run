@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/flame
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 5.3 to 13.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 5.3 | 0 | 0 | [run](https://argusic.com/run/e25f0582-5988-4f0f-ac19-4f1ee00db897) |
-| 2 | pass | 100 | 1 | 13.8 | 0 | 0 | [run](https://argusic.com/run/5b19b99a-1b10-496a-b73c-a06c4ecb5e15) |
-| 3 | pass | 100 | 7 | 10 | 0 | 0 | [run](https://argusic.com/run/984ed830-2a36-440c-bfca-9af5a1516895) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.5 | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e25f0582-5988-4f0f-ac19-4f1ee00db897) |
+| 2 | pass | 100 | 1 | 13.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5b19b99a-1b10-496a-b73c-a06c4ecb5e15) |
+| 3 | pass | 100 | 7 | 10 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/984ed830-2a36-440c-bfca-9af5a1516895) |
 
 ## What was observed on a clean machine
 

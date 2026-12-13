@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fastify-http-proxy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.6 to 15.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.6 | 2 | 2 | [run](https://argusic.com/run/410ed392-a00f-4dd9-8595-fdad51984491) |
-| 2 | pass | 100 | 0.24 | 15.1 | 4 | 4 | [run](https://argusic.com/run/f66b1cbd-4eb2-4b55-be11-7e1e2a73d617) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/410ed392-a00f-4dd9-8595-fdad51984491) |
+| 2 | pass | 100 | 0.24 | 15.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f66b1cbd-4eb2-4b55-be11-7e1e2a73d617) |
 
 ## What was observed on a clean machine
 

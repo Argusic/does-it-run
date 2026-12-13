@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/demolab
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.9 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 28 | 9.1 | 3 | 3 | [run](https://argusic.com/run/11aead1c-5d95-4237-a0a4-9ffd13f6de21) |
-| 2 | pass with mocks | 92 | 3 | 1.9 | 3 | 3 | [run](https://argusic.com/run/9d7776fc-3f15-4cee-95ef-247af9b22b57) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 28 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/11aead1c-5d95-4237-a0a4-9ffd13f6de21) |
+| 2 | pass with mocks | 92 | 3 | 1.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9d7776fc-3f15-4cee-95ef-247af9b22b57) |
 
 ## What was observed on a clean machine
 

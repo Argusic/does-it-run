@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jamaibase
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 14.7 to 33.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 60 | 9 | 14.7 | 2 | 0 | [run](https://argusic.com/run/6b3e2ad7-b847-4671-b041-2cf362f271cf) |
-| 2 | pass | 100 | 31 | 33.5 | 3 | 3 | [run](https://argusic.com/run/5d72f623-75a0-4a28-b079-e0c27f228401) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 60 | 9 | 14.7 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6b3e2ad7-b847-4671-b041-2cf362f271cf) |
+| 2 | pass | 100 | 31 | 33.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5d72f623-75a0-4a28-b079-e0c27f228401) |
 
 ## What was observed on a clean machine
 

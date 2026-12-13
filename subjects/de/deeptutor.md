@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deeptutor
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 55.9 to 80.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4.5 | 55.9 | 7 | 7 | [run](https://argusic.com/run/542e86ae-c955-492c-8102-83c7ddf0b9f3) |
-| 2 | pass with mocks | 92 | 1.5 | 80.8 | 4 | 4 | [run](https://argusic.com/run/d109c49c-e7f5-4b79-9679-43401fb87fae) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 4.5 | 55.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/542e86ae-c955-492c-8102-83c7ddf0b9f3) |
+| 2 | pass with mocks | 92 | 1.5 | 80.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d109c49c-e7f5-4b79-9679-43401fb87fae) |
 
 ## What was observed on a clean machine
 

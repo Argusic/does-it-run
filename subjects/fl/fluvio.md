@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fluvio
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/0864924e-ef6e-473f-b8ed-137a9ad8ad30) |
-| 2 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/a38c0f29-5ed4-4374-b569-72a2d2c034dd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0864924e-ef6e-473f-b8ed-137a9ad8ad30) |
+| 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a38c0f29-5ed4-4374-b569-72a2d2c034dd) |
 
 ## What was observed on a clean machine
 

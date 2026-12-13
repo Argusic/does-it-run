@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/go-recipes
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 2.7 to 2.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 2.5 | 2.8 | 1 | 1 | [run](https://argusic.com/run/3b93d9e0-f34f-4f88-9abb-657689c18b0a) |
-| 2 | fail | 80 | 0.1 | 2.7 | 0 | 0 | [run](https://argusic.com/run/e7389726-270d-4964-910b-58fcd87c51ff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 2.5 | 2.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3b93d9e0-f34f-4f88-9abb-657689c18b0a) |
+| 2 | fail | 80 | 0.1 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e7389726-270d-4964-910b-58fcd87c51ff) |
 
 ## What was observed on a clean machine
 

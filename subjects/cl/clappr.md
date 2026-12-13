@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/clappr
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.7 to 11.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 7.7 | 2 | 2 | [run](https://argusic.com/run/9e39e5be-4d43-4c3b-b3a1-72fcfc914c5f) |
-| 2 | pass | 100 | 4 | 11.3 | 4 | 4 | [run](https://argusic.com/run/9f386097-4324-489c-b99f-5f568fcde02a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 7.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9e39e5be-4d43-4c3b-b3a1-72fcfc914c5f) |
+| 2 | pass | 100 | 4 | 11.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9f386097-4324-489c-b99f-5f568fcde02a) |
 
 ## What was observed on a clean machine
 

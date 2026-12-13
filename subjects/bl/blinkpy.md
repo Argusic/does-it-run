@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/blinkpy
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.2 to 19 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.3 | 19 | 0 | 0 | [run](https://argusic.com/run/343b4b7b-c6cc-4fcd-b2a0-c174615866ed) |
-| 2 | pass with mocks | 92 | 2 | 2.2 | 0 | 0 | [run](https://argusic.com/run/117946e1-09d9-4447-a155-648d7e992ab0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.3 | 19 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/343b4b7b-c6cc-4fcd-b2a0-c174615866ed) |
+| 2 | pass with mocks | 92 | 2 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/117946e1-09d9-4447-a155-648d7e992ab0) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lavish-axi
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 4.8 to 15.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 4.8 | 2 | 2 | [run](https://argusic.com/run/47688e51-4ce7-42e7-9b0f-fa172de4a7e2) |
-| 2 | fail | 20 | n/a | 15.2 | 0 | 0 | [run](https://argusic.com/run/d70037e5-7628-44fc-85bf-cbec990e6033) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 4.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/47688e51-4ce7-42e7-9b0f-fa172de4a7e2) |
+| 2 | fail | 20 | n/a | 15.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d70037e5-7628-44fc-85bf-cbec990e6033) |
 
 ## What was observed on a clean machine
 

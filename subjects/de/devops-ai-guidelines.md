@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/devops-ai-guidelines
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.9 to 5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 5 | 0 | 0 | [run](https://argusic.com/run/ed8bc44d-80d7-401a-978f-bb69b087b0ba) |
-| 2 | pass with mocks | 92 | 0.5 | 2.9 | 2 | 2 | [run](https://argusic.com/run/abe1f593-5df8-4ebd-b047-f050d273f406) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ed8bc44d-80d7-401a-978f-bb69b087b0ba) |
+| 2 | pass with mocks | 92 | 0.5 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/abe1f593-5df8-4ebd-b047-f050d273f406) |
 
 ## What was observed on a clean machine
 

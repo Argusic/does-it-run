@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obsei
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.7 to 12.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 40 | 12.5 | 4 | 4 | [run](https://argusic.com/run/b2dbfb5d-bd6c-4ecb-b679-a038c1d5c1ab) |
-| 2 | pass | 100 | 3.5 | 5.7 | 2 | 2 | [run](https://argusic.com/run/6470b99b-3c75-4869-a712-b855724a3237) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 40 | 12.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b2dbfb5d-bd6c-4ecb-b679-a038c1d5c1ab) |
+| 2 | pass | 100 | 3.5 | 5.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6470b99b-3c75-4869-a712-b855724a3237) |
 
 ## What was observed on a clean machine
 

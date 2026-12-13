@@ -1,6 +1,6 @@
 # procoder
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 98 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/azrtydxb/procoder, licensed Apache-2.0, written in Go.
 
@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/procoder
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 7.2 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 5 to 7.2 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 20 | 7.2 | 5 | 4 | [run](https://argusic.com/run/fa92807f-194c-4538-bf28-834c7e5d61d2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 20 | 7.2 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/fa92807f-194c-4538-bf28-834c7e5d61d2) |
+| 2 | pass | 100 | 1.5 | 5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d68a71ac-2642-4d92-96c2-1dbe2519b460) |
 
 ## What was observed on a clean machine
 
@@ -31,5 +32,10 @@ Attempt 1:
 - 3 min: `Node 18.19.1 cannot load ESM-syntax .js adapters, failing portability adapter test (needs Node >=20.19/>=22)`
 - 3 min: `typescript-eslint package absent, failing TS baseline lint tests`
 - 3 min: `16 pinned procoder tools (gitleaks, semgrep, golangci-lint, ruff, etc.) missing; no root to install system packages`
+
+Attempt 2:
+
+- `10 Go tests fail due to local environment (not code defects): 3 test packages affected , format (1), gate (1), initcmd (5), lint (2), portability (1). Root causes: (1) Go was installed in ~/.local/go/bin , a fallback path in tools.Resolve ,`
+- `procoder check reports 7 BLOCKING items: oversized procoder binary (12MB), missing gitleaks, golangci-lint, ruff, semgrep, and documentation obligations , all expected for a fresh build without those tools.`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

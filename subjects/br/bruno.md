@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bruno
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 13 to 68.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 67 | 68.4 | 2 | 2 | [run](https://argusic.com/run/25a9bd08-9124-4e64-bc89-eb4c69a5feb6) |
-| 2 | fail | 20 | n/a | 13 | 0 | 0 | [run](https://argusic.com/run/6b679e41-a27a-4283-9538-696cddaf26eb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 67 | 68.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/25a9bd08-9124-4e64-bc89-eb4c69a5feb6) |
+| 2 | fail | 20 | n/a | 13 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6b679e41-a27a-4283-9538-696cddaf26eb) |
 
 ## What was observed on a clean machine
 

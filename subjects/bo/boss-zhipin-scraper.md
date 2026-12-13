@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/boss-zhipin-scraper
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.1 to 2.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.2 | 2.2 | 0 | 0 | [run](https://argusic.com/run/903ca3b2-7b1e-4f97-ab89-82e541c1ba9b) |
-| 2 | pass with mocks | 92 | 0.5 | 1.1 | 0 | 0 | [run](https://argusic.com/run/b6306ba7-389d-4563-a399-2549b167f5fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.2 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/903ca3b2-7b1e-4f97-ab89-82e541c1ba9b) |
+| 2 | pass with mocks | 92 | 0.5 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b6306ba7-389d-4563-a399-2549b167f5fe) |
 
 ## What was observed on a clean machine
 

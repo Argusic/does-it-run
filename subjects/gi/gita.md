@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gita
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 4.5 to 16.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 4.5 | 1 | 1 | [run](https://argusic.com/run/316bcee1-be24-431b-8bbb-7e5e4e2940c5) |
-| 2 | fail | 20 | n/a | 16.6 | 0 | 0 | [run](https://argusic.com/run/66bb335f-8721-4d19-a201-d95e68ea2b89) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 4.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/316bcee1-be24-431b-8bbb-7e5e4e2940c5) |
+| 2 | fail | 20 | n/a | 16.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/66bb335f-8721-4d19-a201-d95e68ea2b89) |
 
 ## What was observed on a clean machine
 

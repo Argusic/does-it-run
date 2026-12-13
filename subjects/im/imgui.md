@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/imgui
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 2 to 3.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.12 | 2.4 | 0 | 0 | [run](https://argusic.com/run/daa86261-ec8f-4aeb-8f9d-5e321c78229c) |
-| 2 | pass | 100 | 0.13 | 2 | 0 | 0 | [run](https://argusic.com/run/9eb9b0a0-6607-4d8b-ba99-f49da57bbdf8) |
-| 3 | fail | 80 | 0.5 | 3.5 | 0 | 0 | [run](https://argusic.com/run/e1da9e26-3697-444d-a020-1fd523feb1b9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.12 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/daa86261-ec8f-4aeb-8f9d-5e321c78229c) |
+| 2 | pass | 100 | 0.13 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9eb9b0a0-6607-4d8b-ba99-f49da57bbdf8) |
+| 3 | fail | 80 | 0.5 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e1da9e26-3697-444d-a020-1fd523feb1b9) |
 
 ## What was observed on a clean machine
 

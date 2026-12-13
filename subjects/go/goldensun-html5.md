@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/goldensun-html5
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.7 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.4 | 4.8 | 0 | 0 | [run](https://argusic.com/run/acbac4d9-2ba6-4aa2-a283-e5f6fbe0edd9) |
-| 2 | fail | 20 | n/a | 3.7 | 0 | 0 | [run](https://argusic.com/run/f7211fba-193c-41ca-b515-8c5e3bdc1031) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.4 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/acbac4d9-2ba6-4aa2-a283-e5f6fbe0edd9) |
+| 2 | fail | 20 | n/a | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f7211fba-193c-41ca-b515-8c5e3bdc1031) |
 
 ## What was observed on a clean machine
 

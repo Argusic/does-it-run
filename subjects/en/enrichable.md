@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/enrichable
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.6 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 5.6 | 0 | 0 | [run](https://argusic.com/run/52864aee-d4d3-4fbb-bc3d-d84399afa92f) |
-| 2 | pass | 100 | 2.5 | 8.1 | 1 | 1 | [run](https://argusic.com/run/207ca04f-4249-44c8-9d6b-9143e6980991) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10 | 5.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/52864aee-d4d3-4fbb-bc3d-d84399afa92f) |
+| 2 | pass | 100 | 2.5 | 8.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/207ca04f-4249-44c8-9d6b-9143e6980991) |
 
 ## What was observed on a clean machine
 

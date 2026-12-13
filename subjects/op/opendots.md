@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opendots
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 3 to 13.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 3 | 0 | 0 | [run](https://argusic.com/run/e3ff139b-91ac-4a5b-abb7-755d576ce3e6) |
-| 2 | pass | 100 | 2 | 13.9 | 1 | 1 | [run](https://argusic.com/run/86a473ab-c1fd-4529-8932-bf5d8a48a014) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e3ff139b-91ac-4a5b-abb7-755d576ce3e6) |
+| 2 | pass | 100 | 2 | 13.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/86a473ab-c1fd-4529-8932-bf5d8a48a014) |
 
 ## What was observed on a clean machine
 

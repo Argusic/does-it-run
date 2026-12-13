@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fastrtc
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.6 to 31.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 6.6 | 1 | 1 | [run](https://argusic.com/run/e07b13fe-51aa-49ba-b3de-992b1739a066) |
-| 2 | pass | 100 | 10 | 31.7 | 1 | 1 | [run](https://argusic.com/run/98f20222-a4af-4df8-9ea1-ac7ccd0c54c9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e07b13fe-51aa-49ba-b3de-992b1739a066) |
+| 2 | pass | 100 | 10 | 31.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/98f20222-a4af-4df8-9ea1-ac7ccd0c54c9) |
 
 ## What was observed on a clean machine
 

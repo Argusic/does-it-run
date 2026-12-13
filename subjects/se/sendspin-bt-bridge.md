@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sendspin-bt-bridge
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.9 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 13.6 | 2 | 2 | [run](https://argusic.com/run/2dbf87c3-2309-474c-b755-75482199c346) |
-| 2 | pass with mocks | 92 | 12 | 8.9 | 1 | 1 | [run](https://argusic.com/run/6250db79-2ab0-474b-ba81-c3ce14d093ce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 13.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2dbf87c3-2309-474c-b755-75482199c346) |
+| 2 | pass with mocks | 92 | 12 | 8.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6250db79-2ab0-474b-ba81-c3ce14d093ce) |
 
 ## What was observed on a clean machine
 

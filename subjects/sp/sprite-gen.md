@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sprite-gen
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11.2 to 74.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 11.2 | 0 | 0 | [run](https://argusic.com/run/0579f7a0-a57d-4d0f-b00d-f68c35531062) |
-| 2 | pass | 100 | 1.2 | 74.8 | 2 | 2 | [run](https://argusic.com/run/ee57806a-fbd4-4963-abc8-a19229124fc9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 11.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0579f7a0-a57d-4d0f-b00d-f68c35531062) |
+| 2 | pass | 100 | 1.2 | 74.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ee57806a-fbd4-4963-abc8-a19229124fc9) |
 
 ## What was observed on a clean machine
 

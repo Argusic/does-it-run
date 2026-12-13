@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/evcc
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 9.7 to 14.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 14.2 | 0 | 0 | [run](https://argusic.com/run/a8f12ed0-dc73-4a06-9be4-3a3b870fc437) |
-| 2 | pass | 100 | 9.5 | 9.7 | 3 | 3 | [run](https://argusic.com/run/5ea3c44f-bc2a-44cf-9a55-0cf016b4030b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 14.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a8f12ed0-dc73-4a06-9be4-3a3b870fc437) |
+| 2 | pass | 100 | 9.5 | 9.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5ea3c44f-bc2a-44cf-9a55-0cf016b4030b) |
 
 ## What was observed on a clean machine
 

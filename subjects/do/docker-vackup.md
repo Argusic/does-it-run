@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/docker-vackup
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 24.7 to 30.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 25 | 30.3 | 4 | 4 | [run](https://argusic.com/run/77ff715c-baff-4ef8-84a9-f00dc627050a) |
-| 2 | pass with mocks | 92 | 18 | 24.7 | 2 | 2 | [run](https://argusic.com/run/8ed81024-a55d-486e-82c8-9db81c554153) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 25 | 30.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/77ff715c-baff-4ef8-84a9-f00dc627050a) |
+| 2 | pass with mocks | 92 | 18 | 24.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8ed81024-a55d-486e-82c8-9db81c554153) |
 
 ## What was observed on a clean machine
 

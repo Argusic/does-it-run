@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wocart
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.8 to 7.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 7.7 | 1 | 1 | [run](https://argusic.com/run/d1fac959-9579-4b93-8040-0d32a5d59a00) |
-| 2 | pass | 100 | 23 | 6.8 | 1 | 1 | [run](https://argusic.com/run/cea23ec3-5b54-4cd1-ae7a-09406eb7329f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 7.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d1fac959-9579-4b93-8040-0d32a5d59a00) |
+| 2 | pass | 100 | 23 | 6.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cea23ec3-5b54-4cd1-ae7a-09406eb7329f) |
 
 ## What was observed on a clean machine
 

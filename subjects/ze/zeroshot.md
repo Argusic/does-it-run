@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zeroshot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7 to 25.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 95 | 28 | 25.4 | 4 | 3 | [run](https://argusic.com/run/d9e085fc-ddbc-4d7b-929b-183f5a014237) |
-| 2 | pass | 100 | 2.1 | 7 | 3 | 3 | [run](https://argusic.com/run/3f0ee456-3b94-465a-b6f0-f7122c630417) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 95 | 28 | 25.4 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d9e085fc-ddbc-4d7b-929b-183f5a014237) |
+| 2 | pass | 100 | 2.1 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3f0ee456-3b94-465a-b6f0-f7122c630417) |
 
 ## What was observed on a clean machine
 

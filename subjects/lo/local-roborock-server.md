@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/local-roborock-server
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 6.6 to 11 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 6.6 | 5 | 5 | [run](https://argusic.com/run/eb5ae39b-eb93-46bf-b48c-2bf02a49eafc) |
-| 2 | pass | 100 | 2 | 11 | 1 | 1 | [run](https://argusic.com/run/aa219a1e-fb50-467c-b0e0-9fc0dd8ebe01) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 6.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/eb5ae39b-eb93-46bf-b48c-2bf02a49eafc) |
+| 2 | pass | 100 | 2 | 11 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/aa219a1e-fb50-467c-b0e0-9fc0dd8ebe01) |
 
 ## What was observed on a clean machine
 

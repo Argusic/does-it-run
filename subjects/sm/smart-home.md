@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/smart-home
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.9 to 5.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 5.4 | 2 | 2 | [run](https://argusic.com/run/6597f228-1ff7-4614-ae9c-6d9f25e1c98b) |
-| 2 | pass with mocks | 92 | 20 | 4.9 | 3 | 3 | [run](https://argusic.com/run/e32b3196-52bf-4dd0-be82-4028c373fe55) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 5.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6597f228-1ff7-4614-ae9c-6d9f25e1c98b) |
+| 2 | pass with mocks | 92 | 20 | 4.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e32b3196-52bf-4dd0-be82-4028c373fe55) |
 
 ## What was observed on a clean machine
 

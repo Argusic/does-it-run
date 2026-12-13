@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sutando
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 16.2 to 31.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 31.8 | 0 | 0 | [run](https://argusic.com/run/86c4fa44-c326-4b25-9365-e04ab3fe4043) |
-| 2 | pass with mocks | 92 | 3 | 16.2 | 5 | 5 | [run](https://argusic.com/run/3a8341e7-1ed0-4e18-880a-3d04e0ce578e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 31.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/86c4fa44-c326-4b25-9365-e04ab3fe4043) |
+| 2 | pass with mocks | 92 | 3 | 16.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3a8341e7-1ed0-4e18-880a-3d04e0ce578e) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/stack-diagram
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 4 | 5 | 5 | [run](https://argusic.com/run/7c43323c-56b3-4f78-9f0d-1c520c0654ca) |
-| 2 | pass | 100 | 8 | 5.3 | 1 | 1 | [run](https://argusic.com/run/1b270d4a-3c1c-4f7b-8784-1078d2f9b03c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7c43323c-56b3-4f78-9f0d-1c520c0654ca) |
+| 2 | pass | 100 | 8 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1b270d4a-3c1c-4f7b-8784-1078d2f9b03c) |
 
 ## What was observed on a clean machine
 

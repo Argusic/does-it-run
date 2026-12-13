@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/firebase-ios-sdk
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 26.3 to 54.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 51.8 | 54.3 | 1 | 1 | [run](https://argusic.com/run/7a01185c-647f-4a65-a649-2095880f9030) |
-| 2 | pass | 100 | 34 | 26.3 | 5 | 5 | [run](https://argusic.com/run/d75818c0-e480-474a-bec1-8750711704cc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 51.8 | 54.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7a01185c-647f-4a65-a649-2095880f9030) |
+| 2 | pass | 100 | 34 | 26.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d75818c0-e480-474a-bec1-8750711704cc) |
 
 ## What was observed on a clean machine
 

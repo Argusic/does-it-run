@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/unbody
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.6 to 29 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 29 | 0 | 0 | [run](https://argusic.com/run/aac7baf6-2e03-4678-8f1b-77c5866f86de) |
-| 2 | fail | 20 | n/a | 0.6 | 0 | 0 | [run](https://argusic.com/run/01a49543-5362-4b87-ba42-3a3daf4178c1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 29 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/aac7baf6-2e03-4678-8f1b-77c5866f86de) |
+| 2 | fail | 20 | n/a | 0.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01a49543-5362-4b87-ba42-3a3daf4178c1) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openmuse
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 31.4 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 31.4 | 0 | 0 | [run](https://argusic.com/run/a79ee9da-0ed7-472b-a3c2-90f65bbbdf71) |
-| 2 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/615f6722-2cc8-4637-ab62-d488f32ee813) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 31.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a79ee9da-0ed7-472b-a3c2-90f65bbbdf71) |
+| 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/615f6722-2cc8-4637-ab62-d488f32ee813) |
 
 ## What was observed on a clean machine
 

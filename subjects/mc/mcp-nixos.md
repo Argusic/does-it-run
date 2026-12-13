@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-nixos
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.4 to 14.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 8.4 | 2 | 2 | [run](https://argusic.com/run/7cb9dc35-8e38-4ecd-9350-86507ee37744) |
-| 2 | pass | 100 | 2 | 14.8 | 1 | 1 | [run](https://argusic.com/run/58333029-9f73-401a-b103-3449155fa9da) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 8.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7cb9dc35-8e38-4ecd-9350-86507ee37744) |
+| 2 | pass | 100 | 2 | 14.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/58333029-9f73-401a-b103-3449155fa9da) |
 
 ## What was observed on a clean machine
 

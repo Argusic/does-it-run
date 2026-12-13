@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sprig
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.9 to 14.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 6.9 | 0 | 0 | [run](https://argusic.com/run/17a03eec-1abf-41b4-be12-032fd38f5aeb) |
-| 2 | pass | 100 | 14 | 14.9 | 5 | 5 | [run](https://argusic.com/run/fa1fbed5-d7b7-437b-9e51-fce89ed3cb26) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 6.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/17a03eec-1abf-41b4-be12-032fd38f5aeb) |
+| 2 | pass | 100 | 14 | 14.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/fa1fbed5-d7b7-437b-9e51-fce89ed3cb26) |
 
 ## What was observed on a clean machine
 

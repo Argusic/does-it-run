@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/naturalvoicesapiadapter
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 20.3 to 27.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 6.67 | 44 | 27.9 | 3 | 1 | [run](https://argusic.com/run/89b3f057-3760-4f49-bcd5-c0273370bd32) |
-| 2 | fail | 12 | 21 | 20.3 | 5 | 3 | [run](https://argusic.com/run/6a3e381d-42db-4b73-92fe-35835dc26de9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 6.67 | 44 | 27.9 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/89b3f057-3760-4f49-bcd5-c0273370bd32) |
+| 2 | fail | 12 | 21 | 20.3 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6a3e381d-42db-4b73-92fe-35835dc26de9) |
 
 ## What was observed on a clean machine
 

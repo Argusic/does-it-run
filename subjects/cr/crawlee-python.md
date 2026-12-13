@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/crawlee-python
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.5 to 35.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.5 | 7.5 | 2 | 2 | [run](https://argusic.com/run/200f39e3-56d7-43b1-826d-c1e470ed4df5) |
-| 2 | pass | 100 | 27 | 35.1 | 6 | 6 | [run](https://argusic.com/run/e49c02bf-b4b8-4957-ac66-ccbfe10911a2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.5 | 7.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/200f39e3-56d7-43b1-826d-c1e470ed4df5) |
+| 2 | pass | 100 | 27 | 35.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e49c02bf-b4b8-4957-ac66-ccbfe10911a2) |
 
 ## What was observed on a clean machine
 

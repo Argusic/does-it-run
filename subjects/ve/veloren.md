@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/veloren
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 42 to 90.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 28 | 48.6 | 2 | 1 | [run](https://argusic.com/run/0954bab0-70bb-4e42-858e-f895b207c302) |
-| 1 | pass | 100 | 31 | 90.8 | 2 | 2 | [run](https://argusic.com/run/44c84dfa-5012-4607-ba1a-6ea56427ef9c) |
-| 2 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/6cc2b50f-05fb-447e-bf49-8ee803a295f5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 28 | 48.6 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0954bab0-70bb-4e42-858e-f895b207c302) |
+| 1 | pass | 100 | 31 | 90.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/44c84dfa-5012-4607-ba1a-6ea56427ef9c) |
+| 2 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6cc2b50f-05fb-447e-bf49-8ee803a295f5) |
 
 ## What was observed on a clean machine
 

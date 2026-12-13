@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/filmcraft
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 65.1 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/54a890f6-7b86-4126-83e7-7d4fd3f3b4b4) |
-| 2 | pass | 90 | 42 | 65.1 | 4 | 2 | [run](https://argusic.com/run/e7def6f7-a2fd-4173-99c7-6329871e8128) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/54a890f6-7b86-4126-83e7-7d4fd3f3b4b4) |
+| 2 | pass | 90 | 42 | 65.1 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e7def6f7-a2fd-4173-99c7-6329871e8128) |
 
 ## What was observed on a clean machine
 

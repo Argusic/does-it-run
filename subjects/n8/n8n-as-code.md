@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/n8n-as-code
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 18.7 to 29.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 18.7 | 5 | 5 | [run](https://argusic.com/run/5f353f7f-4221-4c12-83af-e047be8243e7) |
-| 2 | fail | 20 | n/a | 29.9 | 0 | 0 | [run](https://argusic.com/run/bafbe518-9ccb-42b3-97e3-5392e1ba747c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 18.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/5f353f7f-4221-4c12-83af-e047be8243e7) |
+| 2 | fail | 20 | n/a | 29.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bafbe518-9ccb-42b3-97e3-5392e1ba747c) |
 
 ## What was observed on a clean machine
 

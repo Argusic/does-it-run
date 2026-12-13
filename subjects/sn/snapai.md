@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/snapai
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.3 to 5.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 5.5 | 3 | 3 | [run](https://argusic.com/run/b5d9c020-b3bd-4f2f-98c4-bf72aebe67c3) |
-| 2 | pass with mocks | 92 | 1.5 | 4.3 | 3 | 3 | [run](https://argusic.com/run/54d92656-4bf8-43f4-b7db-5ef8ba0f40d6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 5.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b5d9c020-b3bd-4f2f-98c4-bf72aebe67c3) |
+| 2 | pass with mocks | 92 | 1.5 | 4.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/54d92656-4bf8-43f4-b7db-5ef8ba0f40d6) |
 
 ## What was observed on a clean machine
 

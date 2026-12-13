@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/node-firestore-import-expor
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.9 to 26.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 26.4 | 2 | 2 | [run](https://argusic.com/run/b96de935-6cad-4ca9-aca0-f4a405d230e2) |
-| 2 | pass with mocks | 92 | 2 | 1.9 | 1 | 1 | [run](https://argusic.com/run/c98a3266-ad53-42b1-a050-3ca45e4b0ac8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 30 | 26.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b96de935-6cad-4ca9-aca0-f4a405d230e2) |
+| 2 | pass with mocks | 92 | 2 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c98a3266-ad53-42b1-a050-3ca45e4b0ac8) |
 
 ## What was observed on a clean machine
 

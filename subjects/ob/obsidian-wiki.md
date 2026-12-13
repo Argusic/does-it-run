@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obsidian-wiki
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.3 to 7.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7.2 | 4.3 | 2 | 2 | [run](https://argusic.com/run/0e3c01a5-b3bf-467c-a989-73377bfc96af) |
-| 2 | pass | 100 | 3.5 | 7.9 | 2 | 2 | [run](https://argusic.com/run/a68594f2-ccdf-446b-b495-3e45d6a8b392) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7.2 | 4.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0e3c01a5-b3bf-467c-a989-73377bfc96af) |
+| 2 | pass | 100 | 3.5 | 7.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a68594f2-ccdf-446b-b495-3e45d6a8b392) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/boost
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.6 to 15.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 7.6 | 2 | 2 | [run](https://argusic.com/run/50a41fcc-6713-47ed-8487-5ba0622fafa1) |
-| 2 | pass | 100 | 15 | 15.6 | 3 | 3 | [run](https://argusic.com/run/08041b55-bf1c-4d2d-bf3f-bc6badac3f38) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 7.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/50a41fcc-6713-47ed-8487-5ba0622fafa1) |
+| 2 | pass | 100 | 15 | 15.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/08041b55-bf1c-4d2d-bf3f-bc6badac3f38) |
 
 ## What was observed on a clean machine
 

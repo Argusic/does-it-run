@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/s3-proxy
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.2 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 2.2 | 0 | 0 | [run](https://argusic.com/run/5ec87e01-68d3-468a-a38e-c2a791da31ef) |
-| 2 | pass | 100 | 4.5 | 3.2 | 1 | 1 | [run](https://argusic.com/run/8a3f39ce-1d89-4976-8aa4-8b2e1e02c0bc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5ec87e01-68d3-468a-a38e-c2a791da31ef) |
+| 2 | pass | 100 | 4.5 | 3.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8a3f39ce-1d89-4976-8aa4-8b2e1e02c0bc) |
 
 ## What was observed on a clean machine
 

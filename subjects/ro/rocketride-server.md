@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rocketride-server
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 22.3 to 27.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 22.3 | 5 | 5 | [run](https://argusic.com/run/df144289-f0d8-41fa-ba63-b538e16c3779) |
-| 2 | fail | 50 | 25 | 27.3 | 3 | 3 | [run](https://argusic.com/run/9a3e2d88-81d6-4882-8c88-cf0183f8a0bf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 18 | 22.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/df144289-f0d8-41fa-ba63-b538e16c3779) |
+| 2 | fail | 50 | 25 | 27.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9a3e2d88-81d6-4882-8c88-cf0183f8a0bf) |
 
 ## What was observed on a clean machine
 

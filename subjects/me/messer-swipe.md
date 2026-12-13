@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/messer-swipe
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.8 to 7.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 6.8 | 4 | 4 | [run](https://argusic.com/run/02903478-33fe-42e2-bd3e-56ec50111820) |
-| 2 | pass with mocks | 92 | 15 | 7.5 | 1 | 1 | [run](https://argusic.com/run/50a5d097-d002-478b-9b2b-2442ee21b5b5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 6.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/02903478-33fe-42e2-bd3e-56ec50111820) |
+| 2 | pass with mocks | 92 | 15 | 7.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/50a5d097-d002-478b-9b2b-2442ee21b5b5) |
 
 ## What was observed on a clean machine
 

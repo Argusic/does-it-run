@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/semantic-anchors
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.1 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 9.7 | 5 | 5 | [run](https://argusic.com/run/26c2b958-00c2-4d78-9f25-872c7e6ef653) |
-| 2 | pass | 100 | 5 | 3.1 | 3 | 3 | [run](https://argusic.com/run/ad8d9da9-75d8-4b7b-97d6-f384f658e6c3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 9.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/26c2b958-00c2-4d78-9f25-872c7e6ef653) |
+| 2 | pass | 100 | 5 | 3.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ad8d9da9-75d8-4b7b-97d6-f384f658e6c3) |
 
 ## What was observed on a clean machine
 

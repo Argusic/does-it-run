@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pintora
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.2 to 25.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 25.3 | 2 | 2 | [run](https://argusic.com/run/490f7812-1762-43e9-83db-75e6105030be) |
-| 2 | fail | 50 | 2.5 | 6.2 | 5 | 5 | [run](https://argusic.com/run/b7e71f09-d240-4bbc-a30e-0b24f730d62d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 25.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/490f7812-1762-43e9-83db-75e6105030be) |
+| 2 | fail | 50 | 2.5 | 6.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b7e71f09-d240-4bbc-a30e-0b24f730d62d) |
 
 ## What was observed on a clean machine
 

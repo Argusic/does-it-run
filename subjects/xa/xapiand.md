@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xapiand
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 35.6 to 51.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 45 | 35.6 | 5 | 5 | [run](https://argusic.com/run/08ab99e8-b0dc-4fef-a221-65b096ff833f) |
-| 2 | fail | 15 | 42 | 51.1 | 12 | 9 | [run](https://argusic.com/run/79ad5b13-d861-4a39-9d53-75fcb20e8938) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 45 | 35.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/08ab99e8-b0dc-4fef-a221-65b096ff833f) |
+| 2 | fail | 15 | 42 | 51.1 | 12 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/79ad5b13-d861-4a39-9d53-75fcb20e8938) |
 
 ## What was observed on a clean machine
 

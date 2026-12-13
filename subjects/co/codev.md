@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codev
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.1 to 45.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 13.1 | 3 | 3 | [run](https://argusic.com/run/14a98d48-b062-4317-9ff3-030053c913c3) |
-| 2 | pass | 100 | 27 | 45.6 | 5 | 5 | [run](https://argusic.com/run/5331050e-639f-49a2-8a2a-142fe90d12c0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 13.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/14a98d48-b062-4317-9ff3-030053c913c3) |
+| 2 | pass | 100 | 27 | 45.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/5331050e-639f-49a2-8a2a-142fe90d12c0) |
 
 ## What was observed on a clean machine
 

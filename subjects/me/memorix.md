@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/memorix
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 10.6 | 3 | 3 | [run](https://argusic.com/run/60da4e0d-0d74-43aa-873f-e30ae7b2391d) |
-| 2 | pass | 100 | 1.5 | 8 | 1 | 1 | [run](https://argusic.com/run/168e37ee-6961-4d85-9cc3-e18b30c29072) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 10.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/60da4e0d-0d74-43aa-873f-e30ae7b2391d) |
+| 2 | pass | 100 | 1.5 | 8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/168e37ee-6961-4d85-9cc3-e18b30c29072) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ravenseat
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 21.7 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 21.7 | 2 | 2 | [run](https://argusic.com/run/7c520b92-5b4f-4910-a8ff-06132c8f4e0f) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/fc928289-c1a6-4735-8041-9f7a5d5221b3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 21.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7c520b92-5b4f-4910-a8ff-06132c8f4e0f) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fc928289-c1a6-4735-8041-9f7a5d5221b3) |
 
 ## What was observed on a clean machine
 

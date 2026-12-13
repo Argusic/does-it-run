@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/django-oscar
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.3 to 11.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 11 | 11.3 | 4 | 0 | [run](https://argusic.com/run/e90a6b14-ae68-4a7b-a9be-3ea807dbcad0) |
-| 2 | pass | 100 | 0.5 | 8.3 | 3 | 3 | [run](https://argusic.com/run/79dc098f-73ef-4c99-9016-cbc4740c6a30) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 11 | 11.3 | 4 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e90a6b14-ae68-4a7b-a9be-3ea807dbcad0) |
+| 2 | pass | 100 | 0.5 | 8.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/79dc098f-73ef-4c99-9016-cbc4740c6a30) |
 
 ## What was observed on a clean machine
 

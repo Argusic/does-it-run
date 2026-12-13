@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/go-hass-agent
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2 to 5.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 5.2 | 1 | 1 | [run](https://argusic.com/run/a05fc5a9-b2bd-445b-a68f-1fca76a7490e) |
-| 2 | pass with mocks | 92 | 5 | 2 | 1 | 1 | [run](https://argusic.com/run/eda77fb3-c665-4fe0-93d9-f2fb82958377) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 5.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a05fc5a9-b2bd-445b-a68f-1fca76a7490e) |
+| 2 | pass with mocks | 92 | 5 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/eda77fb3-c665-4fe0-93d9-f2fb82958377) |
 
 ## What was observed on a clean machine
 

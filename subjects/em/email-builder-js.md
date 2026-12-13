@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/email-builder-js
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.3 to 6.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 5.3 | 3 | 3 | [run](https://argusic.com/run/6d9e0e02-197a-40f5-9a9d-737e6ad419e0) |
-| 2 | pass | 100 | 25 | 6.5 | 2 | 2 | [run](https://argusic.com/run/39590681-83ea-4a38-991e-9380549c7d6b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 5.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6d9e0e02-197a-40f5-9a9d-737e6ad419e0) |
+| 2 | pass | 100 | 25 | 6.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/39590681-83ea-4a38-991e-9380549c7d6b) |
 
 ## What was observed on a clean machine
 

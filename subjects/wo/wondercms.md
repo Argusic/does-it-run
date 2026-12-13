@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wondercms
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 8.8 to 23.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 8.8 | 0 | 0 | [run](https://argusic.com/run/45a006f3-319a-460c-bfb0-29591bab02d2) |
-| 2 | pass | 100 | 15 | 23.7 | 4 | 4 | [run](https://argusic.com/run/d4094ede-4449-4f12-bc44-6a0a67bedc35) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 8.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/45a006f3-319a-460c-bfb0-29591bab02d2) |
+| 2 | pass | 100 | 15 | 23.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d4094ede-4449-4f12-bc44-6a0a67bedc35) |
 
 ## What was observed on a clean machine
 

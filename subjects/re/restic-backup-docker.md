@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/restic-backup-docker
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.6 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 5 | 6 | 4 | 2 | [run](https://argusic.com/run/86a2aa1c-76db-461d-9134-bb7f17125dfd) |
-| 2 | fail | 10 | 1.2 | 1.6 | 2 | 1 | [run](https://argusic.com/run/a33c6311-56a2-4f43-b9a3-6f46db150895) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 5 | 6 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/86a2aa1c-76db-461d-9134-bb7f17125dfd) |
+| 2 | fail | 10 | 1.2 | 1.6 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a33c6311-56a2-4f43-b9a3-6f46db150895) |
 
 ## What was observed on a clean machine
 

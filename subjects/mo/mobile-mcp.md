@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mobile-mcp
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.5 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 2.5 | 1 | 1 | [run](https://argusic.com/run/16193f64-5a5d-4cb3-b5d8-175f18a82b51) |
-| 2 | pass with mocks | 92 | 2 | 9.1 | 2 | 2 | [run](https://argusic.com/run/e150b6ee-6421-47cd-afb8-d76c041b287d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/16193f64-5a5d-4cb3-b5d8-175f18a82b51) |
+| 2 | pass with mocks | 92 | 2 | 9.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e150b6ee-6421-47cd-afb8-d76c041b287d) |
 
 ## What was observed on a clean machine
 

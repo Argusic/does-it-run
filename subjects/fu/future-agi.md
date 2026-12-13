@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/future-agi
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 41.3 to 50.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 49 | 50.2 | 4 | 4 | [run](https://argusic.com/run/e29d078a-c6ee-4dc2-994f-6cf3c840e464) |
-| 2 | fail | 43.33 | 45 | 41.3 | 3 | 2 | [run](https://argusic.com/run/59ba1caa-6ac6-4c9d-a03c-9d05aea9c77c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 49 | 50.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e29d078a-c6ee-4dc2-994f-6cf3c840e464) |
+| 2 | fail | 43.33 | 45 | 41.3 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/59ba1caa-6ac6-4c9d-a03c-9d05aea9c77c) |
 
 ## What was observed on a clean machine
 

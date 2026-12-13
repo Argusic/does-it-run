@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agent-router
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87.1 to 87.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/aec47956-b6e3-4d18-99b6-99ae5c933a64) |
-| 2 | timeout | none | n/a | 87.2 | 0 | 0 | [run](https://argusic.com/run/0c924acc-014e-4f66-b04e-3000b4e0bcee) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/aec47956-b6e3-4d18-99b6-99ae5c933a64) |
+| 2 | timeout | none | n/a | 87.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0c924acc-014e-4f66-b04e-3000b4e0bcee) |
 
 ## What was observed on a clean machine
 

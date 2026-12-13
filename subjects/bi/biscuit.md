@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/biscuit
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.4 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 12.3 | 5 | 5 | [run](https://argusic.com/run/7cd3d2b6-9455-4b93-8c81-8eb466dd94c0) |
-| 2 | fail | 20 | n/a | 3.4 | 0 | 0 | [run](https://argusic.com/run/01c5a76f-7e4d-4d9c-90bc-befbfceb4ac6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 12.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7cd3d2b6-9455-4b93-8c81-8eb466dd94c0) |
+| 2 | fail | 20 | n/a | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01c5a76f-7e4d-4d9c-90bc-befbfceb4ac6) |
 
 ## What was observed on a clean machine
 

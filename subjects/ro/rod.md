@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rod
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 59 to 65.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 0.15 | 59 | 5 | 4 | [run](https://argusic.com/run/ce5f45b2-d92e-4908-ae04-fc205ef83eb0) |
-| 2 | pass | 86.67 | 5 | 65.2 | 3 | 1 | [run](https://argusic.com/run/5a62428b-bc19-4d31-8d9f-635de1db3c58) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 0.15 | 59 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ce5f45b2-d92e-4908-ae04-fc205ef83eb0) |
+| 2 | pass | 86.67 | 5 | 65.2 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5a62428b-bc19-4d31-8d9f-635de1db3c58) |
 
 ## What was observed on a clean machine
 

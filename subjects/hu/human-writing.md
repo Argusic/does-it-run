@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/human-writing
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 0.6 to 0.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 0.8 | 0 | 0 | [run](https://argusic.com/run/48af3134-a0a2-4a0b-a44b-416178740688) |
-| 2 | pass | 100 | 2 | 0.6 | 0 | 0 | [run](https://argusic.com/run/f83cae52-6171-4664-b5e0-29d075d432ea) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 0.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/48af3134-a0a2-4a0b-a44b-416178740688) |
+| 2 | pass | 100 | 2 | 0.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f83cae52-6171-4664-b5e0-29d075d432ea) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pingap
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.2 to 28.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 16.2 | 4 | 4 | [run](https://argusic.com/run/100f7ef5-a6fc-4066-a232-c1f376870ad0) |
-| 2 | pass | 100 | 27 | 28.4 | 6 | 6 | [run](https://argusic.com/run/0bb4670f-2ceb-492e-ab46-d8ce71e682e8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 16.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/100f7ef5-a6fc-4066-a232-c1f376870ad0) |
+| 2 | pass | 100 | 27 | 28.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0bb4670f-2ceb-492e-ab46-d8ce71e682e8) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/go-sstables
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.7 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 2.7 | 2 | 2 | [run](https://argusic.com/run/f88ea790-af8e-4e65-91e2-b0364e408800) |
-| 2 | pass | 100 | 0.3 | 2.9 | 0 | 0 | [run](https://argusic.com/run/a5511372-8745-45b7-9ce7-45b0bc7ff40a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 2.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f88ea790-af8e-4e65-91e2-b0364e408800) |
+| 2 | pass | 100 | 0.3 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a5511372-8745-45b7-9ce7-45b0bc7ff40a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/slumber
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.8 to 16.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 16.5 | 2 | 2 | [run](https://argusic.com/run/3b250dc2-a2bc-4b70-9b01-5cf5f8f66af0) |
-| 2 | pass | 100 | 8 | 7.8 | 2 | 2 | [run](https://argusic.com/run/5e5d4714-1d4a-4c50-88b3-4ceb60db8a23) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 16.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3b250dc2-a2bc-4b70-9b01-5cf5f8f66af0) |
+| 2 | pass | 100 | 8 | 7.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5e5d4714-1d4a-4c50-88b3-4ceb60db8a23) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gpt-image2-skill
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.2 to 3.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 3.1 | 0 | 0 | [run](https://argusic.com/run/76b93289-2071-4a98-95f2-f85c3d816b0c) |
-| 2 | pass with mocks | 92 | 0.22 | 1.2 | 0 | 0 | [run](https://argusic.com/run/4b887065-62d7-4fd1-9969-1a517bab9cf8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/76b93289-2071-4a98-95f2-f85c3d816b0c) |
+| 2 | pass with mocks | 92 | 0.22 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4b887065-62d7-4fd1-9969-1a517bab9cf8) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/react-h5-audio-player
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.3 to 2.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 2.4 | 1 | 1 | [run](https://argusic.com/run/f1fa7c6f-46fe-41ed-af73-6cf99a161d2d) |
-| 2 | pass | 100 | 1 | 2.3 | 1 | 1 | [run](https://argusic.com/run/ab36cea5-4772-4b3e-a603-a4044e13a638) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9 | 2.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f1fa7c6f-46fe-41ed-af73-6cf99a161d2d) |
+| 2 | pass | 100 | 1 | 2.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ab36cea5-4772-4b3e-a603-a4044e13a638) |
 
 ## What was observed on a clean machine
 

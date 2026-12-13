@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vite-vue3-lowcode
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5.6 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 5.6 | 5 | 5 | [run](https://argusic.com/run/667a6caf-6684-491a-95c7-943ae1915c2a) |
-| 2 | pass with mocks | 92 | 8.5 | 7 | 4 | 4 | [run](https://argusic.com/run/19681f8a-5743-4fb4-bcbf-2942597cc5da) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 5.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/667a6caf-6684-491a-95c7-943ae1915c2a) |
+| 2 | pass with mocks | 92 | 8.5 | 7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/19681f8a-5743-4fb4-bcbf-2942597cc5da) |
 
 ## What was observed on a clean machine
 

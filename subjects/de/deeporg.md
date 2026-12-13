@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deeporg
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.1 to 6.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 5.1 | 2 | 2 | [run](https://argusic.com/run/bdc12bf5-aa22-40b7-84d7-d6cbcfc43d38) |
-| 2 | pass | 100 | 7 | 6.8 | 0 | 0 | [run](https://argusic.com/run/4df1c471-b158-48fc-af52-6126825f454f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 5.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bdc12bf5-aa22-40b7-84d7-d6cbcfc43d38) |
+| 2 | pass | 100 | 7 | 6.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4df1c471-b158-48fc-af52-6126825f454f) |
 
 ## What was observed on a clean machine
 

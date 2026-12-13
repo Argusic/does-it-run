@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lektor
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.5 to 11.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 25 | 11.3 | 2 | 1 | [run](https://argusic.com/run/f9e2bb1e-0c8a-4ec9-b03f-d6c789c85468) |
-| 2 | pass | 100 | 3 | 5.5 | 1 | 1 | [run](https://argusic.com/run/b3f2e3c3-0a8d-48cb-8a27-31adf24aed74) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 25 | 11.3 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f9e2bb1e-0c8a-4ec9-b03f-d6c789c85468) |
+| 2 | pass | 100 | 3 | 5.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b3f2e3c3-0a8d-48cb-8a27-31adf24aed74) |
 
 ## What was observed on a clean machine
 

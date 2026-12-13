@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/whale
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.6 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 3 | 1 | 1 | [run](https://argusic.com/run/228d7ab2-a48e-47c1-9f5b-9376aa286fa9) |
-| 2 | pass with mocks | 92 | 10 | 2.6 | 0 | 0 | [run](https://argusic.com/run/44bc634a-edcd-48ac-b1be-5dc124aad2bc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/228d7ab2-a48e-47c1-9f5b-9376aa286fa9) |
+| 2 | pass with mocks | 92 | 10 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/44bc634a-edcd-48ac-b1be-5dc124aad2bc) |
 
 ## What was observed on a clean machine
 

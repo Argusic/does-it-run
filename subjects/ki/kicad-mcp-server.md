@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kicad-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 5.4 to 22 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 5.4 | 1 | 1 | [run](https://argusic.com/run/1136b8b4-ba3e-437e-b2e8-093ce723a58a) |
-| 2 | pass with mocks | 92 | 22 | 22 | 3 | 3 | [run](https://argusic.com/run/6807d83b-ef16-4d34-8461-b22eaf176c9d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 5.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1136b8b4-ba3e-437e-b2e8-093ce723a58a) |
+| 2 | pass with mocks | 92 | 22 | 22 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6807d83b-ef16-4d34-8461-b22eaf176c9d) |
 
 ## What was observed on a clean machine
 

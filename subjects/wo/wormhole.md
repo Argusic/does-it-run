@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wormhole
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 6.9 to 12.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 12.3 | 3 | 3 | [run](https://argusic.com/run/fbecdc60-7877-40e2-a170-af6ef233f3ad) |
-| 2 | pass | 100 | 5 | 6.9 | 2 | 2 | [run](https://argusic.com/run/7c65a401-c2d0-487e-9ae3-e79834f5b308) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 12.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fbecdc60-7877-40e2-a170-af6ef233f3ad) |
+| 2 | pass | 100 | 5 | 6.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7c65a401-c2d0-487e-9ae3-e79834f5b308) |
 
 ## What was observed on a clean machine
 

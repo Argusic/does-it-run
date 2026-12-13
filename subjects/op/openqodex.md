@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openqodex
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 12.7 to 52.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 52.6 | 0 | 0 | [run](https://argusic.com/run/195de77b-bb45-43f2-84ac-30ff23f4b4ab) |
-| 2 | pass with mocks | 92 | 11 | 12.7 | 4 | 4 | [run](https://argusic.com/run/6a96bd01-2f76-4de7-a685-7f88764dd142) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 52.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/195de77b-bb45-43f2-84ac-30ff23f4b4ab) |
+| 2 | pass with mocks | 92 | 11 | 12.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6a96bd01-2f76-4de7-a685-7f88764dd142) |
 
 ## What was observed on a clean machine
 

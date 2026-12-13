@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/steel-browser
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 10.1 to 17.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 10.1 | 3 | 3 | [run](https://argusic.com/run/ce100af9-0b1c-4752-bc51-fa96d9bfa5e6) |
-| 2 | pass | 100 | 4 | 17.3 | 3 | 3 | [run](https://argusic.com/run/93a6c123-251d-48db-8bce-39c0ab3174e8) |
-| 3 | pass | 100 | 9.1 | 11 | 5 | 5 | [run](https://argusic.com/run/212495e3-2f8b-481e-9840-112ded370f18) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 10.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ce100af9-0b1c-4752-bc51-fa96d9bfa5e6) |
+| 2 | pass | 100 | 4 | 17.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/93a6c123-251d-48db-8bce-39c0ab3174e8) |
+| 3 | pass | 100 | 9.1 | 11 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/212495e3-2f8b-481e-9840-112ded370f18) |
 
 ## What was observed on a clean machine
 

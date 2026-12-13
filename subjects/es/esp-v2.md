@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/esp-v2
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11.1 to 74.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 11.1 | 1 | 1 | [run](https://argusic.com/run/9b4c3e51-6d7f-48b0-8d63-b7c72673be99) |
-| 2 | pass with mocks | 88.67 | 73 | 74.7 | 6 | 5 | [run](https://argusic.com/run/ea1e3c27-9c3c-4882-8df0-0055a751393f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11 | 11.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9b4c3e51-6d7f-48b0-8d63-b7c72673be99) |
+| 2 | pass with mocks | 88.67 | 73 | 74.7 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ea1e3c27-9c3c-4882-8df0-0055a751393f) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nba-api
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 12.6 to 38.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 32 | 38.5 | 0 | 0 | [run](https://argusic.com/run/223c237b-c358-4e58-ad05-154f2cff80d5) |
-| 2 | pass with mocks | 92 | 0.5 | 12.6 | 2 | 2 | [run](https://argusic.com/run/1d942759-d7a3-4e08-b1a5-e536d1ff59b6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 32 | 38.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/223c237b-c358-4e58-ad05-154f2cff80d5) |
+| 2 | pass with mocks | 92 | 0.5 | 12.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1d942759-d7a3-4e08-b1a5-e536d1ff59b6) |
 
 ## What was observed on a clean machine
 

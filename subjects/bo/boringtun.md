@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/boringtun
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.8 to 5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 5 | 1 | 1 | [run](https://argusic.com/run/f7d8e15a-23e0-47a6-877a-ec5a3e871239) |
-| 2 | pass with mocks | 92 | 16 | 3.8 | 3 | 3 | [run](https://argusic.com/run/c146c1a5-2eda-4caa-909b-17d7fdbf691d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f7d8e15a-23e0-47a6-877a-ec5a3e871239) |
+| 2 | pass with mocks | 92 | 16 | 3.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c146c1a5-2eda-4caa-909b-17d7fdbf691d) |
 
 ## What was observed on a clean machine
 

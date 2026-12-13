@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/albatross
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.7 to 17.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 17.6 | 3 | 3 | [run](https://argusic.com/run/46cb0e07-61c9-4661-a596-6a0a86df27e7) |
-| 2 | pass | 100 | 4.5 | 7.7 | 0 | 0 | [run](https://argusic.com/run/23119799-e8a6-4748-b813-669e13aee00c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 17.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/46cb0e07-61c9-4661-a596-6a0a86df27e7) |
+| 2 | pass | 100 | 4.5 | 7.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/23119799-e8a6-4748-b813-669e13aee00c) |
 
 ## What was observed on a clean machine
 

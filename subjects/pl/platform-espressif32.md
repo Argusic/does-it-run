@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/platform-espressif32
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.9 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 5.9 | 0 | 0 | [run](https://argusic.com/run/c495be1d-2a6d-49a4-b52b-865d849775e4) |
-| 2 | pass | 100 | 28 | 13.6 | 1 | 1 | [run](https://argusic.com/run/b4bbef2c-ea86-47c6-a59e-91f40b059a1c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 5.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c495be1d-2a6d-49a4-b52b-865d849775e4) |
+| 2 | pass | 100 | 28 | 13.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b4bbef2c-ea86-47c6-a59e-91f40b059a1c) |
 
 ## What was observed on a clean machine
 

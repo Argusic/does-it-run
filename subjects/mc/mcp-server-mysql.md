@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-server-mysql
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 15.6 to 17.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 17.1 | 3 | 3 | [run](https://argusic.com/run/02c739c6-31ba-4924-a3ee-217ffd72c444) |
-| 2 | pass | 100 | 15 | 15.6 | 6 | 6 | [run](https://argusic.com/run/ef3a7cf9-61f5-4454-b889-eb527535df1d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 17.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/02c739c6-31ba-4924-a3ee-217ffd72c444) |
+| 2 | pass | 100 | 15 | 15.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/ef3a7cf9-61f5-4454-b889-eb527535df1d) |
 
 ## What was observed on a clean machine
 

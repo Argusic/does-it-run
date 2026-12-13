@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shodh-memory
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 21.4 to 63.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 21 | 21.4 | 3 | 3 | [run](https://argusic.com/run/4abebab7-aef8-4c41-b2a8-f88e198ee229) |
-| 2 | pass | 100 | 35 | 63.6 | 4 | 4 | [run](https://argusic.com/run/cd1fc052-1afb-4b41-adb6-413a53c95081) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 21 | 21.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4abebab7-aef8-4c41-b2a8-f88e198ee229) |
+| 2 | pass | 100 | 35 | 63.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/cd1fc052-1afb-4b41-adb6-413a53c95081) |
 
 ## What was observed on a clean machine
 

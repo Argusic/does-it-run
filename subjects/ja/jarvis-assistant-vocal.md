@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jarvis-assistant-vocal
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 6 to 35.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 35.7 | 6 | 6 | [run](https://argusic.com/run/5e385118-3a19-4c87-addf-60a9a32ae04b) |
-| 2 | fail | 80 | 15 | 6 | 5 | 5 | [run](https://argusic.com/run/cb459c1f-3530-43da-a11c-197f1a6733f8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 35.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/5e385118-3a19-4c87-addf-60a9a32ae04b) |
+| 2 | fail | 80 | 15 | 6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/cb459c1f-3530-43da-a11c-197f1a6733f8) |
 
 ## What was observed on a clean machine
 

@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/geodesk
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.9 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 2.2 to 2.9 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 2.9 | 2 | 2 | [run](https://argusic.com/run/fc734314-37f8-4a3e-a941-b9b8f57c2444) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fc734314-37f8-4a3e-a941-b9b8f57c2444) |
+| 2 | pass | 100 | 2 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3a463132-b6ea-4744-9c27-ac54a130382a) |
 
 ## What was observed on a clean machine
 

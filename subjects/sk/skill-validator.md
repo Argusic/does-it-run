@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/skill-validator
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.8 to 5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.2 | 1.8 | 0 | 0 | [run](https://argusic.com/run/4c7d3d4a-aa38-444b-b818-3b5439260abd) |
-| 2 | pass with mocks | 92 | 2.5 | 5 | 2 | 2 | [run](https://argusic.com/run/bb3b096f-cacb-42cc-837f-aa0200bacc72) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.2 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4c7d3d4a-aa38-444b-b818-3b5439260abd) |
+| 2 | pass with mocks | 92 | 2.5 | 5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bb3b096f-cacb-42cc-837f-aa0200bacc72) |
 
 ## What was observed on a clean machine
 

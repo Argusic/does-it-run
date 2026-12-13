@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/liquid-glass
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2.5 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.9 | 2.5 | 1 | 1 | [run](https://argusic.com/run/f4592d71-678e-4973-80c2-5b1573d87c26) |
-| 2 | pass | 100 | 2.5 | 2.7 | 3 | 3 | [run](https://argusic.com/run/a989f51a-a15c-4d3f-8068-db32d5b23123) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.9 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f4592d71-678e-4973-80c2-5b1573d87c26) |
+| 2 | pass | 100 | 2.5 | 2.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a989f51a-a15c-4d3f-8068-db32d5b23123) |
 
 ## What was observed on a clean machine
 

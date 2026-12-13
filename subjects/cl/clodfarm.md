@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/clodfarm
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 23.8 to 30.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 23.8 | 0 | 0 | [run](https://argusic.com/run/d585c060-038a-41c3-8ca8-269a6e76e124) |
-| 2 | pass | 100 | 8 | 30.2 | 1 | 1 | [run](https://argusic.com/run/5bd0ae95-4b3e-44cd-bad0-ac615c9d49f7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 23.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d585c060-038a-41c3-8ca8-269a6e76e124) |
+| 2 | pass | 100 | 8 | 30.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5bd0ae95-4b3e-44cd-bad0-ac615c9d49f7) |
 
 ## What was observed on a clean machine
 

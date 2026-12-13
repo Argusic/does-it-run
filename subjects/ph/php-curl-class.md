@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/php-curl-class
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 43.1 to 73.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 43.1 | 3 | 3 | [run](https://argusic.com/run/08ef042e-bb1e-4cf3-88e8-60ffaf27d4d0) |
-| 2 | pass | 100 | 3 | 73.9 | 2 | 2 | [run](https://argusic.com/run/7800efc7-1535-47c4-a839-2e9744cd1414) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 43.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/08ef042e-bb1e-4cf3-88e8-60ffaf27d4d0) |
+| 2 | pass | 100 | 3 | 73.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7800efc7-1535-47c4-a839-2e9744cd1414) |
 
 ## What was observed on a clean machine
 

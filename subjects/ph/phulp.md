@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/phulp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.6 to 4.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.6 | 2 | 2 | [run](https://argusic.com/run/934b0db6-a0c5-4b53-bd56-b8fa655c91eb) |
-| 2 | pass | 100 | 3 | 4.1 | 7 | 7 | [run](https://argusic.com/run/70ed720c-7de1-4d71-a43e-c4fa58d41db4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/934b0db6-a0c5-4b53-bd56-b8fa655c91eb) |
+| 2 | pass | 100 | 3 | 4.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/70ed720c-7de1-4d71-a43e-c4fa58d41db4) |
 
 ## What was observed on a clean machine
 

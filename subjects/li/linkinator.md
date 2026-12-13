@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/linkinator
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.8 to 2.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 35 | 2.2 | 1 | 1 | [run](https://argusic.com/run/79304e1f-4f1e-47a8-ba3e-6b71f7abfb3a) |
-| 2 | pass | 100 | 5 | 1.8 | 0 | 0 | [run](https://argusic.com/run/2ec08d15-90a1-45c6-a8b1-4def2d7514fc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 35 | 2.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/79304e1f-4f1e-47a8-ba3e-6b71f7abfb3a) |
+| 2 | pass | 100 | 5 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2ec08d15-90a1-45c6-a8b1-4def2d7514fc) |
 
 ## What was observed on a clean machine
 

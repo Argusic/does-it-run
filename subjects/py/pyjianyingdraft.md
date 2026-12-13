@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pyjianyingdraft
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 6.4 to 6.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1 | 6.4 | 1 | 1 | [run](https://argusic.com/run/6b7b2d1a-87b6-4b7e-aaab-9df3682b1979) |
-| 2 | pass with mocks | 92 | 0.3 | 6.9 | 1 | 1 | [run](https://argusic.com/run/d2e1b24b-5840-46e7-b9be-623b89f51d7e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1 | 6.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6b7b2d1a-87b6-4b7e-aaab-9df3682b1979) |
+| 2 | pass with mocks | 92 | 0.3 | 6.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d2e1b24b-5840-46e7-b9be-623b89f51d7e) |
 
 ## What was observed on a clean machine
 

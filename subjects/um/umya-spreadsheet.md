@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/umya-spreadsheet
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 4.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3.3 | 0 | 0 | [run](https://argusic.com/run/8c2ed06f-9964-4ce7-86ed-1bfddc54be34) |
-| 2 | pass | 100 | 0.4 | 4.3 | 1 | 1 | [run](https://argusic.com/run/5981823b-194f-4246-babe-d118f3cd11a3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8c2ed06f-9964-4ce7-86ed-1bfddc54be34) |
+| 2 | pass | 100 | 0.4 | 4.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5981823b-194f-4246-babe-d118f3cd11a3) |
 
 ## What was observed on a clean machine
 

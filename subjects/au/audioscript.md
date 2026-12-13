@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/audioscript
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 8.6 to 22.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 30 | 22 | 22.2 | 1 | 0 | [run](https://argusic.com/run/6e71d71d-5427-4663-aa64-406c1997c446) |
-| 2 | fail | 20 | n/a | 8.6 | 0 | 0 | [run](https://argusic.com/run/28f3843b-4b63-40d5-ae6e-18e02c103e47) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 30 | 22 | 22.2 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6e71d71d-5427-4663-aa64-406c1997c446) |
+| 2 | fail | 20 | n/a | 8.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/28f3843b-4b63-40d5-ae6e-18e02c103e47) |
 
 ## What was observed on a clean machine
 

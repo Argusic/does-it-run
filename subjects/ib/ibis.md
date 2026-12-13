@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ibis
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3.3 | 0 | 0 | [run](https://argusic.com/run/038bffc4-cfc7-4262-83ed-1f17ad36a90c) |
-| 2 | pass | 100 | 45 | 8.5 | 3 | 3 | [run](https://argusic.com/run/d5c7fced-2270-4f1e-a16c-cd3a4518e441) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/038bffc4-cfc7-4262-83ed-1f17ad36a90c) |
+| 2 | pass | 100 | 45 | 8.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d5c7fced-2270-4f1e-a16c-cd3a4518e441) |
 
 ## What was observed on a clean machine
 

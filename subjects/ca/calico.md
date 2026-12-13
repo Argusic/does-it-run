@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/calico
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 30.1 to 56.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 62.22 | 43 | 56.7 | 9 | 1 | [run](https://argusic.com/run/8871bd60-af3a-45d5-a906-b49112782453) |
-| 2 | fail | 80 | 29 | 30.1 | 6 | 6 | [run](https://argusic.com/run/c0c90b1f-8068-40fa-87b2-27cd292b00bf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 62.22 | 43 | 56.7 | 9 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8871bd60-af3a-45d5-a906-b49112782453) |
+| 2 | fail | 80 | 29 | 30.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c0c90b1f-8068-40fa-87b2-27cd292b00bf) |
 
 ## What was observed on a clean machine
 

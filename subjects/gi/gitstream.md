@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gitstream
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.6 to 3.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 3.4 | 1 | 1 | [run](https://argusic.com/run/a9cc9707-7114-4c51-98d9-947d208e25b6) |
-| 2 | pass | 100 | 2.5 | 1.6 | 1 | 1 | [run](https://argusic.com/run/565dee6a-56da-4a5f-88fc-eabcf27f3a1f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 3.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a9cc9707-7114-4c51-98d9-947d208e25b6) |
+| 2 | pass | 100 | 2.5 | 1.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/565dee6a-56da-4a5f-88fc-eabcf27f3a1f) |
 
 ## What was observed on a clean machine
 

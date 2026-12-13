@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/oh-my-cassette
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 6.6 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 9.7 | 3 | 3 | [run](https://argusic.com/run/0a92efef-ff4b-40a3-aace-d4d085ce1350) |
-| 2 | pass | 100 | 2 | 6.6 | 0 | 0 | [run](https://argusic.com/run/bcc404e5-db93-4ff4-869d-249907732c8e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 9.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0a92efef-ff4b-40a3-aace-d4d085ce1350) |
+| 2 | pass | 100 | 2 | 6.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bcc404e5-db93-4ff4-869d-249907732c8e) |
 
 ## What was observed on a clean machine
 

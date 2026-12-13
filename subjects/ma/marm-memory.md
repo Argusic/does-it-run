@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/marm-memory
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 24.5 to 57.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 29.5 | 24.5 | 4 | 4 | [run](https://argusic.com/run/9e169290-f73d-4583-9ad2-41e018cbb86c) |
-| 2 | pass | 100 | 10 | 57.3 | 4 | 4 | [run](https://argusic.com/run/be44d449-c5e1-4727-b999-cf1fed8845af) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 29.5 | 24.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9e169290-f73d-4583-9ad2-41e018cbb86c) |
+| 2 | pass | 100 | 10 | 57.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/be44d449-c5e1-4727-b999-cf1fed8845af) |
 
 ## What was observed on a clean machine
 

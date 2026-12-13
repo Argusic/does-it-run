@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/herascrape
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.2 to 2.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 2.4 | 2 | 2 | [run](https://argusic.com/run/aeedacd9-9495-4f51-874a-def434435d9f) |
-| 2 | pass with mocks | 92 | 2 | 2.2 | 0 | 0 | [run](https://argusic.com/run/b58eb1f8-a6c5-4b17-b0d0-3f547d56db67) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 2.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/aeedacd9-9495-4f51-874a-def434435d9f) |
+| 2 | pass with mocks | 92 | 2 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b58eb1f8-a6c5-4b17-b0d0-3f547d56db67) |
 
 ## What was observed on a clean machine
 

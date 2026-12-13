@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pg-net
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 25.7 to 33 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 33 | 0 | 0 | [run](https://argusic.com/run/f9034dd6-d612-4bd5-bb1f-5ff5e8e82faf) |
-| 2 | pass | 100 | 35 | 25.7 | 7 | 7 | [run](https://argusic.com/run/1eb5bf9c-bda0-43cc-990a-45bd19a65c05) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 33 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f9034dd6-d612-4bd5-bb1f-5ff5e8e82faf) |
+| 2 | pass | 100 | 35 | 25.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/1eb5bf9c-bda0-43cc-990a-45bd19a65c05) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/scrapy-redis
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.1 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 9.1 | 0 | 0 | [run](https://argusic.com/run/14c0272e-6150-49e6-b641-0a0bc8d52e94) |
-| 2 | pass with mocks | 92 | 2 | 2.1 | 1 | 1 | [run](https://argusic.com/run/2939d075-39f1-483b-8475-64623bc86cda) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 9.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/14c0272e-6150-49e6-b641-0a0bc8d52e94) |
+| 2 | pass with mocks | 92 | 2 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2939d075-39f1-483b-8475-64623bc86cda) |
 
 ## What was observed on a clean machine
 

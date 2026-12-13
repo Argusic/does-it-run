@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/joint
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.8 to 21.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 7 | 8.8 | 2 | 0 | [run](https://argusic.com/run/cacb4760-64b4-424f-b4c5-96b190b0b4dd) |
-| 2 | pass | 100 | 2.1 | 21.9 | 4 | 4 | [run](https://argusic.com/run/02767486-6d42-4b83-89e2-c585e37436e6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 7 | 8.8 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cacb4760-64b4-424f-b4c5-96b190b0b4dd) |
+| 2 | pass | 100 | 2.1 | 21.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/02767486-6d42-4b83-89e2-c585e37436e6) |
 
 ## What was observed on a clean machine
 

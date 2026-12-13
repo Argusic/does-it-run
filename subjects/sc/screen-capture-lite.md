@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/screen-capture-lite
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.1 to 13 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 12 | 13 | 5 | 4 | [run](https://argusic.com/run/4f879f58-52e4-4e53-80e6-046e2a8e0e2e) |
-| 2 | pass | 100 | 10 | 5.1 | 2 | 2 | [run](https://argusic.com/run/d7d3683d-ebcd-45b5-bd58-a28c3ec3d513) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 12 | 13 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4f879f58-52e4-4e53-80e6-046e2a8e0e2e) |
+| 2 | pass | 100 | 10 | 5.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d7d3683d-ebcd-45b5-bd58-a28c3ec3d513) |
 
 ## What was observed on a clean machine
 

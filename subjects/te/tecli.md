@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tecli
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 8 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 8 | 0 | 0 | [run](https://argusic.com/run/c7b21a39-efe6-44d8-9bf6-5420fb8c8c81) |
-| 2 | pass with mocks | 92 | 13.3 | 13.6 | 8 | 8 | [run](https://argusic.com/run/72da3062-5753-424d-bdc7-f6229bee85d6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c7b21a39-efe6-44d8-9bf6-5420fb8c8c81) |
+| 2 | pass with mocks | 92 | 13.3 | 13.6 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/72da3062-5753-424d-bdc7-f6229bee85d6) |
 
 ## What was observed on a clean machine
 

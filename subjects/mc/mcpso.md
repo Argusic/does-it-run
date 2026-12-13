@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcpso
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 6.3 to 9.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 6.3 | 3 | 3 | [run](https://argusic.com/run/940cda0c-06df-4a8c-beec-1fb1b5a60df0) |
-| 2 | fail | 20 | n/a | 9.2 | 0 | 0 | [run](https://argusic.com/run/00a844c1-5b63-4f48-954f-487b8b427fa3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 6.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/940cda0c-06df-4a8c-beec-1fb1b5a60df0) |
+| 2 | fail | 20 | n/a | 9.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/00a844c1-5b63-4f48-954f-487b8b427fa3) |
 
 ## What was observed on a clean machine
 

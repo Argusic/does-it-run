@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/inshellisense
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.2 to 47.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 8 | 5.2 | 2 | 1 | [run](https://argusic.com/run/34d8b0e0-f4bd-4678-8088-4c9def748d87) |
-| 2 | pass | 100 | 2 | 47.7 | 6 | 6 | [run](https://argusic.com/run/22ecbe7d-cb98-4b13-9d1e-62ab021e2f44) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 8 | 5.2 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/34d8b0e0-f4bd-4678-8088-4c9def748d87) |
+| 2 | pass | 100 | 2 | 47.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/22ecbe7d-cb98-4b13-9d1e-62ab021e2f44) |
 
 ## What was observed on a clean machine
 

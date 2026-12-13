@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/memora
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.3 to 44.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 9.3 | 0 | 0 | [run](https://argusic.com/run/c2b86b00-f1dd-44c4-b156-d077ed1cbd5b) |
-| 2 | pass | 100 | 0.17 | 44.9 | 2 | 2 | [run](https://argusic.com/run/e24cd0a3-410a-4de8-89bb-e2b4d9ebdcc4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 9.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c2b86b00-f1dd-44c4-b156-d077ed1cbd5b) |
+| 2 | pass | 100 | 0.17 | 44.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e24cd0a3-410a-4de8-89bb-e2b4d9ebdcc4) |
 
 ## What was observed on a clean machine
 

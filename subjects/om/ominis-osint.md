@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ominis-osint
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.8 to 10.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 10.3 | 1 | 1 | [run](https://argusic.com/run/28b59c26-34b6-4985-9e1c-dc65dbd40ec2) |
-| 2 | pass | 100 | 12 | 5.8 | 2 | 2 | [run](https://argusic.com/run/0180d901-bf3a-4258-872f-2f01196550d1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 10.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/28b59c26-34b6-4985-9e1c-dc65dbd40ec2) |
+| 2 | pass | 100 | 12 | 5.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0180d901-bf3a-4258-872f-2f01196550d1) |
 
 ## What was observed on a clean machine
 

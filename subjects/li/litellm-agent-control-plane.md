@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/litellm-agent-control-plane
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 0.3 to 8.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 8.1 | 0 | 0 | [run](https://argusic.com/run/28479c84-63c6-488b-89fa-55336274556f) |
-| 2 | fail | 20 | n/a | 0.3 | 0 | 0 | [run](https://argusic.com/run/92bc6a4f-2ac2-4ce3-a010-0160a9797ccd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 8.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/28479c84-63c6-488b-89fa-55336274556f) |
+| 2 | fail | 20 | n/a | 0.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/92bc6a4f-2ac2-4ce3-a010-0160a9797ccd) |
 
 ## What was observed on a clean machine
 

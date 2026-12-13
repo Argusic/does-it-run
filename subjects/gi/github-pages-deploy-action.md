@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/github-pages-deploy-action
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.2 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 3 | 5.2 | 2 | 1 | [run](https://argusic.com/run/d0c43d59-e3b4-416a-8ce6-781bcdc057d0) |
-| 2 | pass | 100 | 12 | 9.7 | 2 | 2 | [run](https://argusic.com/run/82930407-ff81-41fd-b651-e498df1de56f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 3 | 5.2 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d0c43d59-e3b4-416a-8ce6-781bcdc057d0) |
+| 2 | pass | 100 | 12 | 9.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/82930407-ff81-41fd-b651-e498df1de56f) |
 
 ## What was observed on a clean machine
 

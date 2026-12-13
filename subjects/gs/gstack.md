@@ -14,17 +14,17 @@ Evidence and recordings: https://argusic.com/subject/gstack
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 5; wall time 12.5 to 65.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 12.5 | 1 | 1 | [run](https://argusic.com/run/a6b9f690-b667-4406-bcb9-cf82462075ce) |
-| 1 | pass with mocks | 92 | 42 | 27.3 | 3 | 3 | [run](https://argusic.com/run/0efd4cf1-79fb-4ed9-b6b8-8de2c14cec73) |
-| 1 | pass | 96.67 | 8 | 22.2 | 6 | 5 | [run](https://argusic.com/run/23e03703-edbf-4152-8d57-94fb10afb15a) |
-| 2 | pass | 100 | 15 | 15.4 | 5 | 5 | [run](https://argusic.com/run/2f7710e6-96d6-48e7-9f44-2f1f35b41942) |
-| 3 | pass | 100 | 5 | 65.1 | 6 | 6 | [run](https://argusic.com/run/10b967a6-f0b2-48d1-8a09-a2ed21964dce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 12.5 | 1 | 1 | calibration | not yet reviewed | [run](https://argusic.com/run/a6b9f690-b667-4406-bcb9-cf82462075ce) |
+| 1 | pass with mocks | 92 | 42 | 27.3 | 3 | 3 | calibration | not yet reviewed | [run](https://argusic.com/run/0efd4cf1-79fb-4ed9-b6b8-8de2c14cec73) |
+| 1 | pass | 96.67 | 8 | 22.2 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/23e03703-edbf-4152-8d57-94fb10afb15a) |
+| 2 | pass | 100 | 15 | 15.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2f7710e6-96d6-48e7-9f44-2f1f35b41942) |
+| 3 | pass | 100 | 5 | 65.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/10b967a6-f0b2-48d1-8a09-a2ed21964dce) |
 
 ## What was observed on a clean machine
 

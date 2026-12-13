@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/solana-dex-cli
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1 to 2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0 | 1 | 0 | 0 | [run](https://argusic.com/run/3042919b-a042-4221-86a9-28cb7005d90f) |
-| 2 | pass | 100 | 1.2 | 2 | 0 | 0 | [run](https://argusic.com/run/df964ffb-ac3b-47a7-abe0-3ddb6b9dec90) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3042919b-a042-4221-86a9-28cb7005d90f) |
+| 2 | pass | 100 | 1.2 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/df964ffb-ac3b-47a7-abe0-3ddb6b9dec90) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mini-macau
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.7 to 55.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 13.7 | 3 | 3 | [run](https://argusic.com/run/4c8517ed-f397-45c2-927f-8727bf823cd2) |
-| 2 | pass | 100 | 2 | 55.9 | 1 | 1 | [run](https://argusic.com/run/d1aa03ed-e5f5-447b-8ee7-5bcf67966fc0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 13.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4c8517ed-f397-45c2-927f-8727bf823cd2) |
+| 2 | pass | 100 | 2 | 55.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d1aa03ed-e5f5-447b-8ee7-5bcf67966fc0) |
 
 ## What was observed on a clean machine
 

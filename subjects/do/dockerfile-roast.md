@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dockerfile-roast
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.7 to 7.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 6.7 | 0 | 0 | [run](https://argusic.com/run/91dc5f23-c3c5-4f00-bc8c-3051aa30e43a) |
-| 2 | pass | 100 | 1.3 | 7.8 | 0 | 0 | [run](https://argusic.com/run/898362f9-b034-447e-95cc-0de9e22deec9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 6.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/91dc5f23-c3c5-4f00-bc8c-3051aa30e43a) |
+| 2 | pass | 100 | 1.3 | 7.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/898362f9-b034-447e-95cc-0de9e22deec9) |
 
 ## What was observed on a clean machine
 

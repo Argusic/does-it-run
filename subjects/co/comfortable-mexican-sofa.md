@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/comfortable-mexican-sofa
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 31.1 to 52.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 30.7 | 31.1 | 6 | 6 | [run](https://argusic.com/run/eac72289-0873-48c7-b717-c4b284c8d9d2) |
-| 2 | pass | 100 | 52 | 52.5 | 13 | 13 | [run](https://argusic.com/run/e2b52f39-c89b-488e-a389-8b5683776263) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 30.7 | 31.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/eac72289-0873-48c7-b717-c4b284c8d9d2) |
+| 2 | pass | 100 | 52 | 52.5 | 13 | 13 | standard | not yet reviewed | [run](https://argusic.com/run/e2b52f39-c89b-488e-a389-8b5683776263) |
 
 ## What was observed on a clean machine
 

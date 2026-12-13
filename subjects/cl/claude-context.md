@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/claude-context
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 13.4 to 15.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 14.1 | 3 | 3 | [run](https://argusic.com/run/568800f0-6e99-452e-8f7f-5794f288d7f5) |
-| 2 | pass with mocks | 92 | 13 | 13.4 | 3 | 3 | [run](https://argusic.com/run/dd91afa9-5f8c-4d12-9e98-d15b30a6f6ad) |
-| 3 | pass with mocks | 92 | 18 | 15.4 | 4 | 4 | [run](https://argusic.com/run/0afa4fd8-937e-459e-ab22-bdb257aa16ca) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 14.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/568800f0-6e99-452e-8f7f-5794f288d7f5) |
+| 2 | pass with mocks | 92 | 13 | 13.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/dd91afa9-5f8c-4d12-9e98-d15b30a6f6ad) |
+| 3 | pass with mocks | 92 | 18 | 15.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0afa4fd8-937e-459e-ab22-bdb257aa16ca) |
 
 ## What was observed on a clean machine
 

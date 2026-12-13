@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lightcraft
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/d47f3a21-c949-4413-90e4-c290f4283190) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/13cb2117-41b3-4913-9f7e-a274dad2d80d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d47f3a21-c949-4413-90e4-c290f4283190) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/13cb2117-41b3-4913-9f7e-a274dad2d80d) |
 
 ## What was observed on a clean machine
 

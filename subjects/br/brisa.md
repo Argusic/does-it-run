@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/brisa
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 34.5 to 73.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 74 | 73.6 | 4 | 4 | [run](https://argusic.com/run/95b07b0a-1ecf-4033-bb65-cb23ff4bd0f9) |
-| 2 | pass | 100 | 33 | 34.5 | 4 | 4 | [run](https://argusic.com/run/3db8dd0c-2861-4c93-b45a-9c1dd9244238) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 74 | 73.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/95b07b0a-1ecf-4033-bb65-cb23ff4bd0f9) |
+| 2 | pass | 100 | 33 | 34.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3db8dd0c-2861-4c93-b45a-9c1dd9244238) |
 
 ## What was observed on a clean machine
 

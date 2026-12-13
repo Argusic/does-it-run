@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/librian
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 7.9 to 17.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 17.2 | 7 | 7 | [run](https://argusic.com/run/7cb80a9f-e3bc-4c9b-9fa3-5f00abfacae1) |
-| 2 | pass | 100 | 8 | 7.9 | 12 | 12 | [run](https://argusic.com/run/68edc8e2-294c-47bb-a431-69f9489a0c72) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 17.2 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/7cb80a9f-e3bc-4c9b-9fa3-5f00abfacae1) |
+| 2 | pass | 100 | 8 | 7.9 | 12 | 12 | standard | not yet reviewed | [run](https://argusic.com/run/68edc8e2-294c-47bb-a431-69f9489a0c72) |
 
 ## What was observed on a clean machine
 

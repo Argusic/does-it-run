@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/typikon
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.9 to 9.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 5 | 9.5 | 1 | 0 | [run](https://argusic.com/run/c2fa3b8b-f961-4e85-ae2e-ad9036ff255a) |
-| 2 | pass | 100 | 4 | 3.9 | 0 | 0 | [run](https://argusic.com/run/d4ee3f27-14d8-4850-bbcb-851d4a745b01) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 5 | 9.5 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c2fa3b8b-f961-4e85-ae2e-ad9036ff255a) |
+| 2 | pass | 100 | 4 | 3.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d4ee3f27-14d8-4850-bbcb-851d4a745b01) |
 
 ## What was observed on a clean machine
 

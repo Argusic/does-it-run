@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ubi
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4.8 to 8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 8 | 0 | 0 | [run](https://argusic.com/run/3162e2f8-e5ae-4204-bc03-b30508782584) |
-| 2 | pass | 100 | 1.2 | 4.8 | 2 | 2 | [run](https://argusic.com/run/8ca39800-2dee-49bb-be54-4b7425023908) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3162e2f8-e5ae-4204-bc03-b30508782584) |
+| 2 | pass | 100 | 1.2 | 4.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8ca39800-2dee-49bb-be54-4b7425023908) |
 
 ## What was observed on a clean machine
 

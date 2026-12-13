@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lampline
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 10 to 22.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 22.7 | 1 | 1 | [run](https://argusic.com/run/ff99acdd-3c17-458f-a8cb-8eb6457a984f) |
-| 2 | pass with mocks | 92 | 5 | 10 | 3 | 3 | [run](https://argusic.com/run/dbf72efa-61ba-46ce-a27e-870f28b574cc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 22.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ff99acdd-3c17-458f-a8cb-8eb6457a984f) |
+| 2 | pass with mocks | 92 | 5 | 10 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/dbf72efa-61ba-46ce-a27e-870f28b574cc) |
 
 ## What was observed on a clean machine
 

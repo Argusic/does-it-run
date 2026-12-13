@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/docker-traefik
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 3; wall time 11.1 to 20.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 15 | 20.5 | 4 | 4 | [run](https://argusic.com/run/8add51e4-59bb-4be9-86e4-aa71b403aadd) |
-| 2 | fail | 50 | 8 | 12.8 | 3 | 3 | [run](https://argusic.com/run/b199dfa9-95fc-4fbf-acdc-4b6034529f31) |
-| 3 | fail | 50 | 12 | 11.1 | 3 | 3 | [run](https://argusic.com/run/c998e99c-24df-443e-8a8f-72b211f6823f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 15 | 20.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8add51e4-59bb-4be9-86e4-aa71b403aadd) |
+| 2 | fail | 50 | 8 | 12.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b199dfa9-95fc-4fbf-acdc-4b6034529f31) |
+| 3 | fail | 50 | 12 | 11.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c998e99c-24df-443e-8a8f-72b211f6823f) |
 
 ## What was observed on a clean machine
 

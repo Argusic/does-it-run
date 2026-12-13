@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/luanti
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 11.1 to 56.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 21.5 | 22 | 3 | 3 | [run](https://argusic.com/run/0577847d-bb8a-4367-b098-587403692b33) |
-| 2 | pass | 100 | 55 | 56.9 | 6 | 6 | [run](https://argusic.com/run/c4071d5d-03d5-40fe-a701-67eefb7019ce) |
-| 3 | pass | 100 | 12 | 11.1 | 3 | 3 | [run](https://argusic.com/run/e2937c07-9dd1-42e9-a754-02c5aa8a2d90) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 21.5 | 22 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0577847d-bb8a-4367-b098-587403692b33) |
+| 2 | pass | 100 | 55 | 56.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c4071d5d-03d5-40fe-a701-67eefb7019ce) |
+| 3 | pass | 100 | 12 | 11.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e2937c07-9dd1-42e9-a754-02c5aa8a2d90) |
 
 ## What was observed on a clean machine
 

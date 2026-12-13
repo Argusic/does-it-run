@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/proxelar
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11.7 to 21.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 33 | 21.6 | 6 | 6 | [run](https://argusic.com/run/9a19cdb0-9b81-4db0-afc4-bf69c7335ebc) |
-| 2 | pass with mocks | 92 | 11 | 11.7 | 2 | 2 | [run](https://argusic.com/run/64206066-9736-4746-829a-c85a12cde1b2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 33 | 21.6 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/9a19cdb0-9b81-4db0-afc4-bf69c7335ebc) |
+| 2 | pass with mocks | 92 | 11 | 11.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/64206066-9736-4746-829a-c85a12cde1b2) |
 
 ## What was observed on a clean machine
 

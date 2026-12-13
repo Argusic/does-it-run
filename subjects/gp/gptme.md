@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gptme
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 34.3 to 53.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 34.3 | 3 | 3 | [run](https://argusic.com/run/c30557c7-7054-46de-a19c-8fb996573730) |
-| 2 | pass with mocks | 92 | 22 | 53.2 | 6 | 6 | [run](https://argusic.com/run/98246fb3-d536-4352-8d16-a3aca775a266) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 34.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c30557c7-7054-46de-a19c-8fb996573730) |
+| 2 | pass with mocks | 92 | 22 | 53.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/98246fb3-d536-4352-8d16-a3aca775a266) |
 
 ## What was observed on a clean machine
 

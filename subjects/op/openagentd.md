@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openagentd
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5 to 19.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 19 | 19.9 | 4 | 4 | [run](https://argusic.com/run/d7d963de-e5a5-4c94-8048-d0481c3f67c8) |
-| 2 | pass | 100 | 5 | 5 | 1 | 1 | [run](https://argusic.com/run/7c60f538-3195-4e55-a7a0-56f03c47e7c2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 19 | 19.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d7d963de-e5a5-4c94-8048-d0481c3f67c8) |
+| 2 | pass | 100 | 5 | 5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7c60f538-3195-4e55-a7a0-56f03c47e7c2) |
 
 ## What was observed on a clean machine
 

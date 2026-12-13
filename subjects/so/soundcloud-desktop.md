@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/soundcloud-desktop
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 20.5 to 62.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1.2 | 20.5 | 6 | 6 | [run](https://argusic.com/run/4f03833e-a4ca-48c9-b36a-0bb2eeab5aae) |
-| 2 | fail | 50 | 62 | 62.6 | 9 | 9 | [run](https://argusic.com/run/e6743b8a-5861-483d-bcbd-1d9041f89ae2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1.2 | 20.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/4f03833e-a4ca-48c9-b36a-0bb2eeab5aae) |
+| 2 | fail | 50 | 62 | 62.6 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/e6743b8a-5861-483d-bcbd-1d9041f89ae2) |
 
 ## What was observed on a clean machine
 

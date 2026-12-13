@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/golembot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.3 to 1.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 1.7 | 0 | 0 | [run](https://argusic.com/run/3ba40399-b95a-4065-9b17-7ebe6e5cce0e) |
-| 2 | pass | 100 | 4 | 1.3 | 0 | 0 | [run](https://argusic.com/run/6fd47a01-b4ad-480d-979b-4b819b327ca6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3ba40399-b95a-4065-9b17-7ebe6e5cce0e) |
+| 2 | pass | 100 | 4 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6fd47a01-b4ad-480d-979b-4b819b327ca6) |
 
 ## What was observed on a clean machine
 

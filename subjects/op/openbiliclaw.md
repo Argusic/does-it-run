@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/openbiliclaw
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 4; wall time 42 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/9896baab-7f50-42a9-a130-caf9cff4d6ab) |
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/601ebf0a-3053-4b4e-8cfa-d5cd5b2e50d1) |
-| 2 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/66ba8463-87a5-4052-b2a7-70b01a014497) |
-| 2 | pass with mocks | 92 | 8 | 76.3 | 3 | 3 | [run](https://argusic.com/run/7123175a-f2a1-4f52-9d9d-a764e2c8d8fd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9896baab-7f50-42a9-a130-caf9cff4d6ab) |
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/601ebf0a-3053-4b4e-8cfa-d5cd5b2e50d1) |
+| 2 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/66ba8463-87a5-4052-b2a7-70b01a014497) |
+| 2 | pass with mocks | 92 | 8 | 76.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7123175a-f2a1-4f52-9d9d-a764e2c8d8fd) |
 
 ## What was observed on a clean machine
 

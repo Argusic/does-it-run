@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/docker-davinci-resolve-proj
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 4.6 to 11.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 4.6 | 2 | 2 | [run](https://argusic.com/run/a067b610-37db-4e5f-89ee-5280fca24167) |
-| 2 | fail | 0 | 0 | 11.6 | 1 | 0 | [run](https://argusic.com/run/470c37c3-8509-4a27-9e0a-2e9ebc7f29c4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 4.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a067b610-37db-4e5f-89ee-5280fca24167) |
+| 2 | fail | 0 | 0 | 11.6 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/470c37c3-8509-4a27-9e0a-2e9ebc7f29c4) |
 
 ## What was observed on a clean machine
 

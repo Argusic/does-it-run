@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/toolhive
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 55 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 88 | 55 | 55 | 5 | 2 | [run](https://argusic.com/run/e338efea-f45d-41a1-a64c-cbd866c30872) |
-| 2 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/c5c3f453-b943-4de6-9a0a-7c37a3682d06) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 88 | 55 | 55 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e338efea-f45d-41a1-a64c-cbd866c30872) |
+| 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c5c3f453-b943-4de6-9a0a-7c37a3682d06) |
 
 ## What was observed on a clean machine
 

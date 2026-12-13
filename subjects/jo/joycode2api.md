@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/joycode2api
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5 to 16.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 16.8 | 2 | 2 | [run](https://argusic.com/run/338de3c6-00dd-432a-b9ad-585d9668dbef) |
-| 2 | pass | 80 | 22 | 5 | 1 | 0 | [run](https://argusic.com/run/7aeca39f-523c-4ea9-bb28-eccde320b94c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 16.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/338de3c6-00dd-432a-b9ad-585d9668dbef) |
+| 2 | pass | 80 | 22 | 5 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7aeca39f-523c-4ea9-bb28-eccde320b94c) |
 
 ## What was observed on a clean machine
 

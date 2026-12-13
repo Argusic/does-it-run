@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pinvou-agent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 26.8 to 40.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 18 | 26.8 | 2 | 0 | [run](https://argusic.com/run/c73a5e4c-85fa-4c46-8861-2e21f5050dbf) |
-| 2 | fail | 20 | 38 | 40.9 | 6 | 6 | [run](https://argusic.com/run/310076d6-a7ec-4141-a0f0-201d73789f5c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 18 | 26.8 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c73a5e4c-85fa-4c46-8861-2e21f5050dbf) |
+| 2 | fail | 20 | 38 | 40.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/310076d6-a7ec-4141-a0f0-201d73789f5c) |
 
 ## What was observed on a clean machine
 

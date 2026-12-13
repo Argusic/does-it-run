@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/keycloak-config-cli
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 4.4 to 6.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 4.4 | 2 | 2 | [run](https://argusic.com/run/5f54c4a3-d985-4ea5-aa33-a14fdf634f86) |
-| 2 | pass with mocks | 92 | 6 | 6.4 | 1 | 1 | [run](https://argusic.com/run/d66aada5-6076-4a4c-8e9a-92dc36a8930e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 4.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5f54c4a3-d985-4ea5-aa33-a14fdf634f86) |
+| 2 | pass with mocks | 92 | 6 | 6.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d66aada5-6076-4a4c-8e9a-92dc36a8930e) |
 
 ## What was observed on a clean machine
 

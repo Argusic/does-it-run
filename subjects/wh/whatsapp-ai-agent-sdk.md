@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/whatsapp-ai-agent-sdk
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.2 to 2.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 2.2 | 3 | 3 | [run](https://argusic.com/run/9fb15e7c-b999-405f-a7a9-b3b251634df7) |
-| 2 | pass | 100 | 22 | 2.3 | 4 | 4 | [run](https://argusic.com/run/8d9dd7ff-04c7-4401-a063-de9a7bb0a48e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 2.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9fb15e7c-b999-405f-a7a9-b3b251634df7) |
+| 2 | pass | 100 | 22 | 2.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8d9dd7ff-04c7-4401-a063-de9a7bb0a48e) |
 
 ## What was observed on a clean machine
 

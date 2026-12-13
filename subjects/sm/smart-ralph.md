@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/smart-ralph
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.4 to 22.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 22.9 | 1 | 1 | [run](https://argusic.com/run/41474e4d-6bbb-4788-9859-5f78f1ad9cc0) |
-| 2 | pass | 100 | 0.5 | 10.4 | 1 | 1 | [run](https://argusic.com/run/e0287268-e822-43b9-b8cb-5e66296a00fa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 22.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/41474e4d-6bbb-4788-9859-5f78f1ad9cc0) |
+| 2 | pass | 100 | 0.5 | 10.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e0287268-e822-43b9-b8cb-5e66296a00fa) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/surrealkv
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.1 to 3.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 3.7 | 0 | 0 | [run](https://argusic.com/run/749e50c7-539b-47a8-b48f-495b0f9c4fa3) |
-| 2 | pass | 100 | 1.5 | 3.1 | 0 | 0 | [run](https://argusic.com/run/29f927f5-a7e5-4a44-83be-897594949b8b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/749e50c7-539b-47a8-b48f-495b0f9c4fa3) |
+| 2 | pass | 100 | 1.5 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/29f927f5-a7e5-4a44-83be-897594949b8b) |
 
 ## What was observed on a clean machine
 

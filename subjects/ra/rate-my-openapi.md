@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/rate-my-openapi
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 7.2 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.1 | 7.2 | 2 | 2 | [run](https://argusic.com/run/3fa81c2c-b62c-49f2-9b02-4d627fa4775d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.1 | 7.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3fa81c2c-b62c-49f2-9b02-4d627fa4775d) |
 
 ## What was observed on a clean machine
 

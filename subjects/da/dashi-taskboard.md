@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dashi-taskboard
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 45 | 6.1 | 3 | 3 | [run](https://argusic.com/run/3306c0a8-bbd3-4176-8f9f-290716d8e8f9) |
-| 2 | pass | 100 | 5 | 3.3 | 1 | 1 | [run](https://argusic.com/run/5e27aadd-47e8-4d6f-b5fd-f3fc63ae50a6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 45 | 6.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3306c0a8-bbd3-4176-8f9f-290716d8e8f9) |
+| 2 | pass | 100 | 5 | 3.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5e27aadd-47e8-4d6f-b5fd-f3fc63ae50a6) |
 
 ## What was observed on a clean machine
 

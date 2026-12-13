@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/subtui
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 16.4 to 29.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 16.4 | 2 | 2 | [run](https://argusic.com/run/951bd0c2-1dac-45a4-a48d-f53c28267bfd) |
-| 2 | pass with mocks | 92 | 30 | 29.4 | 3 | 3 | [run](https://argusic.com/run/a47cefa7-01d9-4c8b-875a-ab79b2832105) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 16.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/951bd0c2-1dac-45a4-a48d-f53c28267bfd) |
+| 2 | pass with mocks | 92 | 30 | 29.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a47cefa7-01d9-4c8b-875a-ab79b2832105) |
 
 ## What was observed on a clean machine
 

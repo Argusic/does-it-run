@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/casaos
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 9.2 to 12.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 87 | 15 | 12.7 | 8 | 6 | [run](https://argusic.com/run/ab1fd228-6143-4633-9f14-02a543bcabc9) |
-| 2 | pass with mocks | 92 | 10 | 9.2 | 3 | 3 | [run](https://argusic.com/run/c20c7d32-bd82-4e3d-8e84-219a86f2cb8e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 87 | 15 | 12.7 | 8 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/ab1fd228-6143-4633-9f14-02a543bcabc9) |
+| 2 | pass with mocks | 92 | 10 | 9.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c20c7d32-bd82-4e3d-8e84-219a86f2cb8e) |
 
 ## What was observed on a clean machine
 

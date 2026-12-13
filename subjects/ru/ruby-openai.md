@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ruby-openai
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 16.6 to 24.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 16.6 | 5 | 5 | [run](https://argusic.com/run/e1c47451-3ac1-42ca-aac5-b24f665d6a8b) |
-| 2 | pass with mocks | 92 | 24 | 24.8 | 6 | 6 | [run](https://argusic.com/run/b0c3473e-c3fc-4287-b82d-0d6c7629f603) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 16.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/e1c47451-3ac1-42ca-aac5-b24f665d6a8b) |
+| 2 | pass with mocks | 92 | 24 | 24.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/b0c3473e-c3fc-4287-b82d-0d6c7629f603) |
 
 ## What was observed on a clean machine
 

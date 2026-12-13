@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/codex-security
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 14.8 to 58.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 59 | 58.3 | 6 | 6 | [run](https://argusic.com/run/67c453e8-7826-4095-9e69-311353e7337b) |
-| 2 | pass | 96.67 | 6 | 14.8 | 6 | 5 | [run](https://argusic.com/run/8a63e64b-1b60-4d5b-9cf8-ac56d066eb57) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 59 | 58.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/67c453e8-7826-4095-9e69-311353e7337b) |
+| 2 | pass | 96.67 | 6 | 14.8 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/8a63e64b-1b60-4d5b-9cf8-ac56d066eb57) |
 
 ## What was observed on a clean machine
 

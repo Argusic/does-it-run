@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/lossless-cut
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 18.1 to 19.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 18.1 | 4 | 4 | [run](https://argusic.com/run/ebc4d1ec-26a6-45a9-8e8b-de9da16931e3) |
-| 2 | pass | 100 | 25 | 18.4 | 6 | 6 | [run](https://argusic.com/run/8a20af6f-739a-4933-9f45-ebce06606c89) |
-| 3 | pass | 100 | 19 | 19.7 | 4 | 4 | [run](https://argusic.com/run/857e3e09-68c0-41f8-8347-2cea5e6bf09e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 18.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ebc4d1ec-26a6-45a9-8e8b-de9da16931e3) |
+| 2 | pass | 100 | 25 | 18.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/8a20af6f-739a-4933-9f45-ebce06606c89) |
+| 3 | pass | 100 | 19 | 19.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/857e3e09-68c0-41f8-8347-2cea5e6bf09e) |
 
 ## What was observed on a clean machine
 

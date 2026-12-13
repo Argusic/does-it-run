@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/loom
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 48.4 to 69.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 69.2 | 3 | 3 | [run](https://argusic.com/run/1cf73139-75b9-4ac7-8471-54676d95f253) |
-| 2 | pass | 100 | 12 | 48.4 | 5 | 5 | [run](https://argusic.com/run/a4285c94-42f7-40e8-9675-f7f0acdd2683) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 69.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1cf73139-75b9-4ac7-8471-54676d95f253) |
+| 2 | pass | 100 | 12 | 48.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a4285c94-42f7-40e8-9675-f7f0acdd2683) |
 
 ## What was observed on a clean machine
 

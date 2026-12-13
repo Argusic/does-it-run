@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lynkr
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 31 to 39.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 31 | 6 | 6 | [run](https://argusic.com/run/617dc971-5c2e-4ad3-847d-e9bde48c8d91) |
-| 2 | pass with mocks | 92 | 35 | 39.5 | 6 | 6 | [run](https://argusic.com/run/3e2bfa7d-aae7-4579-8592-ef70e407365f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 31 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/617dc971-5c2e-4ad3-847d-e9bde48c8d91) |
+| 2 | pass with mocks | 92 | 35 | 39.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/3e2bfa7d-aae7-4579-8592-ef70e407365f) |
 
 ## What was observed on a clean machine
 

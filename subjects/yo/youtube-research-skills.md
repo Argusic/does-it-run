@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/youtube-research-skills
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 4 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 5.3 | 1 | 1 | [run](https://argusic.com/run/2fb78e72-0285-4e70-a49f-b1058d81a9c0) |
-| 2 | fail | 80 | 8.5 | 4 | 1 | 1 | [run](https://argusic.com/run/abb8c5bc-ac82-4590-87cd-b5629a7fb6d2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2fb78e72-0285-4e70-a49f-b1058d81a9c0) |
+| 2 | fail | 80 | 8.5 | 4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/abb8c5bc-ac82-4590-87cd-b5629a7fb6d2) |
 
 ## What was observed on a clean machine
 

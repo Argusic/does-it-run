@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/google-searchconsole
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.2 to 7.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 7.3 | 3 | 3 | [run](https://argusic.com/run/d343e747-92e9-407a-96cf-f0284d1b2346) |
-| 2 | pass with mocks | 92 | 0.1 | 2.2 | 3 | 3 | [run](https://argusic.com/run/311ceb06-7c32-4fbe-b036-3d1cea4084a1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 7.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d343e747-92e9-407a-96cf-f0284d1b2346) |
+| 2 | pass with mocks | 92 | 0.1 | 2.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/311ceb06-7c32-4fbe-b036-3d1cea4084a1) |
 
 ## What was observed on a clean machine
 

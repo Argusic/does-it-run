@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/private-gpt
 - Worker type: cpu
 - Test depth: no run possible, real run, run with mocked services
 - Valid runs: 3; wall time 42 to 50.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/4b5fadde-36c8-4a89-a5d0-0daa0ecd1775) |
-| 1 | pass | 100 | 10 | 50.5 | 5 | 5 | [run](https://argusic.com/run/063cc481-8df2-496a-91e0-7c61254d18b7) |
-| 2 | timeout | none | 2.5 | 43.9 | 3 | 3 | [run](https://argusic.com/run/4a44ff97-3bf8-4ce9-8b06-98a759712e34) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4b5fadde-36c8-4a89-a5d0-0daa0ecd1775) |
+| 1 | pass | 100 | 10 | 50.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/063cc481-8df2-496a-91e0-7c61254d18b7) |
+| 2 | timeout | none | 2.5 | 43.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4a44ff97-3bf8-4ce9-8b06-98a759712e34) |
 
 ## What was observed on a clean machine
 

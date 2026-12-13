@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/coop-anything
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 28.2 to 31.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 31.4 | 3 | 3 | [run](https://argusic.com/run/73198510-99ed-459e-b76f-07f83cd82828) |
-| 2 | pass | 100 | 0.5 | 28.2 | 4 | 4 | [run](https://argusic.com/run/01d9974e-949d-41ee-912b-8e78f97f413a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 31.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/73198510-99ed-459e-b76f-07f83cd82828) |
+| 2 | pass | 100 | 0.5 | 28.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/01d9974e-949d-41ee-912b-8e78f97f413a) |
 
 ## What was observed on a clean machine
 

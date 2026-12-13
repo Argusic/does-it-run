@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sunsynk
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.1 to 2.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 2.2 | 1 | 1 | [run](https://argusic.com/run/52d915fb-3303-4fae-9313-4f5b4446cad4) |
-| 2 | pass | 100 | 0.5 | 1.1 | 1 | 1 | [run](https://argusic.com/run/084e3644-008d-4059-820e-b9dd1e44a012) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 2.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/52d915fb-3303-4fae-9313-4f5b4446cad4) |
+| 2 | pass | 100 | 0.5 | 1.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/084e3644-008d-4059-820e-b9dd1e44a012) |
 
 ## What was observed on a clean machine
 

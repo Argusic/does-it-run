@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/paymenter
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.5 to 19.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 19.1 | 4 | 4 | [run](https://argusic.com/run/242a4b0a-c1ab-421d-9ec2-b16f3f021ddf) |
-| 2 | pass | 100 | 7 | 7.5 | 5 | 5 | [run](https://argusic.com/run/dc589646-0ec0-4728-b88b-0d768567a6e7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 19.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/242a4b0a-c1ab-421d-9ec2-b16f3f021ddf) |
+| 2 | pass | 100 | 7 | 7.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dc589646-0ec0-4728-b88b-0d768567a6e7) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/circleci-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.8 to 27.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 27.3 | 2 | 2 | [run](https://argusic.com/run/f67d1ee5-15e3-4adf-8b0c-6ac1f404dae5) |
-| 2 | pass | 100 | 2.1 | 10.8 | 1 | 1 | [run](https://argusic.com/run/6184890f-f007-4024-be32-d5e41e066431) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 27.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f67d1ee5-15e3-4adf-8b0c-6ac1f404dae5) |
+| 2 | pass | 100 | 2.1 | 10.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6184890f-f007-4024-be32-d5e41e066431) |
 
 ## What was observed on a clean machine
 

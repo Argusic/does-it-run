@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/esp32-ai
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.6 to 22.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 2.6 | 0 | 0 | [run](https://argusic.com/run/4eeade11-4113-48ae-8919-43595ace4066) |
-| 2 | pass | 100 | 12 | 22.2 | 1 | 1 | [run](https://argusic.com/run/251329e3-0f2f-4718-a81f-37944bb2c6ec) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4eeade11-4113-48ae-8919-43595ace4066) |
+| 2 | pass | 100 | 12 | 22.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/251329e3-0f2f-4718-a81f-37944bb2c6ec) |
 
 ## What was observed on a clean machine
 

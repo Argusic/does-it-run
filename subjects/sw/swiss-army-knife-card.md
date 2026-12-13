@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/swiss-army-knife-card
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 4.9 to 5.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 5 | 5.4 | 1 | 1 | [run](https://argusic.com/run/172bc592-476b-402d-83a7-a9c39ce0edc8) |
-| 2 | fail | 80 | 8 | 4.9 | 1 | 1 | [run](https://argusic.com/run/fa6279e0-8640-4657-ace9-61a27f6843cf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 5 | 5.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/172bc592-476b-402d-83a7-a9c39ce0edc8) |
+| 2 | fail | 80 | 8 | 4.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fa6279e0-8640-4657-ace9-61a27f6843cf) |
 
 ## What was observed on a clean machine
 

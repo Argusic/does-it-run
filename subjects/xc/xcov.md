@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xcov
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 1.2 to 12.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 12 | 12.1 | 4 | 4 | [run](https://argusic.com/run/db3a951f-1729-4a51-a381-ea0ef8b5ff55) |
-| 2 | fail | 20 | n/a | 1.2 | 0 | 0 | [run](https://argusic.com/run/84b82268-4fa9-41cc-bc5f-afe7936d83be) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 12 | 12.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/db3a951f-1729-4a51-a381-ea0ef8b5ff55) |
+| 2 | fail | 20 | n/a | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/84b82268-4fa9-41cc-bc5f-afe7936d83be) |
 
 ## What was observed on a clean machine
 

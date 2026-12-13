@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/forge
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 4.7 to 5.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 5.7 | 0 | 0 | [run](https://argusic.com/run/17ca3a95-6571-4c7a-9990-2169c41856af) |
-| 2 | fail | 80 | 1.6 | 4.7 | 0 | 0 | [run](https://argusic.com/run/cd31f60b-d150-4d62-b81b-fae146d1477b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 5.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/17ca3a95-6571-4c7a-9990-2169c41856af) |
+| 2 | fail | 80 | 1.6 | 4.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cd31f60b-d150-4d62-b81b-fae146d1477b) |
 
 ## What was observed on a clean machine
 

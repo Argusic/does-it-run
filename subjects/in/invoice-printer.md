@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/invoice-printer
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 3.8 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.5 | 10 | 3 | 3 | [run](https://argusic.com/run/bd8c2db8-3998-48e5-ae04-d12c094ab71e) |
-| 2 | pass with mocks | 92 | 10 | 3.8 | 0 | 0 | [run](https://argusic.com/run/0a9ed987-2e3f-43ed-a08f-b8f2ceec6660) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.5 | 10 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bd8c2db8-3998-48e5-ae04-d12c094ab71e) |
+| 2 | pass with mocks | 92 | 10 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0a9ed987-2e3f-43ed-a08f-b8f2ceec6660) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kaminari
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.5 to 14.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3.5 | 1 | 1 | [run](https://argusic.com/run/55ae0b90-d366-493e-9c9c-3f602e1a3ea5) |
-| 2 | pass | 100 | 10 | 14.3 | 1 | 1 | [run](https://argusic.com/run/9cc628da-2090-4cd1-804b-8570b41dcf75) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 3.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/55ae0b90-d366-493e-9c9c-3f602e1a3ea5) |
+| 2 | pass | 100 | 10 | 14.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9cc628da-2090-4cd1-804b-8570b41dcf75) |
 
 ## What was observed on a clean machine
 

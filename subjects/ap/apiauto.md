@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/apiauto
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.8 to 10.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 2.8 | 1 | 1 | [run](https://argusic.com/run/133fa3c3-54aa-4bc2-8400-9201fcbbe369) |
-| 2 | pass | 100 | 21 | 10.3 | 2 | 2 | [run](https://argusic.com/run/358ffca3-1903-438d-a642-6ec3e3db31aa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 2.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/133fa3c3-54aa-4bc2-8400-9201fcbbe369) |
+| 2 | pass | 100 | 21 | 10.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/358ffca3-1903-438d-a642-6ec3e3db31aa) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/dbeaver
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 23 to 33 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 23 | 3 | 3 | [run](https://argusic.com/run/6aa7fb03-62cc-458e-b7c5-2c4c15db346b) |
-| 2 | pass | 100 | 24 | 33 | 5 | 5 | [run](https://argusic.com/run/df188d40-5879-4536-8abf-35b92eccd88f) |
-| 3 | pass | 100 | 27 | 27.8 | 7 | 7 | [run](https://argusic.com/run/e1b4919a-1c60-4c60-a0e7-2689d36fe215) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 20 | 23 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6aa7fb03-62cc-458e-b7c5-2c4c15db346b) |
+| 2 | pass | 100 | 24 | 33 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/df188d40-5879-4536-8abf-35b92eccd88f) |
+| 3 | pass | 100 | 27 | 27.8 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/e1b4919a-1c60-4c60-a0e7-2689d36fe215) |
 
 ## What was observed on a clean machine
 

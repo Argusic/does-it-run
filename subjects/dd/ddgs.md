@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ddgs
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.4 to 12.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 1 | 12.2 | 1 | 0 | [run](https://argusic.com/run/a029bc02-8162-4ad8-832e-0b39e9e6d191) |
-| 2 | pass | 80 | 0.3 | 5.4 | 2 | 0 | [run](https://argusic.com/run/f453f9cf-5144-4b2a-a5cf-6b8b6b280a65) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 80 | 1 | 12.2 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a029bc02-8162-4ad8-832e-0b39e9e6d191) |
+| 2 | pass | 80 | 0.3 | 5.4 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f453f9cf-5144-4b2a-a5cf-6b8b6b280a65) |
 
 ## What was observed on a clean machine
 

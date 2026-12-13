@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/trickster
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.6 to 32.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 12.6 | 2 | 2 | [run](https://argusic.com/run/6018b831-433b-4d81-8b94-fe8e19b635b7) |
-| 2 | pass | 100 | 11 | 32.6 | 1 | 1 | [run](https://argusic.com/run/bc14ce35-9d38-4361-a9d5-464974a9e449) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 13 | 12.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6018b831-433b-4d81-8b94-fe8e19b635b7) |
+| 2 | pass | 100 | 11 | 32.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bc14ce35-9d38-4361-a9d5-464974a9e449) |
 
 ## What was observed on a clean machine
 

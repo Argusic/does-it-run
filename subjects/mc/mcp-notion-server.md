@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-notion-server
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1.8 to 5.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 5.5 | 0 | 0 | [run](https://argusic.com/run/bf661eea-09d1-483a-87e6-2b9113c0cc8c) |
-| 2 | pass | 100 | 0.28 | 1.8 | 0 | 0 | [run](https://argusic.com/run/68d7cbec-d611-41d8-a1ca-4d16fdd1c892) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 5.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bf661eea-09d1-483a-87e6-2b9113c0cc8c) |
+| 2 | pass | 100 | 0.28 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/68d7cbec-d611-41d8-a1ca-4d16fdd1c892) |
 
 ## What was observed on a clean machine
 

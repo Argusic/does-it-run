@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obsidian-llm-wiki
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 5 to 6.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 6.1 | 3 | 3 | [run](https://argusic.com/run/d155fe6b-cdac-4606-9c02-aeeeac6c3144) |
-| 2 | pass with mocks | 92 | 12 | 5 | 0 | 0 | [run](https://argusic.com/run/6adbcd96-bd66-4056-9d15-60f8ca3166b8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 6.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d155fe6b-cdac-4606-9c02-aeeeac6c3144) |
+| 2 | pass with mocks | 92 | 12 | 5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6adbcd96-bd66-4056-9d15-60f8ca3166b8) |
 
 ## What was observed on a clean machine
 

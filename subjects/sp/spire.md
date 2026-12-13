@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/spire
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 76.7 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 76.7 | 7 | 7 | [run](https://argusic.com/run/a55bc6e0-d6a5-4b8b-83b8-41f6556e8284) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/a00db397-0367-438b-96c5-f82eb35e0f58) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 76.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/a55bc6e0-d6a5-4b8b-83b8-41f6556e8284) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a00db397-0367-438b-96c5-f82eb35e0f58) |
 
 ## What was observed on a clean machine
 

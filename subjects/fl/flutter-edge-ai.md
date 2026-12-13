@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flutter-edge-ai
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11.4 to 20.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 20.9 | 0 | 0 | [run](https://argusic.com/run/18641b26-c9a3-4cc6-8937-c8cabc8fd230) |
-| 2 | pass | 100 | 13 | 11.4 | 0 | 0 | [run](https://argusic.com/run/c163f00f-4cc0-4e76-bf98-b6f117d9621d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 20.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/18641b26-c9a3-4cc6-8937-c8cabc8fd230) |
+| 2 | pass | 100 | 13 | 11.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c163f00f-4cc0-4e76-bf98-b6f117d9621d) |
 
 ## What was observed on a clean machine
 

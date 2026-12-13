@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jmcomic-crawler-python
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 8.8 to 9.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 9.6 | 3 | 3 | [run](https://argusic.com/run/87b6b167-5ad1-424f-8e72-8cdf697db21f) |
-| 2 | fail | 20 | n/a | 8.8 | 0 | 0 | [run](https://argusic.com/run/f06e2282-8ff2-4fc2-b674-2419fc47f7a7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 9.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/87b6b167-5ad1-424f-8e72-8cdf697db21f) |
+| 2 | fail | 20 | n/a | 8.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f06e2282-8ff2-4fc2-b674-2419fc47f7a7) |
 
 ## What was observed on a clean machine
 

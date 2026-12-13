@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/planck-js
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.4 to 4.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 4.2 | 0 | 0 | [run](https://argusic.com/run/c8332695-7395-4802-a585-95e45ebb3366) |
-| 2 | pass | 100 | 1 | 2.4 | 2 | 2 | [run](https://argusic.com/run/13257ad6-de07-4406-8c49-bdf39cd391a9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c8332695-7395-4802-a585-95e45ebb3366) |
+| 2 | pass | 100 | 1 | 2.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/13257ad6-de07-4406-8c49-bdf39cd391a9) |
 
 ## What was observed on a clean machine
 

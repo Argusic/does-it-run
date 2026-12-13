@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jafka
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.7 to 10.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8.5 | 8.7 | 2 | 2 | [run](https://argusic.com/run/203c93ec-8736-4f53-8da3-566dfc4d7646) |
-| 2 | pass | 100 | 10 | 10.2 | 2 | 2 | [run](https://argusic.com/run/faf43c1a-616a-4684-9597-b24c427f8f1c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8.5 | 8.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/203c93ec-8736-4f53-8da3-566dfc4d7646) |
+| 2 | pass | 100 | 10 | 10.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/faf43c1a-616a-4684-9597-b24c427f8f1c) |
 
 ## What was observed on a clean machine
 

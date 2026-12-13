@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/forest
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 33.3 to 87.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | 10 | 87.9 | 3 | 3 | [run](https://argusic.com/run/2f460413-94bf-48c8-818f-13b13f0f43c1) |
-| 2 | pass | 100 | 8 | 33.3 | 6 | 6 | [run](https://argusic.com/run/62f523c8-c7b1-4c16-9de4-30c78af4a02b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | 10 | 87.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2f460413-94bf-48c8-818f-13b13f0f43c1) |
+| 2 | pass | 100 | 8 | 33.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/62f523c8-c7b1-4c16-9de4-30c78af4a02b) |
 
 ## What was observed on a clean machine
 

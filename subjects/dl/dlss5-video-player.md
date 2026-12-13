@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dlss5-video-player
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.4 to 17.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 0 | 6.4 | 2 | 0 | [run](https://argusic.com/run/5f53a222-e9c6-4650-9d5f-b2b5460eae83) |
-| 2 | fail | 20 | 17 | 17.2 | 3 | 3 | [run](https://argusic.com/run/7d3e4053-4bd7-4689-94a3-f8b665d04b63) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 0 | 6.4 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5f53a222-e9c6-4650-9d5f-b2b5460eae83) |
+| 2 | fail | 20 | 17 | 17.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7d3e4053-4bd7-4689-94a3-f8b665d04b63) |
 
 ## What was observed on a clean machine
 

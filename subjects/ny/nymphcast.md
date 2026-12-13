@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nymphcast
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 15.8 to 23.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 50 | 23.7 | 7 | 7 | [run](https://argusic.com/run/297c4f81-efc0-4af4-912f-f0c07857a3d1) |
-| 2 | fail | 20 | n/a | 15.8 | 0 | 0 | [run](https://argusic.com/run/c545c27c-8971-47db-b00f-4a04ace256ac) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 50 | 23.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/297c4f81-efc0-4af4-912f-f0c07857a3d1) |
+| 2 | fail | 20 | n/a | 15.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c545c27c-8971-47db-b00f-4a04ace256ac) |
 
 ## What was observed on a clean machine
 

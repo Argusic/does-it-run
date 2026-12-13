@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/zhikuncode
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.6 to 18 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 9.6 | 5 | 5 | [run](https://argusic.com/run/3448bd80-5c77-4a92-bd97-a3a0a0e39fbb) |
-| 2 | pass | 100 | 21 | 18 | 4 | 4 | [run](https://argusic.com/run/c469b959-c769-4f7c-9be2-48d30619cef8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 9.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3448bd80-5c77-4a92-bd97-a3a0a0e39fbb) |
+| 2 | pass | 100 | 21 | 18 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c469b959-c769-4f7c-9be2-48d30619cef8) |
 
 ## What was observed on a clean machine
 

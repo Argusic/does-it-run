@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cumora
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 24.7 to 29.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 24.7 | 0 | 0 | [run](https://argusic.com/run/62690b85-d7ed-40f9-9581-8109860a5b31) |
-| 2 | fail | 20 | n/a | 29.1 | 0 | 0 | [run](https://argusic.com/run/b4b8df86-d328-4bf0-9546-8f22a12d2ab8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 24.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/62690b85-d7ed-40f9-9581-8109860a5b31) |
+| 2 | fail | 20 | n/a | 29.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b4b8df86-d328-4bf0-9546-8f22a12d2ab8) |
 
 ## What was observed on a clean machine
 

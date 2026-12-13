@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fingerproxy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 3.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 3.9 | 0 | 0 | [run](https://argusic.com/run/b4297658-7d69-4d27-a54a-f81b69aec492) |
-| 2 | pass | 100 | 3 | 1.5 | 0 | 0 | [run](https://argusic.com/run/9f1f6fa5-1a85-4f14-bce4-168bcc1e6de0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 3.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b4297658-7d69-4d27-a54a-f81b69aec492) |
+| 2 | pass | 100 | 3 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9f1f6fa5-1a85-4f14-bce4-168bcc1e6de0) |
 
 ## What was observed on a clean machine
 

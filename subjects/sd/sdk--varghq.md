@@ -4,7 +4,7 @@
 
 Project: https://github.com/vargHQ/sdk, licensed Apache-2.0, written in TypeScript.
 
-Evidence and recordings: https://argusic.com/subject/sdk
+Evidence and recordings: https://argusic.com/run/8e0f1a4a-eee1-4c2b-977c-ff1e1ffb8de6
 
 ## Pinned environment
 
@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sdk
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11 to 23.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 23.3 | 3 | 3 | [run](https://argusic.com/run/8e0f1a4a-eee1-4c2b-977c-ff1e1ffb8de6) |
-| 2 | pass with mocks | 92 | 0.06 | 11 | 2 | 2 | [run](https://argusic.com/run/73ce82f2-2f2d-45b0-809b-cfc2f11e6ed3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 23.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8e0f1a4a-eee1-4c2b-977c-ff1e1ffb8de6) |
+| 2 | pass with mocks | 92 | 0.06 | 11 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/73ce82f2-2f2d-45b0-809b-cfc2f11e6ed3) |
 
 ## What was observed on a clean machine
 

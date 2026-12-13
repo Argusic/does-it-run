@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/swe-rex
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 7.6 to 23.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 82 | 1.5 | 23.1 | 6 | 3 | [run](https://argusic.com/run/0bf6d7d9-b11b-4d8a-a7a0-93a96c76d55f) |
-| 2 | pass | 84 | 0.5 | 7.6 | 5 | 1 | [run](https://argusic.com/run/ca823d8e-01a5-443f-b6e3-1ce0d0e9ffe7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 82 | 1.5 | 23.1 | 6 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0bf6d7d9-b11b-4d8a-a7a0-93a96c76d55f) |
+| 2 | pass | 84 | 0.5 | 7.6 | 5 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ca823d8e-01a5-443f-b6e3-1ce0d0e9ffe7) |
 
 ## What was observed on a clean machine
 

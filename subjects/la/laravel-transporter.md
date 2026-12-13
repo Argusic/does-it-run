@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/laravel-transporter
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.7 to 3.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 5 | 3.3 | 2 | 1 | [run](https://argusic.com/run/f333352a-184c-40b5-a82c-052361535a94) |
-| 2 | pass with mocks | 92 | 5 | 2.7 | 2 | 2 | [run](https://argusic.com/run/fc36123e-bb89-4f14-915b-7f56190195d6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 5 | 3.3 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f333352a-184c-40b5-a82c-052361535a94) |
+| 2 | pass with mocks | 92 | 5 | 2.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fc36123e-bb89-4f14-915b-7f56190195d6) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/warzone2100
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 42 to 75.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/f9fb22a9-e769-4e9f-bc67-1ff0f1f7f8c0) |
-| 1 | pass | 100 | 78 | 75.3 | 7 | 7 | [run](https://argusic.com/run/9a0543c9-b996-45e5-966e-29e842cd8c58) |
-| 2 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/d00e990a-ecaa-4499-af9a-3b458fd77f7a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f9fb22a9-e769-4e9f-bc67-1ff0f1f7f8c0) |
+| 1 | pass | 100 | 78 | 75.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/9a0543c9-b996-45e5-966e-29e842cd8c58) |
+| 2 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d00e990a-ecaa-4499-af9a-3b458fd77f7a) |
 
 ## What was observed on a clean machine
 

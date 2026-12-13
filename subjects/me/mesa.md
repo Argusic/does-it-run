@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mesa
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.8 to 41.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | 42 | 41.7 | 5 | 5 | [run](https://argusic.com/run/67378807-2875-40e4-81ca-2199ec38567a) |
-| 2 | pass with mocks | 92 | 15 | 8.8 | 1 | 1 | [run](https://argusic.com/run/86bc1d3a-67ad-4e5f-81a2-884234dddbe2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | 42 | 41.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/67378807-2875-40e4-81ca-2199ec38567a) |
+| 2 | pass with mocks | 92 | 15 | 8.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/86bc1d3a-67ad-4e5f-81a2-884234dddbe2) |
 
 ## What was observed on a clean machine
 

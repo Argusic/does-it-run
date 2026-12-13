@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/novelrt
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.1 to 21.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 21 | 21.1 | 6 | 6 | [run](https://argusic.com/run/1e9daf53-1341-417e-8ced-63ed42b42597) |
-| 2 | pass | 100 | 18 | 18.1 | 9 | 9 | [run](https://argusic.com/run/eccdb76f-1074-4f44-9a30-49ad5a3f87ed) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 21 | 21.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/1e9daf53-1341-417e-8ced-63ed42b42597) |
+| 2 | pass | 100 | 18 | 18.1 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/eccdb76f-1074-4f44-9a30-49ad5a3f87ed) |
 
 ## What was observed on a clean machine
 

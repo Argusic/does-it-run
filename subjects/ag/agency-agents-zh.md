@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/agency-agents-zh
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 5.2 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 12 | 6 | 0 | 0 | [run](https://argusic.com/run/2a42eee4-efc9-4ee2-b834-2c721a420b4c) |
-| 2 | pass | 100 | 6 | 5.2 | 0 | 0 | [run](https://argusic.com/run/5b8f8cf9-c695-4e8e-9aa5-a2edc7c06294) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 12 | 6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2a42eee4-efc9-4ee2-b834-2c721a420b4c) |
+| 2 | pass | 100 | 6 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5b8f8cf9-c695-4e8e-9aa5-a2edc7c06294) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/freehand
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 31.8 to 46.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 46.7 | 3 | 3 | [run](https://argusic.com/run/aa6df716-3b0f-4c2b-861e-8454b38116fd) |
-| 2 | fail | 20 | n/a | 31.8 | 0 | 0 | [run](https://argusic.com/run/241d9130-16cf-412a-bafe-b3311705e020) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 46.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/aa6df716-3b0f-4c2b-861e-8454b38116fd) |
+| 2 | fail | 20 | n/a | 31.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/241d9130-16cf-412a-bafe-b3311705e020) |
 
 ## What was observed on a clean machine
 

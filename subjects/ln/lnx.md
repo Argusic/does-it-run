@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lnx
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.4 to 22.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7.5 | 22.8 | 0 | 0 | [run](https://argusic.com/run/1b5f7788-2f18-401b-98ae-df14098c83c1) |
-| 2 | pass | 100 | 1 | 1.4 | 1 | 1 | [run](https://argusic.com/run/b7464da4-a9f6-423a-b332-b2c416f4c41a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7.5 | 22.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1b5f7788-2f18-401b-98ae-df14098c83c1) |
+| 2 | pass | 100 | 1 | 1.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b7464da4-a9f6-423a-b332-b2c416f4c41a) |
 
 ## What was observed on a clean machine
 

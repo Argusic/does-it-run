@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/synthetic-test-documents-ap
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 3 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.1 | 3 | 2 | 2 | [run](https://argusic.com/run/235abaa6-0345-4c2b-9652-5f0b2f5efbfd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.1 | 3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/235abaa6-0345-4c2b-9652-5f0b2f5efbfd) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dsh-better-sidebar
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 40.2 to 77.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 40.2 | 0 | 0 | [run](https://argusic.com/run/f09405f0-1f4a-4946-9c10-cb4314fbadd6) |
-| 2 | pass with mocks | 92 | 25 | 77.2 | 5 | 5 | [run](https://argusic.com/run/c3d11dc0-61bd-44db-a544-a4ae1acae00a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 40.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f09405f0-1f4a-4946-9c10-cb4314fbadd6) |
+| 2 | pass with mocks | 92 | 25 | 77.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c3d11dc0-61bd-44db-a544-a4ae1acae00a) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ha-integration
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 66.6 to 69.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 69.9 | 5 | 5 | [run](https://argusic.com/run/5912f83e-168f-43f0-bae5-868366fbb0aa) |
-| 2 | pass | 100 | 15 | 66.6 | 3 | 3 | [run](https://argusic.com/run/4917f96d-7b8d-44b5-a3ab-7a21971732f0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 69.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/5912f83e-168f-43f0-bae5-868366fbb0aa) |
+| 2 | pass | 100 | 15 | 66.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4917f96d-7b8d-44b5-a3ab-7a21971732f0) |
 
 ## What was observed on a clean machine
 

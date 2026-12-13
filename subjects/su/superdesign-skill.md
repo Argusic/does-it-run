@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/superdesign-skill
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 4.2 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 5.8 | 4 | 4 | [run](https://argusic.com/run/b3fc745b-4580-4210-8d11-a23521765aa5) |
-| 2 | fail | 20 | n/a | 4.2 | 0 | 0 | [run](https://argusic.com/run/82acf841-4140-43d0-aac1-fd69f1113971) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 5.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b3fc745b-4580-4210-8d11-a23521765aa5) |
+| 2 | fail | 20 | n/a | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/82acf841-4140-43d0-aac1-fd69f1113971) |
 
 ## What was observed on a clean machine
 

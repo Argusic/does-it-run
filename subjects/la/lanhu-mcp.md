@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/lanhu-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.5 to 6.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 6.7 | 0 | 0 | [run](https://argusic.com/run/fe3983c0-9875-4899-a397-bdde94a4d6a6) |
-| 2 | pass | 100 | 3 | 5.5 | 0 | 0 | [run](https://argusic.com/run/1e6d2be4-2e13-48ab-b265-62f75b71e3c0) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3 | 6.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fe3983c0-9875-4899-a397-bdde94a4d6a6) |
+| 2 | pass | 100 | 3 | 5.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1e6d2be4-2e13-48ab-b265-62f75b71e3c0) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/project-cairn
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 1.1 to 28.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 28.3 | 0 | 0 | [run](https://argusic.com/run/4e343383-04ff-4e72-bf23-643f3e3f4681) |
-| 2 | pass with mocks | 92 | 2 | 1.1 | 0 | 0 | [run](https://argusic.com/run/d3b0dde7-fe53-49f4-8030-18dfb29d21df) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 28.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4e343383-04ff-4e72-bf23-643f3e3f4681) |
+| 2 | pass with mocks | 92 | 2 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d3b0dde7-fe53-49f4-8030-18dfb29d21df) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/terraform-module-releaser
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 4.1 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3.5 | 4.1 | 3 | 3 | [run](https://argusic.com/run/efd0dc67-7754-49ba-86d2-c97d7abdb524) |
-| 2 | fail | 20 | n/a | 4.8 | 0 | 0 | [run](https://argusic.com/run/825f0e0e-11bd-4dd8-8919-d21aa745ca7c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3.5 | 4.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/efd0dc67-7754-49ba-86d2-c97d7abdb524) |
+| 2 | fail | 20 | n/a | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/825f0e0e-11bd-4dd8-8919-d21aa745ca7c) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/firered-openstoryline
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 31.3 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/4e392502-3206-456d-b31a-3f43a6f62c12) |
-| 1 | pass with mocks | 92 | 45 | 31.3 | 4 | 4 | [run](https://argusic.com/run/98465175-72e3-43c5-8a0f-f9806084d447) |
-| 2 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/b49084d1-f2ed-41f1-9c76-67fefc6e50ab) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4e392502-3206-456d-b31a-3f43a6f62c12) |
+| 1 | pass with mocks | 92 | 45 | 31.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/98465175-72e3-43c5-8a0f-f9806084d447) |
+| 2 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b49084d1-f2ed-41f1-9c76-67fefc6e50ab) |
 
 ## What was observed on a clean machine
 

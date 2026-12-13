@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/reelmimic
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.9 to 11.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6.9 | 3 | 3 | [run](https://argusic.com/run/b25b40f8-d23d-48c3-956d-d5da7bc5a2b3) |
-| 2 | pass | 100 | 18 | 11.2 | 5 | 5 | [run](https://argusic.com/run/4a904d2b-6fa4-4869-8e6c-21ee761f7950) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 6.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b25b40f8-d23d-48c3-956d-d5da7bc5a2b3) |
+| 2 | pass | 100 | 18 | 11.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/4a904d2b-6fa4-4869-8e6c-21ee761f7950) |
 
 ## What was observed on a clean machine
 

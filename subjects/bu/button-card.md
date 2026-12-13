@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/button-card
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.2 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0.5 | 8.5 | 1 | 1 | [run](https://argusic.com/run/ca38e48d-ed36-4527-9fdb-cd15a0b5f4eb) |
-| 2 | fail | 80 | 1.5 | 5.2 | 0 | 0 | [run](https://argusic.com/run/bc7b80b1-d97e-4e57-8347-6eca37435985) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0.5 | 8.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ca38e48d-ed36-4527-9fdb-cd15a0b5f4eb) |
+| 2 | fail | 80 | 1.5 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bc7b80b1-d97e-4e57-8347-6eca37435985) |
 
 ## What was observed on a clean machine
 

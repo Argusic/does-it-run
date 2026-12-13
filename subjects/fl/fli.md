@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fli
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.6 to 9.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 7.6 | 2 | 2 | [run](https://argusic.com/run/ea37d7ce-558a-494f-92e6-d04c08124e90) |
-| 2 | pass with mocks | 92 | 2 | 9.9 | 1 | 1 | [run](https://argusic.com/run/75f067ee-19cd-4024-820a-1d04b7033cb2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 7.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ea37d7ce-558a-494f-92e6-d04c08124e90) |
+| 2 | pass with mocks | 92 | 2 | 9.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/75f067ee-19cd-4024-820a-1d04b7033cb2) |
 
 ## What was observed on a clean machine
 

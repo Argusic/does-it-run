@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/itshover
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 6.1 to 27.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 13.4 | 4 | 4 | [run](https://argusic.com/run/3b78c795-8047-407d-b787-648563e6be81) |
-| 1 | pass | 100 | 6 | 6.1 | 2 | 2 | [run](https://argusic.com/run/7729dec0-f1fc-4cb6-ae6c-6c2c486e4382) |
-| 2 | pass | 100 | 0.3 | 8.7 | 2 | 2 | [run](https://argusic.com/run/b700ffdd-4948-4ee1-9dab-b38a0a140fb4) |
-| 3 | pass | 100 | 3 | 27.4 | 3 | 3 | [run](https://argusic.com/run/bdc8470e-5cc7-4521-8a42-5ba89d75c3ff) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 13.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3b78c795-8047-407d-b787-648563e6be81) |
+| 1 | pass | 100 | 6 | 6.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7729dec0-f1fc-4cb6-ae6c-6c2c486e4382) |
+| 2 | pass | 100 | 0.3 | 8.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b700ffdd-4948-4ee1-9dab-b38a0a140fb4) |
+| 3 | pass | 100 | 3 | 27.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bdc8470e-5cc7-4521-8a42-5ba89d75c3ff) |
 
 ## What was observed on a clean machine
 

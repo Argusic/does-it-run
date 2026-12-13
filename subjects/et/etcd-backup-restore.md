@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/etcd-backup-restore
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 25.5 to 41.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 41 | 41.5 | 2 | 2 | [run](https://argusic.com/run/e4e4b57d-9fcf-4e68-a8b9-dce6cd001bb9) |
-| 2 | pass | 90 | 23 | 25.5 | 4 | 2 | [run](https://argusic.com/run/5f9bf2be-ec48-4ca2-92b8-25535b9be6d6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 41 | 41.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e4e4b57d-9fcf-4e68-a8b9-dce6cd001bb9) |
+| 2 | pass | 90 | 23 | 25.5 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5f9bf2be-ec48-4ca2-92b8-25535b9be6d6) |
 
 ## What was observed on a clean machine
 

@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/omnigent
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 14.4 to 33.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 27 | 33.4 | 4 | 4 | [run](https://argusic.com/run/328cc80f-65ea-4826-ba61-12cf9daed482) |
-| 2 | pass | 100 | 2.5 | 14.4 | 5 | 5 | [run](https://argusic.com/run/b29fb689-43e5-4ebb-801a-239bbed90ce2) |
-| 3 | pass | 100 | 2 | 28 | 4 | 4 | [run](https://argusic.com/run/1ac0e43e-3e35-43d0-af2e-a4a86c05ecd7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 27 | 33.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/328cc80f-65ea-4826-ba61-12cf9daed482) |
+| 2 | pass | 100 | 2.5 | 14.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b29fb689-43e5-4ebb-801a-239bbed90ce2) |
+| 3 | pass | 100 | 2 | 28 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1ac0e43e-3e35-43d0-af2e-a4a86c05ecd7) |
 
 ## What was observed on a clean machine
 

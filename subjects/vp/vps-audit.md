@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vps-audit
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 2.4 to 2.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 2.4 | 1 | 1 | [run](https://argusic.com/run/6f7a3b67-2446-4cfd-a739-f884ba437060) |
-| 2 | fail | 20 | n/a | 2.5 | 0 | 0 | [run](https://argusic.com/run/076137ba-f0ae-476b-87d1-e94fa6213d0f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 2.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6f7a3b67-2446-4cfd-a739-f884ba437060) |
+| 2 | fail | 20 | n/a | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/076137ba-f0ae-476b-87d1-e94fa6213d0f) |
 
 ## What was observed on a clean machine
 

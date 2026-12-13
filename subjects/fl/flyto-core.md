@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/flyto-core
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 54.2 to 72.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 54.2 | 3 | 3 | [run](https://argusic.com/run/bfa2bf3e-b098-4f8e-ba68-dcfcd27c554e) |
-| 2 | pass | 87.5 | 2 | 72.9 | 8 | 3 | [run](https://argusic.com/run/0675680e-f4b5-48f4-9708-8de56cdf4808) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 12 | 54.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bfa2bf3e-b098-4f8e-ba68-dcfcd27c554e) |
+| 2 | pass | 87.5 | 2 | 72.9 | 8 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0675680e-f4b5-48f4-9708-8de56cdf4808) |
 
 ## What was observed on a clean machine
 

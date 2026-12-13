@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gpt-image-canvas
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 3.6 to 5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 12 | 5 | 1 | 1 | [run](https://argusic.com/run/d8d25e0d-d4ea-4810-a398-e3a7d32ae455) |
-| 2 | pass with mocks | 92 | 2 | 3.6 | 1 | 1 | [run](https://argusic.com/run/25d152a5-b647-46b0-83c3-0cf0af46f20f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 12 | 5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d8d25e0d-d4ea-4810-a398-e3a7d32ae455) |
+| 2 | pass with mocks | 92 | 2 | 3.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/25d152a5-b647-46b0-83c3-0cf0af46f20f) |
 
 ## What was observed on a clean machine
 

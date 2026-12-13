@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/finvizfinance
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.3 to 12.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.2 | 2.3 | 0 | 0 | [run](https://argusic.com/run/493ca75a-eae9-472a-8fdb-ffd0f7d85614) |
-| 2 | pass | 100 | 14 | 12.9 | 4 | 4 | [run](https://argusic.com/run/c96e5475-a4c9-4bf0-b698-8fc559021673) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.2 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/493ca75a-eae9-472a-8fdb-ffd0f7d85614) |
+| 2 | pass | 100 | 14 | 12.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c96e5475-a4c9-4bf0-b698-8fc559021673) |
 
 ## What was observed on a clean machine
 

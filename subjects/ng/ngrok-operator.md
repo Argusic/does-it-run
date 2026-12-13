@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ngrok-operator
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8.2 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 8.2 | 2 | 2 | [run](https://argusic.com/run/16025db9-4cbd-4c48-a6af-20a6263c689c) |
-| 2 | pass | 100 | 2.5 | 9.7 | 2 | 2 | [run](https://argusic.com/run/24b65d7f-7eae-4faf-8652-11a269cc5beb) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 8.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/16025db9-4cbd-4c48-a6af-20a6263c689c) |
+| 2 | pass | 100 | 2.5 | 9.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/24b65d7f-7eae-4faf-8652-11a269cc5beb) |
 
 ## What was observed on a clean machine
 

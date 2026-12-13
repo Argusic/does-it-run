@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homelab
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6.3 to 19.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 19.2 | 3 | 3 | [run](https://argusic.com/run/1af5024f-9597-4fd2-af0c-14b0cb843d4d) |
-| 2 | pass | 100 | 5 | 6.3 | 2 | 2 | [run](https://argusic.com/run/4ebf6487-9642-4c78-8b54-e113cd2bf3fe) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 19.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1af5024f-9597-4fd2-af0c-14b0cb843d4d) |
+| 2 | pass | 100 | 5 | 6.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4ebf6487-9642-4c78-8b54-e113cd2bf3fe) |
 
 ## What was observed on a clean machine
 

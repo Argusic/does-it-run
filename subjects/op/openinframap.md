@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openinframap
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 6.7 to 10.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 10.4 | 0 | 0 | [run](https://argusic.com/run/305d7287-f6c8-477e-8984-7a1508e14814) |
-| 2 | pass with mocks | 92 | 6 | 6.7 | 3 | 3 | [run](https://argusic.com/run/b234c0c6-2142-4c41-81e9-421e8e3a36ba) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 10.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/305d7287-f6c8-477e-8984-7a1508e14814) |
+| 2 | pass with mocks | 92 | 6 | 6.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b234c0c6-2142-4c41-81e9-421e8e3a36ba) |
 
 ## What was observed on a clean machine
 

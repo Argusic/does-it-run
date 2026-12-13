@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/qmarkdowntextedit
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.5 to 7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 5 | 5.5 | 3 | 3 | [run](https://argusic.com/run/0837cdb7-bf5d-4446-a795-4d4f0015c906) |
-| 2 | fail | 80 | 7.1 | 7 | 3 | 3 | [run](https://argusic.com/run/bb9747f6-8569-488c-b26a-4520764e46f7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 5 | 5.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0837cdb7-bf5d-4446-a795-4d4f0015c906) |
+| 2 | fail | 80 | 7.1 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bb9747f6-8569-488c-b26a-4520764e46f7) |
 
 ## What was observed on a clean machine
 

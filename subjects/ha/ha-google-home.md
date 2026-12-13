@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ha-google-home
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.3 to 8.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.1 | 6.3 | 0 | 0 | [run](https://argusic.com/run/7d87becd-bebc-484e-9339-fe08edb8bbbf) |
-| 2 | pass with mocks | 92 | 1.5 | 8.3 | 0 | 0 | [run](https://argusic.com/run/8cbb402e-f102-41eb-b949-5a6f3be2e9a4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.1 | 6.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7d87becd-bebc-484e-9339-fe08edb8bbbf) |
+| 2 | pass with mocks | 92 | 1.5 | 8.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8cbb402e-f102-41eb-b949-5a6f3be2e9a4) |
 
 ## What was observed on a clean machine
 

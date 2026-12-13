@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/skyeye
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 24.4 to 26 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 26 | 0 | 0 | [run](https://argusic.com/run/f9909f96-ca2d-48b8-a3b6-32e1595e2736) |
-| 2 | fail | 50 | 24 | 24.4 | 3 | 3 | [run](https://argusic.com/run/351c52b8-c557-4f80-bb7d-2240ffc8af31) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 26 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f9909f96-ca2d-48b8-a3b6-32e1595e2736) |
+| 2 | fail | 50 | 24 | 24.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/351c52b8-c557-4f80-bb7d-2240ffc8af31) |
 
 ## What was observed on a clean machine
 

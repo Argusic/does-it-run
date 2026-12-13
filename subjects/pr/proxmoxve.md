@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/proxmoxve
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 10.4 to 17.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 18 | 17.5 | 1 | 1 | [run](https://argusic.com/run/30d1a8a3-af07-4c6d-9d13-85cb4219334e) |
-| 2 | fail | 80 | 10 | 10.4 | 0 | 0 | [run](https://argusic.com/run/c225befd-e9fe-4f28-a6a7-0e1947357511) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 18 | 17.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/30d1a8a3-af07-4c6d-9d13-85cb4219334e) |
+| 2 | fail | 80 | 10 | 10.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c225befd-e9fe-4f28-a6a7-0e1947357511) |
 
 ## What was observed on a clean machine
 

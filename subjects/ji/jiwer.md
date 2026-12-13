@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jiwer
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 0.8 to 1.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.05 | 0.8 | 0 | 0 | [run](https://argusic.com/run/88498005-0e35-4e2c-ab42-cd3cb9c24a6a) |
-| 2 | pass | 100 | 0.5 | 1.2 | 3 | 3 | [run](https://argusic.com/run/56692e89-78cb-49b7-aa09-8cbfba6294bf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.05 | 0.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/88498005-0e35-4e2c-ab42-cd3cb9c24a6a) |
+| 2 | pass | 100 | 0.5 | 1.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/56692e89-78cb-49b7-aa09-8cbfba6294bf) |
 
 ## What was observed on a clean machine
 

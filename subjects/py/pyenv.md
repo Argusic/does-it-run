@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pyenv
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.1 to 5.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 5.9 | 0 | 0 | [run](https://argusic.com/run/12e3b99f-3162-4a96-86c8-d1e1b71ea96e) |
-| 2 | pass | 100 | 1 | 5.1 | 0 | 0 | [run](https://argusic.com/run/25996a79-f968-4f7b-aa8f-008bf125775b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 5.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/12e3b99f-3162-4a96-86c8-d1e1b71ea96e) |
+| 2 | pass | 100 | 1 | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/25996a79-f968-4f7b-aa8f-008bf125775b) |
 
 ## What was observed on a clean machine
 

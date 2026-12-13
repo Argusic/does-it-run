@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/akena-watch
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.4 to 3.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 2.4 | 0 | 0 | [run](https://argusic.com/run/78061c4f-f7c1-42a0-843c-5e2f78a7ef8c) |
-| 2 | pass | 100 | 3 | 3.4 | 1 | 1 | [run](https://argusic.com/run/d06f883f-8496-43c4-abeb-0350e3e2acdc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/78061c4f-f7c1-42a0-843c-5e2f78a7ef8c) |
+| 2 | pass | 100 | 3 | 3.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d06f883f-8496-43c4-abeb-0350e3e2acdc) |
 
 ## What was observed on a clean machine
 

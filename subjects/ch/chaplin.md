@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chaplin
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 1 to 23.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 1 | 0 | 0 | [run](https://argusic.com/run/b077165b-6a18-4a5e-9043-ebb2da2e1053) |
-| 2 | pass | 100 | 48 | 23.3 | 10 | 10 | [run](https://argusic.com/run/6267a702-04d5-4944-b3f9-463f1bc78841) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b077165b-6a18-4a5e-9043-ebb2da2e1053) |
+| 2 | pass | 100 | 48 | 23.3 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/6267a702-04d5-4944-b3f9-463f1bc78841) |
 
 ## What was observed on a clean machine
 

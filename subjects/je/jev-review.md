@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jev-review
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 1.3 to 7.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 7.6 | 2 | 2 | [run](https://argusic.com/run/28015180-a9b5-494d-bcb0-04195b8f69cb) |
-| 2 | fail | 20 | n/a | 1.3 | 0 | 0 | [run](https://argusic.com/run/ab30d9f4-7e5e-48ef-a23b-7966b15a697f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8 | 7.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/28015180-a9b5-494d-bcb0-04195b8f69cb) |
+| 2 | fail | 20 | n/a | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ab30d9f4-7e5e-48ef-a23b-7966b15a697f) |
 
 ## What was observed on a clean machine
 

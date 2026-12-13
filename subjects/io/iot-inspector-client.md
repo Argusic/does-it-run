@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/iot-inspector-client
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.4 to 10 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 28 | 10 | 3 | 3 | [run](https://argusic.com/run/237dc67e-0ed0-45ae-8896-9e132949655a) |
-| 2 | pass | 100 | 1 | 2.4 | 1 | 1 | [run](https://argusic.com/run/acaf6cde-6bb6-4f5b-961e-13031bc591dd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 28 | 10 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/237dc67e-0ed0-45ae-8896-9e132949655a) |
+| 2 | pass | 100 | 1 | 2.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/acaf6cde-6bb6-4f5b-961e-13031bc591dd) |
 
 ## What was observed on a clean machine
 

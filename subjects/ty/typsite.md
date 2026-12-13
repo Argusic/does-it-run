@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/typsite
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 2.9 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 2.4 to 2.9 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.4 | 2.9 | 0 | 0 | [run](https://argusic.com/run/54d21161-7db2-46d0-acb6-96f2a58d2ecf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.4 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/54d21161-7db2-46d0-acb6-96f2a58d2ecf) |
+| 2 | pass | 100 | 2.3 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7626fd0d-715d-4a45-af44-0569426223aa) |
 
 ## What was observed on a clean machine
 

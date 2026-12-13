@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/showtime
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 57.8 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 92 | 3 | 57.8 | 5 | 3 | [run](https://argusic.com/run/85dc2d0d-b146-467e-94b0-0c9512287d00) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/ac4d8938-34a6-4941-aca6-8e9056effdc9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 92 | 3 | 57.8 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/85dc2d0d-b146-467e-94b0-0c9512287d00) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ac4d8938-34a6-4941-aca6-8e9056effdc9) |
 
 ## What was observed on a clean machine
 

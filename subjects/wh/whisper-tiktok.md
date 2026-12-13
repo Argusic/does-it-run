@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/whisper-tiktok
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7 to 11.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5.9 | 7 | 3 | 3 | [run](https://argusic.com/run/58ebf6f3-2c64-4be5-bdf9-5b5b503f2231) |
-| 2 | pass with mocks | 92 | 2 | 11.5 | 3 | 3 | [run](https://argusic.com/run/e101459e-2ca2-446e-8663-b62361850701) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5.9 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/58ebf6f3-2c64-4be5-bdf9-5b5b503f2231) |
+| 2 | pass with mocks | 92 | 2 | 11.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e101459e-2ca2-446e-8663-b62361850701) |
 
 ## What was observed on a clean machine
 

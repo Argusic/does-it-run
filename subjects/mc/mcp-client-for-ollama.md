@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/mcp-client-for-ollama
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.4 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 5.8 | 1 | 1 | [run](https://argusic.com/run/a5080054-826a-4aab-b8e7-002e3c3c9302) |
-| 2 | pass | 100 | 10 | 4.4 | 1 | 1 | [run](https://argusic.com/run/5fcb4b52-092a-4286-855f-ea5ee301718b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 5.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a5080054-826a-4aab-b8e7-002e3c3c9302) |
+| 2 | pass | 100 | 10 | 4.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5fcb4b52-092a-4286-855f-ea5ee301718b) |
 
 ## What was observed on a clean machine
 

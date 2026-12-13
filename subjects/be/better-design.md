@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/better-design
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.9 to 4.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 2.9 | 2 | 2 | [run](https://argusic.com/run/e6516363-170e-4ccb-8989-90d4ba5641c2) |
-| 2 | pass | 100 | 4.5 | 4.8 | 3 | 3 | [run](https://argusic.com/run/a78f1099-f53d-4c2f-8c42-dd7b60dc783f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 27 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e6516363-170e-4ccb-8989-90d4ba5641c2) |
+| 2 | pass | 100 | 4.5 | 4.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a78f1099-f53d-4c2f-8c42-dd7b60dc783f) |
 
 ## What was observed on a clean machine
 

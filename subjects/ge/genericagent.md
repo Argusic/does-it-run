@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/genericagent
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 2.5 to 28.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 2.5 | 0 | 0 | [run](https://argusic.com/run/06d9cbcc-1b32-498a-bbc6-cd2f9d6f1042) |
-| 2 | pass with mocks | 92 | 1 | 28.7 | 6 | 6 | [run](https://argusic.com/run/d734eee8-8f8c-4847-a60a-aa1e83b0b883) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/06d9cbcc-1b32-498a-bbc6-cd2f9d6f1042) |
+| 2 | pass with mocks | 92 | 1 | 28.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/d734eee8-8f8c-4847-a60a-aa1e83b0b883) |
 
 ## What was observed on a clean machine
 

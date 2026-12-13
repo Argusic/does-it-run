@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/open-multi-agent
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 4.1 to 6.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3.6 | 6.3 | 0 | 0 | [run](https://argusic.com/run/1f46b5ff-4e09-49c3-85b1-4a7e65c0567b) |
-| 2 | pass with mocks | 92 | 1 | 4.7 | 0 | 0 | [run](https://argusic.com/run/a208d491-574a-4d7b-9677-2dcec17da158) |
-| 3 | pass with mocks | 92 | 0.5 | 4.1 | 1 | 1 | [run](https://argusic.com/run/40ca108e-4179-419e-906e-63e7ae278fe4) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 3.6 | 6.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1f46b5ff-4e09-49c3-85b1-4a7e65c0567b) |
+| 2 | pass with mocks | 92 | 1 | 4.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a208d491-574a-4d7b-9677-2dcec17da158) |
+| 3 | pass with mocks | 92 | 0.5 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/40ca108e-4179-419e-906e-63e7ae278fe4) |
 
 ## What was observed on a clean machine
 

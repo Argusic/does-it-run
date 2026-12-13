@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/browser-control
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.6 to 15.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 9.6 | 4 | 4 | [run](https://argusic.com/run/cd162a20-7cdb-4393-9aa2-f20280bf65d0) |
-| 2 | pass | 100 | 12 | 15.2 | 5 | 5 | [run](https://argusic.com/run/043e2721-7034-4e3c-93c2-651e9b6906a7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 9 | 9.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/cd162a20-7cdb-4393-9aa2-f20280bf65d0) |
+| 2 | pass | 100 | 12 | 15.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/043e2721-7034-4e3c-93c2-651e9b6906a7) |
 
 ## What was observed on a clean machine
 

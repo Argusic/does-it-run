@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/umldoclet
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4 to 30.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 30.7 | 2 | 2 | [run](https://argusic.com/run/565738ae-b5c6-4215-a5f1-5b8c2968ad1d) |
-| 2 | pass | 100 | 3 | 4 | 3 | 3 | [run](https://argusic.com/run/b2b012f0-ae3f-4744-8c88-a70118b94c1d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 30 | 30.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/565738ae-b5c6-4215-a5f1-5b8c2968ad1d) |
+| 2 | pass | 100 | 3 | 4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b2b012f0-ae3f-4744-8c88-a70118b94c1d) |
 
 ## What was observed on a clean machine
 

@@ -14,16 +14,16 @@ Evidence and recordings: https://argusic.com/subject/rtk
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 4; wall time 4.6 to 9.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 7.1 | 0 | 0 | [run](https://argusic.com/run/e0f82675-9a59-4579-85a4-05d1c59e1421) |
-| 1 | pass | 100 | 5.5 | 9.3 | 0 | 0 | [run](https://argusic.com/run/bd74dbb5-e9b1-4051-8bba-260c5a89bb52) |
-| 2 | pass | 100 | 2.5 | 4.6 | 0 | 0 | [run](https://argusic.com/run/c831c07c-1cc4-4fb0-9cce-7834e6a153ad) |
-| 3 | pass | 100 | 6 | 7.6 | 0 | 0 | [run](https://argusic.com/run/bdbbd1db-d6f0-40a4-89a9-0b14f92dbca3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 7.1 | 0 | 0 | calibration | not yet reviewed | [run](https://argusic.com/run/e0f82675-9a59-4579-85a4-05d1c59e1421) |
+| 1 | pass | 100 | 5.5 | 9.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bd74dbb5-e9b1-4051-8bba-260c5a89bb52) |
+| 2 | pass | 100 | 2.5 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c831c07c-1cc4-4fb0-9cce-7834e6a153ad) |
+| 3 | pass | 100 | 6 | 7.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bdbbd1db-d6f0-40a4-89a9-0b14f92dbca3) |
 
 ## What was observed on a clean machine
 

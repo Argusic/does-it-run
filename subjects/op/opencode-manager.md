@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opencode-manager
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 21.7 to 33.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 33.1 | 6 | 6 | [run](https://argusic.com/run/984aefe1-4bfc-499b-8a85-c5d7592e25ca) |
-| 2 | pass | 100 | 21 | 21.7 | 4 | 4 | [run](https://argusic.com/run/926763cc-36c0-4a14-87a4-be41d3e3ce28) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 33.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/984aefe1-4bfc-499b-8a85-c5d7592e25ca) |
+| 2 | pass | 100 | 21 | 21.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/926763cc-36c0-4a14-87a4-be41d3e3ce28) |
 
 ## What was observed on a clean machine
 

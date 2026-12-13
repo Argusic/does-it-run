@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/js-reverse-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.9 to 3.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 3.9 | 3 | 3 | [run](https://argusic.com/run/9078e19e-661b-46da-96d4-cf337dc571dd) |
-| 2 | pass | 100 | 2 | 2.9 | 1 | 1 | [run](https://argusic.com/run/30f7002c-a08d-4180-8eae-391458aa24a9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 3.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9078e19e-661b-46da-96d4-cf337dc571dd) |
+| 2 | pass | 100 | 2 | 2.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/30f7002c-a08d-4180-8eae-391458aa24a9) |
 
 ## What was observed on a clean machine
 

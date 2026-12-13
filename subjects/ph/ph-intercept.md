@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ph-intercept
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8 to 11.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 11.2 | 1 | 1 | [run](https://argusic.com/run/673b7ee2-cf18-46fd-803c-4d40f5aa6f48) |
-| 2 | pass | 100 | 28 | 8 | 6 | 6 | [run](https://argusic.com/run/7f87f782-37c0-411d-acc3-3e2b819d2b73) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 11.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/673b7ee2-cf18-46fd-803c-4d40f5aa6f48) |
+| 2 | pass | 100 | 28 | 8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7f87f782-37c0-411d-acc3-3e2b819d2b73) |
 
 ## What was observed on a clean machine
 

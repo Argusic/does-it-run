@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/wagtail
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 22.7 to 26.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 22.7 | 1 | 1 | [run](https://argusic.com/run/666c3708-1d3b-439e-a097-46566d95d588) |
-| 2 | pass | 80 | 26 | 26.4 | 1 | 0 | [run](https://argusic.com/run/4d12914f-ed08-4c1d-ad18-ba06c3c73a7d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 22.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/666c3708-1d3b-439e-a097-46566d95d588) |
+| 2 | pass | 80 | 26 | 26.4 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4d12914f-ed08-4c1d-ad18-ba06c3c73a7d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kgateway
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87.1 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/099bd449-d677-480f-a939-dff5910e0ced) |
-| 2 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/244f8256-b5e0-42b2-a1ae-2d448869c19c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/099bd449-d677-480f-a939-dff5910e0ced) |
+| 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/244f8256-b5e0-42b2-a1ae-2d448869c19c) |
 
 ## What was observed on a clean machine
 

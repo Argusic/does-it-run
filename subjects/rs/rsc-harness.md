@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/rsc-harness
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 29.7 to 66 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 29.7 | 3 | 3 | [run](https://argusic.com/run/8946c16c-fd62-4bc7-be47-035edcdad626) |
-| 2 | pass | 100 | 0.1 | 66 | 6 | 6 | [run](https://argusic.com/run/893bcd3f-392c-457b-9baf-0026557f04d6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 29.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8946c16c-fd62-4bc7-be47-035edcdad626) |
+| 2 | pass | 100 | 0.1 | 66 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/893bcd3f-392c-457b-9baf-0026557f04d6) |
 
 ## What was observed on a clean machine
 

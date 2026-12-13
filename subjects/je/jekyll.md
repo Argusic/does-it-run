@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jekyll
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.3 to 25.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 25.2 | 2 | 2 | [run](https://argusic.com/run/3dd7a8ef-53d2-4642-abd2-6fc8c44c426d) |
-| 2 | pass | 100 | 12 | 12.3 | 3 | 3 | [run](https://argusic.com/run/b72316a0-37af-43a4-9bc2-024197bdbf8f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 25 | 25.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3dd7a8ef-53d2-4642-abd2-6fc8c44c426d) |
+| 2 | pass | 100 | 12 | 12.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b72316a0-37af-43a4-9bc2-024197bdbf8f) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/orbit
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 28.3 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/93ed7f66-cf25-4c7d-b59a-4a5a15bf7e59) |
-| 2 | fail | 20 | n/a | 28.3 | 0 | 0 | [run](https://argusic.com/run/05bfb2eb-cb9a-4b19-9d22-63506cf56949) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/93ed7f66-cf25-4c7d-b59a-4a5a15bf7e59) |
+| 2 | fail | 20 | n/a | 28.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/05bfb2eb-cb9a-4b19-9d22-63506cf56949) |
 
 ## What was observed on a clean machine
 

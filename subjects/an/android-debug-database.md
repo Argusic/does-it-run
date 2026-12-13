@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/android-debug-database
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 11.2 to 14 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 13 | 14 | 5 | 5 | [run](https://argusic.com/run/2b6577a5-5a8a-4626-95fc-df15d7e6b530) |
-| 2 | pass | 100 | 8 | 11.2 | 5 | 5 | [run](https://argusic.com/run/a14cfea6-d4a7-4367-838e-70ad43f2601d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 13 | 14 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2b6577a5-5a8a-4626-95fc-df15d7e6b530) |
+| 2 | pass | 100 | 8 | 11.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a14cfea6-d4a7-4367-838e-70ad43f2601d) |
 
 ## What was observed on a clean machine
 

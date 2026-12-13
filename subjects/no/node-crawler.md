@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/node-crawler
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.9 to 53.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 3.9 | 1 | 1 | [run](https://argusic.com/run/ef6485a3-5c10-4742-ae19-9049ce2a38b1) |
-| 2 | pass with mocks | 92 | 3 | 53.7 | 2 | 2 | [run](https://argusic.com/run/c670628c-9f28-419c-a47c-acad471b2943) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 15 | 3.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ef6485a3-5c10-4742-ae19-9049ce2a38b1) |
+| 2 | pass with mocks | 92 | 3 | 53.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c670628c-9f28-419c-a47c-acad471b2943) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homeassistant-octopusenergy
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 12.8 to 13.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 13.7 | 6 | 6 | [run](https://argusic.com/run/0a26e9d7-4559-45e2-bbc5-1cf1036da1d3) |
-| 2 | pass with mocks | 92 | 3 | 12.8 | 3 | 3 | [run](https://argusic.com/run/fe8b1954-e218-4727-9ce0-ef7056b325dc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 13.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0a26e9d7-4559-45e2-bbc5-1cf1036da1d3) |
+| 2 | pass with mocks | 92 | 3 | 12.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fe8b1954-e218-4727-9ce0-ef7056b325dc) |
 
 ## What was observed on a clean machine
 

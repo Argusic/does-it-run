@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/httm
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.2 to 4.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 3 | 3.2 | 0 | 0 | [run](https://argusic.com/run/b1e8d89d-58bf-406c-8c56-67661e973cf7) |
-| 2 | fail | 80 | 4.2 | 4.4 | 0 | 0 | [run](https://argusic.com/run/6d4e9f9c-9246-4dcf-b1df-4a2055872b4c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 3 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b1e8d89d-58bf-406c-8c56-67661e973cf7) |
+| 2 | fail | 80 | 4.2 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6d4e9f9c-9246-4dcf-b1df-4a2055872b4c) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openlrc
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 12.4 to 26.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 26.5 | 1 | 1 | [run](https://argusic.com/run/42204317-b753-4c34-bec9-af63c877c106) |
-| 2 | pass with mocks | 92 | 2 | 12.4 | 1 | 1 | [run](https://argusic.com/run/ec86f426-954e-460f-acef-05ada4f33745) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 26.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/42204317-b753-4c34-bec9-af63c877c106) |
+| 2 | pass with mocks | 92 | 2 | 12.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ec86f426-954e-460f-acef-05ada4f33745) |
 
 ## What was observed on a clean machine
 

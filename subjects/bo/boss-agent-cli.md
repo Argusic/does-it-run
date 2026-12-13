@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/boss-agent-cli
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 13.4 to 13.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 13.7 | 2 | 2 | [run](https://argusic.com/run/43334411-3306-4399-ac6a-2243cf4d53cb) |
-| 2 | pass | 100 | 10 | 13.4 | 1 | 1 | [run](https://argusic.com/run/bad71195-566d-46dc-9c22-148c67449582) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 13.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/43334411-3306-4399-ac6a-2243cf4d53cb) |
+| 2 | pass | 100 | 10 | 13.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bad71195-566d-46dc-9c22-148c67449582) |
 
 ## What was observed on a clean machine
 

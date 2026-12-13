@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/drama-skills
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 11.8 to 14.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 14.8 | 0 | 0 | [run](https://argusic.com/run/5c849e6b-db8e-4136-bdb0-d6dd61547b68) |
-| 2 | pass | 100 | 6 | 11.8 | 0 | 0 | [run](https://argusic.com/run/7588537d-7720-4005-ac7a-02ed65d27af7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 14.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5c849e6b-db8e-4136-bdb0-d6dd61547b68) |
+| 2 | pass | 100 | 6 | 11.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7588537d-7720-4005-ac7a-02ed65d27af7) |
 
 ## What was observed on a clean machine
 

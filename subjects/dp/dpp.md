@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dpp
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7.8 to 19.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 7 | 7.8 | 1 | 1 | [run](https://argusic.com/run/c3715ab5-0a8f-4570-99c6-d74088a10434) |
-| 2 | pass | 100 | 18 | 19.8 | 1 | 1 | [run](https://argusic.com/run/4a1d31c5-d3b8-448f-adcd-23e56a61906a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 7 | 7.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c3715ab5-0a8f-4570-99c6-d74088a10434) |
+| 2 | pass | 100 | 18 | 19.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4a1d31c5-d3b8-448f-adcd-23e56a61906a) |
 
 ## What was observed on a clean machine
 

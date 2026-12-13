@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/shepherd
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 22 to 33 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 28 | 33 | 3 | 3 | [run](https://argusic.com/run/b25e6102-51d1-4ddb-bf11-c830d2731691) |
-| 2 | pass | 95 | 21 | 22 | 4 | 3 | [run](https://argusic.com/run/c9e1c849-e44a-4ccb-81a3-794e5b5274c6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 28 | 33 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b25e6102-51d1-4ddb-bf11-c830d2731691) |
+| 2 | pass | 95 | 21 | 22 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c9e1c849-e44a-4ccb-81a3-794e5b5274c6) |
 
 ## What was observed on a clean machine
 

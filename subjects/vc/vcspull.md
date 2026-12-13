@@ -13,14 +13,15 @@ Evidence and recordings: https://argusic.com/subject/vcspull
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 7.1 to 7.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Valid runs: 2; wall time 2.1 to 7.1 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 7.1 | 2 | 2 | [run](https://argusic.com/run/26260b90-c0cd-4340-bf46-32dd0e20a49d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 7.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/26260b90-c0cd-4340-bf46-32dd0e20a49d) |
+| 2 | pass | 100 | 2.5 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8c60780b-ec00-465f-8bd9-c7abaf6a04f2) |
 
 ## What was observed on a clean machine
 

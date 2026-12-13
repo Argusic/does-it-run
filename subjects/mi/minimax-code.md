@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/minimax-code
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.5 to 27.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 27.3 | 2 | 2 | [run](https://argusic.com/run/e0efb1ac-df75-4cdf-9f9e-942410bd1c85) |
-| 2 | pass | 100 | 10 | 8.5 | 0 | 0 | [run](https://argusic.com/run/1ac96108-0a98-40a6-9e87-df168ff6934f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.5 | 27.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e0efb1ac-df75-4cdf-9f9e-942410bd1c85) |
+| 2 | pass | 100 | 10 | 8.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1ac96108-0a98-40a6-9e87-df168ff6934f) |
 
 ## What was observed on a clean machine
 

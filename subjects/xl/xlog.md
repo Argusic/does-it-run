@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xlog
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.2 to 29.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 29.5 | 2 | 2 | [run](https://argusic.com/run/6817e7b3-f05d-4ad2-b9ab-b117c0837db4) |
-| 2 | pass | 100 | 8 | 9.2 | 5 | 5 | [run](https://argusic.com/run/26b73f9c-1463-4671-82ef-ff95c8b7b474) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 30 | 29.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6817e7b3-f05d-4ad2-b9ab-b117c0837db4) |
+| 2 | pass | 100 | 8 | 9.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/26b73f9c-1463-4671-82ef-ff95c8b7b474) |
 
 ## What was observed on a clean machine
 

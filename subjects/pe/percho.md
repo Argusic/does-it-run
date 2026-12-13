@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/percho
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7.8 to 10.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 10.8 | 0 | 0 | [run](https://argusic.com/run/8cd09e71-3cd8-414d-aa79-251d6f865fd3) |
-| 2 | pass | 100 | 8 | 7.8 | 3 | 3 | [run](https://argusic.com/run/e9030856-6462-4683-8c09-a78f6b0f4257) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 10.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8cd09e71-3cd8-414d-aa79-251d6f865fd3) |
+| 2 | pass | 100 | 8 | 7.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e9030856-6462-4683-8c09-a78f6b0f4257) |
 
 ## What was observed on a clean machine
 

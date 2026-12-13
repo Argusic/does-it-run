@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bubblelab
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 27 to 45.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 27 | 5 | 5 | [run](https://argusic.com/run/b38d94e8-4e9d-4f69-8b9d-88e00197a49a) |
-| 2 | pass | 100 | 45 | 45.9 | 5 | 5 | [run](https://argusic.com/run/60702222-7e10-4ddb-bde6-ac4a6746794e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 27 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b38d94e8-4e9d-4f69-8b9d-88e00197a49a) |
+| 2 | pass | 100 | 45 | 45.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/60702222-7e10-4ddb-bde6-ac4a6746794e) |
 
 ## What was observed on a clean machine
 

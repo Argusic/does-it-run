@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/opentypeless
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 5.4 to 14.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 5.4 | 0 | 0 | [run](https://argusic.com/run/0a2489b0-7876-4289-a418-e5bde2f888f5) |
-| 2 | pass with mocks | 92 | 15 | 14.5 | 5 | 5 | [run](https://argusic.com/run/87e36945-e3e3-4ca8-97dc-4c963beaea63) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 5.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0a2489b0-7876-4289-a418-e5bde2f888f5) |
+| 2 | pass with mocks | 92 | 15 | 14.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/87e36945-e3e3-4ca8-97dc-4c963beaea63) |
 
 ## What was observed on a clean machine
 

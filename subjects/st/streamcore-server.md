@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/streamcore-server
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.5 to 4.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 4.9 | 2 | 2 | [run](https://argusic.com/run/2f30fd3b-6190-4576-a248-37e4b037bfdc) |
-| 2 | pass with mocks | 80 | 2.7 | 4.5 | 5 | 2 | [run](https://argusic.com/run/843d22bf-eda3-4df0-a227-75aab6d82fe6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 4.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2f30fd3b-6190-4576-a248-37e4b037bfdc) |
+| 2 | pass with mocks | 80 | 2.7 | 4.5 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/843d22bf-eda3-4df0-a227-75aab6d82fe6) |
 
 ## What was observed on a clean machine
 

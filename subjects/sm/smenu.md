@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/smenu
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 9.3 to 19.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 9.3 | 0 | 0 | [run](https://argusic.com/run/133a3f34-f5d6-4e97-97dd-8e5d90e67255) |
-| 2 | pass with mocks | 92 | 22 | 19.6 | 3 | 3 | [run](https://argusic.com/run/629f0ed2-b49e-4e56-92c8-27c963646aef) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 9.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/133a3f34-f5d6-4e97-97dd-8e5d90e67255) |
+| 2 | pass with mocks | 92 | 22 | 19.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/629f0ed2-b49e-4e56-92c8-27c963646aef) |
 
 ## What was observed on a clean machine
 

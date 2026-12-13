@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/homebridge-z2m
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.9 to 5.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 1.9 | 0 | 0 | [run](https://argusic.com/run/86c4fcc5-d1e1-4feb-9e7b-8d2c4d21459a) |
-| 2 | pass | 100 | 29 | 5.5 | 2 | 2 | [run](https://argusic.com/run/63d7029f-00e2-4bb6-821a-d5eb3934a0de) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/86c4fcc5-d1e1-4feb-9e7b-8d2c4d21459a) |
+| 2 | pass | 100 | 29 | 5.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/63d7029f-00e2-4bb6-821a-d5eb3934a0de) |
 
 ## What was observed on a clean machine
 

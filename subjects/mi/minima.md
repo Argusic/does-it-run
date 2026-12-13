@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/minima
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 19.6 to 36.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 87 | 37 | 36.8 | 8 | 6 | [run](https://argusic.com/run/cf99fbf0-fc95-4392-91b6-e22d8fa2fecf) |
-| 2 | pass with mocks | 92 | 33 | 19.6 | 7 | 7 | [run](https://argusic.com/run/40169394-3f6d-4dcd-847a-78274184ab69) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 87 | 37 | 36.8 | 8 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/cf99fbf0-fc95-4392-91b6-e22d8fa2fecf) |
+| 2 | pass with mocks | 92 | 33 | 19.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/40169394-3f6d-4dcd-847a-78274184ab69) |
 
 ## What was observed on a clean machine
 

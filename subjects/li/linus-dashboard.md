@@ -1,6 +1,6 @@
 # Linus-Dashboard
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 56 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/Thank-you-Linus/Linus-Dashboard, licensed MIT, written in JavaScript.
 
@@ -12,15 +12,16 @@ Evidence and recordings: https://argusic.com/subject/linus-dashboard
 - Test commit: `46172e00d841578cfebdf708e7d0744b1a6d9644`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 1; wall time 8.5 to 8.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Test depth: run with mocked services, no run possible
+- Valid runs: 2; wall time 8.5 to 11.8 minutes
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8.5 | 8.5 | 2 | 2 | [run](https://argusic.com/run/d94993ac-ee1c-4d8b-81cf-d241fa205fb3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 8.5 | 8.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d94993ac-ee1c-4d8b-81cf-d241fa205fb3) |
+| 2 | fail | 20 | n/a | 11.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ae392bf8-3509-49b0-99b2-74aafb7533f6) |
 
 ## What was observed on a clean machine
 

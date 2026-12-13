@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nyquest
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.4 to 22 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.4 | 0 | 0 | [run](https://argusic.com/run/8c88cd88-f660-400a-bb58-df78d1ed3066) |
-| 2 | pass | 93.33 | 20 | 22 | 3 | 2 | [run](https://argusic.com/run/c575a864-2d81-48cd-8db3-8d4959afaa2b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8c88cd88-f660-400a-bb58-df78d1ed3066) |
+| 2 | pass | 93.33 | 20 | 22 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c575a864-2d81-48cd-8db3-8d4959afaa2b) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bella-openapi
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 7.2 to 26.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 25 | 26.9 | 3 | 3 | [run](https://argusic.com/run/858e5f6e-d774-4eaa-a1df-c5a652629a7c) |
-| 2 | pass with mocks | 92 | 0.5 | 7.2 | 6 | 6 | [run](https://argusic.com/run/9ce49c55-1e27-4fef-93ff-a4584078c484) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 25 | 26.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/858e5f6e-d774-4eaa-a1df-c5a652629a7c) |
+| 2 | pass with mocks | 92 | 0.5 | 7.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/9ce49c55-1e27-4fef-93ff-a4584078c484) |
 
 ## What was observed on a clean machine
 

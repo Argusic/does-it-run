@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/tox
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 24.8 to 39 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.2 | 39 | 6 | 6 | [run](https://argusic.com/run/be513147-5775-4cde-a824-03fdc39d83ed) |
-| 2 | pass | 100 | 3 | 24.8 | 5 | 5 | [run](https://argusic.com/run/9acfd6b2-6ab4-41be-97f1-db2492dd7866) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.2 | 39 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/be513147-5775-4cde-a824-03fdc39d83ed) |
+| 2 | pass | 100 | 3 | 24.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/9acfd6b2-6ab4-41be-97f1-db2492dd7866) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/blazingmq
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 75.1 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/22747a8e-1e65-4cef-940f-b410639de326) |
-| 2 | pass | 100 | 75 | 75.1 | 4 | 4 | [run](https://argusic.com/run/0b08cfc1-a710-4071-9762-2450282eb011) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/22747a8e-1e65-4cef-940f-b410639de326) |
+| 2 | pass | 100 | 75 | 75.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0b08cfc1-a710-4071-9762-2450282eb011) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/home-dns-adblock
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.6 to 6.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 6.8 | 2 | 2 | [run](https://argusic.com/run/d2e5d26c-6fcf-4044-b54f-9f4b5d830182) |
-| 2 | pass | 100 | 14 | 2.6 | 3 | 3 | [run](https://argusic.com/run/624719d4-d9ca-454e-a45e-b3fa3c38d780) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 10 | 6.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d2e5d26c-6fcf-4044-b54f-9f4b5d830182) |
+| 2 | pass | 100 | 14 | 2.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/624719d4-d9ca-454e-a45e-b3fa3c38d780) |
 
 ## What was observed on a clean machine
 

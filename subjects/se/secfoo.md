@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/secfoo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 6 to 41.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 6 | 1 | 1 | [run](https://argusic.com/run/b70e1bef-8a60-40e3-9aac-283a12d764f0) |
-| 2 | pass | 100 | 4.5 | 41.8 | 2 | 2 | [run](https://argusic.com/run/055031b6-f8b7-46fd-a2b8-a9833587a646) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3.5 | 6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b70e1bef-8a60-40e3-9aac-283a12d764f0) |
+| 2 | pass | 100 | 4.5 | 41.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/055031b6-f8b7-46fd-a2b8-a9833587a646) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openagent
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 38.8 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/5461ed67-06bb-4528-bcc6-5cbb5a2fd460) |
-| 2 | pass | 100 | 15 | 38.8 | 7 | 7 | [run](https://argusic.com/run/c4393128-6f1a-4da6-83ca-b916b24c9020) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5461ed67-06bb-4528-bcc6-5cbb5a2fd460) |
+| 2 | pass | 100 | 15 | 38.8 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/c4393128-6f1a-4da6-83ca-b916b24c9020) |
 
 ## What was observed on a clean machine
 

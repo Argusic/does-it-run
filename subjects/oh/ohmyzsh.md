@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/ohmyzsh
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 14.4 to 14.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass with mocks | 92 | 10 | 14.4 | 3 | 3 | [run](https://argusic.com/run/2c493396-d7ee-48a4-a101-d482bfafad91) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass with mocks | 92 | 10 | 14.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2c493396-d7ee-48a4-a101-d482bfafad91) |
 
 ## What was observed on a clean machine
 

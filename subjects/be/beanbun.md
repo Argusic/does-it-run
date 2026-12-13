@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/beanbun
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 15.6 to 16.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 16.3 | 2 | 2 | [run](https://argusic.com/run/947cc50e-529c-43ab-9932-dc8bf3e33665) |
-| 2 | pass with mocks | 87 | 15 | 15.6 | 4 | 3 | [run](https://argusic.com/run/9e8bc012-8b71-4ecf-9caa-0a69f365ba53) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 16 | 16.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/947cc50e-529c-43ab-9932-dc8bf3e33665) |
+| 2 | pass with mocks | 87 | 15 | 15.6 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9e8bc012-8b71-4ecf-9caa-0a69f365ba53) |
 
 ## What was observed on a clean machine
 

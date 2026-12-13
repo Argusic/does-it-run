@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xknx
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.6 to 4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 4 | 1 | 1 | [run](https://argusic.com/run/33ad16ad-fdff-45ad-a57d-a53e8751fc36) |
-| 2 | pass | 100 | 0.02 | 2.6 | 0 | 0 | [run](https://argusic.com/run/86ec07b6-dece-40b6-8461-767fcce544a2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/33ad16ad-fdff-45ad-a57d-a53e8751fc36) |
+| 2 | pass | 100 | 0.02 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/86ec07b6-dece-40b6-8461-767fcce544a2) |
 
 ## What was observed on a clean machine
 

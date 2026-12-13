@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/eye-of-web
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 11.7 to 13.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6 | 11.7 | 3 | 3 | [run](https://argusic.com/run/ea53e8ef-a41a-4dde-aa3c-ee224366970c) |
-| 2 | pass with mocks | 92 | 14 | 13.6 | 4 | 4 | [run](https://argusic.com/run/9470421f-6e3b-4427-8a0b-cd6f84fd8cf5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 6 | 11.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ea53e8ef-a41a-4dde-aa3c-ee224366970c) |
+| 2 | pass with mocks | 92 | 14 | 13.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9470421f-6e3b-4427-8a0b-cd6f84fd8cf5) |
 
 ## What was observed on a clean machine
 

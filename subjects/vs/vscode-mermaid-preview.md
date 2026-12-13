@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/vscode-mermaid-preview
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.3 to 19.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 19 | 19.2 | 5 | 5 | [run](https://argusic.com/run/192f05a6-b834-4131-a182-f3b08a7ac3e0) |
-| 2 | pass | 100 | 3.5 | 4.3 | 4 | 4 | [run](https://argusic.com/run/b9d8e682-b07d-4f68-b241-a98abcd416f3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 19 | 19.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/192f05a6-b834-4131-a182-f3b08a7ac3e0) |
+| 2 | pass | 100 | 3.5 | 4.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b9d8e682-b07d-4f68-b241-a98abcd416f3) |
 
 ## What was observed on a clean machine
 

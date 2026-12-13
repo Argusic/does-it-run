@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/bundlewatch
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.7 to 2.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.25 | 2.1 | 2 | 2 | [run](https://argusic.com/run/d910f7dd-e0c0-47ce-9dd7-1086d56538d6) |
-| 2 | pass | 100 | 0.6 | 1.7 | 3 | 3 | [run](https://argusic.com/run/c9d58db1-6a78-4b7f-9f11-f77ea6e58577) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.25 | 2.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d910f7dd-e0c0-47ce-9dd7-1086d56538d6) |
+| 2 | pass | 100 | 0.6 | 1.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c9d58db1-6a78-4b7f-9f11-f77ea6e58577) |
 
 ## What was observed on a clean machine
 

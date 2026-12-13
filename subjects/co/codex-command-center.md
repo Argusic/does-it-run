@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/codex-command-center
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 3.2 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 3.2 | 3 | 3 | [run](https://argusic.com/run/9b5c1e03-2583-4180-a9e2-21a40c6c76c6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 3 | 3.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9b5c1e03-2583-4180-a9e2-21a40c6c76c6) |
 
 ## What was observed on a clean machine
 

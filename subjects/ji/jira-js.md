@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/jira-js
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 4.6 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 6 | 6 | 3 | 3 | [run](https://argusic.com/run/0c1a43a6-5766-4785-9d54-ead394a92ed5) |
-| 2 | pass | 100 | 8 | 4.6 | 0 | 0 | [run](https://argusic.com/run/ffd64df6-0964-409b-9e3a-95319da7626d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 6 | 6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0c1a43a6-5766-4785-9d54-ead394a92ed5) |
+| 2 | pass | 100 | 8 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ffd64df6-0964-409b-9e3a-95319da7626d) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/sensu-go
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.2 to 17.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 17 | 17.7 | 3 | 2 | [run](https://argusic.com/run/c78b1893-9d5a-4d2d-a761-1a3b371462c0) |
-| 2 | pass | 100 | 3 | 7.2 | 0 | 0 | [run](https://argusic.com/run/50f94e3f-a996-46d1-83a4-a58169858122) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 93.33 | 17 | 17.7 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c78b1893-9d5a-4d2d-a761-1a3b371462c0) |
+| 2 | pass | 100 | 3 | 7.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/50f94e3f-a996-46d1-83a4-a58169858122) |
 
 ## What was observed on a clean machine
 

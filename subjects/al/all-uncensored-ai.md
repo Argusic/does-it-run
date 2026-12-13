@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/all-uncensored-ai
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.9 to 2.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.05 | 1.9 | 1 | 1 | [run](https://argusic.com/run/3e7b3325-c191-4b2a-aa4d-d06feee4ae51) |
-| 2 | fail | 50 | 0.2 | 2.7 | 1 | 1 | [run](https://argusic.com/run/c9f7073c-a760-48db-b79c-1b5a1b31ae40) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.05 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3e7b3325-c191-4b2a-aa4d-d06feee4ae51) |
+| 2 | fail | 50 | 0.2 | 2.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c9f7073c-a760-48db-b79c-1b5a1b31ae40) |
 
 ## What was observed on a clean machine
 

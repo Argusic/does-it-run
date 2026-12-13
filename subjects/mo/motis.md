@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/motis
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 87 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/5ec2bca1-4df6-4485-8049-d0e81305f664) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/48a0e86a-0bab-4cd5-b648-256120974f0f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5ec2bca1-4df6-4485-8049-d0e81305f664) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/48a0e86a-0bab-4cd5-b648-256120974f0f) |
 
 ## What was observed on a clean machine
 

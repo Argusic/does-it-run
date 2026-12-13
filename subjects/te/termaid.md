@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/termaid
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1 to 1.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.08 | 1 | 0 | 0 | [run](https://argusic.com/run/577c126a-de17-47a8-b039-16905e35d3f9) |
-| 2 | pass | 100 | 0.18 | 1.9 | 0 | 0 | [run](https://argusic.com/run/edfb37cd-5178-44d6-8430-7226f82d037e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.08 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/577c126a-de17-47a8-b039-16905e35d3f9) |
+| 2 | pass | 100 | 0.18 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/edfb37cd-5178-44d6-8430-7226f82d037e) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/obslite
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 13.5 to 17.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 13.5 | 13 | 13 | [run](https://argusic.com/run/0c227988-6c1e-46b2-bc0e-00e62631775c) |
-| 2 | pass | 100 | 8 | 17.7 | 3 | 3 | [run](https://argusic.com/run/8fdb3c65-1748-4b45-9fae-c760163aadd7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 13 | 13.5 | 13 | 13 | standard | not yet reviewed | [run](https://argusic.com/run/0c227988-6c1e-46b2-bc0e-00e62631775c) |
+| 2 | pass | 100 | 8 | 17.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8fdb3c65-1748-4b45-9fae-c760163aadd7) |
 
 ## What was observed on a clean machine
 

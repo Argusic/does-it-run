@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/comfyui-fal-api
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 2.8 to 4.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 2.8 | 0 | 0 | [run](https://argusic.com/run/58be1747-e5d3-4abc-b1f8-4cfcdc8f2bef) |
-| 2 | pass | 100 | 2.1 | 4.3 | 0 | 0 | [run](https://argusic.com/run/a6002dea-3bf0-4318-b70d-99e89ffdd60c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2.5 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/58be1747-e5d3-4abc-b1f8-4cfcdc8f2bef) |
+| 2 | pass | 100 | 2.1 | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a6002dea-3bf0-4318-b70d-99e89ffdd60c) |
 
 ## What was observed on a clean machine
 

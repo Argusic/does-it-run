@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/genie-tts
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 9.5 to 17.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 38 | 9.5 | 3 | 3 | [run](https://argusic.com/run/a2f16490-db32-4c28-8744-dd831f6f0b69) |
-| 2 | pass with mocks | 92 | 14.8 | 17.5 | 6 | 6 | [run](https://argusic.com/run/0424d814-daea-4ac0-8fc4-7b7b03a90c6a) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 38 | 9.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a2f16490-db32-4c28-8744-dd831f6f0b69) |
+| 2 | pass with mocks | 92 | 14.8 | 17.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0424d814-daea-4ac0-8fc4-7b7b03a90c6a) |
 
 ## What was observed on a clean machine
 

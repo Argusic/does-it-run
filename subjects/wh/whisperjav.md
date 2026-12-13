@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/whisperjav
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11 to 39.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 92 | 3 | 11 | 5 | 3 | [run](https://argusic.com/run/68454811-d2a8-4fda-8c2d-1f74b2b80a0b) |
-| 2 | pass with mocks | 72 | 5 | 39.4 | 6 | 0 | [run](https://argusic.com/run/0fefb593-c7c0-4a34-9066-db4ba55134f5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 92 | 3 | 11 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/68454811-d2a8-4fda-8c2d-1f74b2b80a0b) |
+| 2 | pass with mocks | 72 | 5 | 39.4 | 6 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0fefb593-c7c0-4a34-9066-db4ba55134f5) |
 
 ## What was observed on a clean machine
 

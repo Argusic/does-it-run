@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/chai
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.1 to 10.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 3.1 | 0 | 0 | [run](https://argusic.com/run/f308ffe9-0be8-43f0-8167-e1fed6c039ed) |
-| 2 | fail | 20 | n/a | 10.6 | 0 | 0 | [run](https://argusic.com/run/01ef9f77-4c5f-4642-b359-486a15f9207f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f308ffe9-0be8-43f0-8167-e1fed6c039ed) |
+| 2 | fail | 20 | n/a | 10.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01ef9f77-4c5f-4642-b359-486a15f9207f) |
 
 ## What was observed on a clean machine
 

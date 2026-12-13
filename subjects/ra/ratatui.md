@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/ratatui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 7.7 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 8.6 | 0 | 0 | [run](https://argusic.com/run/8d8a5d0c-8dd5-402d-a3d5-cbcf4ff9563a) |
-| 2 | pass | 100 | 7 | 9.1 | 0 | 0 | [run](https://argusic.com/run/8552e3db-b322-4dd4-85a0-0c5bfca31cd6) |
-| 3 | pass | 100 | 8 | 7.7 | 1 | 1 | [run](https://argusic.com/run/2a259c5c-6e88-4222-9917-ba7f8c2a5ff9) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 8.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8d8a5d0c-8dd5-402d-a3d5-cbcf4ff9563a) |
+| 2 | pass | 100 | 7 | 9.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8552e3db-b322-4dd4-85a0-0c5bfca31cd6) |
+| 3 | pass | 100 | 8 | 7.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2a259c5c-6e88-4222-9917-ba7f8c2a5ff9) |
 
 ## What was observed on a clean machine
 

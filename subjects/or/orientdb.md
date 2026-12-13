@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/orientdb
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 50.4 to 52.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 50 | 50.4 | 3 | 3 | [run](https://argusic.com/run/54702197-b688-4aa7-b7ea-317805723561) |
-| 2 | pass | 100 | 12 | 52.4 | 3 | 3 | [run](https://argusic.com/run/d3ce8da1-ad2e-4d54-9538-1b2f4848b916) |
-| 3 | pass | 100 | 5 | 51.1 | 2 | 2 | [run](https://argusic.com/run/3ca339a5-0fc2-4423-94d2-df263d5aae8e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 50 | 50.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/54702197-b688-4aa7-b7ea-317805723561) |
+| 2 | pass | 100 | 12 | 52.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d3ce8da1-ad2e-4d54-9538-1b2f4848b916) |
+| 3 | pass | 100 | 5 | 51.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3ca339a5-0fc2-4423-94d2-df263d5aae8e) |
 
 ## What was observed on a clean machine
 

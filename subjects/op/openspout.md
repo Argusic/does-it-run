@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/openspout
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 9.4 to 20.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 20.1 | 4 | 4 | [run](https://argusic.com/run/6ba9d62e-b123-456a-ba27-ebd7298cf3d0) |
-| 2 | pass with mocks | 92 | 5 | 9.4 | 5 | 5 | [run](https://argusic.com/run/926cc072-75f4-43a5-87ef-d83958342e95) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 20.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6ba9d62e-b123-456a-ba27-ebd7298cf3d0) |
+| 2 | pass with mocks | 92 | 5 | 9.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/926cc072-75f4-43a5-87ef-d83958342e95) |
 
 ## What was observed on a clean machine
 

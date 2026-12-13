@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/greenmask
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 6.7 to 9.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 6 | 6.7 | 5 | 5 | [run](https://argusic.com/run/de31e782-c199-4b9a-97d5-6507e2b7d54f) |
-| 2 | pass with mocks | 92 | 6 | 9.7 | 2 | 2 | [run](https://argusic.com/run/99c85a41-e0fa-4a35-b509-b6811fc12c33) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 6 | 6.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/de31e782-c199-4b9a-97d5-6507e2b7d54f) |
+| 2 | pass with mocks | 92 | 6 | 9.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/99c85a41-e0fa-4a35-b509-b6811fc12c33) |
 
 ## What was observed on a clean machine
 

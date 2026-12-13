@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/linghun
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 9.7 to 74.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 86 | 1.5 | 74.3 | 10 | 7 | [run](https://argusic.com/run/f845f1e6-8010-401d-9d21-a9fb31c0b4de) |
-| 2 | fail | 20 | n/a | 9.7 | 0 | 0 | [run](https://argusic.com/run/5f9fcf13-5725-4c67-ba6f-820f8b92d6de) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 86 | 1.5 | 74.3 | 10 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/f845f1e6-8010-401d-9d21-a9fb31c0b4de) |
+| 2 | fail | 20 | n/a | 9.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5f9fcf13-5725-4c67-ba6f-820f8b92d6de) |
 
 ## What was observed on a clean machine
 

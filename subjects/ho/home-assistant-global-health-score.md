@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/home-assistant-global-healt
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.4 to 2.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.4 | 0 | 0 | [run](https://argusic.com/run/742e684f-ec50-4276-b8ff-79ffeeca7d58) |
-| 2 | pass | 100 | 0.22 | 2.9 | 0 | 0 | [run](https://argusic.com/run/2723bfb1-609d-428c-97de-f76505df7e0d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/742e684f-ec50-4276-b8ff-79ffeeca7d58) |
+| 2 | pass | 100 | 0.22 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2723bfb1-609d-428c-97de-f76505df7e0d) |
 
 ## What was observed on a clean machine
 

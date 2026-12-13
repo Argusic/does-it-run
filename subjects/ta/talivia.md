@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/talivia
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 25.7 to 42.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42.1 | 0 | 0 | [run](https://argusic.com/run/7df3a8ef-4c39-4c3f-9567-c6b861d1e55d) |
-| 2 | pass | 100 | 28 | 25.7 | 6 | 6 | [run](https://argusic.com/run/3d064114-58f6-4b50-b943-f15e1fdbd18e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7df3a8ef-4c39-4c3f-9567-c6b861d1e55d) |
+| 2 | pass | 100 | 28 | 25.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/3d064114-58f6-4b50-b943-f15e1fdbd18e) |
 
 ## What was observed on a clean machine
 

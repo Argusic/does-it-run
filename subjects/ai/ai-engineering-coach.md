@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-engineering-coach
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.3 to 30.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 8.3 | 1 | 1 | [run](https://argusic.com/run/59cee494-6a7c-4fe7-9369-6aad68767468) |
-| 2 | pass with mocks | 92 | 6 | 30.3 | 5 | 5 | [run](https://argusic.com/run/f0c921b1-921f-46a2-828c-9cd743709c5c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 8 | 8.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/59cee494-6a7c-4fe7-9369-6aad68767468) |
+| 2 | pass with mocks | 92 | 6 | 30.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f0c921b1-921f-46a2-828c-9cd743709c5c) |
 
 ## What was observed on a clean machine
 

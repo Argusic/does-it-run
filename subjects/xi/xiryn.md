@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/xiryn
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 5.8 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 7 | 5.8 | 1 | 1 | [run](https://argusic.com/run/c57e5c23-b477-4d6b-b03c-43400c5a690c) |
-| 2 | pass with mocks | 92 | 4 | 6 | 2 | 2 | [run](https://argusic.com/run/58d614ba-7afb-4180-8b8c-6ae395508cce) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 7 | 5.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c57e5c23-b477-4d6b-b03c-43400c5a690c) |
+| 2 | pass with mocks | 92 | 4 | 6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/58d614ba-7afb-4180-8b8c-6ae395508cce) |
 
 ## What was observed on a clean machine
 

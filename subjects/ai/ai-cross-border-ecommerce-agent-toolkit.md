@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ai-cross-border-ecommerce-a
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.3 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 5.3 | 1 | 1 | [run](https://argusic.com/run/1e050a2c-47f1-465a-b0ac-b747755c4054) |
-| 2 | pass | 100 | 2.8 | 3.3 | 1 | 1 | [run](https://argusic.com/run/b98bff27-7131-4877-8c68-98d1c28738e5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1e050a2c-47f1-465a-b0ac-b747755c4054) |
+| 2 | pass | 100 | 2.8 | 3.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b98bff27-7131-4877-8c68-98d1c28738e5) |
 
 ## What was observed on a clean machine
 

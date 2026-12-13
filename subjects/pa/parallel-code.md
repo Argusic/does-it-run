@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/parallel-code
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 10.4 to 16.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 16.6 | 3 | 3 | [run](https://argusic.com/run/7947f082-b6f4-4c8e-8a5f-b97f59911b5e) |
-| 2 | pass | 100 | 2 | 10.4 | 3 | 3 | [run](https://argusic.com/run/3d6d8f6f-c942-4c36-83dc-dff8e426f920) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 16.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7947f082-b6f4-4c8e-8a5f-b97f59911b5e) |
+| 2 | pass | 100 | 2 | 10.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3d6d8f6f-c942-4c36-83dc-dff8e426f920) |
 
 ## What was observed on a clean machine
 

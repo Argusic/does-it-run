@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pv-migrate
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 6.1 to 16.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 17 | 16.6 | 1 | 1 | [run](https://argusic.com/run/f67389ed-2652-4fb8-8522-9d316d12b2ee) |
-| 2 | fail | 80 | 16 | 6.1 | 1 | 1 | [run](https://argusic.com/run/5b5b3567-32dd-4967-b446-d5353a3b7df3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 17 | 16.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f67389ed-2652-4fb8-8522-9d316d12b2ee) |
+| 2 | fail | 80 | 16 | 6.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5b5b3567-32dd-4967-b446-d5353a3b7df3) |
 
 ## What was observed on a clean machine
 

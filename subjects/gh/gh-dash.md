@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gh-dash
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 2.7 to 16 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 16 | 0 | 0 | [run](https://argusic.com/run/d690a611-5bdd-4194-9acc-6cef95acd58d) |
-| 2 | fail | 80 | 2 | 2.7 | 0 | 0 | [run](https://argusic.com/run/db16c0bb-e37e-41d0-b3dd-196fb374ca27) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 5 | 16 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d690a611-5bdd-4194-9acc-6cef95acd58d) |
+| 2 | fail | 80 | 2 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/db16c0bb-e37e-41d0-b3dd-196fb374ca27) |
 
 ## What was observed on a clean machine
 

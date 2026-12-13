@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/code-graph-rag
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 55.5 to 117 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 86.67 | 52 | 55.5 | 3 | 1 | [run](https://argusic.com/run/d9610942-f0ae-4843-b4fe-62aa7a2940b1) |
-| 2 | timeout | none | n/a | 117 | 0 | 0 | [run](https://argusic.com/run/567ad454-5a38-4907-9d99-ecd0df88e69e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 86.67 | 52 | 55.5 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d9610942-f0ae-4843-b4fe-62aa7a2940b1) |
+| 2 | timeout | none | n/a | 117 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/567ad454-5a38-4907-9d99-ecd0df88e69e) |
 
 ## What was observed on a clean machine
 

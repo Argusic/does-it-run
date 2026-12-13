@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/world-intel-mcp
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.1 to 3.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.1 | 3.2 | 0 | 0 | [run](https://argusic.com/run/7395f775-2c72-4593-9c53-2e7bec283673) |
-| 2 | pass | 100 | 0.23 | 3.1 | 0 | 0 | [run](https://argusic.com/run/aecc4c4a-7b7b-4b88-ab02-b625c866eb4b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5.1 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7395f775-2c72-4593-9c53-2e7bec283673) |
+| 2 | pass | 100 | 0.23 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/aecc4c4a-7b7b-4b88-ab02-b625c866eb4b) |
 
 ## What was observed on a clean machine
 

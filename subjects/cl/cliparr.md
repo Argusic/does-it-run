@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cliparr
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 5.2 to 6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 5.2 | 5 | 5 | [run](https://argusic.com/run/5717ff87-c106-4f4c-893b-84b6d6bec5d5) |
-| 2 | fail | 20 | n/a | 6 | 0 | 0 | [run](https://argusic.com/run/350031a6-7ec1-416c-865b-e70a2ef0363f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 6 | 5.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/5717ff87-c106-4f4c-893b-84b6d6bec5d5) |
+| 2 | fail | 20 | n/a | 6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/350031a6-7ec1-416c-865b-e70a2ef0363f) |
 
 ## What was observed on a clean machine
 

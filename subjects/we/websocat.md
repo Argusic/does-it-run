@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/websocat
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 2.5 to 25.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23 | 25.1 | 0 | 0 | [run](https://argusic.com/run/ef44f2b6-02fd-4df8-b347-eafbe4440eb2) |
-| 2 | pass | 100 | 0.5 | 2.7 | 0 | 0 | [run](https://argusic.com/run/55a56de4-7da6-42ae-b82e-aa2842add2f0) |
-| 3 | pass | 100 | 8 | 2.5 | 0 | 0 | [run](https://argusic.com/run/8a2a9663-d116-40e7-adf3-ddb3d6eb4dc1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 23 | 25.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ef44f2b6-02fd-4df8-b347-eafbe4440eb2) |
+| 2 | pass | 100 | 0.5 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/55a56de4-7da6-42ae-b82e-aa2842add2f0) |
+| 3 | pass | 100 | 8 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8a2a9663-d116-40e7-adf3-ddb3d6eb4dc1) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/setup-php
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 5.9 to 13.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 5.9 | 1 | 1 | [run](https://argusic.com/run/3d4e53cb-f8e6-4bf3-a537-700c81eb1028) |
-| 2 | pass | 90 | 6 | 13.9 | 2 | 1 | [run](https://argusic.com/run/adcea05a-423d-4803-ba94-5f1489d78657) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 2 | 5.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3d4e53cb-f8e6-4bf3-a537-700c81eb1028) |
+| 2 | pass | 90 | 6 | 13.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/adcea05a-423d-4803-ba94-5f1489d78657) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/goneovim
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 70.7 to 87.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 87.1 | 0 | 0 | [run](https://argusic.com/run/25c96565-bb26-47a3-b6f2-163c223cdbbd) |
-| 2 | pass with mocks | 92 | 30 | 70.7 | 5 | 5 | [run](https://argusic.com/run/84727109-16c8-4f8d-92a9-e3f8fec955aa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/25c96565-bb26-47a3-b6f2-163c223cdbbd) |
+| 2 | pass with mocks | 92 | 30 | 70.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/84727109-16c8-4f8d-92a9-e3f8fec955aa) |
 
 ## What was observed on a clean machine
 

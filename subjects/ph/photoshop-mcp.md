@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/photoshop-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.7 to 34.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 34.5 | 4 | 4 | [run](https://argusic.com/run/821749db-a2ba-4abb-a6c0-46ae72f3bda8) |
-| 2 | pass | 100 | 4.5 | 4.7 | 1 | 1 | [run](https://argusic.com/run/0cc220bb-7fc4-4185-91f3-5c4c553c3f6c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 34.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/821749db-a2ba-4abb-a6c0-46ae72f3bda8) |
+| 2 | pass | 100 | 4.5 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0cc220bb-7fc4-4185-91f3-5c4c553c3f6c) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/deuz-sdk
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.9 to 59 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 59 | 0 | 0 | [run](https://argusic.com/run/79e40c76-49c0-4771-81d7-594df4276800) |
-| 2 | pass | 100 | 5 | 6.9 | 2 | 2 | [run](https://argusic.com/run/6e4a87ae-d1a1-4ee3-ba0b-f4a6ecc396e7) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 59 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/79e40c76-49c0-4771-81d7-594df4276800) |
+| 2 | pass | 100 | 5 | 6.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6e4a87ae-d1a1-4ee3-ba0b-f4a6ecc396e7) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/office-365-enterprise-suite
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.7 to 1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 0 | 0 | 1 | 1 | 0 | [run](https://argusic.com/run/c9982c45-bc57-4888-b76b-f8e1bb48f9b1) |
-| 2 | fail | 50 | 0 | 0.7 | 0 | 0 | [run](https://argusic.com/run/78846ab7-d2b3-42f2-901d-01fb0328608e) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 0 | 0 | 1 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c9982c45-bc57-4888-b76b-f8e1bb48f9b1) |
+| 2 | fail | 50 | 0 | 0.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/78846ab7-d2b3-42f2-901d-01fb0328608e) |
 
 ## What was observed on a clean machine
 

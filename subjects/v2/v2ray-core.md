@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/v2ray-core
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.9 to 17.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 17.4 | 1 | 1 | [run](https://argusic.com/run/5aaef0f0-db49-4a3e-82d0-7ffb3bec9145) |
-| 2 | pass | 100 | 3 | 16.9 | 3 | 3 | [run](https://argusic.com/run/46747944-f276-407f-85d5-cba75a6b8011) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11 | 17.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5aaef0f0-db49-4a3e-82d0-7ffb3bec9145) |
+| 2 | pass | 100 | 3 | 16.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/46747944-f276-407f-85d5-cba75a6b8011) |
 
 ## What was observed on a clean machine
 

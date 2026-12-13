@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ctx
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.7 to 25.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 3.7 | 1 | 1 | [run](https://argusic.com/run/3166e3ef-3327-4669-9206-44410f50bb4c) |
-| 2 | pass | 100 | 16 | 25.9 | 1 | 1 | [run](https://argusic.com/run/a93e756d-8221-4816-a1db-ad5f4826aa4f) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 10 | 3.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3166e3ef-3327-4669-9206-44410f50bb4c) |
+| 2 | pass | 100 | 16 | 25.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a93e756d-8221-4816-a1db-ad5f4826aa4f) |
 
 ## What was observed on a clean machine
 

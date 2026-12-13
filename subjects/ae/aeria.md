@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/aeria
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2 to 6.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 2 | 0 | 0 | [run](https://argusic.com/run/d7afb55e-c094-426b-8a6b-04e5d7008c25) |
-| 2 | pass | 100 | 8.5 | 6.5 | 5 | 5 | [run](https://argusic.com/run/0e12ade9-22da-474d-8612-27b25f326c58) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d7afb55e-c094-426b-8a6b-04e5d7008c25) |
+| 2 | pass | 100 | 8.5 | 6.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0e12ade9-22da-474d-8612-27b25f326c58) |
 
 ## What was observed on a clean machine
 

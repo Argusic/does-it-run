@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/dbos-transact-golang
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 41.6 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 41.6 | 0 | 0 | [run](https://argusic.com/run/a62d95f4-84e8-48c3-a9c5-2f1b18d9c23f) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/711f867f-c6b6-4779-974f-74ddf095ec17) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 41.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a62d95f4-84e8-48c3-a9c5-2f1b18d9c23f) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/711f867f-c6b6-4779-974f-74ddf095ec17) |
 
 ## What was observed on a clean machine
 

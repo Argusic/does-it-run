@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/yt-fts
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13.6 to 18.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 18.7 | 7 | 7 | [run](https://argusic.com/run/f450bb5f-de1d-4188-b83d-ceee233e3aff) |
-| 2 | pass with mocks | 72 | 2 | 13.6 | 1 | 0 | [run](https://argusic.com/run/425223f1-e420-4d89-b700-7a686e475dcc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 1 | 18.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/f450bb5f-de1d-4188-b83d-ceee233e3aff) |
+| 2 | pass with mocks | 72 | 2 | 13.6 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/425223f1-e420-4d89-b700-7a686e475dcc) |
 
 ## What was observed on a clean machine
 

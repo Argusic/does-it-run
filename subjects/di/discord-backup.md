@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/discord-backup
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 2 to 2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 1 | 2 | 0 | 0 | [run](https://argusic.com/run/38e525a9-58be-48c4-9b4b-c185decdc0fb) |
-| 2 | pass with mocks | 92 | 0.5 | 2 | 0 | 0 | [run](https://argusic.com/run/b81c2a2d-a1fa-4743-acdb-a0826c90820b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 1 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/38e525a9-58be-48c4-9b4b-c185decdc0fb) |
+| 2 | pass with mocks | 92 | 0.5 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b81c2a2d-a1fa-4743-acdb-a0826c90820b) |
 
 ## What was observed on a clean machine
 

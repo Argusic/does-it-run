@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/learn-regex
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.4 to 1.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 0 | 1.7 | 0 | 0 | [run](https://argusic.com/run/39fc2859-ef5d-4702-b22a-482a2dd26eb4) |
-| 2 | fail | 50 | 0 | 0.4 | 0 | 0 | [run](https://argusic.com/run/5d43b6bd-b015-4c3d-b845-50489b37ccb3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 0 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/39fc2859-ef5d-4702-b22a-482a2dd26eb4) |
+| 2 | fail | 50 | 0 | 0.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5d43b6bd-b015-4c3d-b845-50489b37ccb3) |
 
 ## What was observed on a clean machine
 

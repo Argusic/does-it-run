@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ibackupextractor
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.5 to 3.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 3.5 | 2 | 2 | [run](https://argusic.com/run/84927d60-f6a9-442a-aeb7-80869b98f71e) |
-| 2 | pass | 100 | 5 | 3.7 | 1 | 1 | [run](https://argusic.com/run/0e3a448e-7ea2-49f9-b9bb-0bd7341cc06c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 22 | 3.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/84927d60-f6a9-442a-aeb7-80869b98f71e) |
+| 2 | pass | 100 | 5 | 3.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0e3a448e-7ea2-49f9-b9bb-0bd7341cc06c) |
 
 ## What was observed on a clean machine
 

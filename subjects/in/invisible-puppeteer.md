@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/invisible-puppeteer
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 3 to 3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 3 | 0 | 0 | [run](https://argusic.com/run/0b4f2ff5-0b8d-4ca5-8f31-32d5de86137c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0b4f2ff5-0b8d-4ca5-8f31-32d5de86137c) |
 
 ## What was observed on a clean machine
 

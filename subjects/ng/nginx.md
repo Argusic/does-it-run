@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nginx
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.1 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 5.1 | 3 | 3 | [run](https://argusic.com/run/29fab5b7-4447-41fb-b116-67e596631221) |
-| 2 | pass | 100 | 5 | 5.8 | 1 | 1 | [run](https://argusic.com/run/3d14aac3-e80f-41a3-a3a6-b82731028cd6) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 4 | 5.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/29fab5b7-4447-41fb-b116-67e596631221) |
+| 2 | pass | 100 | 5 | 5.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3d14aac3-e80f-41a3-a3a6-b82731028cd6) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/gplay-scraper
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 4.5 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.17 | 4.5 | 1 | 1 | [run](https://argusic.com/run/b3982116-ba2b-481b-b421-4ac9e77a8e80) |
-| 2 | fail | 20 | n/a | 5.8 | 0 | 0 | [run](https://argusic.com/run/d21e3da1-7a33-4964-8994-15140bef096c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.17 | 4.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b3982116-ba2b-481b-b421-4ac9e77a8e80) |
+| 2 | fail | 20 | n/a | 5.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d21e3da1-7a33-4964-8994-15140bef096c) |
 
 ## What was observed on a clean machine
 

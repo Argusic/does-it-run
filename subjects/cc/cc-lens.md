@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cc-lens
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.1 to 7.2 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.1 | 7.2 | 1 | 1 | [run](https://argusic.com/run/6c7f37ab-7a8a-4a08-85a2-89af8b9b9dfa) |
-| 2 | pass | 100 | 2 | 5.1 | 2 | 2 | [run](https://argusic.com/run/f580ec7b-06ff-4a0f-8fa3-0ec8c78fe88c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2.1 | 7.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6c7f37ab-7a8a-4a08-85a2-89af8b9b9dfa) |
+| 2 | pass | 100 | 2 | 5.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f580ec7b-06ff-4a0f-8fa3-0ec8c78fe88c) |
 
 ## What was observed on a clean machine
 

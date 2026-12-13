@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pulsar-native
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 62.3 to 62.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 62.3 | 0 | 0 | [run](https://argusic.com/run/e06577ff-1438-4976-ac0d-c3ece643bd94) |
-| 2 | fail | 48.33 | 62 | 62.5 | 12 | 11 | [run](https://argusic.com/run/d0ff744c-7d21-4af8-8998-23a2000e53cd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 62.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e06577ff-1438-4976-ac0d-c3ece643bd94) |
+| 2 | fail | 48.33 | 62 | 62.5 | 12 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/d0ff744c-7d21-4af8-8998-23a2000e53cd) |
 
 ## What was observed on a clean machine
 

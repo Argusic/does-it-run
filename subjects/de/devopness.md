@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/devopness
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.1 to 4.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 4.3 | 3 | 3 | [run](https://argusic.com/run/b716b6ce-e7c6-44e7-8213-b40002ee0d42) |
-| 2 | pass | 100 | 0.25 | 2.1 | 0 | 0 | [run](https://argusic.com/run/e6a2812d-4f22-42a1-9e8d-8ccd497f1123) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 11 | 4.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b716b6ce-e7c6-44e7-8213-b40002ee0d42) |
+| 2 | pass | 100 | 0.25 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e6a2812d-4f22-42a1-9e8d-8ccd497f1123) |
 
 ## What was observed on a clean machine
 

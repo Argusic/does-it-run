@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/omnilogue
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 33.6 to 40 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 80 | 10 | 40 | 5 | 2 | [run](https://argusic.com/run/d51fb653-64b2-4ae1-96fb-96f234ee7144) |
-| 2 | pass with mocks | 92 | 3.5 | 33.6 | 4 | 4 | [run](https://argusic.com/run/6bd842f6-0be8-4d52-8524-eee89a02c938) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 80 | 10 | 40 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d51fb653-64b2-4ae1-96fb-96f234ee7144) |
+| 2 | pass with mocks | 92 | 3.5 | 33.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6bd842f6-0be8-4d52-8524-eee89a02c938) |
 
 ## What was observed on a clean machine
 

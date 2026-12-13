@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/thunderdome-planning-poker
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 9.5 to 23.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 23.4 | 4 | 4 | [run](https://argusic.com/run/d2a8b86b-2099-4c43-be2e-56198406f871) |
-| 2 | pass with mocks | 92 | 10 | 9.5 | 3 | 3 | [run](https://argusic.com/run/c5ec12d7-febb-4077-9699-58ccae46ec86) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 7 | 23.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d2a8b86b-2099-4c43-be2e-56198406f871) |
+| 2 | pass with mocks | 92 | 10 | 9.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c5ec12d7-febb-4077-9699-58ccae46ec86) |
 
 ## What was observed on a clean machine
 

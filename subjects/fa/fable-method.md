@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/fable-method
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.5 to 3.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.1 | 3.1 | 0 | 0 | [run](https://argusic.com/run/6f31c5dc-bf20-494d-a66a-65b2b00de4ea) |
-| 2 | pass | 100 | 1 | 1.5 | 0 | 0 | [run](https://argusic.com/run/260436ab-7bb5-4d4b-8064-f5f173739166) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.1 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6f31c5dc-bf20-494d-a66a-65b2b00de4ea) |
+| 2 | pass | 100 | 1 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/260436ab-7bb5-4d4b-8064-f5f173739166) |
 
 ## What was observed on a clean machine
 

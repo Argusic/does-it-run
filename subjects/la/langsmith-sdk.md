@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/langsmith-sdk
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 44.9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 40 | 44.9 | 5 | 5 | [run](https://argusic.com/run/486fbb50-1cd6-45fe-a484-1e710835203f) |
-| 2 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/f23947d5-186c-4697-a937-d4bace902eaf) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 40 | 44.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/486fbb50-1cd6-45fe-a484-1e710835203f) |
+| 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f23947d5-186c-4697-a937-d4bace902eaf) |
 
 ## What was observed on a clean machine
 

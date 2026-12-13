@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/taxhacker
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 12.1 to 16.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 2 | pass | 100 | 14 | 16.6 | 3 | 3 | [run](https://argusic.com/run/8700164d-91c5-4e35-ba0c-7f6d0791bd2b) |
-| 2 | pass with mocks | 92 | 11 | 12.4 | 5 | 5 | [run](https://argusic.com/run/73827575-3888-4fc3-b20e-08dadf519316) |
-| 3 | pass | 100 | 13.2 | 12.1 | 3 | 3 | [run](https://argusic.com/run/1249cca1-1483-485b-8119-2b1f064154e1) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | pass | 100 | 14 | 16.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8700164d-91c5-4e35-ba0c-7f6d0791bd2b) |
+| 2 | pass with mocks | 92 | 11 | 12.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/73827575-3888-4fc3-b20e-08dadf519316) |
+| 3 | pass | 100 | 13.2 | 12.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1249cca1-1483-485b-8119-2b1f064154e1) |
 
 ## What was observed on a clean machine
 

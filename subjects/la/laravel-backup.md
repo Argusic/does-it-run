@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/laravel-backup
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.8 to 40.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 13.8 | 2 | 2 | [run](https://argusic.com/run/a799fd99-0ebb-4a57-b578-c5971c9a7425) |
-| 2 | pass | 100 | 38 | 40.7 | 3 | 3 | [run](https://argusic.com/run/03e25cef-2a9c-4c69-b58e-846d240c4a95) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 12 | 13.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a799fd99-0ebb-4a57-b578-c5971c9a7425) |
+| 2 | pass | 100 | 38 | 40.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/03e25cef-2a9c-4c69-b58e-846d240c4a95) |
 
 ## What was observed on a clean machine
 

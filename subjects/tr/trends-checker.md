@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/trends-checker
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.8 to 5.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 5.3 | 1 | 1 | [run](https://argusic.com/run/0207d5b5-0087-478b-bb93-b18d33192701) |
-| 2 | pass | 100 | 3 | 3.8 | 1 | 1 | [run](https://argusic.com/run/f22904ef-1752-477b-b3b2-80d5404ebfe5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0207d5b5-0087-478b-bb93-b18d33192701) |
+| 2 | pass | 100 | 3 | 3.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f22904ef-1752-477b-b3b2-80d5404ebfe5) |
 
 ## What was observed on a clean machine
 

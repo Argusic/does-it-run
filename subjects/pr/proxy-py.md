@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/proxy-py
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.1 to 11.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 9.1 | 1 | 1 | [run](https://argusic.com/run/3b47ab95-c18a-40f5-84fc-69c403248156) |
-| 2 | pass | 100 | 1 | 11.9 | 1 | 1 | [run](https://argusic.com/run/1b9bf63a-0dad-440a-8eed-fe932f02a5fa) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0.5 | 9.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3b47ab95-c18a-40f5-84fc-69c403248156) |
+| 2 | pass | 100 | 1 | 11.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1b9bf63a-0dad-440a-8eed-fe932f02a5fa) |
 
 ## What was observed on a clean machine
 

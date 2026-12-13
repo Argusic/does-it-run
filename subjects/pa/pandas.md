@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pandas
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 15.1 to 27.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 15.1 | 6 | 6 | [run](https://argusic.com/run/e98edd8e-df57-42f0-bb5d-c0781e0af861) |
-| 2 | pass | 100 | 32 | 27.1 | 2 | 2 | [run](https://argusic.com/run/dc3b7c1a-e035-4175-ba3f-19a4bd074e7c) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 14 | 15.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e98edd8e-df57-42f0-bb5d-c0781e0af861) |
+| 2 | pass | 100 | 32 | 27.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dc3b7c1a-e035-4175-ba3f-19a4bd074e7c) |
 
 ## What was observed on a clean machine
 

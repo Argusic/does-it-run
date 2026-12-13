@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cloudroom
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 27.9 to 28.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7 | 28.9 | 2 | 2 | [run](https://argusic.com/run/2fbcd85a-38e9-4054-9f0d-27225d88a525) |
-| 2 | pass | 100 | 9 | 27.9 | 2 | 2 | [run](https://argusic.com/run/c8c385f7-487e-47fd-ab44-9daad3615e71) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 7 | 28.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2fbcd85a-38e9-4054-9f0d-27225d88a525) |
+| 2 | pass | 100 | 9 | 27.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c8c385f7-487e-47fd-ab44-9daad3615e71) |
 
 ## What was observed on a clean machine
 

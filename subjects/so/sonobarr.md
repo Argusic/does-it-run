@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/sonobarr
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 3.6 to 3.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 3.6 | 0 | 0 | [run](https://argusic.com/run/d6be0152-dd8e-4d13-8907-4a9508193035) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d6be0152-dd8e-4d13-8907-4a9508193035) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/pg-aiguide
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 2.5 to 6.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 3 | 6.3 | 2 | 1 | [run](https://argusic.com/run/9dfa9272-50f8-4fa3-ad32-b61e2029c33a) |
-| 2 | pass with mocks | 92 | 1 | 2.5 | 0 | 0 | [run](https://argusic.com/run/613514a3-4021-4797-a8c7-7f215578cea5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 3 | 6.3 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9dfa9272-50f8-4fa3-ad32-b61e2029c33a) |
+| 2 | pass with mocks | 92 | 1 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/613514a3-4021-4797-a8c7-7f215578cea5) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/patchright-nodejs
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.9 to 9.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 15 | 2.9 | 2 | 1 | [run](https://argusic.com/run/fe94da2f-6f79-4963-9319-0dab0319f6e9) |
-| 2 | pass | 100 | 1.5 | 9.1 | 3 | 3 | [run](https://argusic.com/run/6b1971cb-6ac6-4338-9227-4b9b989ca214) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 90 | 15 | 2.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fe94da2f-6f79-4963-9319-0dab0319f6e9) |
+| 2 | pass | 100 | 1.5 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6b1971cb-6ac6-4338-9227-4b9b989ca214) |
 
 ## What was observed on a clean machine
 

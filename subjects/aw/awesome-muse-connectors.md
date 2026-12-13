@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/awesome-muse-connectors
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 0.6 to 6.6 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 6.6 | 1 | 1 | [run](https://argusic.com/run/16ae7163-a8ae-4db5-87ff-035ba6034894) |
-| 2 | fail | 0 | 0 | 0.6 | 1 | 0 | [run](https://argusic.com/run/b7641f1d-539c-43f0-9477-846917d5e328) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 0.5 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/16ae7163-a8ae-4db5-87ff-035ba6034894) |
+| 2 | fail | 0 | 0 | 0.6 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b7641f1d-539c-43f0-9477-846917d5e328) |
 
 ## What was observed on a clean machine
 

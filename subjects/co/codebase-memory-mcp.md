@@ -14,15 +14,15 @@ Evidence and recordings: https://argusic.com/subject/codebase-memory-mcp
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 14.9 to 87 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | timeout | none | n/a | 42 | 0 | 0 | [run](https://argusic.com/run/ae952dec-94ae-4e5f-951c-dfe191c40e87) |
-| 2 | pass | 100 | 11.67 | 14.9 | 2 | 2 | [run](https://argusic.com/run/bc9c3196-fa1b-4735-9dfb-5c26477585ac) |
-| 3 | timeout | none | n/a | 87 | 0 | 0 | [run](https://argusic.com/run/5de55c6a-4d75-4e5e-8881-3f14e4cf048b) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | timeout | none | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ae952dec-94ae-4e5f-951c-dfe191c40e87) |
+| 2 | pass | 100 | 11.67 | 14.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bc9c3196-fa1b-4735-9dfb-5c26477585ac) |
+| 3 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5de55c6a-4d75-4e5e-8881-3f14e4cf048b) |
 
 ## What was observed on a clean machine
 

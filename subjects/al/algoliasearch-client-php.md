@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/algoliasearch-client-php
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.3 to 8.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 8.8 | 4 | 4 | [run](https://argusic.com/run/1874fd62-a843-4a0b-b93c-17cf18ca98d7) |
-| 2 | pass with mocks | 92 | 5.2 | 6.3 | 3 | 3 | [run](https://argusic.com/run/9b23fcee-846d-4f24-a1e4-a5c2ae431cb3) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 35 | 8.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1874fd62-a843-4a0b-b93c-17cf18ca98d7) |
+| 2 | pass with mocks | 92 | 5.2 | 6.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9b23fcee-846d-4f24-a1e4-a5c2ae431cb3) |
 
 ## What was observed on a clean machine
 

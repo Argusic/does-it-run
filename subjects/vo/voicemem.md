@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/voicemem
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13.7 to 15.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 18 | 15.3 | 6 | 6 | [run](https://argusic.com/run/8854f5ba-4b64-457d-90f2-195ad8816ebf) |
-| 2 | pass with mocks | 92 | 13 | 13.7 | 3 | 3 | [run](https://argusic.com/run/af9922c7-a0fd-4327-8e72-725f7585dfa5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 18 | 15.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/8854f5ba-4b64-457d-90f2-195ad8816ebf) |
+| 2 | pass with mocks | 92 | 13 | 13.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/af9922c7-a0fd-4327-8e72-725f7585dfa5) |
 
 ## What was observed on a clean machine
 

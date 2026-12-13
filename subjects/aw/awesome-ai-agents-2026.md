@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/awesome-ai-agents-2026
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.2 to 2.3 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 2.3 | 0 | 0 | [run](https://argusic.com/run/c1aa787a-4f8f-463c-a70c-baaa0b0882e9) |
-| 2 | pass | 100 | 0 | 2.2 | 2 | 2 | [run](https://argusic.com/run/2d47f728-cb36-459b-b0ad-8e0cbd916357) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 0 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c1aa787a-4f8f-463c-a70c-baaa0b0882e9) |
+| 2 | pass | 100 | 0 | 2.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2d47f728-cb36-459b-b0ad-8e0cbd916357) |
 
 ## What was observed on a clean machine
 

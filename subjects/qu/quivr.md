@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/quivr
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 16.6 to 17.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14 | 16.6 | 4 | 4 | [run](https://argusic.com/run/7d55a71b-71db-4384-816e-66e9b783f0c2) |
-| 2 | pass | 100 | 10.6 | 17.4 | 7 | 7 | [run](https://argusic.com/run/639c7852-a517-4ef9-8128-ca19f63944fc) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass with mocks | 92 | 14 | 16.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7d55a71b-71db-4384-816e-66e9b783f0c2) |
+| 2 | pass | 100 | 10.6 | 17.4 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/639c7852-a517-4ef9-8128-ca19f63944fc) |
 
 ## What was observed on a clean machine
 

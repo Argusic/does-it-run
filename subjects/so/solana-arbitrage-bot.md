@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/solana-arbitrage-bot
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 23.5 to 29 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 20 | n/a | 23.5 | 0 | 0 | [run](https://argusic.com/run/b8e039a3-3fbe-48e2-9bbf-e6c282ed4318) |
-| 2 | pass with mocks | 72 | 30 | 29 | 3 | 0 | [run](https://argusic.com/run/a4574df9-1a90-4078-b692-82fcb85df0ec) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 20 | n/a | 23.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b8e039a3-3fbe-48e2-9bbf-e6c282ed4318) |
+| 2 | pass with mocks | 72 | 30 | 29 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a4574df9-1a90-4078-b692-82fcb85df0ec) |
 
 ## What was observed on a clean machine
 

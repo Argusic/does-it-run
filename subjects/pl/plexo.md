@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/plexo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.3 to 76.7 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96.67 | 4 | 76.7 | 6 | 5 | [run](https://argusic.com/run/27d78f7e-afad-4509-8372-02086b13b8c2) |
-| 2 | pass | 100 | 8 | 8.3 | 3 | 3 | [run](https://argusic.com/run/caaec80e-839a-4742-a051-5c4f69aa0cc2) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96.67 | 4 | 76.7 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/27d78f7e-afad-4509-8372-02086b13b8c2) |
+| 2 | pass | 100 | 8 | 8.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/caaec80e-839a-4742-a051-5c4f69aa0cc2) |
 
 ## What was observed on a clean machine
 

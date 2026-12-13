@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/cherry
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.5 to 23 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 23 | 7 | 7 | [run](https://argusic.com/run/b4a4194e-ed76-400e-b7f8-8fb9ffefe3c9) |
-| 2 | pass | 100 | 16 | 16.5 | 5 | 5 | [run](https://argusic.com/run/25ca13d2-628a-4806-8c17-3d595b4d7e41) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 15 | 23 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/b4a4194e-ed76-400e-b7f8-8fb9ffefe3c9) |
+| 2 | pass | 100 | 16 | 16.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/25ca13d2-628a-4806-8c17-3d595b4d7e41) |
 
 ## What was observed on a clean machine
 

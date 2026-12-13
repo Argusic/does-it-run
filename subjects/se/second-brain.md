@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/second-brain
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 35.2 to 51 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 51 | 51 | 5 | 4 | [run](https://argusic.com/run/277fcb5a-ef2b-4667-8a1b-ebf01ef3204f) |
-| 2 | pass with mocks | 92 | 0.5 | 35.2 | 3 | 3 | [run](https://argusic.com/run/a1266679-7f2f-431f-8b40-5e57a6ed3bbd) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 96 | 51 | 51 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/277fcb5a-ef2b-4667-8a1b-ebf01ef3204f) |
+| 2 | pass with mocks | 92 | 0.5 | 35.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a1266679-7f2f-431f-8b40-5e57a6ed3bbd) |
 
 ## What was observed on a clean machine
 

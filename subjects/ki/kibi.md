@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kibi
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 1.7 to 2.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 2.8 | 0 | 0 | [run](https://argusic.com/run/828be016-601f-4a16-89b6-1ad3ebe0913b) |
-| 2 | pass | 100 | 2.5 | 1.7 | 0 | 0 | [run](https://argusic.com/run/01c05960-cdfa-45c7-aec5-2d79cf385ed8) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/828be016-601f-4a16-89b6-1ad3ebe0913b) |
+| 2 | pass | 100 | 2.5 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01c05960-cdfa-45c7-aec5-2d79cf385ed8) |
 
 ## What was observed on a clean machine
 

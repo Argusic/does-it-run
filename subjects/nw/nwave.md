@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/nwave
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 6.8 to 14.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 80 | 6 | 14.4 | 1 | 1 | [run](https://argusic.com/run/c45bae2c-22f0-4243-b359-beda1a2f3d63) |
-| 2 | fail | 80 | 8 | 6.8 | 2 | 2 | [run](https://argusic.com/run/839b408f-cf9d-4b50-9ddd-99a61d189d00) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 80 | 6 | 14.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c45bae2c-22f0-4243-b359-beda1a2f3d63) |
+| 2 | fail | 80 | 8 | 6.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/839b408f-cf9d-4b50-9ddd-99a61d189d00) |
 
 ## What was observed on a clean machine
 

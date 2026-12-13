@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/churn-php
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.9 to 41.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 41 | 41.4 | 7 | 7 | [run](https://argusic.com/run/e93c7ff2-3d51-4e18-ab50-af7cbb962a11) |
-| 2 | pass | 100 | 18 | 2.9 | 2 | 2 | [run](https://argusic.com/run/fc54c836-7c23-4d65-bcfe-3bdd08ab1552) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 41 | 41.4 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/e93c7ff2-3d51-4e18-ab50-af7cbb962a11) |
+| 2 | pass | 100 | 18 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fc54c836-7c23-4d65-bcfe-3bdd08ab1552) |
 
 ## What was observed on a clean machine
 

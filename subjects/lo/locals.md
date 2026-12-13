@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/locals
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 19.6 to 20.5 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | fail | 50 | 16 | 20.5 | 6 | 6 | [run](https://argusic.com/run/bda37f79-a757-4c82-90dd-afe6d7566b0c) |
-| 2 | pass | 80 | 0.5 | 19.6 | 2 | 0 | [run](https://argusic.com/run/4425d9e2-fee8-4545-bc87-57e3874ecd12) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | fail | 50 | 16 | 20.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/bda37f79-a757-4c82-90dd-afe6d7566b0c) |
+| 2 | pass | 80 | 0.5 | 19.6 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4425d9e2-fee8-4545-bc87-57e3874ecd12) |
 
 ## What was observed on a clean machine
 

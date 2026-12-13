@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/kakoune
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 2.4 to 2.4 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.4 | 0 | 0 | [run](https://argusic.com/run/de68510e-ad02-42c8-99f9-54af3f385015) |
-| 2 | pass | 100 | 2 | 2.4 | 0 | 0 | [run](https://argusic.com/run/5fe47500-5a94-4a3c-9439-05795f6ada4d) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 2 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/de68510e-ad02-42c8-99f9-54af3f385015) |
+| 2 | pass | 100 | 2 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5fe47500-5a94-4a3c-9439-05795f6ada4d) |
 
 ## What was observed on a clean machine
 

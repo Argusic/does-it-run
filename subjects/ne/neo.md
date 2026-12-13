@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/neo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 5.5 to 5.8 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 5.8 | 2 | 2 | [run](https://argusic.com/run/e58fcbfc-0993-4c20-98a3-a31207407dea) |
-| 2 | pass | 100 | 3 | 5.5 | 1 | 1 | [run](https://argusic.com/run/2fb7c3e5-1afb-45f8-b749-62fcce1b60f5) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 5 | 5.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e58fcbfc-0993-4c20-98a3-a31207407dea) |
+| 2 | pass | 100 | 3 | 5.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2fb7c3e5-1afb-45f8-b749-62fcce1b60f5) |
 
 ## What was observed on a clean machine
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/univer-workspace
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 26.7 to 39.1 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 26.7 | 5 | 5 | [run](https://argusic.com/run/757d9716-db61-4915-9022-532e623d9903) |
-| 2 | pass | 100 | 11 | 39.1 | 2 | 2 | [run](https://argusic.com/run/f605ee1d-0bf5-4fdc-8b1d-e87dd503b052) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 27 | 26.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/757d9716-db61-4915-9022-532e623d9903) |
+| 2 | pass | 100 | 11 | 39.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f605ee1d-0bf5-4fdc-8b1d-e87dd503b052) |
 
 ## What was observed on a clean machine
 

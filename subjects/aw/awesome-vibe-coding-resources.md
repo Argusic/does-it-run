@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/awesome-vibe-coding-resourc
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 0.6 to 1.9 minutes
-- Methodology: version 1.4, https://argusic.com/methodology
+- Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
-| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Run page |
-|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.2 | 0.6 | 0 | 0 | [run](https://argusic.com/run/91e6c7e7-fe39-4464-b41a-cb93330bec13) |
-| 2 | pass | 100 | 0 | 1.9 | 1 | 1 | [run](https://argusic.com/run/67fafa3e-5da6-4977-ae03-37915c627270) |
+| Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pass | 100 | 1.2 | 0.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/91e6c7e7-fe39-4464-b41a-cb93330bec13) |
+| 2 | pass | 100 | 0 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/67fafa3e-5da6-4977-ae03-37915c627270) |
 
 ## What was observed on a clean machine
 
