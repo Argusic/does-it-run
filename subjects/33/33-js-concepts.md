@@ -1,6 +1,6 @@
 # 33-js-concepts
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/leonardomso/33-js-concepts, licensed MIT, written in JavaScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/33-js-concepts
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 7.8 to 8 minutes
+- Valid runs: 3; wall time 4.4 to 8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/33-js-concepts
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.05 | 7.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e48e2ac6-2954-4ee0-8727-737d86014160) |
 | 2 | pass with mocks | 92 | 0.15 | 8 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/17056578-84cd-4786-b5f8-54d5f57cd1c3) |
+| 3 | pass | 100 | 0.05 | 4.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c3825bbf-2fed-4bb6-af89-5979dd11856e) |
 
 ## What was observed on a clean machine
 
@@ -44,5 +45,14 @@ Attempt 2:
 - 0.05 min: `CustomEvent not available in Node 18 outside jsdom`
 - 0.05 min: `URL.createObjectURL/revokeObjectURL not available outside browsers`
 - 0.1 min: `Symbol-as-WeakMap-key not supported in Node 18`
+
+Attempt 3:
+
+- 0.5 min: `vitest 4.x requires Node 20+ (Node 18 available)`
+- 0.3 min: `ES2023+ methods missing in Node 18 (toSorted, toReversed, toSpliced, Object.groupBy)`
+- 0.1 min: `CustomEvent not available in Node 18`
+- 0.1 min: `URL.createObjectURL not implemented in jsdom 25`
+- 0.1 min: `File not available globally in Node 18`
+- 0.2 min: `Symbols as WeakMap keys not supported in Node 18`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

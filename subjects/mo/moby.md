@@ -1,6 +1,6 @@
 # moby
 
-**Verdict: runs.** Argusic Score 80.4 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 80.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/moby/moby, licensed Apache-2.0, written in Go.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/moby
 - Test commit: `c7b76b939576290b5daa5b3671fff06fcaeb6d2e`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 65.8 to 76.4 minutes
+- Test depth: real run, run with mocked services, no run possible
+- Valid runs: 3; wall time 31.8 to 76.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/moby
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 80 | 75 | 76.4 | 8 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/120021f2-c069-467b-b541-33c96c79dfd3) |
 | 2 | pass with mocks | 80.89 | 20 | 65.8 | 9 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0ead9e29-cbed-4be0-b80a-c086f9904b30) |
+| 3 | fail | 80 | 33 | 31.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f86bb9b2-9f69-4619-8cd5-f8ed7aea3ed0) |
 
 ## What was observed on a clean machine
 
@@ -47,5 +48,11 @@ Attempt 2:
 - 2 min: `Mount and chown blocked (no CAP_SYS_ADMIN); safepath bind-mount and vfs chown tests fail`
 - 1 min: `Cannot create dockremap user without root; userns-remap test fails on RemappedRoot default`
 - 2 min: `Unprivileged user namespaces disabled (apparmor_restrict_unprivileged_userns=1), no root; rootlesskit and rootless dockerd cannot start, so no live Docker API socket`
+
+Attempt 3:
+
+- 2 min: `Go compiler not found in environment`
+- 1 min: `Packages with journald build tag fail due to missing libsystemd-dev (cannot install without root)`
+- 1 min: `daemon/config tests fail because docker-proxy not in PATH`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

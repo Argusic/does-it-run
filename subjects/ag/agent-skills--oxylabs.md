@@ -4,7 +4,7 @@
 
 Project: https://github.com/oxylabs/agent-skills, licensed MIT, written in JavaScript.
 
-Evidence and recordings: https://argusic.com/subject/agent-skills
+Evidence and recordings: https://argusic.com/run/ae5b1e9c-34b7-4fff-8c50-e757fdddf988
 
 ## Pinned environment
 

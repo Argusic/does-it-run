@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/photocraft
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 74 to 87 minutes
+- Valid runs: 3; wall time 36.8 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/photocraft
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cd82075d-6cb6-4498-a6e7-ea2e61d4a2f0) |
 | 2 | fail | 20 | n/a | 74 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/55094477-a410-4270-8e6c-d4e079a985dc) |
+| 3 | fail | 20 | n/a | 36.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/786ca072-a0bb-4bb9-8527-a878307933cb) |
 
 ## What was observed on a clean machine
 

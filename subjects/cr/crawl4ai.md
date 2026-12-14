@@ -1,6 +1,6 @@
 # crawl4ai
 
-**Verdict: runs.** Argusic Score 91.4 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 95.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/unclecode/crawl4ai, licensed Apache-2.0, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/crawl4ai
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, no run possible
-- Valid runs: 2; wall time 14.2 to 87 minutes
+- Valid runs: 3; wall time 4.5 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/crawl4ai
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 91.43 | 25 | 14.2 | 14 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/2677f1e7-2578-439c-a405-42bbf0afa12c) |
 | 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6d99f0e8-bafe-43f2-b700-d7daa1213e38) |
+| 3 | pass | 100 | 4 | 4.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/090dc644-397d-44ae-834c-fc2fa143c1f7) |
 
 ## What was observed on a clean machine
 

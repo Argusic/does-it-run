@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/fragment-stars-api
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 1.3 to 1.3 minutes
+- Valid runs: 2; wall time 1.1 to 1.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/fragment-stars-api
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7925365f-ee15-44f8-b19c-857456796221) |
+| 2 | pass | 100 | 0.17 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/eff99311-a13c-4ea5-8851-9cb3d2403fee) |
 
 ## What was observed on a clean machine
 

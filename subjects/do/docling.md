@@ -1,6 +1,6 @@
 # docling
 
-**Verdict: runs.** Argusic Score 96.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.8 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/docling-project/docling, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/docling
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 22.3 to 74.2 minutes
+- Valid runs: 3; wall time 22.3 to 74.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/docling
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3.2 | 74.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/91a99480-508e-41c7-a274-6382116fae35) |
 | 2 | pass | 93.33 | 15 | 22.3 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/96700cd6-e508-4e9f-b79f-f8621cd2b6a7) |
+| 3 | pass | 100 | 5 | 38.9 | 11 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/41e4a3c9-e69d-42fe-afde-f5aa2b9383d9) |
 
 ## What was observed on a clean machine
 
@@ -37,5 +38,18 @@ Attempt 2:
 - 12 min: `make setup failed: webrtcvad==2.0.10 (via resemblyzer, docling-slim[format-video]) could not build: fatal error Python.h and then x86_64-linux-gnu/python3.12/pyconfig.h missing (container has no python3-dev headers, no root for apt)`
 - 1 min: `pip install uv rejected by PEP 668 externally-managed-environment`
 - 25 min: `2 core-lane tests fail deterministically on CPU: test_extraction_with_pydantic_instance_template and test_extraction_with_pydantic_class_template assert extracted total 3667.35 == 3949.75; root cause is polyfactory serializing the pydantic`
+
+Attempt 3:
+
+- 2 min: `Missing Python.h for webrtcvad when including --all-extras`
+- 1 min: `ModuleNotFoundError: No module named 'pypdfium2' during test import`
+- 1 min: `ModuleNotFoundError: No module named 'docling_parse' during test import`
+- 2 min: `AutoImageProcessor requires Torchvision (test_page_range)`
+- 1 min: `No module named 'cv2' (opencv) during PDF conversion test`
+- 1 min: `No module named 'marko' for markdown format test`
+- 1 min: `No module named 'arelle-release' for XBRL test`
+- 1 min: `No module named 'easyocr' in CLI tools test`
+- 1 min: `No module named 'polyfactory' in extraction tests`
+- `4 extraction tests fail due to NuExtract model precision variance (3667.35 vs 3949.75)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

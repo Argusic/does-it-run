@@ -1,6 +1,6 @@
 # DeepTutor
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 94.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/HKUDS/DeepTutor, licensed Apache-2.0, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/deeptutor
 - Test commit: `a053fecf6eeca51ded680de8b8fc41ef63857b11`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 2; wall time 55.9 to 80.8 minutes
+- Test depth: run with mocked services, real run
+- Valid runs: 3; wall time 2.5 to 80.8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/deeptutor
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 4.5 | 55.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/542e86ae-c955-492c-8102-83c7ddf0b9f3) |
 | 2 | pass with mocks | 92 | 1.5 | 80.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d109c49c-e7f5-4b79-9679-43401fb87fae) |
+| 3 | pass | 100 | 3 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/61c8c582-008f-4b70-9738-37867c0cb6f0) |
 
 ## What was observed on a clean machine
 

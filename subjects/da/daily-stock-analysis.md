@@ -1,6 +1,6 @@
 # daily_stock_analysis
 
-**Verdict: runs.** Argusic Score 86 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 90.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/ZhuLinsen/daily_stock_analysis, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/daily-stock-analysis
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 39 to 46.4 minutes
+- Valid runs: 3; wall time 21.7 to 46.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/daily-stock-analysis
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 72 | 3.5 | 39 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7baf3a9a-5128-46c4-a869-99120704b301) |
 | 2 | pass | 100 | 37 | 46.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/569619bb-51a8-4bc3-8785-db1aee2b57a7) |
+| 3 | pass | 100 | 5 | 21.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6eec845f-9c8b-4b36-92fc-795f116845bb) |
 
 ## What was observed on a clean machine
 
@@ -33,5 +34,9 @@ Attempt 1:
 Attempt 2:
 
 - 37 min: `akshare 1.20.x renamed stock_individual_fund_flow and stock_sector_fund_flow_rank; adapter and tests hardcoded old names`
+
+Attempt 3:
+
+- 18 min: `akshare v1.20.78 renamed stock_individual_fund_flow to stock_fund_flow_individual_hist_em and stock_sector_fund_flow_rank to stock_fund_flow_sector_rank_em; parameter stock changed to symbol`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

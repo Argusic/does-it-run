@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/cutcli-cookbook
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 1; wall time 1.7 to 1.7 minutes
+- Valid runs: 2; wall time 1 to 1.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -21,6 +21,7 @@ Evidence and recordings: https://argusic.com/subject/cutcli-cookbook
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.5 | 1.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f5ce0f44-948d-4e43-affc-0c1d91221959) |
+| 2 | pass | 100 | 0.1 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8e3cca8c-b3d7-4b6a-b3bd-d03e6137fa94) |
 
 ## What was observed on a clean machine
 

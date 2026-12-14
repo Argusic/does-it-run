@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/openspec
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 3.2 to 86.6 minutes
+- Valid runs: 3; wall time 3.2 to 86.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/openspec
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 10 | 86.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9bbd1bf2-a5cd-4a17-b767-aa0e91c6c7c4) |
 | 2 | pass | 100 | 5 | 3.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e9697bc3-831a-4fef-a5c8-6de7718c33e3) |
+| 3 | pass | 100 | 5 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/92bcd803-72c7-4093-97ac-99d9b5e45baa) |
 
 ## What was observed on a clean machine
 

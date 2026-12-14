@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/codegraph
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 11 to 45.1 minutes
+- Valid runs: 3; wall time 5.9 to 45.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/codegraph
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 45.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/46bc775c-e39c-4d33-a4b1-66d4ef693e9b) |
 | 2 | pass | 100 | 10.5 | 11 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a578e656-9328-4cec-969b-82a407f5c1fc) |
+| 3 | pass | 100 | 4.3 | 5.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ea0341d8-aed2-4478-a20d-8ce707efd693) |
 
 ## What was observed on a clean machine
 
@@ -33,5 +34,9 @@ Attempt 2:
 
 - 4 min: `System Node.js v18.19.1 too old (requires >=20); install script bundled binary works anyway but source build needs >=22.5`
 - `bundle-launcher.test.ts fails because zip utility is not installed (tests call 'zip' to validate release archives)`
+
+Attempt 3:
+
+- 0.1 min: `bundle-launcher.test.ts: ships both launchers in Windows x64/arm64 archive , zip: command not found`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

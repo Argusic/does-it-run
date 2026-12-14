@@ -1,6 +1,6 @@
 # rea
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 68 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/morluto/rea, licensed MIT, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/rea
 - Test commit: `2160d4fae581243990e539a9c401d1b8824e1763`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 2; wall time 7.4 to 8.1 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 3; wall time 1.6 to 8.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/rea
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 3 | 8.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d37f8d5d-85f7-429c-81a3-3d3ef28785c5) |
 | 2 | pass with mocks | 92 | 30 | 7.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/64c0a843-f7f1-419b-b85e-be7dd26ce8c7) |
+| 3 | fail | 20 | n/a | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f9d00602-9f49-441a-b354-ab36daa61643) |
 
 ## What was observed on a clean machine
 
