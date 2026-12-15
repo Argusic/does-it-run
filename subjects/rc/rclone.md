@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/rclone
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 10.6 to 19.1 minutes
+- Valid runs: 3; wall time 8.2 to 19.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/rclone
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 15 | 19.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/5a76970b-a781-40a2-8614-d2783b799209) |
 | 2 | pass | 100 | 8 | 10.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/896f6bf6-deaf-4e0c-aff9-30807fa287e5) |
+| 3 | pass | 100 | 3 | 8.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ce4f6975-1bbd-45c6-a9e8-66ee42b6c075) |
 
 ## What was observed on a clean machine
 
@@ -40,5 +41,9 @@ Attempt 2:
 - `Docker daemon not available`
 - `rsync not available`
 - `NFS test symlink support missing in container fs`
+
+Attempt 3:
+
+- `fs/logger test fails because rsync is not installed on the system - testdata/script/TestCheckVsSync.txtar uses system rsync which is not available`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

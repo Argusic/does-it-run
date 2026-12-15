@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/ruff
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 41 to 46.2 minutes
+- Valid runs: 3; wall time 26.7 to 46.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/ruff
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 31 | 46.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7c04e6cc-b5ad-49fa-b8a7-d7f2e6eadcc9) |
 | 2 | pass | 100 | 5.4 | 41 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/455ec14e-d5a1-45ad-aa2d-95679849cf15) |
+| 3 | pass | 100 | 27 | 26.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d65c61da-cf40-49a8-a6b8-81a6b90461cf) |
 
 ## What was observed on a clean machine
 

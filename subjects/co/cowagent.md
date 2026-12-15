@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/cowagent
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 5.3 to 17.4 minutes
+- Valid runs: 3; wall time 4.1 to 17.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/cowagent
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/83ac5dec-c23b-4793-9cf3-4fd590b75fd6) |
 | 2 | pass | 100 | 3 | 17.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/54fe2a29-b76c-4320-8cba-05f717080a87) |
+| 3 | pass | 100 | 12 | 4.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/48d3f577-0b6d-4057-bf93-a4a947136282) |
 
 ## What was observed on a clean machine
 

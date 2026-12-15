@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/react-router
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 8.8 to 84.7 minutes
+- Valid runs: 3; wall time 8.7 to 84.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/react-router
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 44 | 84.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0c9cbc8e-b613-4fe2-9f32-cc8ee3ff3745) |
 | 2 | pass | 100 | 15 | 8.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/eb005541-8658-4fab-8397-d0288bb5a60a) |
+| 3 | pass | 100 | 1 | 8.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/04e73faa-ce6e-4f98-be09-0d2aeaccfc14) |
 
 ## What was observed on a clean machine
 
@@ -34,5 +35,11 @@ Attempt 2:
 
 - 2 min: `Node.js v18.19.1 is below the required >=22.22.0`
 - 1 min: `rolldown native binding missing (optional dependency not pulled)`
+
+Attempt 3:
+
+- 1 min: `Node v18.19.1 was present but package.json requires Node >=22.22.0, and pnpm was not installed while packageManager pins pnpm@11.7.0.`
+- `The first toolchain setup command exited 2 because /bin/sh does not support set -o pipefail.`
+- `The first timed install attempt exited 127 because /usr/bin/time is absent.`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

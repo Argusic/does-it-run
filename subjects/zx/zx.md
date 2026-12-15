@@ -1,6 +1,6 @@
 # zx
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 73.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/google/zx, licensed Apache-2.0, written in JavaScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/zx
 - Test commit: `65fc542d88baac578967e22bea28cb610976578c`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 24.3 to 67.1 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 9.9 to 67.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/zx
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 24.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/287a6111-a9ea-46c5-a7f4-77a0086f5800) |
 | 2 | pass | 100 | 66 | 67.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/a1915804-dd8a-473d-af3a-9eabd56283b4) |
+| 3 | fail | 20 | n/a | 9.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3289ac3d-7e0c-4c5d-b841-d406ff119032) |
 
 ## What was observed on a clean machine
 

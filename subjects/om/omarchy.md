@@ -1,6 +1,6 @@
 # omarchy
 
-**Verdict: runs.** Argusic Score 88 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/omacom/omarchy, licensed MIT, written in Shell.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/omarchy
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 64.4 to 73.8 minutes
+- Valid runs: 3; wall time 44.6 to 73.8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/omarchy
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 89.33 | 0 | 73.8 | 15 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/6fa724c2-dba9-4618-aebe-51c0b4184ecd) |
 | 2 | pass | 86.67 | 62 | 64.4 | 6 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/abefe539-fc3b-4607-bb16-72df1e719628) |
+| 3 | pass | 100 | 45 | 44.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/13f8a322-a85a-4b5e-b4ab-380c67861303) |
 
 ## What was observed on a clean machine
 
@@ -51,5 +52,10 @@ Attempt 2:
 - 5 min: `ascii-test.sh fails: 'Hi' renders at 30 columns but test expects 18 (font metric difference in container)`
 - 5 min: `2 shell tests hang (clipboard-test.sh, hermes-desktop-install-test.sh) , exceed 30s timeout`
 - `Quickshell binary not available; all compositor-dependent shell tests skip. Cannot launch the desktop shell.`
+
+Attempt 3:
+
+- 15 min: `mawk RT support missing in theme-set-templates awk renderer , template output lost all newlines, causing grep -qx to fail matching template lines`
+- 2 min: `python command not found in test/cli (only python3 available)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/crewai
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible, real run
-- Valid runs: 2; wall time 19.1 to 59 minutes
+- Valid runs: 3; wall time 19.1 to 87.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/crewai
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 19.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8c797de3-dc77-47c5-bc09-e6e2b2dbdd07) |
 | 2 | pass | 100 | 15 | 59 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/37d80ecd-1722-4cad-9287-2ae7e6b430ea) |
+| 3 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/529d18a0-2a16-4153-8882-dc510adca042) |
 
 ## What was observed on a clean machine
 

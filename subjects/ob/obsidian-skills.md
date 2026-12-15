@@ -1,6 +1,6 @@
 # obsidian-skills
 
-**Verdict: runs with mocks.** Argusic Score 79.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 79.6 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/obsidianmd/obsidian-skills, licensed MIT, written in Shell.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/obsidian-skills
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
-- Valid runs: 2; wall time 1.5 to 5.1 minutes
+- Valid runs: 3; wall time 0.9 to 5.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/obsidian-skills
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 78.67 | 5 | 5.1 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1d914d5f-3a7d-4445-9aa8-0a0e6b12e1b8) |
 | 2 | fail | 80 | 1 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/822d7674-fd11-4899-8cb3-e659bc13c5dd) |
+| 3 | fail | 80 | 0.5 | 0.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cc9439d3-c929-4a2a-9813-a8e71fa15764) |
 
 ## What was observed on a clean machine
 

@@ -1,6 +1,6 @@
 # bevy
 
-**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 46.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/bevyengine/bevy, licensed Apache-2.0, written in Rust.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/bevy
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible, real run
-- Valid runs: 2; wall time 38.8 to 79.8 minutes
+- Valid runs: 3; wall time 38.8 to 79.8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/bevy
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 79.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/84ee4d7b-cee1-4aaa-8c1c-cb05021497df) |
 | 2 | pass | 100 | 5 | 38.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/683f08a0-8c81-43d2-86ca-3841d9bb09e3) |
+| 3 | fail | 20 | n/a | 49.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7851bd67-21b5-450b-b255-e9602afa4084) |
 
 ## What was observed on a clean machine
 

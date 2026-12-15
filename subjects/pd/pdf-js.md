@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/pdf-js
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 13.5 to 16.5 minutes
+- Valid runs: 3; wall time 9.5 to 16.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/pdf-js
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 13 | 13.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cef3ff2b-b9f0-43e8-bd80-d1f34fc7bb38) |
 | 2 | pass | 100 | 1.5 | 16.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5c915e64-b252-40ed-91f5-e9fcefe534d6) |
+| 3 | pass | 100 | 10 | 9.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b8ff57eb-8af6-451b-9a03-8a51bbcc657f) |
 
 ## What was observed on a clean machine
 
@@ -37,5 +38,11 @@ Attempt 2:
 - 1 min: `Puppeteer Chrome browser missing/incomplete installation`
 - 0.5 min: `No unzip utility for Puppeteer browser extraction`
 - `Font tests fail - fonttools/ttx not available (system dependency)`
+
+Attempt 3:
+
+- 1 min: `Node.js v18.19.1 below required >=22.22.3`
+- 3 min: `Puppeteer Chrome install failed: unzip not available`
+- 2 min: `8 test PDFs failed to download from web.archive.org (429 rate limit)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

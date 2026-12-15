@@ -1,6 +1,6 @@
 # whisper.cpp
 
-**Verdict: runs.** Argusic Score 98 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 98.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/ggml-org/whisper.cpp, licensed MIT, written in C++.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/whisper-cpp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 4.8 to 5.2 minutes
+- Valid runs: 3; wall time 2.3 to 5.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/whisper-cpp
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/90bfdd5d-7133-4946-87f6-05944edf386b) |
 | 2 | pass | 96 | 3 | 4.8 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9f5d4721-10de-43b3-a88c-2c87ae256823) |
+| 3 | pass | 100 | 2 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f716ff9b-c6d8-4193-bbee-de865d3a83ab) |
 
 ## What was observed on a clean machine
 

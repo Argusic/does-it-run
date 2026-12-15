@@ -1,6 +1,6 @@
 # Strata
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 68 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/Niko1221/Strata, licensed MIT, written in C++.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/strata
 - Test commit: `1678de333d0e0711bc414ad992b640e1a37dd814`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 2; wall time 27.4 to 39.3 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 3; wall time 6.3 to 39.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/strata
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0 | 27.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9e14c2a0-9bcf-4b05-a162-f24e3a8c2a57) |
 | 2 | pass with mocks | 92 | 5 | 39.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/04c2fb51-a8c3-4094-9a46-ce3e817d41f7) |
+| 3 | fail | 20 | n/a | 6.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e40ecb93-0ea3-4c93-bb9f-5f3125c60f5b) |
 
 ## What was observed on a clean machine
 

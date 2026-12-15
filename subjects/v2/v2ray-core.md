@@ -1,6 +1,6 @@
 # v2ray-core
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 73.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/v2ray/v2ray-core, licensed MIT, written in Go.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/v2ray-core
 - Test commit: `d80440f3d57b45c829dbf513306f7adf9a0f3f76`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 16.9 to 17.4 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 16.9 to 17.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/v2ray-core
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 11 | 17.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5aaef0f0-db49-4a3e-82d0-7ffb3bec9145) |
 | 2 | pass | 100 | 3 | 16.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/46747944-f276-407f-85d5-cba75a6b8011) |
+| 3 | fail | 20 | n/a | 17.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b761005a-8f4f-46f8-a236-dbc2206f7676) |
 
 ## What was observed on a clean machine
 
