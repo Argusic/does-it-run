@@ -1,6 +1,6 @@
 # dots
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/feder-cr/dots, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/dots
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 6.5 to 9.3 minutes
+- Valid runs: 3; wall time 0.9 to 9.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/dots
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0.7 | 9.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/47c8b8d8-a024-4742-a41b-8bb5faedfbb1) |
 | 2 | pass | 100 | 1 | 6.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/17752adc-d9c1-40dc-bcc3-9aacbe3d5c96) |
+| 3 | pass | 100 | 0.14 | 0.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e4fa15cb-aba6-4fe6-815a-8f37d987e8aa) |
 
 ## What was observed on a clean machine
 

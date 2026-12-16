@@ -1,6 +1,6 @@
 # claude-code-templates
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/davila7/claude-code-templates, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/claude-code-templates
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 35.3 to 70.1 minutes
+- Valid runs: 3; wall time 14.1 to 70.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/claude-code-templates
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0.3 | 70.1 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/11ee6280-3460-4017-ae74-133109eeea43) |
 | 2 | pass | 100 | 30 | 35.3 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/a9a13e01-17cb-4976-a985-e3e6b3d5ad67) |
+| 3 | pass | 100 | 13.8 | 14.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7428e125-2031-466b-b7d7-653ceab8a6c2) |
 
 ## What was observed on a clean machine
 
@@ -47,5 +48,11 @@ Attempt 2:
 - 2 min: `ReferenceValidator.test.js regex captures ')' in markdown URL causing plain URL extraction to match closing paren`
 - 2 min: `IntegrityValidator output shape didn't include hashVerified field`
 - 2 min: `Integration test used analytics module which has deeper dependencies`
+
+Attempt 3:
+
+- 7 min: `@clack/prompts v1.x (ESM-only) cannot be require()'d on Node 18`
+- 3 min: `Test files used 'const module' which conflicts with Jest's module global`
+- 2 min: `StateCalculator.test.js expects methods (isRecentActivity, getTimeSinceLastActivity, sort) that don't exist on the class`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/cobra
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 1 to 1.2 minutes
+- Valid runs: 3; wall time 1 to 1.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/cobra
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1.5 | 1.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/61c6151c-bde3-48c2-ba69-ee8d65cef80c) |
 | 2 | pass | 100 | 0.5 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/27961555-21cc-4eb0-9544-6eb10d2198b1) |
+| 3 | pass | 100 | 1 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/47847eff-bdf5-4e5f-9f7f-dda7e7037301) |
 
 ## What was observed on a clean machine
 

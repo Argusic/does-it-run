@@ -1,6 +1,6 @@
 # kestra
 
-**Verdict: runs.** Argusic Score 93.5 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 95.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/kestra-io/kestra, licensed Apache-2.0, written in Java.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/kestra
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 54.6 to 74.6 minutes
+- Valid runs: 3; wall time 30.2 to 74.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/kestra
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 87 | 54 | 54.6 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5c0124f8-9cad-40d1-8763-e71c6b641f11) |
 | 2 | pass | 100 | 92 | 74.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a3347c0e-9fd4-4e8b-b5a9-f33f0a4d2664) |
+| 3 | pass | 100 | 28 | 30.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/860d009f-aeb0-49bc-840f-eeaeeaacffbf) |
 
 ## What was observed on a clean machine
 
@@ -39,5 +40,9 @@ Attempt 2:
 - `Testcontainers-based HttpClientTest requires Docker (not available)`
 - 1 min: `Playwright browser not found for storybook tests`
 - `ExecutionServiceTest.replayEachSeq failed due to timing in parallel run`
+
+Attempt 3:
+
+- `Docker not available - HttpClientTest (Testcontainers) fails on initializationError`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

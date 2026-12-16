@@ -1,25 +1,25 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 19638 observed error lines in 8944 valid runs of 4275 tested subjects (generated 2026-12-15).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 19866 observed error lines in 9041 valid runs of 4295 tested subjects (generated 2026-12-16).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
 | Pattern | Error lines | Share | Subjects affected |
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
-| Permission denied | 167 | 0.9% | 147 |
-| Missing system library or header | 1018 | 5.2% | 501 |
-| Tool, runtime or component not installed | 3320 | 16.9% | 1965 |
-| Version mismatch | 2107 | 10.7% | 1390 |
-| Missing configuration or secret | 386 | 2.0% | 322 |
-| Source or download problem | 240 | 1.2% | 196 |
-| Network, timeout or service unreachable | 398 | 2.0% | 338 |
-| Dependency install or resolution failed | 2286 | 11.6% | 1480 |
-| Build or compile step failed | 789 | 4.0% | 619 |
-| The project's own tests failed | 2316 | 11.8% | 1255 |
-| Expected file or data not present | 323 | 1.6% | 279 |
+| Permission denied | 168 | 0.8% | 148 |
+| Missing system library or header | 1029 | 5.2% | 507 |
+| Tool, runtime or component not installed | 3360 | 16.9% | 1981 |
+| Version mismatch | 2133 | 10.7% | 1401 |
+| Missing configuration or secret | 388 | 2.0% | 324 |
+| Source or download problem | 242 | 1.2% | 197 |
+| Network, timeout or service unreachable | 407 | 2.0% | 342 |
+| Dependency install or resolution failed | 2304 | 11.6% | 1487 |
+| Build or compile step failed | 800 | 4.0% | 628 |
+| The project's own tests failed | 2353 | 11.8% | 1266 |
+| Expected file or data not present | 328 | 1.7% | 284 |
 | Error inside the project's code | 218 | 1.1% | 188 |
-| Other | 6051 | 30.8% | 2503 |
+| Other | 6117 | 30.8% | 2516 |
 
 ## Port already in use
 
@@ -138,8 +138,8 @@ A file, build output or data set the instructions rely on was not there.
 Example runs:
 
 - 4gaBoards, attempt 2: https://argusic.com/run/af7261ef-5680-4df7-ab4a-e9415ed44763
+- 9router, attempt 3: https://argusic.com/run/aef10d04-7b98-40aa-a34c-744d58a3e1be
 - abacusai-bot, attempt 1: https://argusic.com/run/601a96e2-e87a-4c90-b994-fef9b8f8ec8e
-- acebase, attempt 2: https://argusic.com/run/ce462d45-0e07-4ccd-9706-bee0e65f0e2f
 
 ## Error inside the project's code
 

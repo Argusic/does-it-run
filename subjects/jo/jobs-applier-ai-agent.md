@@ -1,6 +1,6 @@
 # Jobs_Applier_AI_Agent
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/feder-cr/Jobs_Applier_AI_Agent, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/jobs-applier-ai-agent
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 2.7 to 3 minutes
+- Valid runs: 3; wall time 2.7 to 5.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/jobs-applier-ai-agent
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.5 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7e6292c8-9817-4125-9004-868364f81e40) |
 | 2 | pass with mocks | 92 | 2 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5f8fcb1a-c770-4193-8dd4-10dfd58fcf68) |
+| 3 | pass | 100 | 1.2 | 5.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/992e82ab-f3a7-4885-b88b-8b8f75eeab59) |
 
 ## What was observed on a clean machine
 

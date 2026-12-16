@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/w8123/EnterpriseAgentFramework, licensed MIT, written in Java.
+Project: https://github.com/w8123/EnterpriseAgentFramework, licensed NOASSERTION, written in Java.
 
 Evidence and recordings: https://argusic.com/subject/enterpriseagentframework
 

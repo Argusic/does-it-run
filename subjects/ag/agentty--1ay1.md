@@ -2,7 +2,7 @@
 
 **Verdict: could not verify.** Argusic Score 50 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/1ay1/agentty, licensed MIT, written in C++.
+Project: https://github.com/1ay1/agentty, licensed MIT.
 
 Evidence and recordings: https://argusic.com/run/5332b82e-41be-4722-8120-a68742838e69
 

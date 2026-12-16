@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/parcel
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 26 to 42.5 minutes
+- Valid runs: 3; wall time 26 to 43.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/parcel
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 42.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3be3a095-9dd7-456a-8b81-abc97c08fb84) |
 | 2 | fail | 20 | n/a | 26 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0fafe031-1918-4837-982d-907a46b497b9) |
+| 3 | fail | 20 | n/a | 43.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e19c1b9e-7588-4863-90b5-efa09b0598c9) |
 
 ## What was observed on a clean machine
 

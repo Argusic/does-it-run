@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/influxdb
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 72.8 to 85.6 minutes
+- Valid runs: 3; wall time 69.2 to 85.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/influxdb
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 85.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b7a71490-3fe8-434d-819a-525529547bce) |
 | 2 | fail | 20 | n/a | 72.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4badc5c4-3a8e-47c4-b73f-8e27ea1d12d7) |
+| 3 | fail | 20 | n/a | 69.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8e91867d-4a4e-4819-b697-fb8ecf6d9b50) |
 
 ## What was observed on a clean machine
 
