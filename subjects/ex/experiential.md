@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/experiential
 - Test commit: `1253c82fe479a195e6b63d2ef215d28f6cc39c9c`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 70.3 to 74 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 70.3 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/experiential
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 70.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/50e95f7f-6493-4935-bcff-be726864beba) |
 | 2 | pass | 100 | 45 | 74 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/9106a79c-4f81-4d29-a654-148bfa5445fa) |
+| 3 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/817affd7-39fb-481f-9dba-917d62da8005) |
 
 ## What was observed on a clean machine
 

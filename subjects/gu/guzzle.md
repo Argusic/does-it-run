@@ -1,6 +1,6 @@
 # guzzle
 
-**Verdict: runs.** Argusic Score 94 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/guzzle/guzzle, licensed MIT, written in PHP.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/guzzle
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 25.4 to 35.5 minutes
+- Valid runs: 3; wall time 13.3 to 35.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/guzzle
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 35 | 35.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/4e962675-e9e8-439f-86b4-78542661f014) |
 | 2 | pass | 96 | 8 | 25.4 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9cd1a6fe-8376-4dc8-b085-ab3186507844) |
+| 3 | pass | 100 | 10 | 13.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/110e4149-5d48-4867-98ee-6e263fa1c3a6) |
 
 ## What was observed on a clean machine
 
@@ -42,5 +43,13 @@ Attempt 2:
 - 1 min: `ctype_digit() undefined: ctype.so not loaded in static PHP build`
 - 2 min: `HttplugIntegrationTest errors: 51 connection failures to port 10000 and 8126 test servers`
 - `StreamHandlerTest::testDoesNotLeakRequestUriCredentialsInConnectionErrorMessage errors and testAddsErrorToResponse fails: environment-specific connect behavior (localhost:123 yields RequestException instead of ConnectException)`
+
+Attempt 3:
+
+- `Git checkout required: composer.json circular dependency (guzzlehttp/test-server requires guzzlehttp/guzzle ^8.1, but root package is dev-hash). Fixed by checking out the 8.2.0 tag so Composer resolves version correctly.`
+- 3 min: `PHP runtime not installed in container. Downloaded static PHP 8.3.37 binary from dl.static-php.dev and Composer 2.11.4 phar.`
+- `Node.js test server fails to start on already-bound port. Fixed by killing stale processes.`
+- 8 min: `testAddsErrorToResponse (StreamHandlerTest): PHP 8.3 static binary fopen() returns 'Address not available' which doesn't match Guzzle's CONNECTION_ERRORS patterns; gets RequestException instead of expected ConnectException.`
+- `testDoesNotLeakRequestUriCredentialsInConnectionErrorMessage (StreamHandlerTest): Same root cause as above , exception type mismatch due to PHP 8.3 static binary error message.`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

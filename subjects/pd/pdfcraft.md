@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/pdfcraft
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 37.2 to 66.5 minutes
+- Valid runs: 3; wall time 37.2 to 79.9 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/pdfcraft
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 37.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/10469caf-a431-435a-84e2-f91536a344e1) |
 | 2 | fail | 20 | n/a | 66.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b1a1156a-e710-4166-a204-d643ffe001c5) |
+| 3 | fail | 20 | n/a | 79.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b54586c4-2f9e-4c58-b9ee-f931503b2f63) |
 
 ## What was observed on a clean machine
 

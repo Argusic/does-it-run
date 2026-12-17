@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/claude-video
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 4.1 to 4.3 minutes
+- Valid runs: 3; wall time 2.2 to 4.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/claude-video
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1.2 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/140191d7-31d5-4b45-b75f-c3fadf98ea6a) |
 | 2 | pass | 100 | 5 | 4.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/21fa7963-54c8-467f-8ff2-030e3f187382) |
+| 3 | pass | 100 | 0.5 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/25bf3c25-5f7c-4dbd-b4dc-2a2ca3aba04c) |
 
 ## What was observed on a clean machine
 

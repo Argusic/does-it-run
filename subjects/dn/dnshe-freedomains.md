@@ -1,6 +1,6 @@
 # DNSHE-FreeDomains
 
-**Verdict: runs with mocks.** Argusic Score 89.5 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 90.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/dnshe/DNSHE-FreeDomains, licensed MIT, written in JavaScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/dnshe-freedomains
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 1.9 to 4.6 minutes
+- Valid runs: 3; wall time 1.9 to 4.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/dnshe-freedomains
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 2 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c461a8e3-e9ed-4805-9788-c38738f59afd) |
 | 2 | pass with mocks | 87 | 5 | 1.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2562417c-5b87-4374-b7d4-5721763b3b6c) |
+| 3 | pass with mocks | 92 | 0 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2090136a-0f1e-495c-9f4d-0781211f1d2a) |
 
 ## What was observed on a clean machine
 

@@ -1,6 +1,6 @@
 # proxy_pool
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 70.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/jhao104/proxy_pool, licensed MIT, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/proxy-pool
 - Test commit: `9cc0cad4c47e84e34aaec2eead099421960dcd07`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 4.1 to 5.6 minutes
+- Test depth: real run, run with mocked services, no run possible
+- Valid runs: 3; wall time 2.3 to 5.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/proxy-pool
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4.5 | 5.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/46617773-bcae-4fb4-9da7-f1948c03d207) |
 | 2 | pass with mocks | 92 | 8 | 4.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4e28856e-ed67-423f-8b0b-8e1b27c2b189) |
+| 3 | fail | 20 | n/a | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/83c57110-970e-49ea-b4f7-8329f3c19427) |
 
 ## What was observed on a clean machine
 

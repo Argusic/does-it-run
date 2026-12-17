@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/filmcraft
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible, real run
-- Valid runs: 2; wall time 65.1 to 87 minutes
+- Valid runs: 3; wall time 65.1 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/filmcraft
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/54a890f6-7b86-4126-83e7-7d4fd3f3b4b4) |
 | 2 | pass | 90 | 42 | 65.1 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e7def6f7-a2fd-4173-99c7-6329871e8128) |
+| 3 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a99bd718-c1a1-4a15-ae9e-005f0a9de4cb) |
 
 ## What was observed on a clean machine
 

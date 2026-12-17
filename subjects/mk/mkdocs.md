@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/mkdocs
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 4.4 to 7.7 minutes
+- Valid runs: 3; wall time 3.7 to 7.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/mkdocs
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.5 | 4.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4032bd93-c255-4f50-a6f9-88c26f7d801c) |
 | 2 | pass | 100 | 0.5 | 7.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1d44d634-da34-4e2a-8b5d-edb719e0fd84) |
+| 3 | pass | 100 | 0.3 | 3.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b4f05ab9-0b8c-4895-88f2-20f843d19d57) |
 
 ## What was observed on a clean machine
 
@@ -32,5 +33,10 @@ Attempt 1:
 Attempt 2:
 
 - 1 min: `PathSpec.run_validation passed splitlines() with leading whitespace to GitIgnoreSpec, causing all patterns to silently fail to match`
+
+Attempt 3:
+
+- 0.1 min: `Python environment is externally managed (PEP 668) - required creating a virtual environment`
+- 0.5 min: `Draft_docs config parsing stripped leading whitespace from multiline patterns, causing 2 test failures`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

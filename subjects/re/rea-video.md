@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/rea-video
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 9.3 to 25.4 minutes
+- Valid runs: 3; wall time 4.8 to 25.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/rea-video
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 22 | 9.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6472638e-51fd-4fb7-a460-8318fac3f0b1) |
 | 2 | pass | 100 | 5 | 25.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b44d76c7-3ec5-4ce1-a72d-52d82bf94f27) |
+| 3 | pass | 100 | 22 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/707696b1-3a4f-45c8-95d5-a779a20753cb) |
 
 ## What was observed on a clean machine
 
