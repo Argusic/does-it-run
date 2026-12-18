@@ -1,6 +1,6 @@
 # awesome-gamedev-agent-skills
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/gamedev-skills/awesome-gamedev-agent-skills, licensed Apache-2.0, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/awesome-gamedev-agent-skill
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 2.9 to 3 minutes
+- Valid runs: 3; wall time 2.9 to 3.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/awesome-gamedev-agent-skill
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9efe521a-d3ef-470e-8251-9a1815f4fae1) |
 | 2 | pass with mocks | 92 | 18 | 3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6724a19f-dd55-42ae-bc8c-c18dc9f82975) |
+| 3 | pass | 100 | 11 | 3.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dc26de28-c5fa-420e-8979-8500d56eaf7f) |
 
 ## What was observed on a clean machine
 
@@ -35,5 +36,10 @@ Attempt 2:
 - 6 min: `pytest not installed (system Python is externally managed)`
 - 2 min: `Pillow not installed , 5 asset tests skipped`
 - 4 min: `npx skills requires Node.js >=22.20.0; system had v18.19.1`
+
+Attempt 3:
+
+- 4 min: `npx skills CLI requires Node.js 22.20+ but container had v18.19.1`
+- 1 min: `pip install Pillow blocked by externally-managed Python environment`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

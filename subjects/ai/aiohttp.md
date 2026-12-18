@@ -1,6 +1,6 @@
 # aiohttp
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.8 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/aio-libs/aiohttp, licensed Apache-2.0, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/aiohttp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 6.7 to 14 minutes
+- Valid runs: 3; wall time 6.7 to 14 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/aiohttp
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 14 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/53427ea4-8d8e-4775-9b61-b00a216af5f3) |
 | 2 | pass | 100 | 5 | 6.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0b1515d3-55f0-437d-aa83-28e9de2c1960) |
+| 3 | pass | 93.33 | 3 | 11.3 | 9 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/db88ecb5-2a98-4c39-b165-38586851ca14) |
 
 ## What was observed on a clean machine
 
@@ -41,5 +42,17 @@ Attempt 2:
 - 1 min: `test_feed_eof_no_err_brotli , Brotli library not installed`
 - 1 min: `test_run_app_preexisting_inet6_socket and test_test_server_hostnames[::1-::1] , IPv6 not available in container`
 - 1 min: `test_body_part_reader_payload_write , multipart mock test assertion error`
+
+Attempt 3:
+
+- 1 min: `git submodule not initialized`
+- 1 min: `externally-managed-environment (PEP 668)`
+- 1 min: `C extension .c files not generated (missing cython)`
+- `python3-dev not installed (C extensions cannot compile)`
+- 1 min: `ModuleNotFoundError: gunicorn`
+- 1 min: `ModuleNotFoundError: Brotli`
+- 1 min: `Missing test dependencies (pytest-aiohttp, pytest-mock, freezegun, coverage)`
+- `IPv6 not available in container , test_test_server_hostnames[::1-::1] fails`
+- `test_body_part_reader_payload_write fails (deflate decompress bug in pure Python mode)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

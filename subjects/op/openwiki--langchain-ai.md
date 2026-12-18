@@ -1,6 +1,6 @@
 # openwiki
 
-**Verdict: runs.** Argusic Score 92.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 95.1 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/langchain-ai/openwiki, licensed MIT, written in TypeScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/run/6d4b3313-892e-449e-9a27-916695c
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 3.2 to 10.9 minutes
+- Valid runs: 3; wall time 3.2 to 10.9 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/run/6d4b3313-892e-449e-9a27-916695c
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6d4b3313-892e-449e-9a27-916695c492d2) |
 | 2 | pass with mocks | 85.33 | 8 | 10.9 | 6 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5839c5ea-a411-4983-a928-d91113c1c24a) |
+| 3 | pass | 100 | 5 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/63f138be-0365-4940-9c59-582266561a6a) |
 
 ## What was observed on a clean machine
 

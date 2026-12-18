@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/ffmpeg-skill
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 25.1 to 72.1 minutes
+- Valid runs: 3; wall time 16.6 to 72.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/ffmpeg-skill
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 25.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/71a268b0-da2d-43f5-bca2-f87d71114d7e) |
 | 2 | pass | 100 | 51 | 72.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6e710c51-6a4a-4dd8-8fd8-534df6a3fa4e) |
+| 3 | pass | 100 | 0.05 | 16.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/637e9daa-1287-497f-9588-191468ac5420) |
 
 ## What was observed on a clean machine
 

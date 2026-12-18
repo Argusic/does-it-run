@@ -1,6 +1,6 @@
 # codex-security
 
-**Verdict: runs.** Argusic Score 94.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 69.6 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/openai/codex-security, licensed Apache-2.0, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/codex-security
 - Test commit: `8c78e65532155c713208acab90d66afac55f9a69`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 14.8 to 58.3 minutes
+- Test depth: run with mocked services, real run, no run possible
+- Valid runs: 3; wall time 12.2 to 58.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/codex-security
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 59 | 58.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/67c453e8-7826-4095-9e69-311353e7337b) |
 | 2 | pass | 96.67 | 6 | 14.8 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/8a63e64b-1b60-4d5b-9cf8-ac56d066eb57) |
+| 3 | fail | 20 | n/a | 12.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c456f70b-e383-4a05-91bb-0bbc6614421f) |
 
 ## What was observed on a clean machine
 

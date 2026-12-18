@@ -1,25 +1,25 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 20116 observed error lines in 9135 valid runs of 4302 tested subjects (generated 2026-12-17).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 20360 observed error lines in 9234 valid runs of 4313 tested subjects (generated 2026-12-18).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
 | Pattern | Error lines | Share | Subjects affected |
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
-| Permission denied | 168 | 0.8% | 148 |
-| Missing system library or header | 1046 | 5.2% | 511 |
-| Tool, runtime or component not installed | 3391 | 16.9% | 1995 |
-| Version mismatch | 2152 | 10.7% | 1412 |
-| Missing configuration or secret | 392 | 1.9% | 326 |
-| Source or download problem | 246 | 1.2% | 198 |
-| Network, timeout or service unreachable | 413 | 2.1% | 347 |
-| Dependency install or resolution failed | 2330 | 11.6% | 1499 |
-| Build or compile step failed | 809 | 4.0% | 633 |
-| The project's own tests failed | 2384 | 11.9% | 1274 |
-| Expected file or data not present | 331 | 1.6% | 285 |
-| Error inside the project's code | 221 | 1.1% | 190 |
-| Other | 6214 | 30.9% | 2531 |
+| Permission denied | 169 | 0.8% | 149 |
+| Missing system library or header | 1056 | 5.2% | 514 |
+| Tool, runtime or component not installed | 3440 | 16.9% | 2009 |
+| Version mismatch | 2177 | 10.7% | 1422 |
+| Missing configuration or secret | 404 | 2.0% | 332 |
+| Source or download problem | 247 | 1.2% | 198 |
+| Network, timeout or service unreachable | 418 | 2.1% | 352 |
+| Dependency install or resolution failed | 2360 | 11.6% | 1509 |
+| Build or compile step failed | 817 | 4.0% | 637 |
+| The project's own tests failed | 2413 | 11.9% | 1283 |
+| Expected file or data not present | 332 | 1.6% | 285 |
+| Error inside the project's code | 222 | 1.1% | 191 |
+| Other | 6286 | 30.9% | 2543 |
 
 ## Port already in use
 
@@ -79,7 +79,7 @@ Example runs:
 
 - act, attempt 2: https://argusic.com/run/dccb25c2-4bdf-47c0-9fd1-3739327b1e3a
 - agent-browser, attempt 1: https://argusic.com/run/5084027b-e339-48b7-8129-f7b2ed9cef9a
-- agent-scan, attempt 1: https://argusic.com/run/49f30766-040f-4153-9f53-70d186bc9a48
+- agent-orchestrator, attempt 3: https://argusic.com/run/8f74191d-5506-4af7-9502-a550b43d2f36
 
 ## Source or download problem
 

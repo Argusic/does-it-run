@@ -1,6 +1,6 @@
 # mitosis
 
-**Verdict: runs.** Argusic Score 80 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 86.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/BuilderIO/mitosis, licensed MIT, written in TypeScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/mitosis
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 25 to 30.3 minutes
+- Valid runs: 3; wall time 25 to 30.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/mitosis
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 80 | 0.87 | 30.3 | 5 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8073f39a-b46c-4a0e-a3a4-3e82afea388a) |
 | 2 | pass | 80 | 1.6 | 25 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/65c1d999-fc2f-4a41-80cb-2169b1ddf95a) |
+| 3 | pass | 100 | 2 | 29.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d0673a1e-ad34-4dc3-b5e8-57bc78252fa5) |
 
 ## What was observed on a clean machine
 

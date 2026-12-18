@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/zvec
 - Test commit: `53c1bb60a0e560272db45eb53a4a596cbdecb2b8`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 29.8 to 57.5 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 29.8 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/zvec
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 49.6 | 57.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1b8788a6-0cbb-4ff5-bd9c-c9f2959186b3) |
 | 2 | pass | 90 | 0.1 | 29.8 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6af4e193-70e7-47f3-912c-4ca90911d588) |
+| 3 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7bbe01b7-f952-4b21-95e4-322512dfb47b) |
 
 ## What was observed on a clean machine
 

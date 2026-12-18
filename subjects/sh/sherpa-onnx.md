@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/sherpa-onnx
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 5.1 to 7.2 minutes
+- Valid runs: 3; wall time 1.9 to 7.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/sherpa-onnx
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.5 | 5.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7e58fc4c-3ceb-4899-9ea5-12e4a76f6ad5) |
 | 2 | pass | 100 | 7 | 7.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/d3bc0c81-bbe6-42f7-a0f7-b662d0d812c0) |
+| 3 | pass | 100 | 1.2 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d64a94e1-aff9-43da-8b2e-2359c205cf1b) |
 
 ## What was observed on a clean machine
 

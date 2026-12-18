@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/claude-obsidian
 - Worker image digests: `sha256:4c3d41857be3a23db294bd830ae20afa2e3aa328c9b1acf1b30add6628aa2c66`, `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 4.7 to 5.5 minutes
+- Valid runs: 3; wall time 4.7 to 5.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/claude-obsidian
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.25 | 5.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bff32db0-acb7-4919-af90-84b8090a02fd) |
 | 2 | pass | 100 | 5 | 4.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/69fa1056-dee8-4a43-b855-b5319a6ad41c) |
+| 3 | pass | 100 | 0 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f20b0034-beb5-4ada-8b1e-3a6c8e61079c) |
 
 ## What was observed on a clean machine
 
