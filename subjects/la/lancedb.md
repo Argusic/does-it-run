@@ -1,6 +1,6 @@
 # lancedb
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 58 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/lancedb/lancedb, licensed Apache-2.0, written in Rust.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/lancedb
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible, real run
-- Valid runs: 2; wall time 84.4 to 87 minutes
+- Valid runs: 3; wall time 75.8 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/lancedb
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c4adeed5-dc29-4108-a0f6-2edc5f4c94e1) |
 | 2 | pass | 96 | 22 | 84.4 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1320747e-791f-4546-b6a3-8b887832656c) |
+| 3 | fail | 20 | n/a | 75.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/808dec88-f54c-4477-a43a-eb857091c227) |
 
 ## What was observed on a clean machine
 

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/joltphysics
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 2.5 to 6.6 minutes
+- Valid runs: 3; wall time 2.5 to 6.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/joltphysics
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1.5 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/22ff500b-90cd-43bb-9d52-b1f263635120) |
 | 2 | pass | 100 | 2 | 6.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/07945955-61e2-4c4d-bdca-391be1131c9e) |
+| 3 | pass | 100 | 1.3 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/87215a2c-045c-48c4-ae0b-0fad3b74a498) |
 
 ## What was observed on a clean machine
 

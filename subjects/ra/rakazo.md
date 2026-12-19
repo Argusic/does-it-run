@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/rakazo
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 8.9 to 21.8 minutes
+- Valid runs: 3; wall time 8.2 to 21.8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/rakazo
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 31 | 21.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/add539a3-4686-4a03-acf0-11e70f9fcce1) |
 | 2 | pass | 100 | 9 | 8.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f8c429f3-0838-40dc-94c6-294b0172cba8) |
+| 3 | pass | 100 | 8 | 8.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d0d7332e-4685-47d7-acc5-d3eec868f956) |
 
 ## What was observed on a clean machine
 

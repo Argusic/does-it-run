@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 80 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/orwa-mahmoud/nightshift, licensed MIT, written in Shell.
+Project: https://github.com/orwa-mahmoud/nightshift, licensed MIT, written in Rust.
 
 Evidence and recordings: https://argusic.com/subject/nightshift
 

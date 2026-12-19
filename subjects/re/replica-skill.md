@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/replica-skill
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 1.5 to 2.2 minutes
+- Valid runs: 3; wall time 1 to 2.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/replica-skill
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a4f7bfb5-6377-495f-8685-569a07911cd6) |
 | 2 | pass | 100 | 0 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/81d6652d-52b9-4af9-aba0-e4eaee571129) |
+| 3 | pass | 100 | 0 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f4ef2b91-f562-4e8a-9715-c8caf9a64472) |
 
 ## What was observed on a clean machine
 

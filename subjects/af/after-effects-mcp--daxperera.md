@@ -2,9 +2,9 @@
 
 **Verdict: runs with mocks.** Argusic Score 86 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/Dakkshin/after-effects-mcp, licensed MIT, written in JavaScript.
+Project: https://github.com/DaxPerera/after-effects-mcp, licensed MIT, written in JavaScript.
 
-Evidence and recordings: https://argusic.com/subject/after-effects-mcp
+Evidence and recordings: https://argusic.com/run/07d379ca-1035-4ab2-b4d4-6c72800bafa3
 
 ## Pinned environment
 
@@ -13,15 +13,15 @@ Evidence and recordings: https://argusic.com/subject/after-effects-mcp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
-- Valid runs: 2; wall time 1.3 to 2 minutes
+- Valid runs: 2; wall time 0.7 to 1.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.1 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b9474999-4cdb-4fff-91be-c04b916cf8da) |
-| 2 | fail | 80 | 0.08 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f712f4d6-f4b8-4f5b-af89-924bed650566) |
+| 1 | pass with mocks | 92 | 0.1 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/07d379ca-1035-4ab2-b4d4-6c72800bafa3) |
+| 2 | fail | 80 | 0.1 | 0.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/85ca64c1-beb9-4859-aebf-21185f21e546) |
 
 ## What was observed on a clean machine
 

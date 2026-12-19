@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/mpryor/nothing-less, licensed MIT, written in Python.
+Project: https://github.com/mpryor/nothing-less, licensed MIT, written in Rust.
 
 Evidence and recordings: https://argusic.com/subject/nothing-less
 

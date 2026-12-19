@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/fireworks-tech-graph
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 3.4 to 3.7 minutes
+- Valid runs: 3; wall time 1.2 to 3.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/fireworks-tech-graph
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 3.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8cfe9daa-32da-4bed-9cee-57b12de5101d) |
 | 2 | pass | 100 | 4 | 3.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/105764e2-ba8c-48dd-9323-d5591634abda) |
+| 3 | pass | 100 | 0 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a157b4cd-b2b5-4276-a5e9-9b55e9299937) |
 
 ## What was observed on a clean machine
 

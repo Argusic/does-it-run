@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/oomwoo
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 1.8 to 2.5 minutes
+- Valid runs: 3; wall time 1.4 to 2.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/oomwoo
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.1 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ee3ab72d-33c7-4434-961b-e9458f02f31e) |
 | 2 | pass | 100 | 6 | 1.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/90ec33bc-9846-4485-9615-68164d85eece) |
+| 3 | pass | 100 | 3 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/beae9b0c-c2f4-4343-a58b-57c81341043d) |
 
 ## What was observed on a clean machine
 

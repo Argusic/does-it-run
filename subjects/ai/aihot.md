@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/aihot
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 7 to 12.8 minutes
+- Valid runs: 3; wall time 4.3 to 12.8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/aihot
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 12.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/53d23ea8-5db4-4801-8cee-0b0e0d92a10e) |
 | 2 | pass | 100 | 17 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c7141d90-fb57-414e-bd88-c36fb1240fa4) |
+| 3 | pass | 100 | 7 | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f387acf2-fa1f-4eed-b3ab-6ab4833fc288) |
 
 ## What was observed on a clean machine
 

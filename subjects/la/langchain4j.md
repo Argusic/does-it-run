@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/langchain4j
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 31.6 to 36.2 minutes
+- Valid runs: 3; wall time 31.6 to 76.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/langchain4j
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 36.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5c0dd2b8-7937-465e-a52c-7463d5db60d4) |
 | 2 | pass | 100 | 2 | 31.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d4e6b8ad-bd6d-45d6-81b4-c363e393d3db) |
+| 3 | pass | 100 | 75 | 76.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fdacd219-b9d1-45c0-a7d5-19b924ac9971) |
 
 ## What was observed on a clean machine
 

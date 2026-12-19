@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/gsd-core
 - Test commit: `84ed9b843d9c383e46144931328676fef929a34c`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 35.2 to 86.6 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 35.2 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/gsd-core
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 35 | 35.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/72f296f8-28b5-4b08-945f-233ac5f70b10) |
 | 2 | pass | 100 | 53 | 86.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/efaeefeb-d57d-4265-a97a-2d96256e351f) |
+| 3 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3dee0d31-a903-423c-9711-56d65d7ec0e8) |
 
 ## What was observed on a clean machine
 

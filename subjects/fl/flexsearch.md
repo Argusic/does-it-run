@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/flexsearch
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 12 to 34.1 minutes
+- Valid runs: 3; wall time 10.8 to 34.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/flexsearch
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.4 | 12 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3424584e-d5c7-434a-9e53-cfc48d51eb96) |
 | 2 | pass | 100 | 0.5 | 34.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/95323fb7-7856-44dc-b31d-e6f271508ef0) |
+| 3 | pass | 100 | 0.45 | 10.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/62e46bcf-b3af-4406-b2a7-75fa683f60f1) |
 
 ## What was observed on a clean machine
 
@@ -33,5 +34,9 @@ Attempt 1:
 Attempt 2:
 
 - 5 min: `Root package.json lacks "type": "module", causing ES module imports from test/ to src/ to fail with SyntaxError because Node 18 treats .js as CommonJS when no parent package.json declares type=module`
+
+Attempt 3:
+
+- 0.33 min: `test/issues.js unconditionally imports ../src/lang/en.js which is ESM without module context`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.
