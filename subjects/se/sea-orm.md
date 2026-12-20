@@ -1,6 +1,6 @@
 # sea-orm
 
-**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 73.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/SeaQL/sea-orm, licensed Apache-2.0, written in Rust.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/sea-orm
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, no run possible
-- Valid runs: 2; wall time 7 to 33.1 minutes
+- Valid runs: 3; wall time 7 to 33.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/sea-orm
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d1369525-5d22-42f8-bb60-4131cd43525d) |
 | 2 | fail | 20 | n/a | 33.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/54d26648-0767-4a62-8899-3cb063e72662) |
+| 3 | pass | 100 | 1 | 13.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e183c1f2-092b-41f3-8b33-c658b60a90d5) |
 
 ## What was observed on a clean machine
 

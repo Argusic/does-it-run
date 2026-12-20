@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/watermill
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 3.3 to 20.6 minutes
+- Valid runs: 3; wall time 2.4 to 20.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/watermill
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9f6eb7f2-869c-4e52-9a14-5247af0dac11) |
 | 2 | pass | 100 | 27 | 20.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a5477a57-31fc-45e3-8047-9eb964b2fe9e) |
+| 3 | pass | 100 | 2 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/335d8f27-6ced-4598-b959-4b0f7d05b204) |
 
 ## What was observed on a clean machine
 

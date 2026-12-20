@@ -1,6 +1,6 @@
 # ClickStack
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/ClickHouse/ClickStack, licensed MIT, written in TypeScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/clickstack
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 15.6 to 27.5 minutes
+- Valid runs: 3; wall time 15.6 to 29.9 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/clickstack
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 2.5 | 15.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/49e9395b-bc9c-414b-a214-3d7ae9752c99) |
 | 2 | pass | 100 | 27 | 27.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/bfee310a-14f9-46fd-bc84-b55313d628ce) |
+| 3 | pass | 100 | 8 | 29.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/385e5a4f-0dae-4f80-93ba-ff3f5bfe4864) |
 
 ## What was observed on a clean machine
 
@@ -37,5 +38,11 @@ Attempt 2:
 - 2 min: `yarn lint:fix hangs when run without a TTY (doesn't output progress)`
 - 1 min: `packages/cli: 4 test suites (tileRender, termchart, adhocChart, sourcemaps) fail because chalk v5 is ESM-only and Jest is configured for CJS`
 - 10 min: `packages/app: 10 suites fail (5379 pass, 77 fail) due to worker OOM for large test files and 3 timeout issues in UserPreferencesModal test`
+
+Attempt 3:
+
+- 5 min: `Node.js v18 available but project requires >=22.16.0`
+- 1 min: `yarn binary not found on PATH`
+- `Docker not available in container`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

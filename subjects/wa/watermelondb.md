@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/watermelondb
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 4.2 to 36.5 minutes
+- Valid runs: 3; wall time 4.2 to 36.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/watermelondb
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3.7 | 4.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d41bb8c1-b234-4958-bc61-aa76b2062e49) |
 | 2 | pass | 100 | 31 | 36.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e3c35b73-6ab6-4388-954d-2d1a8dc5affb) |
+| 3 | pass | 100 | 16 | 15.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e37ab88d-2066-4f30-90a3-dca88b0f244d) |
 
 ## What was observed on a clean machine
 
@@ -33,5 +34,12 @@ Attempt 1:
 Attempt 2:
 
 - 1 min: `yarn not installed globally and /usr/local is not writable (npm install -g yarn failed)`
+
+Attempt 3:
+
+- 2 min: `yarn not found in container`
+- 3 min: `yarn.lock parsing failed with yarn v1 (Invalid value type)`
+- 3 min: `better-sqlite3 native module failed to compile during npm install`
+- 5 min: `Jest tests failed with TypeError: Cannot read properties of undefined (reading 'AsymmetricMatcher') in jest-diff`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

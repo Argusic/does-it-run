@@ -1,6 +1,6 @@
 # inshellisense
 
-**Verdict: runs.** Argusic Score 95 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/microsoft/inshellisense, licensed MIT, written in TypeScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/inshellisense
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 5.2 to 47.7 minutes
+- Valid runs: 3; wall time 5.2 to 47.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/inshellisense
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 90 | 8 | 5.2 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/34d8b0e0-f4bd-4678-8088-4c9def748d87) |
 | 2 | pass | 100 | 2 | 47.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/22ecbe7d-cb98-4b13-9d1e-62ab021e2f44) |
+| 3 | pass | 100 | 1 | 9.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dde6443c-5e34-44b5-9d5a-879333a84942) |
 
 ## What was observed on a clean machine
 
@@ -38,5 +39,10 @@ Attempt 2:
 - 22 min: `Full e2e suite produced no output and timed out because it also spawns fish and zsh, which are not installed in this container`
 - 5 min: `e2e color assertion failed: expected bg #7d56f4 but terminal reported #8787ff (chalk downgraded truecolor)`
 - 4 min: `'proper overflow truncation in command' e2e test timed out when run concurrently, reporting only 'do' typed`
+
+Attempt 3:
+
+- 5 min: `No such built-in module: node:sea`
+- 25 min: `Runtime test suite beforeAll hook timeout in ts-jest`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

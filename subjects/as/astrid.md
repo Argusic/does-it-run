@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/astrid
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 40.3 to 72 minutes
+- Valid runs: 3; wall time 40.3 to 83.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/astrid
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 40.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e8dbe6b9-064e-45bd-820b-41c65c9ea558) |
 | 2 | fail | 20 | n/a | 72 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1cc62282-be68-4fd1-9eb5-b07cb9cac83c) |
+| 3 | fail | 20 | n/a | 83.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/69b2a0b6-7985-4b18-a001-a882c94422cf) |
 
 ## What was observed on a clean machine
 

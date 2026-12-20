@@ -1,6 +1,6 @@
 # pinchtab
 
-**Verdict: runs.** Argusic Score 94.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96.2 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/pinchtab/pinchtab, licensed MIT, written in Go.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/pinchtab
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 18.8 to 40.8 minutes
+- Valid runs: 3; wall time 18.8 to 40.8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/pinchtab
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 42 | 40.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e2a5ffd2-8f75-4e46-8385-061d93662b7f) |
 | 2 | pass | 96.67 | 11 | 18.8 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/821363ff-acdc-4d6f-89dc-446b65d6124e) |
+| 3 | pass | 100 | 18 | 18.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dbc7173d-e140-4233-ab83-242417f60c90) |
 
 ## What was observed on a clean machine
 
@@ -39,5 +40,13 @@ Attempt 2:
 - 2 min: `./dev doctor could not find golangci-lint; scripts/doctor.sh and scripts/check.sh only probed PATH and $GOPATH/bin though doctor installs into .tools/bin`
 - 1 min: `internal/activity TestQuerySourcesNarrowsFileWalkAndSkipsUnrequestedSource failed: hard-coded 2026-09-12 event date fell outside the 7-day retention window on 2026-11-04, so its own data was pruned`
 - 3 min: `Dashboard vite build fails typecheck in src/components/molecules/TabsChart.tsx against recharts@3.10.1 (TooltipContentProps assignment, TS2322)`
+
+Attempt 3:
+
+- 1 min: `Go 1.26 not installed in container`
+- 1 min: `Census tests walked Go stdlib testdata (Go was installed inside repo root)`
+- 3 min: `TestQuerySourcesNarrowsFileWalkAndSkipsUnrequestedSource used fixed Sep 2026 date with 7-day retention`
+- 1 min: `PINCHTAB_HINTS=off silenced advisory hints, causing CLI actions tests to fail`
+- 3 min: `Doctor tests failed: Chrome/Chromium not found in container`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/brigade
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 39.5 to 46.7 minutes
+- Valid runs: 3; wall time 16.5 to 46.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/brigade
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 46.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/064473dd-3e86-4e0c-86b2-21203a03340f) |
 | 2 | pass | 100 | 6 | 39.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7bb66a84-d892-4411-8d7a-4317c9290b8f) |
+| 3 | pass | 100 | 30 | 16.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/70ea5a34-026e-44ba-b3ee-b96e14a66c6c) |
 
 ## What was observed on a clean machine
 
@@ -36,5 +37,10 @@ Attempt 2:
 - 2 min: `Node v18.19.1 below required v22.12 , installed nvm and Node v22.12`
 - `Pi SDK deps (@earendil-works/* 0.79.9) require Node >=22.19 but only 22.12 available , caused engine warnings but did not block install/build/test`
 - 3 min: `2 tests failed in org-tool.test.ts (format expected 'image' got 'columns') , playwright-core failed to launch Chromium because browsers not installed for project's playwright-core v1.62.1`
+
+Attempt 3:
+
+- 10 min: `System Node 18.19.1 is below the required >=22.12; npm install failed (baileys engine-requirements: 'requires Node.js 20+')`
+- 15 min: `2 org-tool.test.ts image-render tests failed (got format 'columns' instead of 'image') because playwright-core could not launch a browser (no system Chrome, no bundled Chromium)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

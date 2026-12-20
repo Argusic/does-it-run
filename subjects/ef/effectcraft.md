@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/effectcraft
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 75.1 to 80.1 minutes
+- Valid runs: 3; wall time 75.1 to 80.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/effectcraft
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 75.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/998dd83a-59b5-4fe2-85d7-a177320431f1) |
 | 2 | fail | 20 | n/a | 80.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5ca0c9b5-a917-40d3-81ae-aa0407d5c246) |
+| 3 | fail | 20 | n/a | 76 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/919ff78a-a244-4cd7-af7d-16ac5e1b3262) |
 
 ## What was observed on a clean machine
 

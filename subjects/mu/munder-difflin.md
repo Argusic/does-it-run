@@ -1,6 +1,6 @@
 # munder-difflin
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/HarnessMD/munder-difflin, licensed MIT, written in JavaScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/munder-difflin
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 9.9 to 15.4 minutes
+- Valid runs: 3; wall time 7.1 to 15.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/munder-difflin
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 15.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fbb1d783-4dcd-45c0-962d-cf9c2cf671ce) |
 | 2 | pass with mocks | 92 | 9 | 9.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/72b90dab-c123-46b0-96f2-108d021220b4) |
+| 3 | pass | 100 | 1 | 7.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3367b8ec-d386-4364-9e72-45977a133dcd) |
 
 ## What was observed on a clean machine
 

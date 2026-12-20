@@ -1,6 +1,6 @@
 # DS-Bot
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 70.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/Fei-Craft/DS-Bot, licensed Apache-2.0, written in JavaScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/run/b073e6de-463e-47d7-9833-7bd7b57
 - Test commit: `d104d9ca18d69a35460f14e15dff4d553181433a`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 8 to 8.4 minutes
+- Test depth: real run, run with mocked services, no run possible
+- Valid runs: 3; wall time 8 to 24 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/run/b073e6de-463e-47d7-9833-7bd7b57
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3.5 | 8.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b073e6de-463e-47d7-9833-7bd7b5746c9d) |
 | 2 | pass with mocks | 92 | 64 | 8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d5591f02-7850-47e6-a6fe-cfca5b29b433) |
+| 3 | fail | 20 | n/a | 24 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7172c4f5-4723-4c62-a936-d4560e0b0893) |
 
 ## What was observed on a clean machine
 
