@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/sled
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 16.3 to 18.2 minutes
+- Valid runs: 3; wall time 10.5 to 18.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/sled
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.18 | 16.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6b1f3396-f3ba-44bc-9ce8-9e1bf7ad0ace) |
 | 2 | pass | 100 | 7 | 18.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9c64742e-5da2-437c-b6b6-45ccfc6fee95) |
+| 3 | pass | 100 | 0.5 | 10.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9f52617a-7ae2-4b3b-88d1-11230e7a56ab) |
 
 ## What was observed on a clean machine
 

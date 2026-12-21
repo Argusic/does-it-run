@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/crawlee-python
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 7.5 to 35.1 minutes
+- Valid runs: 3; wall time 7.5 to 35.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/crawlee-python
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5.5 | 7.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/200f39e3-56d7-43b1-826d-c1e470ed4df5) |
 | 2 | pass | 100 | 27 | 35.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e49c02bf-b4b8-4957-ac66-ccbfe10911a2) |
+| 3 | pass | 100 | 2 | 8.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fcaf9828-633b-4dec-851c-5d88d9692826) |
 
 ## What was observed on a clean machine
 

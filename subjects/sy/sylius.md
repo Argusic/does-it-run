@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/sylius
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 23.8 to 42.6 minutes
+- Valid runs: 3; wall time 13 to 42.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/sylius
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 25 | 23.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/45dadb57-5d9e-4f8f-8221-33e9accab981) |
 | 2 | pass | 100 | 32 | 42.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3cd1e5ae-7b88-4bc3-87a3-aa5148d436da) |
+| 3 | pass | 100 | 1 | 13 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2cad8942-cb32-4542-92d8-b4b1e5e4705a) |
 
 ## What was observed on a clean machine
 
@@ -38,5 +39,12 @@ Attempt 2:
 - 6 min: `yarn install and yarn encore failed with engine error node>=22 vs node 18.19.1 (package.json engines, engineStrict)`
 - 0.5 min: `phpstan analyse failed: PHPDoc @var DateTimeInterface not subtype of native DateTimeImmutable in ProductLowestPriceBeforeDiscountProcessor.php:83`
 - 6 min: `vendor/bin/ecs (EasyCodingStandard 13.1.2) fatals at startup under PHP 8.3: bundled squizlabs/php_codesniffer Tokens.php references T_AND_EQUAL/T_POW/T_COMMENT etc. that are undefined at class load, and the parallel worker also fails; --no-`
+
+Attempt 3:
+
+- 1 min: `PHP binary not found in container`
+- 0.5 min: `JWT keys missing for dev/test envs`
+- 0.5 min: `Payment encryption keys in wrong format (hex instead of Halite format)`
+- 1 min: `MySQL unavailable but DATABASE_URL required MySQL`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

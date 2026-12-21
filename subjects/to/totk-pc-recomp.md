@@ -1,6 +1,6 @@
 # totk-pc-recomp
 
-**Verdict: runs with mocks.** Argusic Score 56 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 64 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/valentderah/totk-pc-recomp, licensed MIT, written in C.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/totk-pc-recomp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 31.5 to 48 minutes
+- Valid runs: 3; wall time 6.7 to 48 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/totk-pc-recomp
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 47 | 48 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/767eaab5-cdb8-40dd-b529-19df11e9d88d) |
 | 2 | fail | 20 | 30 | 31.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/61819a0c-163f-4ca3-946c-04cd1b917331) |
+| 3 | pass with mocks | 80 | 25 | 6.7 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9da06ba7-ef73-4fa7-8bd7-31f4f8a3ddca) |
 
 ## What was observed on a clean machine
 
@@ -41,5 +42,13 @@ Attempt 2:
 - 2 min: `clang 18.1.3 from Ubuntu rejects __builtin_cpu_supports("sha") in sha256.c`
 - `tests/excl_mt.py ABA test fails (cmpxchg limitation on x86)`
 - `tests/worktree_test.py fails on Linux (Windows-style junctions)`
+
+Attempt 3:
+
+- 8 min: `excl_mt.py ABA test fails: software exclusive monitor emulated via CAS cannot detect the ABA pattern where another thread writes X->Y->X between a thread's load-exclusive and store-exclusive. This is a fundamental limitation of CAS-based ex`
+- 2 min: `Cannot build totk_xlate shader translator: requires .NET 10 SDK not available in the container.`
+- 1 min: `Cannot run jumptables_check.py, lift.py, func.py: these require extracted game ExeFS files.`
+- 2 min: `Cannot build full totk.exe: requires game files (proprietary), Vulkan SDK headers, SDL3 headers, zstd headers, Opus headers, libvpx headers, and the MSYS2 UCRT64 toolchain.`
+- 1 min: `worktree_test.py fails on Linux: uses os.path.isjunction() which is Windows-only.`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

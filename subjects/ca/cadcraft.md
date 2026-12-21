@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/cadcraft
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 80 to 87 minutes
+- Valid runs: 3; wall time 77.9 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/cadcraft
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/411c4815-f062-458d-85f4-17e763d1ab1f) |
 | 2 | fail | 20 | n/a | 80 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/39e90583-7a33-4038-ab72-4f6505f2daf0) |
+| 3 | fail | 20 | n/a | 77.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f94d8ade-232a-4aab-b8b3-5b9dfa2b6438) |
 
 ## What was observed on a clean machine
 

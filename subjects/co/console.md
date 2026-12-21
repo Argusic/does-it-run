@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/console
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 14.8 to 32.7 minutes
+- Valid runs: 3; wall time 7.1 to 32.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/console
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 40 | 32.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/42f279eb-5429-449c-84a0-e409e4e147dc) |
 | 2 | pass | 100 | 12 | 14.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/492afb8b-a838-43de-962a-60558da0f9d5) |
+| 3 | pass | 100 | 8 | 7.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7722f77c-a13d-464a-9f04-f231bbfc689c) |
 
 ## What was observed on a clean machine
 
@@ -41,5 +42,14 @@ Attempt 2:
 - 1 min: `symfony/phpunit-bridge missing from dev dependencies`
 - 1 min: `phpunit.xml.dist had invalid attribute ignoreUndefinedTriggers on deprecationTrigger element and referenced Doctrine Deprecations methods not in dependencies`
 - `3 pre-existing test failures due to version mismatch between test expectations and installed symfony/lock 8.2.x-dev and environment constraints`
+
+Attempt 3:
+
+- 1 min: `PHP 8.4+ not installed in container`
+- 1 min: `Composer not installed`
+- 2 min: `phpunit/phpunit and symfony/phpunit-bridge missing from require-dev`
+- 2 min: `LockableTraitTest failed: DI container alias behavior changed in symfony/dependency-injection 8.3.x-dev`
+- 1 min: `ProcessHelperTest failures: 'php' command not found in PATH for subprocesses`
+- 1 min: `QuestionHelperTest failures: testAskTimeout and testAskThrowsExceptionOnMissingInputForChoiceQuestion require TTY/stty`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

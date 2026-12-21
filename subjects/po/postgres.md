@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/postgres
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 8.4 to 15.4 minutes
+- Valid runs: 3; wall time 7.1 to 15.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/postgres
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 15.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7c02faaf-0cf5-486f-a76e-cebb062024fd) |
 | 2 | pass | 100 | 0.5 | 8.4 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/136bf211-0dd7-4ee2-8e85-29ea66cb1860) |
+| 3 | pass | 100 | 6 | 7.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/cf915e11-6f67-42f2-b1cb-e008eca4566c) |
 
 ## What was observed on a clean machine
 
@@ -43,5 +44,15 @@ Attempt 2:
 - 0.5 min: `Test 'subscribe' failed: wal_level=replica does not support logical decoding.`
 - 1 min: `Test 'Multiple hosts' needs a second PostgreSQL instance on port 5433 for failover testing.`
 - 0.5 min: `Leftover test tables and publication from earlier failed runs polluted subsequent test runs.`
+
+Attempt 3:
+
+- 1 min: `PostgreSQL not installed in container`
+- 0.5 min: `database 'runner' does not exist - test Connects with no options failed`
+- 0.5 min: `prepared transactions are disabled (max_prepared_transactions=0)`
+- 0.5 min: `SSL enabled with no certificate caused restart failure`
+- 0.5 min: `auth test expected 28P01 but got success (trust auth bypassed password check)`
+- 0.5 min: `Multiple hosts test needed second PostgreSQL instance on port 5433`
+- 0.5 min: `subscribe test requires wal_level >= logical`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

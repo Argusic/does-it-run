@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/bubbles
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 3.5 to 7.4 minutes
+- Valid runs: 3; wall time 0.9 to 7.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/bubbles
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1 | 7.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fabd0994-a080-4faa-b08d-388a6bab71fc) |
 | 2 | pass | 100 | 3.5 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ff183275-0030-4b4f-9b25-08c7b9083236) |
+| 3 | pass | 100 | 4 | 0.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fa4a1685-75ae-4a68-bd5e-6bbfaad41965) |
 
 ## What was observed on a clean machine
 

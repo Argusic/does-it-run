@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/risingwave
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, no run possible
-- Valid runs: 2; wall time 44.5 to 57.2 minutes
+- Valid runs: 3; wall time 44.5 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/risingwave
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 47 | 57.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3406f1fc-3a16-479e-9afb-7a8c8b9f7c19) |
 | 2 | fail | 20 | n/a | 44.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/44223c95-d927-4e58-b6ad-025aa42ad0da) |
+| 3 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b77a06bb-c474-4801-ba78-b3e6519fc6d8) |
 
 ## What was observed on a clean machine
 

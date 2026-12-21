@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/bla
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 2 to 2.8 minutes
+- Valid runs: 3; wall time 1.9 to 2.8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/bla
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 2.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2dc66bee-b927-4876-9700-5a566215f0eb) |
 | 2 | pass | 100 | 10 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/838d2462-4498-4dbe-9c35-c86489e5e352) |
+| 3 | pass | 100 | 0.5 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e735770c-93ff-41fb-9b97-8b1ec4cf29b8) |
 
 ## What was observed on a clean machine
 
@@ -32,5 +33,9 @@ Attempt 1:
 Attempt 2:
 
 - 2 min: `Container only has Node.js v18.19.1, project requires ^22.23.4 || >=24.0.0`
+
+Attempt 3:
+
+- 0.3 min: `Node.js v18.19.1 is below the required ^22.23.4 || >=24.0.0 , sync-version.mjs fails on import.meta.dirname`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -1,6 +1,6 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 20797 observed error lines in 9431 valid runs of 4346 tested subjects (generated 2026-12-20).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 21013 observed error lines in 9527 valid runs of 4355 tested subjects (generated 2026-12-21).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
@@ -8,18 +8,18 @@ A line is placed in the first group below whose rule it matches, in the order sh
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
 | Permission denied | 171 | 0.8% | 151 |
-| Missing system library or header | 1079 | 5.2% | 521 |
-| Tool, runtime or component not installed | 3515 | 16.9% | 2036 |
-| Version mismatch | 2226 | 10.7% | 1442 |
+| Missing system library or header | 1086 | 5.2% | 523 |
+| Tool, runtime or component not installed | 3569 | 17.0% | 2046 |
+| Version mismatch | 2247 | 10.7% | 1452 |
 | Missing configuration or secret | 413 | 2.0% | 338 |
-| Source or download problem | 253 | 1.2% | 202 |
-| Network, timeout or service unreachable | 423 | 2.0% | 353 |
-| Dependency install or resolution failed | 2405 | 11.6% | 1525 |
-| Build or compile step failed | 830 | 4.0% | 646 |
-| The project's own tests failed | 2467 | 11.9% | 1301 |
-| Expected file or data not present | 338 | 1.6% | 289 |
-| Error inside the project's code | 230 | 1.1% | 194 |
-| Other | 6428 | 30.9% | 2575 |
+| Source or download problem | 256 | 1.2% | 202 |
+| Network, timeout or service unreachable | 424 | 2.0% | 354 |
+| Dependency install or resolution failed | 2428 | 11.6% | 1537 |
+| Build or compile step failed | 840 | 4.0% | 654 |
+| The project's own tests failed | 2489 | 11.8% | 1304 |
+| Expected file or data not present | 341 | 1.6% | 290 |
+| Error inside the project's code | 233 | 1.1% | 195 |
+| Other | 6497 | 30.9% | 2589 |
 
 ## Port already in use
 
@@ -118,8 +118,8 @@ A build, compile or import step stopped with an error.
 Example runs:
 
 - 0ad, attempt 2: https://argusic.com/run/a3f8b8d5-9983-4188-9476-ad481c6956eb
+- 9routerx, attempt 2: https://argusic.com/run/201144e7-e99d-4518-a791-130d060a448c
 - acl, attempt 1: https://argusic.com/run/5d5a6c5b-4a2c-480c-9e88-8a7cb388f8e7
-- act, attempt 1: https://argusic.com/run/b2232403-8fee-4f2d-98b0-11a4e1aa752b
 
 ## The project's own tests failed
 

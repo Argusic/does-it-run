@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/streama
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 15.7 to 27.2 minutes
+- Valid runs: 3; wall time 11.1 to 27.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/streama
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 20 | 27.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3c85e617-de8c-4391-afa6-33940ef0e5df) |
 | 2 | pass | 100 | 15 | 15.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/0e17f86e-9ffe-4512-89f9-e6954011508f) |
+| 3 | pass | 100 | 2 | 11.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/918df4ae-9084-44ff-a1e3-64a1a880418a) |
 
 ## What was observed on a clean machine
 
@@ -39,5 +40,10 @@ Attempt 2:
 - 1 min: `ZipHelper.groovy failed at runtime: new File() resolved to streama.File`
 - 1 min: `OpensubtitlesServiceSecuritySpec: settingsService mocked as Object lacked getValueForName() method`
 - 1 min: `App failed to start on second attempt: port 8080 held by stale java process`
+
+Attempt 3:
+
+- 2 min: `Java not installed in container`
+- `40 of 59 tests fail due to test code bug: File.createTempDir() resolves to streama.File domain class instead of java.io.File in OpensubtitlesServiceSecuritySpec and ZipHelperSecuritySpec`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -1,6 +1,6 @@
 # blender-skills
 
-**Verdict: runs.** Argusic Score 90 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 86.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/arjun988/blender-skills, licensed MIT, written in TypeScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/run/f4def976-7439-4df4-b79e-c971418
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible, real run
-- Valid runs: 2; wall time 3.2 to 4.4 minutes
+- Valid runs: 3; wall time 3.2 to 5.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/run/f4def976-7439-4df4-b79e-c971418
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 80 | 0.5 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f4def976-7439-4df4-b79e-c9714183d84e) |
 | 2 | pass | 100 | 3.5 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/24610102-6d0f-4318-b19a-ce3116fbcb75) |
+| 3 | fail | 80 | 1 | 5.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4dde82ad-40a0-4df5-9463-1519c524527d) |
 
 ## What was observed on a clean machine
 

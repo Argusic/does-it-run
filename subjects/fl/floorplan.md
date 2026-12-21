@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/floorplan
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 11.5 to 14.4 minutes
+- Valid runs: 3; wall time 2.8 to 14.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/floorplan
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.1 | 11.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d44ab9fe-9ef3-4324-8c83-a7207f5d521c) |
 | 2 | pass | 100 | 0 | 14.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/21efd350-6a6a-4094-a104-d3a8df628d00) |
+| 3 | pass | 100 | 0 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7924250a-b6d8-42cd-9015-9ab6ba865a53) |
 
 ## What was observed on a clean machine
 
