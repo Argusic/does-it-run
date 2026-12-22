@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:32:09.347Z",
+  "generated_at": "2026-12-22T04:42:28.621Z",
   "methodology_version": "1.6",
   "subjects": [
     {
@@ -16,8 +16,8 @@
       "slug": "100x-engineer-skill",
       "name": "100x-engineer-skill",
       "verdict": "runs",
-      "tested_on": "2026-12-07",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "evidence_url": "https://argusic.com/subject/100x-engineer-skill"
@@ -276,8 +276,8 @@
       "slug": "acode",
       "name": "Acode",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/Acode-Foundation/Acode",
       "evidence_url": "https://argusic.com/subject/acode"
@@ -616,9 +616,9 @@
       "slug": "agent-autoloop",
       "name": "agent-autoloop",
       "verdict": "runs",
-      "tested_on": "2026-11-04",
-      "valid_runs": 2,
-      "argusic_score": 60,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 73.3,
       "project_url": "https://github.com/KKKKhazix/agent-autoloop",
       "evidence_url": "https://argusic.com/subject/agent-autoloop"
     },
@@ -896,9 +896,9 @@
       "slug": "agent-scripts",
       "name": "agent-scripts",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 87.5,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 91.7,
       "project_url": "https://github.com/steipete/agent-scripts",
       "evidence_url": "https://argusic.com/subject/agent-scripts"
     },
@@ -1391,6 +1391,16 @@
       "argusic_score": 63.6,
       "project_url": "https://github.com/agno-agi/agno",
       "evidence_url": "https://argusic.com/subject/agno"
+    },
+    {
+      "slug": "agy-byom",
+      "name": "agy-byom",
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 100,
+      "project_url": "https://github.com/minhdevtry/agy-byom",
+      "evidence_url": "https://argusic.com/subject/agy-byom"
     },
     {
       "slug": "agy-fast",
@@ -1973,6 +1983,16 @@
       "evidence_url": "https://argusic.com/subject/alertticker-card"
     },
     {
+      "slug": "alexandrie",
+      "name": "Alexandrie",
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 94.6,
+      "project_url": "https://github.com/Smaug6739/Alexandrie",
+      "evidence_url": "https://argusic.com/subject/alexandrie"
+    },
+    {
       "slug": "algermusicplayer",
       "name": "AlgerMusicPlayer",
       "verdict": "runs",
@@ -2056,9 +2076,9 @@
       "slug": "all-uncensored-ai",
       "name": "all-uncensored-ai",
       "verdict": "runs",
-      "tested_on": "2026-12-11",
-      "valid_runs": 2,
-      "argusic_score": 75,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 83.3,
       "project_url": "https://github.com/51bodila/all-uncensored-ai",
       "evidence_url": "https://argusic.com/subject/all-uncensored-ai"
     },
@@ -2335,10 +2355,10 @@
     {
       "slug": "anti-defensive-writing-skill",
       "name": "anti-defensive-writing-Skill",
-      "verdict": "could not verify",
-      "tested_on": "2026-10-21",
-      "valid_runs": 2,
-      "argusic_score": 80,
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 86.7,
       "project_url": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill",
       "evidence_url": "https://argusic.com/subject/anti-defensive-writing-skill"
     },
@@ -2476,9 +2496,9 @@
       "slug": "aos-ce",
       "name": "aos-ce",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 88.5,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 92.3,
       "project_url": "https://github.com/unicity-aos/aos-ce",
       "evidence_url": "https://argusic.com/subject/aos-ce"
     },
@@ -3016,8 +3036,8 @@
       "slug": "asd-ste100-skill",
       "name": "asd-ste100-skill",
       "verdict": "runs",
-      "tested_on": "2026-11-06",
-      "valid_runs": 2,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/danyuchn/asd-ste100-skill",
       "evidence_url": "https://argusic.com/subject/asd-ste100-skill"
@@ -3543,6 +3563,16 @@
       "evidence_url": "https://argusic.com/subject/awesome-claude-code-subagents"
     },
     {
+      "slug": "awesome-claude-code-toolkit",
+      "name": "awesome-claude-code-toolkit",
+      "verdict": "runs with mocks",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 76,
+      "project_url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
+      "evidence_url": "https://argusic.com/subject/awesome-claude-code-toolkit"
+    },
+    {
       "slug": "awesome-gamedev-agent-skills",
       "name": "awesome-gamedev-agent-skills",
       "verdict": "runs",
@@ -3826,8 +3856,8 @@
       "slug": "backlog-md",
       "name": "Backlog.md",
       "verdict": "runs",
-      "tested_on": "2026-11-06",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/MrLesk/Backlog.md",
       "evidence_url": "https://argusic.com/subject/backlog-md"
@@ -4096,8 +4126,8 @@
       "slug": "better-sqlite3",
       "name": "better-sqlite3",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/WiseLibs/better-sqlite3",
       "evidence_url": "https://argusic.com/subject/better-sqlite3"
@@ -4516,9 +4546,9 @@
       "slug": "boringtun",
       "name": "boringtun",
       "verdict": "runs",
-      "tested_on": "2026-11-06",
-      "valid_runs": 2,
-      "argusic_score": 96,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 97.3,
       "project_url": "https://github.com/cloudflare/boringtun",
       "evidence_url": "https://argusic.com/subject/boringtun"
     },
@@ -4806,8 +4836,8 @@
       "slug": "browser-tools-mcp",
       "name": "browser-tools-mcp",
       "verdict": "runs",
-      "tested_on": "2026-11-30",
-      "valid_runs": 2,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/AgentDeskAI/browser-tools-mcp",
       "evidence_url": "https://argusic.com/subject/browser-tools-mcp"
@@ -5165,10 +5195,10 @@
     {
       "slug": "calico",
       "name": "calico",
-      "verdict": "could not verify",
-      "tested_on": "2026-09-28",
-      "valid_runs": 2,
-      "argusic_score": 71.1,
+      "verdict": "runs",
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 80.7,
       "project_url": "https://github.com/projectcalico/calico",
       "evidence_url": "https://argusic.com/subject/calico"
     },
@@ -5546,8 +5576,8 @@
       "slug": "ccpm",
       "name": "ccpm",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/automazeio/ccpm",
       "evidence_url": "https://argusic.com/subject/ccpm"
@@ -5866,9 +5896,9 @@
       "slug": "cheat-on-content",
       "name": "cheat-on-content",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 96,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 97.3,
       "project_url": "https://github.com/XBuilderLAB/cheat-on-content",
       "evidence_url": "https://argusic.com/subject/cheat-on-content"
     },
@@ -6066,8 +6096,8 @@
       "slug": "clappr",
       "name": "clappr",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/clappr/clappr",
       "evidence_url": "https://argusic.com/subject/clappr"
@@ -6085,10 +6115,10 @@
     {
       "slug": "claude-animated-shorts",
       "name": "claude-animated-shorts",
-      "verdict": "runs with mocks",
-      "tested_on": "2026-11-21",
-      "valid_runs": 2,
-      "argusic_score": 92,
+      "verdict": "runs",
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 94.7,
       "project_url": "https://github.com/mromidev/claude-animated-shorts",
       "evidence_url": "https://argusic.com/subject/claude-animated-shorts"
     },
@@ -6691,6 +6721,16 @@
       "argusic_score": 92,
       "project_url": "https://github.com/massive-com/client-js",
       "evidence_url": "https://argusic.com/subject/client-js"
+    },
+    {
+      "slug": "climateadvisor",
+      "name": "ClimateAdvisor",
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 60,
+      "project_url": "https://github.com/gunkl/ClimateAdvisor",
+      "evidence_url": "https://argusic.com/subject/climateadvisor"
     },
     {
       "slug": "cline-pass-switcher",
@@ -7773,6 +7813,16 @@
       "evidence_url": "https://argusic.com/subject/compass-skills"
     },
     {
+      "slug": "complete-ecommerce-in-laravel-10",
+      "name": "Complete-Ecommerce-in-laravel-10",
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 100,
+      "project_url": "https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10",
+      "evidence_url": "https://argusic.com/subject/complete-ecommerce-in-laravel-10"
+    },
+    {
       "slug": "compose-action",
       "name": "compose-action",
       "verdict": "runs with mocks",
@@ -7846,9 +7896,9 @@
       "slug": "concourse",
       "name": "concourse",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 96,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 95.1,
       "project_url": "https://github.com/concourse/concourse",
       "evidence_url": "https://argusic.com/subject/concourse"
     },
@@ -8146,9 +8196,9 @@
       "slug": "coroot",
       "name": "coroot",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 90,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 93.3,
       "project_url": "https://github.com/coroot/coroot",
       "evidence_url": "https://argusic.com/subject/coroot"
     },
@@ -8873,6 +8923,16 @@
       "evidence_url": "https://argusic.com/subject/darkwrite"
     },
     {
+      "slug": "dashhub",
+      "name": "DashHub",
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 100,
+      "project_url": "https://github.com/alexistb2904/DashHub",
+      "evidence_url": "https://argusic.com/subject/dashhub"
+    },
+    {
       "slug": "dashi-taskboard",
       "name": "dashi-taskboard",
       "verdict": "runs",
@@ -9106,8 +9166,8 @@
       "slug": "dbmate",
       "name": "dbmate",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/amacneil/dbmate",
       "evidence_url": "https://argusic.com/subject/dbmate"
@@ -9236,9 +9296,9 @@
       "slug": "deep-searcher",
       "name": "deep-searcher",
       "verdict": "runs with mocks",
-      "tested_on": "2026-09-28",
-      "valid_runs": 2,
-      "argusic_score": 56,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 68,
       "project_url": "https://github.com/zilliztech/deep-searcher",
       "evidence_url": "https://argusic.com/subject/deep-searcher"
     },
@@ -9306,9 +9366,9 @@
       "slug": "deepseek-balance-whale-widget",
       "name": "DeepSeek-Balance-Whale-Widget",
       "verdict": "runs",
-      "tested_on": "2026-10-03",
-      "valid_runs": 2,
-      "argusic_score": 75,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 83.3,
       "project_url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget",
       "evidence_url": "https://argusic.com/subject/deepseek-balance-whale-widget"
     },
@@ -9526,8 +9586,8 @@
       "slug": "demolab",
       "name": "demolab",
       "verdict": "runs with mocks",
-      "tested_on": "2026-12-09",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 92,
       "project_url": "https://github.com/google-gemini/demolab",
       "evidence_url": "https://argusic.com/subject/demolab"
@@ -10916,9 +10976,9 @@
       "slug": "dsh-purge--mmparko",
       "name": "dsh-purge",
       "verdict": "runs with mocks",
-      "tested_on": "2026-11-11",
-      "valid_runs": 2,
-      "argusic_score": 86,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 64,
       "project_url": "https://github.com/mmparko/dsh-purge",
       "evidence_url": "https://argusic.com/run/c2993538-4532-407c-805f-49df0af60e0f"
     },
@@ -11196,9 +11256,9 @@
       "slug": "earshot",
       "name": "earshot",
       "verdict": "runs",
-      "tested_on": "2026-11-08",
-      "valid_runs": 2,
-      "argusic_score": 96,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 97.3,
       "project_url": "https://github.com/Leonxlnx/earshot",
       "evidence_url": "https://argusic.com/subject/earshot"
     },
@@ -11516,9 +11576,9 @@
       "slug": "elasticsearch-dump",
       "name": "elasticsearch-dump",
       "verdict": "runs with mocks",
-      "tested_on": "2026-09-28",
-      "valid_runs": 2,
-      "argusic_score": 56,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 44,
       "project_url": "https://github.com/elasticsearch-dump/elasticsearch-dump",
       "evidence_url": "https://argusic.com/subject/elasticsearch-dump"
     },
@@ -12046,9 +12106,9 @@
       "slug": "evcc",
       "name": "evcc",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 96,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 97.3,
       "project_url": "https://github.com/evcc-io/evcc",
       "evidence_url": "https://argusic.com/subject/evcc"
     },
@@ -12533,6 +12593,16 @@
       "evidence_url": "https://argusic.com/subject/facebook-ads-library-mcp"
     },
     {
+      "slug": "factpack",
+      "name": "factpack",
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 100,
+      "project_url": "https://github.com/Horace-Maxwell/factpack",
+      "evidence_url": "https://argusic.com/subject/factpack"
+    },
+    {
       "slug": "fae",
       "name": "fae",
       "verdict": "runs",
@@ -12586,8 +12656,8 @@
       "slug": "fast-anything",
       "name": "fast-anything",
       "verdict": "runs",
-      "tested_on": "2026-11-24",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/EL4CTEO/fast-anything",
       "evidence_url": "https://argusic.com/subject/fast-anything"
@@ -12626,9 +12696,9 @@
       "slug": "fast-jev-compaction",
       "name": "fast-jev-compaction",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 96,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 94.7,
       "project_url": "https://github.com/tamaratran/fast-jev-compaction",
       "evidence_url": "https://argusic.com/subject/fast-jev-compaction"
     },
@@ -13016,9 +13086,9 @@
       "slug": "financial-api--hithink-tech-org",
       "name": "Financial-API",
       "verdict": "runs with mocks",
-      "tested_on": "2026-11-21",
-      "valid_runs": 2,
-      "argusic_score": 86,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 88,
       "project_url": "https://github.com/Hithink-Tech-Org/Financial-API",
       "evidence_url": "https://argusic.com/run/55efb552-8ba0-4e8a-9cc6-0f3ccaa8a23b"
     },
@@ -13026,9 +13096,9 @@
       "slug": "financial-api--hithink-tech",
       "name": "Financial-API",
       "verdict": "runs with mocks",
-      "tested_on": "2026-11-29",
-      "valid_runs": 2,
-      "argusic_score": 89.5,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 90.3,
       "project_url": "https://github.com/HiThink-Tech/Financial-API",
       "evidence_url": "https://argusic.com/run/6a86130f-c3c3-402e-894d-40280615c41a"
     },
@@ -13436,9 +13506,9 @@
       "slug": "fluent-bit",
       "name": "fluent-bit",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 98,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 98.7,
       "project_url": "https://github.com/fluent/fluent-bit",
       "evidence_url": "https://argusic.com/subject/fluent-bit"
     },
@@ -15316,9 +15386,9 @@
       "slug": "gocd",
       "name": "gocd",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 100,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 97.3,
       "project_url": "https://github.com/gocd/gocd",
       "evidence_url": "https://argusic.com/subject/gocd"
     },
@@ -15716,8 +15786,8 @@
       "slug": "gost",
       "name": "gost",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/go-gost/gost",
       "evidence_url": "https://argusic.com/subject/gost"
@@ -15771,6 +15841,16 @@
       "argusic_score": 94.7,
       "project_url": "https://github.com/shengjidaguai-china/goutoujunshi",
       "evidence_url": "https://argusic.com/subject/goutoujunshi"
+    },
+    {
+      "slug": "govee-homeassistant",
+      "name": "govee-homeassistant",
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 96,
+      "project_url": "https://github.com/lasswellt/govee-homeassistant",
+      "evidence_url": "https://argusic.com/subject/govee-homeassistant"
     },
     {
       "slug": "gpa",
@@ -16176,8 +16256,8 @@
       "slug": "gridcraft",
       "name": "gridcraft",
       "verdict": "could not verify",
-      "tested_on": "2026-10-14",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 20,
       "project_url": "https://github.com/storytold/gridcraft",
       "evidence_url": "https://argusic.com/subject/gridcraft"
@@ -16906,9 +16986,9 @@
       "slug": "helium",
       "name": "helium",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 100,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 73.3,
       "project_url": "https://github.com/mherrmann/helium",
       "evidence_url": "https://argusic.com/subject/helium"
     },
@@ -17206,9 +17286,9 @@
       "slug": "himalaya",
       "name": "himalaya",
       "verdict": "runs",
-      "tested_on": "2026-11-30",
-      "valid_runs": 2,
-      "argusic_score": 100,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 93.3,
       "project_url": "https://github.com/pimalaya/himalaya",
       "evidence_url": "https://argusic.com/subject/himalaya"
     },
@@ -17881,6 +17961,16 @@
       "argusic_score": 80,
       "project_url": "https://github.com/blader/humanizer",
       "evidence_url": "https://argusic.com/subject/humanizer"
+    },
+    {
+      "slug": "humanoit",
+      "name": "humanoit",
+      "verdict": "runs with mocks",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 63.5,
+      "project_url": "https://github.com/azakhary/humanoit",
+      "evidence_url": "https://argusic.com/subject/humanoit"
     },
     {
       "slug": "hummingbird",
@@ -19943,6 +20033,16 @@
       "evidence_url": "https://argusic.com/subject/kepubify"
     },
     {
+      "slug": "kern",
+      "name": "kern",
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 83.3,
+      "project_url": "https://github.com/getkern/kern",
+      "evidence_url": "https://argusic.com/subject/kern"
+    },
+    {
       "slug": "kestra",
       "name": "kestra",
       "verdict": "runs",
@@ -21096,8 +21196,8 @@
       "slug": "libhv",
       "name": "libhv",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/ithewei/libhv",
       "evidence_url": "https://argusic.com/subject/libhv"
@@ -21376,9 +21476,9 @@
       "slug": "liquid-glass",
       "name": "liquid-glass",
       "verdict": "runs",
-      "tested_on": "2026-12-11",
-      "valid_runs": 2,
-      "argusic_score": 90,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 93.3,
       "project_url": "https://github.com/bilalgursen/liquid-glass",
       "evidence_url": "https://argusic.com/subject/liquid-glass"
     },
@@ -22756,9 +22856,9 @@
       "slug": "mcp--browsermcp",
       "name": "mcp",
       "verdict": "runs",
-      "tested_on": "2026-11-06",
-      "valid_runs": 2,
-      "argusic_score": 96.7,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 97.8,
       "project_url": "https://github.com/BrowserMCP/mcp",
       "evidence_url": "https://argusic.com/run/2fb6d946-d7ff-42ec-b923-1aaa4ee8297d"
     },
@@ -23576,8 +23676,8 @@
       "slug": "metalsmith",
       "name": "metalsmith",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/metalsmith/metalsmith",
       "evidence_url": "https://argusic.com/subject/metalsmith"
@@ -24036,8 +24136,8 @@
       "slug": "mirothinker",
       "name": "MiroThinker",
       "verdict": "runs with mocks",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 92,
       "project_url": "https://github.com/MiroMindAI/MiroThinker",
       "evidence_url": "https://argusic.com/subject/mirothinker"
@@ -24156,9 +24256,9 @@
       "slug": "mlx-audio--blaizzy",
       "name": "mlx-audio",
       "verdict": "runs with mocks",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 82.7,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 82.4,
       "project_url": "https://github.com/Blaizzy/mlx-audio",
       "evidence_url": "https://argusic.com/run/f3da1484-bf49-4b16-8d52-452be46ab0e4"
     },
@@ -24166,8 +24266,8 @@
       "slug": "mlx-audio--neywa-labs",
       "name": "mlx-audio",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/Neywa-Labs/mlx-audio",
       "evidence_url": "https://argusic.com/run/d5935054-e9c1-42bd-9e02-42f1e3885be2"
@@ -25886,9 +25986,9 @@
       "slug": "nod",
       "name": "nod",
       "verdict": "runs with mocks",
-      "tested_on": "2026-11-12",
-      "valid_runs": 2,
-      "argusic_score": 71,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 78,
       "project_url": "https://github.com/n8n-io/nod",
       "evidence_url": "https://argusic.com/subject/nod"
     },
@@ -27123,6 +27223,16 @@
       "evidence_url": "https://argusic.com/subject/oomwoo"
     },
     {
+      "slug": "op-studio",
+      "name": "op-studio",
+      "verdict": "could not verify",
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 20,
+      "project_url": "https://github.com/ZSeven-W/op-studio",
+      "evidence_url": "https://argusic.com/subject/op-studio"
+    },
+    {
       "slug": "opc-skills",
       "name": "opc-skills",
       "verdict": "runs",
@@ -27196,8 +27306,8 @@
       "slug": "open-codesign",
       "name": "open-codesign",
       "verdict": "runs",
-      "tested_on": "2026-11-30",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/OpenCoworkAI/open-codesign",
       "evidence_url": "https://argusic.com/subject/open-codesign"
@@ -27926,8 +28036,8 @@
       "slug": "openllmetry",
       "name": "openllmetry",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/traceloop/openllmetry",
       "evidence_url": "https://argusic.com/subject/openllmetry"
@@ -28286,9 +28396,9 @@
       "slug": "opentelemetry-collector",
       "name": "opentelemetry-collector",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 95,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 96.7,
       "project_url": "https://github.com/open-telemetry/opentelemetry-collector",
       "evidence_url": "https://argusic.com/subject/opentelemetry-collector"
     },
@@ -28666,8 +28776,8 @@
       "slug": "osrm-backend",
       "name": "osrm-backend",
       "verdict": "runs",
-      "tested_on": "2026-11-30",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/Project-OSRM/osrm-backend",
       "evidence_url": "https://argusic.com/subject/osrm-backend"
@@ -29596,9 +29706,9 @@
       "slug": "phone-harness--phone-harness",
       "name": "phone-harness",
       "verdict": "runs with mocks",
-      "tested_on": "2026-11-08",
-      "valid_runs": 2,
-      "argusic_score": 56,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 64,
       "project_url": "https://github.com/phone-harness/phone-harness",
       "evidence_url": "https://argusic.com/run/a63e40e6-9540-4e95-a72b-f44a3f768a5c"
     },
@@ -29606,9 +29716,9 @@
       "slug": "phone-harness--shawnpana",
       "name": "phone-harness",
       "verdict": "runs",
-      "tested_on": "2026-11-08",
-      "valid_runs": 2,
-      "argusic_score": 96,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 97.3,
       "project_url": "https://github.com/ShawnPana/phone-harness",
       "evidence_url": "https://argusic.com/run/f29e2c54-52ac-4453-8559-7dd5e372177c"
     },
@@ -30166,9 +30276,9 @@
       "slug": "pivpn",
       "name": "pivpn",
       "verdict": "could not verify",
-      "tested_on": "2026-09-28",
-      "valid_runs": 2,
-      "argusic_score": 17.5,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 18.3,
       "project_url": "https://github.com/pivpn/pivpn",
       "evidence_url": "https://argusic.com/subject/pivpn"
     },
@@ -31156,9 +31266,9 @@
       "slug": "pstack",
       "name": "pstack",
       "verdict": "runs with mocks",
-      "tested_on": "2026-11-18",
-      "valid_runs": 2,
-      "argusic_score": 88.7,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 89.8,
       "project_url": "https://github.com/backnotprop/pstack",
       "evidence_url": "https://argusic.com/subject/pstack"
     },
@@ -31923,6 +32033,16 @@
       "evidence_url": "https://argusic.com/subject/quillman"
     },
     {
+      "slug": "quirekit",
+      "name": "quirekit",
+      "verdict": "could not verify",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": null,
+      "project_url": "https://github.com/quirekit/quirekit",
+      "evidence_url": "https://argusic.com/subject/quirekit"
+    },
+    {
       "slug": "quiver",
       "name": "quiver",
       "verdict": "runs",
@@ -32416,9 +32536,9 @@
       "slug": "react-native-mmkv",
       "name": "react-native-mmkv",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 96,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 94.7,
       "project_url": "https://github.com/margelo/react-native-mmkv",
       "evidence_url": "https://argusic.com/subject/react-native-mmkv"
     },
@@ -34356,9 +34476,9 @@
       "slug": "sd",
       "name": "sd",
       "verdict": "runs",
-      "tested_on": "2026-11-06",
-      "valid_runs": 2,
-      "argusic_score": 100,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 73.3,
       "project_url": "https://github.com/chmln/sd",
       "evidence_url": "https://argusic.com/subject/sd"
     },
@@ -34916,8 +35036,8 @@
       "slug": "shardingsphere-elasticjob",
       "name": "shardingsphere-elasticjob",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/apache/shardingsphere-elasticjob",
       "evidence_url": "https://argusic.com/subject/shardingsphere-elasticjob"
@@ -35031,6 +35151,16 @@
       "argusic_score": 100,
       "project_url": "https://github.com/k2-fsa/sherpa-onnx",
       "evidence_url": "https://argusic.com/subject/sherpa-onnx"
+    },
+    {
+      "slug": "shift",
+      "name": "shift",
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 100,
+      "project_url": "https://github.com/chen9965/shift",
+      "evidence_url": "https://argusic.com/subject/shift"
     },
     {
       "slug": "shigureader",
@@ -35176,8 +35306,8 @@
       "slug": "shuohao-skills",
       "name": "shuohao-skills",
       "verdict": "runs",
-      "tested_on": "2026-11-06",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/eternityspring/shuohao-skills",
       "evidence_url": "https://argusic.com/subject/shuohao-skills"
@@ -36246,9 +36376,9 @@
       "slug": "spicedb",
       "name": "spicedb",
       "verdict": "runs",
-      "tested_on": "2026-11-06",
-      "valid_runs": 2,
-      "argusic_score": 90.8,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 93.9,
       "project_url": "https://github.com/authzed/spicedb",
       "evidence_url": "https://argusic.com/subject/spicedb"
     },
@@ -38726,8 +38856,8 @@
       "slug": "toydb",
       "name": "toydb",
       "verdict": "runs",
-      "tested_on": "2026-11-06",
-      "valid_runs": 2,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/erikgrinaker/toydb",
       "evidence_url": "https://argusic.com/subject/toydb"
@@ -38816,8 +38946,8 @@
       "slug": "trafilatura",
       "name": "trafilatura",
       "verdict": "runs",
-      "tested_on": "2026-11-06",
-      "valid_runs": 2,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
       "argusic_score": 100,
       "project_url": "https://github.com/adbar/trafilatura",
       "evidence_url": "https://argusic.com/subject/trafilatura"
@@ -38986,9 +39116,9 @@
       "slug": "trueforge",
       "name": "trueforge",
       "verdict": "runs",
-      "tested_on": "2026-11-06",
-      "valid_runs": 2,
-      "argusic_score": 90,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 93.3,
       "project_url": "https://github.com/truefoundry/trueforge",
       "evidence_url": "https://argusic.com/subject/trueforge"
     },
@@ -40116,9 +40246,9 @@
       "slug": "uzi-skill",
       "name": "UZI-Skill",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 96,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 97.3,
       "project_url": "https://github.com/wbh604/UZI-Skill",
       "evidence_url": "https://argusic.com/subject/uzi-skill"
     },
@@ -40816,9 +40946,9 @@
       "slug": "vision-agents",
       "name": "Vision-Agents",
       "verdict": "runs",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
-      "argusic_score": 96,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
+      "argusic_score": 94.7,
       "project_url": "https://github.com/GetStream/Vision-Agents",
       "evidence_url": "https://argusic.com/subject/vision-agents"
     },
@@ -41153,6 +41283,16 @@
       "evidence_url": "https://argusic.com/subject/vscode-front-matter"
     },
     {
+      "slug": "vscode-java-dependency",
+      "name": "vscode-java-dependency",
+      "verdict": "runs",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 98,
+      "project_url": "https://github.com/microsoft/vscode-java-dependency",
+      "evidence_url": "https://argusic.com/subject/vscode-java-dependency"
+    },
+    {
       "slug": "vscode-mermaid-preview",
       "name": "vscode-mermaid-preview",
       "verdict": "runs",
@@ -41296,8 +41436,8 @@
       "slug": "waha",
       "name": "waha",
       "verdict": "runs with mocks",
-      "tested_on": "2026-11-05",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 92,
       "project_url": "https://github.com/devlikeapro/waha",
       "evidence_url": "https://argusic.com/subject/waha"
@@ -42083,14 +42223,24 @@
       "evidence_url": "https://argusic.com/subject/wingfoil"
     },
     {
-      "slug": "winrust",
+      "slug": "winrust--lemxy",
       "name": "WinRust",
       "verdict": "runs",
-      "tested_on": "2026-12-14",
-      "valid_runs": 2,
-      "argusic_score": 75,
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 80.7,
       "project_url": "https://github.com/Lemxy/WinRust",
-      "evidence_url": "https://argusic.com/subject/winrust"
+      "evidence_url": "https://argusic.com/run/ca1f8a58-645b-4346-9e59-3bb4c34a77e2"
+    },
+    {
+      "slug": "winrust--the-rustceeans",
+      "name": "WinRust",
+      "verdict": "could not verify",
+      "tested_on": "2026-12-22",
+      "valid_runs": 3,
+      "argusic_score": 43.3,
+      "project_url": "https://github.com/The-Rustceeans/WinRust",
+      "evidence_url": "https://argusic.com/run/82baf089-9125-4e0d-9627-f6034cf8a175"
     },
     {
       "slug": "winshun",
@@ -42466,8 +42616,8 @@
       "slug": "wsm",
       "name": "WSM",
       "verdict": "could not verify",
-      "tested_on": "2026-12-08",
-      "valid_runs": 2,
+      "tested_on": "2026-12-21",
+      "valid_runs": 3,
       "argusic_score": 20,
       "project_url": "https://github.com/mxhm11cr/WSM",
       "evidence_url": "https://argusic.com/subject/wsm"
@@ -42661,6 +42811,16 @@
       "argusic_score": 90.7,
       "project_url": "https://github.com/xpzouying/xiaohongshu-mcp",
       "evidence_url": "https://argusic.com/subject/xiaohongshu-mcp"
+    },
+    {
+      "slug": "xiaomu-desktop",
+      "name": "xiaomu-desktop",
+      "verdict": "runs with mocks",
+      "tested_on": "2026-12-21",
+      "valid_runs": 2,
+      "argusic_score": 92,
+      "project_url": "https://github.com/arixbit/xiaomu-desktop",
+      "evidence_url": "https://argusic.com/subject/xiaomu-desktop"
     },
     {
       "slug": "xiaozhi-esp32-server",

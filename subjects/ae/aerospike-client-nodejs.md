@@ -2,7 +2,7 @@
 
 **Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/aerospike/aerospike-client-nodejs, licensed Apache-2.0, written in JavaScript.
+Project: https://github.com/aerospike/aerospike-client-nodejs, licensed Apache-2.0, written in TypeScript.
 
 Evidence and recordings: https://argusic.com/subject/aerospike-client-nodejs
 

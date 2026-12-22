@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/clappr
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 7.7 to 11.3 minutes
+- Valid runs: 3; wall time 5.6 to 11.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/clappr
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 7 | 7.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9e39e5be-4d43-4c3b-b3a1-72fcfc914c5f) |
 | 2 | pass | 100 | 4 | 11.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9f386097-4324-489c-b99f-5f568fcde02a) |
+| 3 | pass | 100 | 0.81 | 5.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/dea5e022-2e25-4c27-abee-6262f26d83b2) |
 
 ## What was observed on a clean machine
 

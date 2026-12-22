@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/gridcraft
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 70.1 to 73.5 minutes
+- Valid runs: 3; wall time 43.6 to 73.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/gridcraft
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 73.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01d4c37c-5e9b-4add-ad95-7c42fd48ee48) |
 | 2 | fail | 20 | n/a | 70.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c8506f8c-c29f-471e-ae59-770ea164a419) |
+| 3 | fail | 20 | n/a | 43.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bbbad6d0-5dd9-40e7-bbce-99560151781e) |
 
 ## What was observed on a clean machine
 

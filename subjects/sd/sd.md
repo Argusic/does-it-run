@@ -1,6 +1,6 @@
 # sd
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 73.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/chmln/sd, licensed MIT, written in Rust.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/sd
 - Test commit: `44febdf86343c653255ae4f20f5e1882dad6be17`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 2 to 2.5 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 1.8 to 2.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/sd
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/65fbe864-e2e4-4e38-80d4-c773588f0b92) |
 | 2 | pass | 100 | 2 | 2.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7997c76d-2203-4a36-8951-1f3c24cbbe13) |
+| 3 | fail | 20 | n/a | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/55dd629a-48cf-4fd6-b2d8-acf73e26f382) |
 
 ## What was observed on a clean machine
 

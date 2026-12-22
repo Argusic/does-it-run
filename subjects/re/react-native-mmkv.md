@@ -1,6 +1,6 @@
 # react-native-mmkv
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 94.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/margelo/react-native-mmkv, licensed MIT, written in TypeScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/react-native-mmkv
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 2.7 to 4 minutes
+- Valid runs: 3; wall time 2.7 to 4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/react-native-mmkv
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 4 | 4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d3b7f2e9-7e3e-4dc4-ac90-97dbf2f259ca) |
 | 2 | pass | 100 | 0.12 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cd6c1932-4053-450c-a0b8-bfac795d0828) |
+| 3 | pass with mocks | 92 | 12 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1e0f63a5-2ba5-4932-86a6-e96a66b7eeeb) |
 
 ## What was observed on a clean machine
 

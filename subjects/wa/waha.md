@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/waha
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 24.8 to 61.7 minutes
+- Valid runs: 3; wall time 18.1 to 61.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/waha
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 15 | 61.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/72e203bc-d527-4039-b8e6-d903b85163cc) |
 | 2 | pass with mocks | 92 | 24 | 24.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d88afa7c-83be-4ea3-8970-770981a329cc) |
+| 3 | pass with mocks | 92 | 20 | 18.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/03735bd9-6fa9-4028-994b-b2033ee4fc71) |
 
 ## What was observed on a clean machine
 
@@ -41,5 +42,12 @@ Attempt 2:
 - 3 min: `Missing media config in session.abc.test.ts buildSession() , TypeError: Cannot read properties of undefined (reading 'events')`
 - 5 min: `PhoneNumbersCacheRepository Date handling broken with SQLite , date comparisons produced wrong results and NaN dates`
 - 4 min: `@adiwajshing/baileys is ESM-only, Jest could not parse it , 4 test suites failed with SyntaxError`
+
+Attempt 3:
+
+- 1 min: `Node.js version 18.19.1 too old (needs 22+)`
+- 15 min: `knex sqlite3 client stores Date as '[object Object]' string with 'sqlite3' npm package in Jest environment`
+- 5 min: `session.abc.test.ts missing required 'media' parameter in test's buildSession() for WhatsappSession constructor`
+- 10 min: `ESM-only @adiwajshing/baileys fails to load via require() at runtime and in tests`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

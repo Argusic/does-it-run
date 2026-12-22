@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/demolab
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 1.9 to 9.1 minutes
+- Valid runs: 3; wall time 1.9 to 9.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/demolab
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 28 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/11aead1c-5d95-4237-a0a4-9ffd13f6de21) |
 | 2 | pass with mocks | 92 | 3 | 1.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9d7776fc-3f15-4cee-95ef-247af9b22b57) |
+| 3 | pass with mocks | 92 | 3 | 2.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/491c7879-3d5c-4f21-b8ba-d7ce7e79f954) |
 
 ## What was observed on a clean machine
 
@@ -35,5 +36,11 @@ Attempt 2:
 - 1 min: `sharp 0.35.6 requires Node >=20.9.0 but container has Node 18.19.1. npm install printed EBADENGINE warnings for @google/genai (>=22), playwright (>=20), and sharp (>=20.9.0)`
 - 1 min: `playwright 1.65.2 requires Node >=20. Runtime check fails on Node 18`
 - `generate subcommand requires GEMINI_API_KEY or GOOGLE_API_KEY`
+
+Attempt 3:
+
+- 1 min: `Node 18 lacks sharp import support (import with { type: json })`
+- 1 min: `sharp native linux-x64 binary not included in npm install`
+- `GEMINI_API_KEY missing for image generation subcommand`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

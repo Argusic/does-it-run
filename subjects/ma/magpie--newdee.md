@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 75 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/newdee/magpie, licensed MIT, written in Rust.
+Project: https://github.com/newdee/magpie, licensed NOASSERTION, written in Rust.
 
 Evidence and recordings: https://argusic.com/run/26fed1bb-4945-4b96-b747-54f1604f89dc
 

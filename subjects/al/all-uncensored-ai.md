@@ -1,6 +1,6 @@
 # all-uncensored-ai
 
-**Verdict: runs.** Argusic Score 75 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 83.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/51bodila/all-uncensored-ai, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/all-uncensored-ai
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 1.9 to 2.7 minutes
+- Valid runs: 3; wall time 1.9 to 2.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/all-uncensored-ai
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.05 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3e7b3325-c191-4b2a-aa4d-d06feee4ae51) |
 | 2 | fail | 50 | 0.2 | 2.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c9f7073c-a760-48db-b79c-1b5a1b31ae40) |
+| 3 | pass | 100 | 0 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7d048d03-cf35-4c00-9f1f-636bf235103f) |
 
 ## What was observed on a clean machine
 

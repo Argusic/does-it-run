@@ -1,6 +1,6 @@
 # phone-harness
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/ShawnPana/phone-harness, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/run/f29e2c54-52ac-4453-8559-7dd5e37
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 4.1 to 5.2 minutes
+- Valid runs: 3; wall time 4.1 to 18.8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/run/f29e2c54-52ac-4453-8559-7dd5e37
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0.5 | 5.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f29e2c54-52ac-4453-8559-7dd5e372177c) |
 | 2 | pass | 100 | 8 | 4.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/90fcf712-8e80-4632-b6d5-a29c5552c0af) |
+| 3 | pass | 100 | 0 | 18.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/49ce649c-fbe9-400b-ad04-3d83e817598a) |
 
 ## What was observed on a clean machine
 

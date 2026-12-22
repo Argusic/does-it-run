@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/ibm-foundation/AssetOpsBench, licensed Apache-2.0, written in Python.
+Project: https://github.com/ibm-foundation/AssetOpsBench, licensed Apache-2.0, written in Jupyter Notebook.
 
 Evidence and recordings: https://argusic.com/run/07450912-7d56-4def-b649-35ddc54549ce
 

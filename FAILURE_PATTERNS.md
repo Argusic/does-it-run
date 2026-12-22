@@ -1,25 +1,25 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 21013 observed error lines in 9527 valid runs of 4355 tested subjects (generated 2026-12-21).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 21211 observed error lines in 9627 valid runs of 4371 tested subjects (generated 2026-12-22).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
 | Pattern | Error lines | Share | Subjects affected |
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
-| Permission denied | 171 | 0.8% | 151 |
-| Missing system library or header | 1086 | 5.2% | 523 |
-| Tool, runtime or component not installed | 3569 | 17.0% | 2046 |
-| Version mismatch | 2247 | 10.7% | 1452 |
-| Missing configuration or secret | 413 | 2.0% | 338 |
-| Source or download problem | 256 | 1.2% | 202 |
-| Network, timeout or service unreachable | 424 | 2.0% | 354 |
-| Dependency install or resolution failed | 2428 | 11.6% | 1537 |
-| Build or compile step failed | 840 | 4.0% | 654 |
-| The project's own tests failed | 2489 | 11.8% | 1304 |
-| Expected file or data not present | 341 | 1.6% | 290 |
-| Error inside the project's code | 233 | 1.1% | 195 |
-| Other | 6497 | 30.9% | 2589 |
+| Permission denied | 172 | 0.8% | 152 |
+| Missing system library or header | 1094 | 5.2% | 524 |
+| Tool, runtime or component not installed | 3607 | 17.0% | 2056 |
+| Version mismatch | 2275 | 10.7% | 1463 |
+| Missing configuration or secret | 414 | 2.0% | 339 |
+| Source or download problem | 257 | 1.2% | 202 |
+| Network, timeout or service unreachable | 427 | 2.0% | 357 |
+| Dependency install or resolution failed | 2447 | 11.5% | 1548 |
+| Build or compile step failed | 850 | 4.0% | 660 |
+| The project's own tests failed | 2524 | 11.9% | 1311 |
+| Expected file or data not present | 343 | 1.6% | 291 |
+| Error inside the project's code | 237 | 1.1% | 198 |
+| Other | 6545 | 30.9% | 2599 |
 
 ## Port already in use
 
