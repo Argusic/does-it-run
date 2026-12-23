@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/linkedin-skills
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 1.4 to 3.7 minutes
+- Valid runs: 3; wall time 1.2 to 3.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/linkedin-skills
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 3.5 | 3.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/05402c8c-e39e-4b63-b773-edf5822e3b05) |
 | 2 | pass with mocks | 92 | 3.2 | 1.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3e5ae49a-5b57-4ee3-a7ad-df9934a00cb6) |
+| 3 | pass with mocks | 92 | 5 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a0d32570-8045-48da-b041-6b78dd9f8cfe) |
 
 ## What was observed on a clean machine
 

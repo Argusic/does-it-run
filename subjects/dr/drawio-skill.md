@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/Agents365-ai/drawio-skill, licensed MIT, written in Python.
+Project: https://github.com/Agents365-ai/drawio-skill, licensed NOASSERTION, written in Python.
 
 Evidence and recordings: https://argusic.com/subject/drawio-skill
 

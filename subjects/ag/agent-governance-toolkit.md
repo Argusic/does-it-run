@@ -1,6 +1,6 @@
 # agent-governance-toolkit
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/microsoft/agent-governance-toolkit, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/agent-governance-toolkit
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 18 to 44.9 minutes
+- Valid runs: 3; wall time 13.5 to 44.9 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/agent-governance-toolkit
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 17 | 18 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2289a46a-18f2-4303-98b0-22847423f997) |
 | 2 | pass with mocks | 92 | 42 | 44.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/43dcb03a-39cd-4924-9a5b-4e8c4bc668cd) |
+| 3 | pass | 100 | 13 | 13.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7483e99c-ed34-489d-abe3-0647cd0682c3) |
 
 ## What was observed on a clean machine
 
@@ -40,5 +41,11 @@ Attempt 2:
 - 1 min: `policy_test.replay used run_sync from ACS 0.4.x but only 0.3.x was available; also missing is_allowed on InterventionPointResult`
 - 0.5 min: `Test expectations for warn verdict changed in ACS 0.4.x (warn becomes allow with warning attached)`
 - 0.5 min: `agent-did prefix changed from did:agentmesh: to did:mesh:`
+
+Attempt 3:
+
+- 5 min: `Missing agent-control-specification dependency (needs local build from policy-engine/sdk/python)`
+- 0.5 min: `test_subprocess_echo test used 'python' not 'python3'`
+- 2 min: `OPA binary not found for Rego policy evaluation`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

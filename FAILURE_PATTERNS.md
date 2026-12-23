@@ -1,6 +1,6 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 21211 observed error lines in 9627 valid runs of 4371 tested subjects (generated 2026-12-22).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 21401 observed error lines in 9728 valid runs of 4389 tested subjects (generated 2026-12-23).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
@@ -8,18 +8,18 @@ A line is placed in the first group below whose rule it matches, in the order sh
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
 | Permission denied | 172 | 0.8% | 152 |
-| Missing system library or header | 1094 | 5.2% | 524 |
-| Tool, runtime or component not installed | 3607 | 17.0% | 2056 |
-| Version mismatch | 2275 | 10.7% | 1463 |
-| Missing configuration or secret | 414 | 2.0% | 339 |
-| Source or download problem | 257 | 1.2% | 202 |
-| Network, timeout or service unreachable | 427 | 2.0% | 357 |
-| Dependency install or resolution failed | 2447 | 11.5% | 1548 |
-| Build or compile step failed | 850 | 4.0% | 660 |
-| The project's own tests failed | 2524 | 11.9% | 1311 |
-| Expected file or data not present | 343 | 1.6% | 291 |
+| Missing system library or header | 1102 | 5.1% | 526 |
+| Tool, runtime or component not installed | 3631 | 17.0% | 2069 |
+| Version mismatch | 2298 | 10.7% | 1473 |
+| Missing configuration or secret | 417 | 1.9% | 341 |
+| Source or download problem | 259 | 1.2% | 203 |
+| Network, timeout or service unreachable | 436 | 2.0% | 360 |
+| Dependency install or resolution failed | 2466 | 11.5% | 1560 |
+| Build or compile step failed | 858 | 4.0% | 663 |
+| The project's own tests failed | 2566 | 12.0% | 1326 |
+| Expected file or data not present | 347 | 1.6% | 294 |
 | Error inside the project's code | 237 | 1.1% | 198 |
-| Other | 6545 | 30.9% | 2599 |
+| Other | 6593 | 30.8% | 2617 |
 
 ## Port already in use
 
@@ -157,6 +157,6 @@ Error lines that fit none of the groups above.
 
 Example runs:
 
-- 0ad, attempt 2: https://argusic.com/run/19c34cdc-acd7-4d8f-ba3a-b6f02169729a
+- 0ad, attempt 2: https://argusic.com/run/a3f8b8d5-9983-4188-9476-ad481c6956eb
 - 100x-engineer-skill, attempt 1: https://argusic.com/run/f7a0e9eb-f87b-4fff-b677-8934e2c3ceb6
 - 1JPM, attempt 1: https://argusic.com/run/def113cd-8d61-4ecc-aeec-a9e8b915b0fa

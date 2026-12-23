@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/genkit
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 25.9 to 64.9 minutes
+- Valid runs: 3; wall time 15.1 to 64.9 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/genkit
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 25 | 25.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b0775336-f11e-4203-baa5-5c0f4a33066e) |
 | 2 | pass | 100 | 64 | 64.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/1ad686d5-8529-4636-8b8f-6cb48efeea6d) |
+| 3 | pass | 100 | 22 | 15.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7113ef6b-9391-4aff-afc4-e2c95262f257) |
 
 ## What was observed on a clean machine
 
@@ -39,5 +40,10 @@ Attempt 2:
 - `JS/genkit package: 1 test failure (agent handoff test uses crypto.randomUUID)`
 - `Python/core: 1 test failure (test_serves_on_ipv6_loopback - IPv6 not available in container)`
 - `Go SDK not available (no Go compiler in container)`
+
+Attempt 3:
+
+- `core package: 1/239 test fails - bidi action generator 'Invalid state: Controller is already closed'`
+- `genkit package: 1/148 test fails - mockModel defineAgent tool loop: Cannot read properties of undefined (reading 'randomUUID')`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

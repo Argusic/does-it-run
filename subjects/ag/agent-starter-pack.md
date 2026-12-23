@@ -1,6 +1,6 @@
 # agent-starter-pack
 
-**Verdict: runs.** Argusic Score 90 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 93.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/GoogleCloudPlatform/agent-starter-pack, licensed Apache-2.0.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/agent-starter-pack
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible, real run
-- Valid runs: 2; wall time 7.7 to 21.6 minutes
+- Valid runs: 3; wall time 2.1 to 21.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/agent-starter-pack
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 80 | 3 | 21.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a3cdf4c5-35b4-45ac-9418-c70760c845ab) |
 | 2 | pass | 100 | 5 | 7.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fbf38182-c3e0-4948-bd1d-21f6c5de37dd) |
+| 3 | pass | 100 | 0.5 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c5dd06e0-1c3e-4952-be6e-f9481c91553f) |
 
 ## What was observed on a clean machine
 

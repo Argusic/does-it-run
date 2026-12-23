@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/curl-cffi
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 6.6 to 38.1 minutes
+- Valid runs: 3; wall time 6.6 to 38.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/curl-cffi
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 38.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/bcf43944-77dd-4a5d-a398-e0e4d8cd6bd8) |
 | 2 | pass | 100 | 1.2 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/70b9ca4a-4c89-4937-b392-fd383f744013) |
+| 3 | pass | 100 | 12 | 9.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/62b1ae73-1e9f-4645-a2ad-5c7042e1573a) |
 
 ## What was observed on a clean machine
 
@@ -35,5 +36,13 @@ Attempt 1:
 Attempt 2:
 
 - 1.5 min: `Cannot build from source: pyconfig.h missing (python3-dev not installed, no root)`
+
+Attempt 3:
+
+- 1 min: `externally-managed-environment blocks system pip install`
+- 2 min: `python3-dev not installed (no root), pyconfig.h missing, cannot build _wrapper from source`
+- 1 min: `lib.curl_multi_setopt missing in _wrapper.abi3.so from pip 0.17.1 (named _curl_multi_setopt instead)`
+- 2 min: `test dependencies not installed`
+- 1 min: `threads tests fail due to missing eventlet/gevent and gevent monkey-patch issues`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

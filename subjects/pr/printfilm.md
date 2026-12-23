@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/printfilm
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 13.9 to 21.5 minutes
+- Valid runs: 3; wall time 4.2 to 21.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/printfilm
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 13 | 13.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ad997deb-ddba-4a7f-90f9-99772e2920f1) |
 | 2 | pass | 100 | 21 | 21.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fa3a8c15-b735-48aa-aa07-c5316dd94b49) |
+| 3 | pass | 100 | 3 | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/39861e5a-ca4c-4b2a-9af6-45dda0c14223) |
 
 ## What was observed on a clean machine
 

@@ -1,6 +1,6 @@
 # humanoit
 
-**Verdict: runs with mocks.** Argusic Score 63.5 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 49 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/azakhary/humanoit, licensed MIT, written in JavaScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/humanoit
 - Test commit: `7c9c8984a696cb7cc65d9bc0a5bf421b79cc6da4`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 2; wall time 9.7 to 13.5 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 3; wall time 1.1 to 13.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/humanoit
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 35 | 7 | 13.5 | 4 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3873877a-92ab-4ba7-8536-cff9e6e01bda) |
 | 2 | pass with mocks | 92 | 9.5 | 9.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/79f999f8-8913-4823-a4c4-9ca9cbd8a9a4) |
+| 3 | fail | 20 | n/a | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cf9da918-bccd-4a90-aa2e-822c5504a3d8) |
 
 ## What was observed on a clean machine
 

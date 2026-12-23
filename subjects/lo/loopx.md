@@ -1,6 +1,6 @@
 # loopx
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/loopx-project/loopx, licensed Apache-2.0, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/loopx
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, no run possible
-- Valid runs: 2; wall time 59.1 to 87 minutes
+- Valid runs: 3; wall time 49.1 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/loopx
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 18 | 59.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7c1f4362-ec28-42e4-a6c1-2e7d2565840b) |
 | 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7b7c7ef1-b57b-47fe-a8f2-4458717c8a71) |
+| 3 | fail | 20 | n/a | 49.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2be93731-8686-4661-8710-fc6e75a3ecf8) |
 
 ## What was observed on a clean machine
 
