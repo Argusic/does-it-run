@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/sulu
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 28 | 59.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/5c588353-e45e-48f8-b19c-b3384e4fd5d5) |
-| 2 | pass with mocks | 92 | 18 | 18.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e005cb88-409e-4030-a35c-f95a6f4c2e9e) |
+| 1 | pass | 100 | 28 | 59.2 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5c588353-e45e-48f8-b19c-b3384e4fd5d5) |
+| 2 | pass with mocks | 92 | 18 | 18.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e005cb88-409e-4030-a35c-f95a6f4c2e9e) |
 
 ## What was observed on a clean machine
 

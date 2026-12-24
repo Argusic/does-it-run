@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/figcraft
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 36.7 to 51.5 minutes
+- Valid runs: 3; wall time 21.9 to 51.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/figcraft
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 36.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cecfcf47-d01b-4d72-857c-c5ed27054d16) |
 | 2 | pass | 100 | 49 | 51.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2f210d52-c8c0-48bc-860d-1ab3c8c737d4) |
+| 3 | pass | 100 | 4 | 21.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/be3465e0-04da-4780-8ee9-40507fdbf994) |
 
 ## What was observed on a clean machine
 

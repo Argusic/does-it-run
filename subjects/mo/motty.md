@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/motty
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 14 | 16.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/842a54b2-4f2c-4de1-9353-b92ff99f916f) |
-| 2 | pass | 100 | 18 | 18 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e7963d9d-8b36-4db9-994e-1aa21fd9ba31) |
+| 1 | pass | 90 | 14 | 16.9 | 2 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/842a54b2-4f2c-4de1-9353-b92ff99f916f) |
+| 2 | pass | 100 | 18 | 18 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e7963d9d-8b36-4db9-994e-1aa21fd9ba31) |
 
 ## What was observed on a clean machine
 

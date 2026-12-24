@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/aerospike-client-nodejs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 14 | 15.1 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/05c6a230-305b-45d6-ab5d-e903adf1a2d5) |
-| 2 | pass with mocks | 92 | 25 | 15.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/842d13aa-1e0b-4e1a-acdf-92becfcf644b) |
+| 1 | pass with mocks | 92 | 14 | 15.1 | 8 | 8 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/05c6a230-305b-45d6-ab5d-e903adf1a2d5) |
+| 2 | pass with mocks | 92 | 25 | 15.8 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/842d13aa-1e0b-4e1a-acdf-92becfcf644b) |
 
 ## What was observed on a clean machine
 

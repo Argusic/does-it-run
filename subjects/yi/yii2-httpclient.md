@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/yii2-httpclient
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 2.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0bc85c9c-6f89-4b71-8ad2-fc843b53372c) |
-| 2 | pass | 100 | 3 | 2.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c02588aa-80c4-430a-b657-0b99cb86dc23) |
+| 1 | pass | 100 | 10 | 2.8 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0bc85c9c-6f89-4b71-8ad2-fc843b53372c) |
+| 2 | pass | 100 | 3 | 2.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c02588aa-80c4-430a-b657-0b99cb86dc23) |
 
 ## What was observed on a clean machine
 

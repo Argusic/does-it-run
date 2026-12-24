@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/ghostman
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 2.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7ac096d3-f121-4772-882b-3812480cdddc) |
-| 2 | pass | 100 | 2 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3655f147-7752-4a72-8179-3fede3b8cc65) |
+| 1 | pass | 100 | 1 | 2.4 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7ac096d3-f121-4772-882b-3812480cdddc) |
+| 2 | pass | 100 | 2 | 2.7 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3655f147-7752-4a72-8179-3fede3b8cc65) |
 
 ## What was observed on a clean machine
 

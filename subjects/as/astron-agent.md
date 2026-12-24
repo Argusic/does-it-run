@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/astron-agent
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 13.8 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/e75a9154-7d0f-4722-a310-b76054526296) |
-| 2 | pass | 100 | 25 | 23 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3f499bd5-7f04-41a6-812a-3d51f206a5c2) |
-| 3 | pass | 100 | 14 | 14.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/150c77fa-a713-407f-90b6-befb6867ff0b) |
+| 1 | pass with mocks | 92 | 13 | 13.8 | 8 | 8 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e75a9154-7d0f-4722-a310-b76054526296) |
+| 2 | pass | 100 | 25 | 23 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3f499bd5-7f04-41a6-812a-3d51f206a5c2) |
+| 3 | pass | 100 | 14 | 14.9 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/150c77fa-a713-407f-90b6-befb6867ff0b) |
 
 ## What was observed on a clean machine
 

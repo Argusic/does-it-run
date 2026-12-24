@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/next-drupal
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 14 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/03573e01-33b3-4eb1-9c01-8d68077fb3ac) |
-| 2 | pass with mocks | 87 | 25 | 38.3 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7cbae9f7-9750-4cbd-b142-7c583075dc98) |
+| 1 | pass with mocks | 92 | 2 | 14 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/03573e01-33b3-4eb1-9c01-8d68077fb3ac) |
+| 2 | pass with mocks | 87 | 25 | 38.3 | 4 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7cbae9f7-9750-4cbd-b142-7c583075dc98) |
 
 ## What was observed on a clean machine
 

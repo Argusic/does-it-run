@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/llmtrim
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 12 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/883c5519-1d50-4659-84d3-4082cfb2398e) |
-| 2 | pass | 100 | 2 | 15.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e1583434-9557-471d-92d1-d60aecd3455a) |
+| 1 | pass | 100 | 12 | 12 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/883c5519-1d50-4659-84d3-4082cfb2398e) |
+| 2 | pass | 100 | 2 | 15.7 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e1583434-9557-471d-92d1-d60aecd3455a) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/agav
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 10.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c5ccf06d-7830-4447-972b-43ac4c7adcb6) |
-| 2 | pass | 100 | 3.6 | 6.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/34600edb-0bc1-4421-a083-df8547479f8d) |
+| 1 | pass with mocks | 92 | 0.5 | 10.8 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c5ccf06d-7830-4447-972b-43ac4c7adcb6) |
+| 2 | pass | 100 | 3.6 | 6.3 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/34600edb-0bc1-4421-a083-df8547479f8d) |
 
 ## What was observed on a clean machine
 

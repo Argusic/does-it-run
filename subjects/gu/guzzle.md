@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/guzzle
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 35 | 35.5 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/4e962675-e9e8-439f-86b4-78542661f014) |
-| 2 | pass | 96 | 8 | 25.4 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9cd1a6fe-8376-4dc8-b085-ab3186507844) |
-| 3 | pass | 100 | 10 | 13.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/110e4149-5d48-4867-98ee-6e263fa1c3a6) |
+| 1 | pass with mocks | 92 | 35 | 35.5 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4e962675-e9e8-439f-86b4-78542661f014) |
+| 2 | pass | 96 | 8 | 25.4 | 5 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9cd1a6fe-8376-4dc8-b085-ab3186507844) |
+| 3 | pass | 100 | 10 | 13.3 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/110e4149-5d48-4867-98ee-6e263fa1c3a6) |
 
 ## What was observed on a clean machine
 

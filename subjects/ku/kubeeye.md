@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/kubeeye
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 6.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/50bfe29d-ad92-4520-a3db-8e3066ef3f53) |
-| 2 | pass with mocks | 92 | 4 | 5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/99d11bbc-2803-4264-b2da-019d3035d3fe) |
+| 1 | pass | 100 | 10 | 6.6 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/50bfe29d-ad92-4520-a3db-8e3066ef3f53) |
+| 2 | pass with mocks | 92 | 4 | 5 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/99d11bbc-2803-4264-b2da-019d3035d3fe) |
 
 ## What was observed on a clean machine
 

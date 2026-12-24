@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/portable-hermes-agent
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 19 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/da8f1f20-6dac-4365-91d1-f69409ad4564) |
-| 2 | pass | 100 | 0.4 | 43.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f62b6515-b1c2-422c-8dba-c7b95c365e8c) |
+| 1 | pass | 100 | 12 | 19 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/da8f1f20-6dac-4365-91d1-f69409ad4564) |
+| 2 | pass | 100 | 0.4 | 43.6 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f62b6515-b1c2-422c-8dba-c7b95c365e8c) |
 
 ## What was observed on a clean machine
 

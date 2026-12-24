@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/forgelabs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 0.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cb7ef9fb-dec5-4c6c-9762-486431a9bfed) |
-| 2 | pass | 93.33 | 0.1 | 11.8 | 6 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0074de35-c9cc-4266-9aa4-1e429a2e00e8) |
+| 1 | pass | 100 | 0.5 | 0.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/cb7ef9fb-dec5-4c6c-9762-486431a9bfed) |
+| 2 | pass | 93.33 | 0.1 | 11.8 | 6 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0074de35-c9cc-4266-9aa4-1e429a2e00e8) |
 
 ## What was observed on a clean machine
 

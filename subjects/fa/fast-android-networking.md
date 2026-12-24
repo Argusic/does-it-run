@@ -1,6 +1,6 @@
 # Fast-Android-Networking
 
-**Verdict: runs.** Argusic Score 90 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 86.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/amitshekhariitbhu/Fast-Android-Networking, licensed Apache-2.0, written in Java.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/fast-android-networking
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, no run possible
-- Valid runs: 2; wall time 7 to 23.9 minutes
+- Valid runs: 3; wall time 3 to 23.9 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/fast-android-networking
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 23 | 23.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4a6b0d59-f946-4e81-93c8-6571f3d8eaf3) |
 | 2 | fail | 80 | 15 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e3ca2c5f-fcba-4d59-97c1-50fa69d9c85a) |
+| 3 | fail | 80 | 11 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d90c16e4-30f0-4f8f-84f7-a41a870c1a5a) |
 
 ## What was observed on a clean machine
 

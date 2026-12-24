@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/swarmclaw
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 43 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/446981ee-11a2-41e2-bb6a-eacb837c4798) |
-| 2 | pass | 100 | 10.6 | 14.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1d80f60e-d2d6-48f5-a875-d555e4642740) |
+| 1 | pass | 100 | 43 | 9.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/446981ee-11a2-41e2-bb6a-eacb837c4798) |
+| 2 | pass | 100 | 10.6 | 14.7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1d80f60e-d2d6-48f5-a875-d555e4642740) |
 
 ## What was observed on a clean machine
 

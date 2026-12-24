@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/entt
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7c927175-5368-42b6-bcfa-2fcfc6eb7e57) |
-| 2 | pass | 100 | 5 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/da71fc34-c0bc-4cce-bac1-d6b2d199a93c) |
-| 3 | pass | 100 | 1.3 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/620415e9-cab0-4a07-9833-50812fa04a93) |
+| 1 | pass | 100 | 4 | 5.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7c927175-5368-42b6-bcfa-2fcfc6eb7e57) |
+| 2 | pass | 100 | 5 | 2.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/da71fc34-c0bc-4cce-bac1-d6b2d199a93c) |
+| 3 | pass | 100 | 1.3 | 1.8 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/620415e9-cab0-4a07-9833-50812fa04a93) |
 
 ## What was observed on a clean machine
 

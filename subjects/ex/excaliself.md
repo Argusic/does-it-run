@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/excaliself
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 4.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f475491d-30b1-4ea3-9f6e-efff1bcc842e) |
-| 2 | pass | 100 | 8.5 | 8.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6b979b0e-d560-4d7f-9571-6eb4404a8666) |
+| 1 | pass | 100 | 3 | 4.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f475491d-30b1-4ea3-9f6e-efff1bcc842e) |
+| 2 | pass | 100 | 8.5 | 8.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6b979b0e-d560-4d7f-9571-6eb4404a8666) |
 
 ## What was observed on a clean machine
 

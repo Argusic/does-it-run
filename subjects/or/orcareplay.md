@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/orcareplay
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 16.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e8b019f5-c0cb-49cc-bfc9-f7b321812253) |
-| 2 | pass | 100 | 2 | 22.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/42d74e87-29a6-4313-a582-1c53122a13ff) |
+| 1 | pass | 100 | 8 | 16.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e8b019f5-c0cb-49cc-bfc9-f7b321812253) |
+| 2 | pass | 100 | 2 | 22.5 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/42d74e87-29a6-4313-a582-1c53122a13ff) |
 
 ## What was observed on a clean machine
 

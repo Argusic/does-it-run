@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/ai-promo-video-maker
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 9.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a07284a8-c33d-4faf-9b24-3f94457c8e08) |
-| 2 | pass | 100 | 4 | 5.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/11ca8289-f34b-47a9-9ae8-1c27db2a3a39) |
+| 1 | pass | 100 | 9 | 9.6 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a07284a8-c33d-4faf-9b24-3f94457c8e08) |
+| 2 | pass | 100 | 4 | 5.5 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/11ca8289-f34b-47a9-9ae8-1c27db2a3a39) |
 
 ## What was observed on a clean machine
 

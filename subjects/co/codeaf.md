@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/codeaf
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26.8 | 30.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9bcc555a-4827-4292-8677-a464af34f688) |
-| 2 | pass with mocks | 92 | 2 | 7.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/951cd404-41de-4961-a626-60c6835ed423) |
+| 1 | pass | 100 | 26.8 | 30.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9bcc555a-4827-4292-8677-a464af34f688) |
+| 2 | pass with mocks | 92 | 2 | 7.5 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/951cd404-41de-4961-a626-60c6835ed423) |
 
 ## What was observed on a clean machine
 

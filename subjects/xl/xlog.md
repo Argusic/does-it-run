@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/xlog
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 29.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6817e7b3-f05d-4ad2-b9ab-b117c0837db4) |
-| 2 | pass | 100 | 8 | 9.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/26b73f9c-1463-4671-82ef-ff95c8b7b474) |
+| 1 | pass | 100 | 30 | 29.5 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6817e7b3-f05d-4ad2-b9ab-b117c0837db4) |
+| 2 | pass | 100 | 8 | 9.2 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/26b73f9c-1463-4671-82ef-ff95c8b7b474) |
 
 ## What was observed on a clean machine
 

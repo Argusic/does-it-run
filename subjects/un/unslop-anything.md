@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/unslop-anything
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 0 | 22 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/52636c6d-0631-438f-adca-8c81ae1e4a15) |
-| 2 | pass | 100 | 0 | 26.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2beb3d24-89ca-499b-97a0-3497ee1bc057) |
+| 1 | pass | 80 | 0 | 22 | 3 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/52636c6d-0631-438f-adca-8c81ae1e4a15) |
+| 2 | pass | 100 | 0 | 26.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2beb3d24-89ca-499b-97a0-3497ee1bc057) |
 
 ## What was observed on a clean machine
 

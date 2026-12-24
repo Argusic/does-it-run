@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/crawlee-python
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.5 | 7.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/200f39e3-56d7-43b1-826d-c1e470ed4df5) |
-| 2 | pass | 100 | 27 | 35.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e49c02bf-b4b8-4957-ac66-ccbfe10911a2) |
-| 3 | pass | 100 | 2 | 8.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fcaf9828-633b-4dec-851c-5d88d9692826) |
+| 1 | pass | 100 | 5.5 | 7.5 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/200f39e3-56d7-43b1-826d-c1e470ed4df5) |
+| 2 | pass | 100 | 27 | 35.1 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e49c02bf-b4b8-4957-ac66-ccbfe10911a2) |
+| 3 | pass | 100 | 2 | 8.4 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/fcaf9828-633b-4dec-851c-5d88d9692826) |
 
 ## What was observed on a clean machine
 

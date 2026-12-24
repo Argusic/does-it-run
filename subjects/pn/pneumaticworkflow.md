@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/pneumaticworkflow
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 35 | 18.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3fde1f07-f769-4251-8336-e62f83342fe7) |
-| 2 | pass | 100 | 8.2 | 20.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2d0af770-6d73-426d-a74c-fe7ca44bf1e8) |
+| 1 | pass | 100 | 35 | 18.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3fde1f07-f769-4251-8336-e62f83342fe7) |
+| 2 | pass | 100 | 8.2 | 20.3 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2d0af770-6d73-426d-a74c-fe7ca44bf1e8) |
 
 ## What was observed on a clean machine
 

@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/softwarecopyright-skill
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 10.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/37167176-b197-4a1e-b595-127450f1d3c9) |
-| 2 | pass | 100 | 0.5 | 1.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/942d5148-7169-4a80-bbe2-7dfc59ebf2a3) |
-| 3 | pass | 100 | 1 | 1.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b602145f-3a66-48ed-9a92-0e7101ce14e7) |
+| 1 | pass with mocks | 92 | 10 | 10.9 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/37167176-b197-4a1e-b595-127450f1d3c9) |
+| 2 | pass | 100 | 0.5 | 1.4 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/942d5148-7169-4a80-bbe2-7dfc59ebf2a3) |
+| 3 | pass | 100 | 1 | 1.9 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b602145f-3a66-48ed-9a92-0e7101ce14e7) |
 
 ## What was observed on a clean machine
 

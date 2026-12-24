@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/sttr
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a5cfee68-e07a-42c0-982b-ac1c3582c78b) |
-| 2 | pass | 100 | 5 | 5.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/54b455c2-daa7-466b-b21e-6ce738cd0b42) |
+| 1 | pass | 100 | 3 | 4 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a5cfee68-e07a-42c0-982b-ac1c3582c78b) |
+| 2 | pass | 100 | 5 | 5.3 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/54b455c2-daa7-466b-b21e-6ce738cd0b42) |
 
 ## What was observed on a clean machine
 

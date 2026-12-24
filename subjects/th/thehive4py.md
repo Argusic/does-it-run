@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/thehive4py
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 5.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/09054fae-541c-4c91-bfe2-1e52cdb11df9) |
-| 2 | pass with mocks | 72 | 5 | 5.7 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/97301be9-d4df-4a74-aadb-0928f8a79d13) |
+| 1 | pass with mocks | 92 | 0.5 | 5.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/09054fae-541c-4c91-bfe2-1e52cdb11df9) |
+| 2 | pass with mocks | 72 | 5 | 5.7 | 2 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/97301be9-d4df-4a74-aadb-0928f8a79d13) |
 
 ## What was observed on a clean machine
 

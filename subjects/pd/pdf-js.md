@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/pdf-js
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 13.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cef3ff2b-b9f0-43e8-bd80-d1f34fc7bb38) |
-| 2 | pass | 100 | 1.5 | 16.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5c915e64-b252-40ed-91f5-e9fcefe534d6) |
-| 3 | pass | 100 | 10 | 9.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b8ff57eb-8af6-451b-9a03-8a51bbcc657f) |
+| 1 | pass | 100 | 13 | 13.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/cef3ff2b-b9f0-43e8-bd80-d1f34fc7bb38) |
+| 2 | pass | 100 | 1.5 | 16.5 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5c915e64-b252-40ed-91f5-e9fcefe534d6) |
+| 3 | pass | 100 | 10 | 9.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b8ff57eb-8af6-451b-9a03-8a51bbcc657f) |
 
 ## What was observed on a clean machine
 

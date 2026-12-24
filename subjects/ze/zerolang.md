@@ -1,6 +1,6 @@
 # zerolang
 
-**Verdict: runs.** Argusic Score 96.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 71.1 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/vercel-labs/zerolang, licensed Apache-2.0, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/zerolang
 - Test commit: `7e1a64d27cc37671df31c6370890bce86f5135e1`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 12.2 to 45.7 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 12.2 to 45.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/zerolang
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 93.33 | 6 | 45.7 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6c055445-551c-47a4-96bf-a39daf5b0e9c) |
 | 2 | pass | 100 | 2 | 12.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6ca2798b-4135-4865-bfe8-3e13952da311) |
+| 3 | fail | 20 | n/a | 13.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/48d7c713-4a3b-4136-b514-8e71c5ff6c4f) |
 
 ## What was observed on a clean machine
 

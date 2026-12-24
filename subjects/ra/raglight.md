@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/raglight
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 5.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b2a58a9a-e5ca-41d7-b703-9edfcf02edd0) |
-| 2 | pass with mocks | 92 | 6 | 9.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/194186f5-0b9c-4487-ab6b-f52779c17b65) |
+| 1 | pass | 100 | 3 | 5.7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b2a58a9a-e5ca-41d7-b703-9edfcf02edd0) |
+| 2 | pass with mocks | 92 | 6 | 9.6 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/194186f5-0b9c-4487-ab6b-f52779c17b65) |
 
 ## What was observed on a clean machine
 

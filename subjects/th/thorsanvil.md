@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/thorsanvil
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 44.9 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/d6fd180d-f55b-4586-8e4b-b95971722793) |
-| 2 | pass with mocks | 90.18 | 36 | 35.8 | 11 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/16787571-d874-4302-8803-cf20710be489) |
+| 1 | pass | 100 | 30 | 44.9 | 8 | 8 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d6fd180d-f55b-4586-8e4b-b95971722793) |
+| 2 | pass with mocks | 90.18 | 36 | 35.8 | 11 | 10 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/16787571-d874-4302-8803-cf20710be489) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/lunarr-go
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 7.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/06b14411-fdfc-4d23-8dd7-edb55078bfd5) |
-| 2 | pass | 100 | 16.3 | 16.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b21f0694-7346-401a-b942-4c881c30840e) |
+| 1 | pass | 100 | 6 | 7.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/06b14411-fdfc-4d23-8dd7-edb55078bfd5) |
+| 2 | pass | 100 | 16.3 | 16.5 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b21f0694-7346-401a-b942-4c881c30840e) |
 
 ## What was observed on a clean machine
 

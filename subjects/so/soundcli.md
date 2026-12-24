@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/soundcli
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bdbd0fd8-7d4b-41cc-a913-3945b18a38c7) |
-| 2 | pass | 100 | 10 | 2.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5c61c7a1-f5a4-45ab-babe-6e0bc13bfff3) |
+| 1 | pass with mocks | 92 | 1 | 2.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bdbd0fd8-7d4b-41cc-a913-3945b18a38c7) |
+| 2 | pass | 100 | 10 | 2.2 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5c61c7a1-f5a4-45ab-babe-6e0bc13bfff3) |
 
 ## What was observed on a clean machine
 

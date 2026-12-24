@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/inshellisense
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 8 | 5.2 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/34d8b0e0-f4bd-4678-8088-4c9def748d87) |
-| 2 | pass | 100 | 2 | 47.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/22ecbe7d-cb98-4b13-9d1e-62ab021e2f44) |
-| 3 | pass | 100 | 1 | 9.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dde6443c-5e34-44b5-9d5a-879333a84942) |
+| 1 | pass | 90 | 8 | 5.2 | 2 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/34d8b0e0-f4bd-4678-8088-4c9def748d87) |
+| 2 | pass | 100 | 2 | 47.7 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/22ecbe7d-cb98-4b13-9d1e-62ab021e2f44) |
+| 3 | pass | 100 | 1 | 9.6 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/dde6443c-5e34-44b5-9d5a-879333a84942) |
 
 ## What was observed on a clean machine
 

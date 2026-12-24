@@ -1,6 +1,6 @@
 # osmnx
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 70.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/gboeing/osmnx, licensed MIT, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/osmnx
 - Test commit: `74e68ce2200b23c04f6ec2a864a6c24859bbf08d`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 25.1 to 75 minutes
+- Test depth: run with mocked services, real run, no run possible
+- Valid runs: 3; wall time 10.2 to 75 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/osmnx
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0.25 | 75 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1ba6b80a-f80a-457c-b898-452790a55bf2) |
 | 2 | pass | 100 | 4 | 25.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0cbf9bd4-c096-437e-ba88-3835f64e4197) |
+| 3 | fail | 20 | n/a | 10.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/dd30dbd5-ce45-4403-8da3-4c59cbefd9ee) |
 
 ## What was observed on a clean machine
 

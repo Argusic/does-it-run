@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/lantunnel
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 38 | 18 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/232d8455-fab0-4add-bede-0dcc28421f75) |
-| 2 | pass | 100 | 4 | 8.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e523d8df-308d-4dbf-8c27-e17a1929b292) |
+| 1 | pass with mocks | 92 | 38 | 18 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/232d8455-fab0-4add-bede-0dcc28421f75) |
+| 2 | pass | 100 | 4 | 8.1 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e523d8df-308d-4dbf-8c27-e17a1929b292) |
 
 ## What was observed on a clean machine
 

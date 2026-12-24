@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/termide
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 16.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9cbf959f-c3c9-40ce-a9dd-7ceac5958262) |
-| 2 | pass | 100 | 15 | 18.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0d72ec84-10c4-4150-b87b-9ed66b33f6bc) |
+| 1 | pass | 100 | 3 | 16.6 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9cbf959f-c3c9-40ce-a9dd-7ceac5958262) |
+| 2 | pass | 100 | 15 | 18.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0d72ec84-10c4-4150-b87b-9ed66b33f6bc) |
 
 ## What was observed on a clean machine
 

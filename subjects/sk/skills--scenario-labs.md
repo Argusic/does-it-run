@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/run/933671e6-5683-4c06-ac01-9e5e47c
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 8.7 to 20.7 minutes
+- Valid runs: 3; wall time 8.7 to 20.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/run/933671e6-5683-4c06-ac01-9e5e47c
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 40 | 8.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/933671e6-5683-4c06-ac01-9e5e47cd5ec0) |
 | 2 | pass | 100 | 8 | 20.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c6dc0394-05ae-4417-ac3b-c457970d0e70) |
+| 3 | pass | 100 | 2.5 | 10.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a403f910-4adb-4665-87b3-998fc605c4c0) |
 
 ## What was observed on a clean machine
 
@@ -41,5 +42,10 @@ Attempt 2:
 - 2 min: `Prettier fails on .venv shell scripts and venv lib files`
 - 5 min: `6 test suites fail: missing Python packages (PIL, numpy, chevron, httpx, reportlab, scenario-sdk)`
 - 2 min: `skills-ref spec validation fails: uvx not installed`
+
+Attempt 3:
+
+- 2 min: `Missing Python dependencies: Pillow, chevron, httpx, numpy, scenario-sdk (6 suites failed)`
+- `pnpm spell (cspell) requires NodeJS >=22.18.0; container has 18.19.1`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

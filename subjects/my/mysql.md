@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/mysql
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9.48 | 11.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/54b2b8e2-0aa1-4c69-8520-e6a27fb2236f) |
-| 2 | pass | 100 | 6 | 5.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b0f56b90-dc66-4636-b7af-a329649ddc73) |
-| 3 | pass | 100 | 9 | 9.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/4ff6888c-f219-403f-b520-20d61ee9b2a6) |
+| 1 | pass with mocks | 92 | 9.48 | 11.8 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/54b2b8e2-0aa1-4c69-8520-e6a27fb2236f) |
+| 2 | pass | 100 | 6 | 5.8 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b0f56b90-dc66-4636-b7af-a329649ddc73) |
+| 3 | pass | 100 | 9 | 9.5 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4ff6888c-f219-403f-b520-20d61ee9b2a6) |
 
 ## What was observed on a clean machine
 

@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/rea-video
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 9.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6472638e-51fd-4fb7-a460-8318fac3f0b1) |
-| 2 | pass | 100 | 5 | 25.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b44d76c7-3ec5-4ce1-a72d-52d82bf94f27) |
-| 3 | pass | 100 | 22 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/707696b1-3a4f-45c8-95d5-a779a20753cb) |
+| 1 | pass | 100 | 22 | 9.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6472638e-51fd-4fb7-a460-8318fac3f0b1) |
+| 2 | pass | 100 | 5 | 25.4 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b44d76c7-3ec5-4ce1-a72d-52d82bf94f27) |
+| 3 | pass | 100 | 22 | 4.8 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/707696b1-3a4f-45c8-95d5-a779a20753cb) |
 
 ## What was observed on a clean machine
 

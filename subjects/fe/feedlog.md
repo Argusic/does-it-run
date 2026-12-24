@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/feedlog
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 95 | 13 | 14.1 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d69d3104-6fc3-4aaa-b608-1b5c66de5492) |
-| 2 | pass | 100 | 12 | 11.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/40da6cd3-bcf2-4069-bd84-3fe5fb098b55) |
+| 1 | pass | 95 | 13 | 14.1 | 4 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d69d3104-6fc3-4aaa-b608-1b5c66de5492) |
+| 2 | pass | 100 | 12 | 11.2 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/40da6cd3-bcf2-4069-bd84-3fe5fb098b55) |
 
 ## What was observed on a clean machine
 

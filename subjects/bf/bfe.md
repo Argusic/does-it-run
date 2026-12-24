@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/bfe
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 6.2 to 6.9 minutes
+- Valid runs: 3; wall time 5.3 to 6.9 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/bfe
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 6.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/95c38d98-4ed5-460e-bff6-6f637fbdfd74) |
 | 2 | pass | 100 | 7 | 6.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5fb34040-2261-4950-99f2-a8d1eae6294b) |
+| 3 | pass | 100 | 2 | 5.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/042026dc-2564-4352-b9be-77ce52dfda75) |
 
 ## What was observed on a clean machine
 

@@ -1,6 +1,6 @@
 # mianshiya
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/liyupi/mianshiya, licensed MIT, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/mianshiya
 - Test commit: `7354f4859b7425338dfcff6410e9903bca0ec0dd`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 7.7 to 12.9 minutes
+- Test depth: real run, run with mocked services
+- Valid runs: 3; wall time 7.7 to 12.9 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/mianshiya
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 15 | 12.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/01fc5b1e-7c9f-470e-83ae-2a6f70acdaf0) |
 | 2 | pass | 100 | 2 | 7.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2221614a-6865-477f-9dae-b78139974b40) |
+| 3 | pass with mocks | 92 | 13 | 12.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7b5438fa-9c07-47c8-ac9f-0041bf54ad81) |
 
 ## What was observed on a clean machine
 
@@ -39,5 +40,14 @@ Attempt 2:
 - 2 min: `undici v7 (cheerio dep) crashes at require time because globalThis.File is missing in Node 18`
 - 5 min: `Redis unreachable (no redis-server) causes server crash at startup`
 - 1 min: `CORS setHeader fails when no Origin header sent (e.g., curl) because req.get('Origin') returns undefined`
+
+Attempt 3:
+
+- 1 min: `npm install ERESOLVE - braft-editor peer dep conflict (react@17 vs react^15|16)`
+- 1 min: `Webpack crypto error with Node 18 - error:0308010C:digital envelope routines::unsupported`
+- 4 min: `Cloudbase node-sdk requires Tencent Cloud credentials (env ID, secretId, secretKey)`
+- 1 min: `undici v7 from cheerio requires global.File (Node 20+), crashes on Node 18`
+- 2 min: `No Redis server available for express-session store`
+- 1 min: `CORS header invalid when Origin header is missing in request`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

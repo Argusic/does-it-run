@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/quantum
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 95 | 5.5 | 5.9 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1269f841-6cce-4570-8f21-37d303fd9c79) |
-| 2 | pass | 96.67 | 11 | 10.9 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a474ddbf-323c-47c2-a655-e704f776934f) |
+| 1 | pass | 95 | 5.5 | 5.9 | 4 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1269f841-6cce-4570-8f21-37d303fd9c79) |
+| 2 | pass | 96.67 | 11 | 10.9 | 6 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a474ddbf-323c-47c2-a655-e704f776934f) |
 
 ## What was observed on a clean machine
 

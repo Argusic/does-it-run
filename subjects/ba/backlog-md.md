@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/backlog-md
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 58 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c1e7973d-6540-406e-bb23-a4eca794c36e) |
-| 2 | pass | 100 | 25 | 31.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a29cf491-9463-4a60-ba83-8843add6aa47) |
-| 3 | pass | 100 | 3.2 | 21.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f275757f-9ab5-4bb4-9998-f3af53826c43) |
+| 1 | pass | 100 | 5 | 58 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c1e7973d-6540-406e-bb23-a4eca794c36e) |
+| 2 | pass | 100 | 25 | 31.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a29cf491-9463-4a60-ba83-8843add6aa47) |
+| 3 | pass | 100 | 3.2 | 21.8 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f275757f-9ab5-4bb4-9998-f3af53826c43) |
 
 ## What was observed on a clean machine
 

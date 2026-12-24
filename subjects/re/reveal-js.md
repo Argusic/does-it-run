@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/reveal-js
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 3.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7c1eb47b-e5fa-447a-8077-287dd4295b03) |
-| 2 | pass | 100 | 3 | 3.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/978648e4-ee83-4c0c-ae23-79b7e552cd26) |
-| 3 | pass | 100 | 4.5 | 4.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/518c631d-0aa5-4717-b527-fb27c81aa811) |
+| 1 | pass | 100 | 8 | 3.4 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7c1eb47b-e5fa-447a-8077-287dd4295b03) |
+| 2 | pass | 100 | 3 | 3.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/978648e4-ee83-4c0c-ae23-79b7e552cd26) |
+| 3 | pass | 100 | 4.5 | 4.6 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/518c631d-0aa5-4717-b527-fb27c81aa811) |
 
 ## What was observed on a clean machine
 

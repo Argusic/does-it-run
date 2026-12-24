@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/relamind
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 34 | 34.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a8288c7b-3278-4094-ba1a-5d4076c5820f) |
-| 2 | pass with mocks | 92 | 28 | 19.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7035d87e-c0f8-4277-816e-d0e752f8b3dc) |
+| 1 | pass with mocks | 92 | 34 | 34.9 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a8288c7b-3278-4094-ba1a-5d4076c5820f) |
+| 2 | pass with mocks | 92 | 28 | 19.1 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7035d87e-c0f8-4277-816e-d0e752f8b3dc) |
 
 ## What was observed on a clean machine
 

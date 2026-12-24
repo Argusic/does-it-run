@@ -1,6 +1,6 @@
 # pinot
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 73.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/apache/pinot, licensed Apache-2.0, written in Java.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/pinot
 - Test commit: `0a53497fddfc61220feabc5b8f62516f4183525f`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 25.6 to 61.5 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 25.6 to 61.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/pinot
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 26 | 25.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/36255f17-3a85-44ec-bfbd-f563dae61dbd) |
 | 2 | pass | 100 | 32 | 61.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ba7eebf0-fb68-4aae-8bd3-73c5ba72ef6c) |
+| 3 | fail | 20 | n/a | 27.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fb12f374-94a5-42f4-910f-c50f066e6e49) |
 
 ## What was observed on a clean machine
 

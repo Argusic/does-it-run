@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/simplemind
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 19.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6a56066c-c1d3-48b2-a5bf-a8704c5ed954) |
-| 2 | pass with mocks | 92 | 0.5 | 21.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e2f148b8-9bd3-4821-80a0-f3cfff6223bd) |
+| 1 | pass with mocks | 92 | 2.5 | 19.1 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6a56066c-c1d3-48b2-a5bf-a8704c5ed954) |
+| 2 | pass with mocks | 92 | 0.5 | 21.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e2f148b8-9bd3-4821-80a0-f3cfff6223bd) |
 
 ## What was observed on a clean machine
 

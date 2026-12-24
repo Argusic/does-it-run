@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/laravel-backup
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 13.8 to 40.7 minutes
+- Valid runs: 3; wall time 5.9 to 40.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/laravel-backup
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 13.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a799fd99-0ebb-4a57-b578-c5971c9a7425) |
 | 2 | pass | 100 | 38 | 40.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/03e25cef-2a9c-4c69-b58e-846d240c4a95) |
+| 3 | pass | 100 | 4.5 | 5.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2b2b85a9-8e1a-4fcc-9de2-360b3bc92454) |
 
 ## What was observed on a clean machine
 
@@ -35,5 +36,10 @@ Attempt 2:
 - 6 min: `php not installed in container; composer not installed`
 - 15 min: `mysqldump not found: default test DB connection is MySQL and the binary is unavailable without root`
 - 25 min: `FileSelection wildcard exclusion failed because this static PHP build lacks the GLOB_BRACE constant`
+
+Attempt 3:
+
+- 2 min: `PHP, Composer, and sqlite3 CLI not installed in container`
+- 2.5 min: `169 tests: 22 failed due to missing sqlite3 CLI binary (db-backed tests could not run) and 1 failed due to missing GLOB_BRACE constant in PHP (FileSelection wildcard exclusion didn't match dotfiles)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

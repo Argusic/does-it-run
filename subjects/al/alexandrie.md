@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/alexandrie
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 97.14 | 10 | 10.3 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e4b3fa43-e7b0-459d-b646-7a7b5e35608d) |
-| 2 | pass with mocks | 92 | 28 | 11.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/66dd6d51-e76d-42c4-bd40-988a499487a4) |
+| 1 | pass | 97.14 | 10 | 10.3 | 7 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e4b3fa43-e7b0-459d-b646-7a7b5e35608d) |
+| 2 | pass with mocks | 92 | 28 | 11.6 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/66dd6d51-e76d-42c4-bd40-988a499487a4) |
 
 ## What was observed on a clean machine
 

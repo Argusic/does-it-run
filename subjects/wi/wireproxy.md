@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/wireproxy
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 5 to 5.6 minutes
+- Valid runs: 3; wall time 2.4 to 5.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,9 +22,12 @@ Evidence and recordings: https://argusic.com/subject/wireproxy
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 6 | 5.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/125b829f-14ae-453b-8446-fbd877ece2e9) |
 | 2 | pass | 100 | 6 | 5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f6b0a03a-2ecb-4d8d-adec-76789f7267ef) |
+| 3 | pass | 100 | 2.2 | 2.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2136b732-c53d-433e-83c5-3c4b8b631c9d) |
 
 ## What was observed on a clean machine
 
-No error was recorded during the valid runs.
+Attempt 3:
+
+- 2.2 min: `Go 1.26+ not installed in container`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

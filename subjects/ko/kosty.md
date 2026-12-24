@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/kosty
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 10.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/edc7e87a-3cd0-472f-92e1-fb434efefa48) |
-| 2 | pass with mocks | 92 | 1 | 6.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d28b16d9-62d6-4924-9681-57e45075de2e) |
+| 1 | pass with mocks | 92 | 2 | 10.2 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/edc7e87a-3cd0-472f-92e1-fb434efefa48) |
+| 2 | pass with mocks | 92 | 1 | 6.4 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d28b16d9-62d6-4924-9681-57e45075de2e) |
 
 ## What was observed on a clean machine
 

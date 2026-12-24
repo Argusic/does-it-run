@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/wstunnel
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 14.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d70f1339-0a3b-4e53-902c-4a927c1c2906) |
-| 2 | pass | 100 | 19 | 19.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0a9801fc-3f81-44ca-9089-293eead91bee) |
-| 3 | pass | 86.67 | 18 | 5.5 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/76117df4-c5f1-4c2c-a6a9-2bcb16e4d49d) |
+| 1 | pass | 100 | 14 | 14.7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d70f1339-0a3b-4e53-902c-4a927c1c2906) |
+| 2 | pass | 100 | 19 | 19.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0a9801fc-3f81-44ca-9089-293eead91bee) |
+| 3 | pass | 86.67 | 18 | 5.5 | 3 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/76117df4-c5f1-4c2c-a6a9-2bcb16e4d49d) |
 
 ## What was observed on a clean machine
 

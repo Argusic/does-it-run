@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/statlite
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.8 | 5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/dbb07553-82d5-45ea-a856-be157a42dab7) |
-| 2 | pass | 100 | 6 | 5.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4848fa97-f637-43b2-9c75-13eca54500a8) |
+| 1 | pass | 100 | 3.8 | 5 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/dbb07553-82d5-45ea-a856-be157a42dab7) |
+| 2 | pass | 100 | 6 | 5.6 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4848fa97-f637-43b2-9c75-13eca54500a8) |
 
 ## What was observed on a clean machine
 

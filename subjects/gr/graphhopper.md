@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/graphhopper
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 37 | 37.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0bc6cf38-cdf2-42c7-a9e4-01d93c7a990a) |
-| 2 | pass | 100 | 8 | 12.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7193cb33-ae04-4a0b-807c-204905312b16) |
-| 3 | pass | 100 | 12 | 19.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2d732ce7-a600-47a5-b6c0-7124b5a4ee85) |
+| 1 | pass | 100 | 37 | 37.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0bc6cf38-cdf2-42c7-a9e4-01d93c7a990a) |
+| 2 | pass | 100 | 8 | 12.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7193cb33-ae04-4a0b-807c-204905312b16) |
+| 3 | pass | 100 | 12 | 19.9 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2d732ce7-a600-47a5-b6c0-7124b5a4ee85) |
 
 ## What was observed on a clean machine
 

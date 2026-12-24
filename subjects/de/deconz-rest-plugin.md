@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/deconz-rest-plugin
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 24 | 25.4 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/0646c0b8-2e60-4f3b-a665-66db4e96cd80) |
-| 2 | pass | 100 | 30 | 20.3 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/769e82d5-d7b1-487e-a2f7-1544e441b951) |
+| 1 | pass | 100 | 24 | 25.4 | 9 | 9 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0646c0b8-2e60-4f3b-a665-66db4e96cd80) |
+| 2 | pass | 100 | 30 | 20.3 | 10 | 10 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/769e82d5-d7b1-487e-a2f7-1544e441b951) |
 
 ## What was observed on a clean machine
 

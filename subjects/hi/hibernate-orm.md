@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/hibernate-orm
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, no run possible
-- Valid runs: 2; wall time 24.4 to 87 minutes
+- Valid runs: 3; wall time 23.7 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/hibernate-orm
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 22 | 24.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e1751342-ca89-4ada-b1ce-2a8c605a3b8f) |
 | 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9a048509-a9b7-4bfb-bd9c-ecfabe5aa363) |
+| 3 | pass | 100 | 5.3 | 23.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/18e5249c-0f6e-4222-977d-442dd7c9bdde) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/vscode-cosmosdb
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 35 | 17.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1d327041-09a8-4201-acad-3b602aa2f3a8) |
-| 2 | pass | 100 | 9 | 8.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/43273c2b-1fef-4f50-a9ad-83cf625f08be) |
+| 1 | pass | 100 | 35 | 17.2 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1d327041-09a8-4201-acad-3b602aa2f3a8) |
+| 2 | pass | 100 | 9 | 8.6 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/43273c2b-1fef-4f50-a9ad-83cf625f08be) |
 
 ## What was observed on a clean machine
 

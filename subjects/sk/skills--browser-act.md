@@ -1,6 +1,6 @@
 # skills
 
-**Verdict: runs.** Argusic Score 85 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 90 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/browser-act/skills, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/run/65424f1f-7048-4b53-b2ae-77b93f8
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible, real run
-- Valid runs: 2; wall time 5.3 to 7.9 minutes
+- Valid runs: 3; wall time 2 to 7.9 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/run/65424f1f-7048-4b53-b2ae-77b93f8
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 80 | 12 | 7.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/65424f1f-7048-4b53-b2ae-77b93f8be507) |
 | 2 | pass | 90 | 6 | 5.3 | 6 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0bd740fb-2706-4a9c-970c-daf389a749d2) |
+| 3 | pass | 100 | 4 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/26f502f0-ae3a-416f-9729-4e36b67609fc) |
 
 ## What was observed on a clean machine
 

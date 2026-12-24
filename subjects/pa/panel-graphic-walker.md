@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/panel-graphic-walker
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 9.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0343f600-73f6-4a7c-ab51-2c923e52110b) |
-| 2 | pass | 100 | 18 | 9.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dc76da3d-eb6a-4f52-aa6d-c048060d1b09) |
+| 1 | pass | 100 | 10 | 9.8 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0343f600-73f6-4a7c-ab51-2c923e52110b) |
+| 2 | pass | 100 | 18 | 9.2 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/dc76da3d-eb6a-4f52-aa6d-c048060d1b09) |
 
 ## What was observed on a clean machine
 

@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/pinchtab
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 42 | 40.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e2a5ffd2-8f75-4e46-8385-061d93662b7f) |
-| 2 | pass | 96.67 | 11 | 18.8 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/821363ff-acdc-4d6f-89dc-446b65d6124e) |
-| 3 | pass | 100 | 18 | 18.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dbc7173d-e140-4233-ab83-242417f60c90) |
+| 1 | pass with mocks | 92 | 42 | 40.8 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e2a5ffd2-8f75-4e46-8385-061d93662b7f) |
+| 2 | pass | 96.67 | 11 | 18.8 | 6 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/821363ff-acdc-4d6f-89dc-446b65d6124e) |
+| 3 | pass | 100 | 18 | 18.9 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/dbc7173d-e140-4233-ab83-242417f60c90) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/charles-skills
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.1 | 2.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/60ada57b-b0e6-4bc6-b2f5-fe2aeeb7b2d2) |
-| 2 | pass | 100 | 0.5 | 7.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4739e506-e7dd-4ca8-b4ff-278ce7cef1ba) |
+| 1 | pass with mocks | 92 | 0.1 | 2.4 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/60ada57b-b0e6-4bc6-b2f5-fe2aeeb7b2d2) |
+| 2 | pass | 100 | 0.5 | 7.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4739e506-e7dd-4ca8-b4ff-278ce7cef1ba) |
 
 ## What was observed on a clean machine
 

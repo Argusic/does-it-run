@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/rocket
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 24 | 12.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1977c2ca-6c9d-4d00-8fb4-18c13dffb3dd) |
-| 2 | pass | 100 | 18 | 9.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5f41a26f-a99f-4314-920a-28b5b5b816e7) |
+| 1 | pass | 100 | 24 | 12.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1977c2ca-6c9d-4d00-8fb4-18c13dffb3dd) |
+| 2 | pass | 100 | 18 | 9.5 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5f41a26f-a99f-4314-920a-28b5b5b816e7) |
 
 ## What was observed on a clean machine
 

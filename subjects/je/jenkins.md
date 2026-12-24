@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/jenkins
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 16.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/612c8f4e-242d-41d7-95c7-039297ec0430) |
-| 2 | pass | 100 | 16 | 17.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/79abf214-9324-43e3-95e1-ee4ee12e31e0) |
-| 3 | pass | 100 | 22 | 22.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4a4031a6-2a0f-44cb-a777-55b24168f02a) |
+| 1 | pass | 100 | 6 | 16.2 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/612c8f4e-242d-41d7-95c7-039297ec0430) |
+| 2 | pass | 100 | 16 | 17.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/79abf214-9324-43e3-95e1-ee4ee12e31e0) |
+| 3 | pass | 100 | 22 | 22.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4a4031a6-2a0f-44cb-a777-55b24168f02a) |
 
 ## What was observed on a clean machine
 

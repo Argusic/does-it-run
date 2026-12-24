@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/enrichable
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 5.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/52864aee-d4d3-4fbb-bc3d-d84399afa92f) |
-| 2 | pass | 100 | 2.5 | 8.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/207ca04f-4249-44c8-9d6b-9143e6980991) |
+| 1 | pass with mocks | 92 | 10 | 5.6 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/52864aee-d4d3-4fbb-bc3d-d84399afa92f) |
+| 2 | pass | 100 | 2.5 | 8.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/207ca04f-4249-44c8-9d6b-9143e6980991) |
 
 ## What was observed on a clean machine
 

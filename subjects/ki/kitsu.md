@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/kitsu
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 8.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/991609bc-ef36-4d47-96dd-30a461718091) |
-| 2 | pass | 100 | 8 | 6.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e914706d-bc86-49fe-8704-6a23248968c3) |
+| 1 | pass | 100 | 2.5 | 8.2 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/991609bc-ef36-4d47-96dd-30a461718091) |
+| 2 | pass | 100 | 8 | 6.8 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e914706d-bc86-49fe-8704-6a23248968c3) |
 
 ## What was observed on a clean machine
 

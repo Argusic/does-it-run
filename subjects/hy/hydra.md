@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/hydra
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 8.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/879e2c82-d9ed-4a56-8509-b55fb86791c1) |
-| 2 | pass | 100 | 7.5 | 7.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1dfc8d44-a7e2-4e1d-b1e4-3d618ebdb33c) |
+| 1 | pass | 100 | 9 | 8.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/879e2c82-d9ed-4a56-8509-b55fb86791c1) |
+| 2 | pass | 100 | 7.5 | 7.7 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1dfc8d44-a7e2-4e1d-b1e4-3d618ebdb33c) |
 
 ## What was observed on a clean machine
 

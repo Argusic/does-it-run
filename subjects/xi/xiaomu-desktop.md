@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/xiaomu-desktop
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 15.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bf9b27da-d2f7-4d06-8bcf-8357eae1df94) |
-| 2 | pass with mocks | 92 | 18 | 17.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/da4e345c-6a18-4398-b800-9c55d8b0baf4) |
+| 1 | pass with mocks | 92 | 15 | 15.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bf9b27da-d2f7-4d06-8bcf-8357eae1df94) |
+| 2 | pass with mocks | 92 | 18 | 17.7 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/da4e345c-6a18-4398-b800-9c55d8b0baf4) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/ai-java-workflow
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 0 | 5.2 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c5d86f3f-b793-4147-b084-7f54478849b5) |
-| 2 | pass | 100 | 0 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c8fe2254-e9e2-4856-8283-55bcb577afa9) |
+| 1 | pass | 80 | 0 | 5.2 | 1 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c5d86f3f-b793-4147-b084-7f54478849b5) |
+| 2 | pass | 100 | 0 | 1.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c8fe2254-e9e2-4856-8283-55bcb577afa9) |
 
 ## What was observed on a clean machine
 

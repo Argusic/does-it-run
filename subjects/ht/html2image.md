@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/html2image
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 30 | 4.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c1c32d98-a3f5-4da9-a14a-1b2e8bdaec07) |
-| 2 | pass | 100 | 6 | 5.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a5f6aee5-4d1d-4d3b-bdd9-5ca52a947914) |
+| 1 | pass | 100 | 30 | 4.6 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c1c32d98-a3f5-4da9-a14a-1b2e8bdaec07) |
+| 2 | pass | 100 | 6 | 5.5 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a5f6aee5-4d1d-4d3b-bdd9-5ca52a947914) |
 
 ## What was observed on a clean machine
 

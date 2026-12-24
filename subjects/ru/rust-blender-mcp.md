@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/rust-blender-mcp
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 7.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f6f32077-31da-47db-9e13-7ed97459a1e9) |
-| 2 | pass | 100 | 8 | 11.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e85e3797-2e56-4493-aa06-6dca88e12796) |
+| 1 | pass with mocks | 92 | 8 | 7.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f6f32077-31da-47db-9e13-7ed97459a1e9) |
+| 2 | pass | 100 | 8 | 11.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e85e3797-2e56-4493-aa06-6dca88e12796) |
 
 ## What was observed on a clean machine
 

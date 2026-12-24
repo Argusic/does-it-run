@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/claude-code-templates
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.3 | 70.1 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/11ee6280-3460-4017-ae74-133109eeea43) |
-| 2 | pass | 100 | 30 | 35.3 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/a9a13e01-17cb-4976-a985-e3e6b3d5ad67) |
-| 3 | pass | 100 | 13.8 | 14.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7428e125-2031-466b-b7d7-653ceab8a6c2) |
+| 1 | pass with mocks | 92 | 0.3 | 70.1 | 8 | 8 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/11ee6280-3460-4017-ae74-133109eeea43) |
+| 2 | pass | 100 | 30 | 35.3 | 9 | 9 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a9a13e01-17cb-4976-a985-e3e6b3d5ad67) |
+| 3 | pass | 100 | 13.8 | 14.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7428e125-2031-466b-b7d7-653ceab8a6c2) |
 
 ## What was observed on a clean machine
 

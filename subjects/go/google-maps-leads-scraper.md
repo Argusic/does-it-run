@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/google-maps-leads-scraper
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 17.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c42f004a-17e8-4181-ae26-aa4db8f75c32) |
-| 2 | pass | 100 | 18 | 6.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e750da38-6b59-44a4-af91-23ae62a2d47d) |
+| 1 | pass | 100 | 18 | 17.4 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c42f004a-17e8-4181-ae26-aa4db8f75c32) |
+| 2 | pass | 100 | 18 | 6.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e750da38-6b59-44a4-af91-23ae62a2d47d) |
 
 ## What was observed on a clean machine
 

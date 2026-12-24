@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/ocpp
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 55 | 55 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e4fdf178-778f-4fea-bc5d-f11f4b221744) |
-| 2 | pass | 100 | 12 | 65 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d004e97e-6b93-4825-9a3b-3818a6b7c45d) |
+| 1 | pass | 100 | 55 | 55 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e4fdf178-778f-4fea-bc5d-f11f4b221744) |
+| 2 | pass | 100 | 12 | 65 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d004e97e-6b93-4825-9a3b-3818a6b7c45d) |
 
 ## What was observed on a clean machine
 

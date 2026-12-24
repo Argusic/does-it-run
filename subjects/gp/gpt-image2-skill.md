@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/gpt-image2-skill
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 1.2 to 3.1 minutes
+- Valid runs: 3; wall time 1.2 to 7.1 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/gpt-image2-skill
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 2 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/76b93289-2071-4a98-95f2-f85c3d816b0c) |
 | 2 | pass with mocks | 92 | 0.22 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4b887065-62d7-4fd1-9969-1a517bab9cf8) |
+| 3 | pass with mocks | 92 | 0.5 | 7.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b403526a-a3c1-47a5-a0d9-30e1446f2f13) |
 
 ## What was observed on a clean machine
 

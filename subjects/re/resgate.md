@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/resgate
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 3.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f6112e1b-0657-4515-b75e-85e51cdd3355) |
-| 2 | pass | 100 | 4 | 5.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ae267867-d3bf-4be6-aa23-a0fad35dd012) |
+| 1 | pass | 100 | 4 | 3.7 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f6112e1b-0657-4515-b75e-85e51cdd3355) |
+| 2 | pass | 100 | 4 | 5.2 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ae267867-d3bf-4be6-aa23-a0fad35dd012) |
 
 ## What was observed on a clean machine
 

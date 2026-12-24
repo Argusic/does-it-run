@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/slidev
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d45e35c3-a657-4544-b677-a1df62d9e245) |
-| 2 | pass | 100 | 4.5 | 5.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3425b0fd-6a0c-497b-9af4-0babd96db21b) |
-| 3 | pass | 100 | 3 | 3.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2aff6cfb-a6f8-45f1-89e4-969e5e5dfb9f) |
+| 1 | pass | 100 | 7 | 9.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d45e35c3-a657-4544-b677-a1df62d9e245) |
+| 2 | pass | 100 | 4.5 | 5.6 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3425b0fd-6a0c-497b-9af4-0babd96db21b) |
+| 3 | pass | 100 | 3 | 3.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2aff6cfb-a6f8-45f1-89e4-969e5e5dfb9f) |
 
 ## What was observed on a clean machine
 

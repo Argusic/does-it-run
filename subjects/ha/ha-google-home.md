@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/ha-google-home
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.1 | 6.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7d87becd-bebc-484e-9339-fe08edb8bbbf) |
-| 2 | pass with mocks | 92 | 1.5 | 8.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8cbb402e-f102-41eb-b949-5a6f3be2e9a4) |
+| 1 | pass with mocks | 92 | 0.1 | 6.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7d87becd-bebc-484e-9339-fe08edb8bbbf) |
+| 2 | pass with mocks | 92 | 1.5 | 8.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8cbb402e-f102-41eb-b949-5a6f3be2e9a4) |
 
 ## What was observed on a clean machine
 

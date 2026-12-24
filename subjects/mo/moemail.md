@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/moemail
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 5 | 11.6 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0eb0c583-75c4-4752-8bbc-e725783c8c8a) |
-| 2 | pass with mocks | 92 | 25 | 25.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ce7b169b-5294-4ab0-8a4a-812de4b7c802) |
+| 1 | pass with mocks | 72 | 5 | 11.6 | 3 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0eb0c583-75c4-4752-8bbc-e725783c8c8a) |
+| 2 | pass with mocks | 92 | 25 | 25.7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ce7b169b-5294-4ab0-8a4a-812de4b7c802) |
 
 ## What was observed on a clean machine
 

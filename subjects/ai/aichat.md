@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/aichat
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 7.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e7c59418-0ed7-437e-bba5-05e798d4fc51) |
-| 2 | pass with mocks | 92 | 1.2 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/73a26093-9021-48b1-8f49-6142c35dd903) |
-| 3 | pass with mocks | 92 | 2 | 6.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/71346dc3-9e82-43c6-aed6-20281a16537a) |
+| 1 | pass with mocks | 92 | 3 | 7.3 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e7c59418-0ed7-437e-bba5-05e798d4fc51) |
+| 2 | pass with mocks | 92 | 1.2 | 2.5 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/73a26093-9021-48b1-8f49-6142c35dd903) |
+| 3 | pass with mocks | 92 | 2 | 6.4 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/71346dc3-9e82-43c6-aed6-20281a16537a) |
 
 ## What was observed on a clean machine
 

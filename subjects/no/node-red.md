@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/node-red
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 43.2 | 6.2 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9b0613c8-00a6-48d5-8e08-b45451f15681) |
-| 2 | pass | 100 | 16 | 17.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dd56d4c6-550b-48c3-9e08-9eb84fe142e4) |
-| 3 | pass | 100 | 15 | 9.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b079e29e-976c-496c-90b6-4dde30b30c0a) |
+| 1 | pass | 90 | 43.2 | 6.2 | 2 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9b0613c8-00a6-48d5-8e08-b45451f15681) |
+| 2 | pass | 100 | 16 | 17.1 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/dd56d4c6-550b-48c3-9e08-9eb84fe142e4) |
+| 3 | pass | 100 | 15 | 9.5 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b079e29e-976c-496c-90b6-4dde30b30c0a) |
 
 ## What was observed on a clean machine
 

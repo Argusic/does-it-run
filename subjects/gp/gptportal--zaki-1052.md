@@ -4,7 +4,7 @@
 
 Project: https://github.com/Zaki-1052/GPTPortal, licensed MIT, written in JavaScript.
 
-Evidence and recordings: https://argusic.com/subject/gptportal
+Evidence and recordings: https://argusic.com/run/93e78292-eee4-4416-8b78-3e38248da289
 
 ## Pinned environment
 

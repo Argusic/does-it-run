@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/eldiron
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 66 | 66.3 | 11 | 11 | standard | not yet reviewed | [run](https://argusic.com/run/7d45057f-987b-4715-8b74-7270d658cddb) |
-| 2 | pass | 100 | 22 | 22.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/63b08655-5d53-49b0-9700-f38e0e4abba5) |
+| 1 | pass | 100 | 66 | 66.3 | 11 | 11 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7d45057f-987b-4715-8b74-7270d658cddb) |
+| 2 | pass | 100 | 22 | 22.7 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/63b08655-5d53-49b0-9700-f38e0e4abba5) |
 
 ## What was observed on a clean machine
 

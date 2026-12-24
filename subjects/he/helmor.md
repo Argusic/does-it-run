@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/helmor
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 39 | 39.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/445a1bd9-5165-4acf-8691-c4ff34bf1a13) |
-| 2 | pass | 100 | 8 | 10.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/304bae4f-83ee-46b6-93c5-4e7ba7676c40) |
+| 1 | pass | 100 | 39 | 39.9 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/445a1bd9-5165-4acf-8691-c4ff34bf1a13) |
+| 2 | pass | 100 | 8 | 10.6 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/304bae4f-83ee-46b6-93c5-4e7ba7676c40) |
 
 ## What was observed on a clean machine
 

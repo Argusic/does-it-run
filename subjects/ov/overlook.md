@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/overlook
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f63cefe3-1d31-4891-bb14-92e379624dc3) |
-| 2 | pass | 100 | 8 | 8.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5e8659e3-21c8-41a2-96c7-29d7ea206cf0) |
+| 1 | pass | 100 | 3 | 6.1 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f63cefe3-1d31-4891-bb14-92e379624dc3) |
+| 2 | pass | 100 | 8 | 8.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5e8659e3-21c8-41a2-96c7-29d7ea206cf0) |
 
 ## What was observed on a clean machine
 

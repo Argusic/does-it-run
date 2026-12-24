@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/ifixai
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3eb61ce7-8ea4-4b47-8346-b7880ad6b00b) |
-| 2 | pass with mocks | 92 | 1.5 | 2.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/65741ebc-15d7-4cad-b0bc-e0c5a7594dc2) |
-| 3 | pass with mocks | 82 | 0.77 | 8.2 | 4 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a94f4c5f-efc0-4bc4-a9a0-3349cd3cb958) |
+| 1 | pass | 100 | 2.5 | 2.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3eb61ce7-8ea4-4b47-8346-b7880ad6b00b) |
+| 2 | pass with mocks | 92 | 1.5 | 2.7 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/65741ebc-15d7-4cad-b0bc-e0c5a7594dc2) |
+| 3 | pass with mocks | 82 | 0.77 | 8.2 | 4 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a94f4c5f-efc0-4bc4-a9a0-3349cd3cb958) |
 
 ## What was observed on a clean machine
 

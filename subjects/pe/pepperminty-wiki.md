@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/pepperminty-wiki
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 9.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c1829170-a5e5-430d-a92f-d9459e4f0ea8) |
-| 2 | pass | 100 | 18 | 18.6 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/2de3b004-1b3e-4dab-9e5c-d9ad175a520a) |
+| 1 | pass | 100 | 12 | 9.9 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c1829170-a5e5-430d-a92f-d9459e4f0ea8) |
+| 2 | pass | 100 | 18 | 18.6 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2de3b004-1b3e-4dab-9e5c-d9ad175a520a) |
 
 ## What was observed on a clean machine
 

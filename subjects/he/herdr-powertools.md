@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/herdr-powertools
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 12.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/08afd556-1f24-4d0f-8ff0-747fe843004c) |
-| 2 | pass | 100 | 9 | 9.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/b204b805-0470-4758-9b01-ad8cf6a7f980) |
+| 1 | pass with mocks | 92 | 10 | 12.2 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/08afd556-1f24-4d0f-8ff0-747fe843004c) |
+| 2 | pass | 100 | 9 | 9.4 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b204b805-0470-4758-9b01-ad8cf6a7f980) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/opencode-primer
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0607a3f2-6212-40aa-9252-cc0412aec582) |
-| 2 | pass | 100 | 32 | 8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4cb5e13c-4117-4496-9641-b51eba5ff632) |
+| 1 | pass | 100 | 0.5 | 3.4 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0607a3f2-6212-40aa-9252-cc0412aec582) |
+| 2 | pass | 100 | 32 | 8 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4cb5e13c-4117-4496-9641-b51eba5ff632) |
 
 ## What was observed on a clean machine
 

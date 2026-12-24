@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/node-red-dashboard
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 17.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/53b8fef9-ffe3-4c6c-8690-cf0a856ac2b1) |
-| 2 | pass | 100 | 16 | 17.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/feebcabe-6b45-4b85-874a-7b7838d6399c) |
+| 1 | pass | 100 | 1 | 17.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/53b8fef9-ffe3-4c6c-8690-cf0a856ac2b1) |
+| 2 | pass | 100 | 16 | 17.3 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/feebcabe-6b45-4b85-874a-7b7838d6399c) |
 
 ## What was observed on a clean machine
 

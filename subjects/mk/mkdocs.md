@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/mkdocs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 4.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4032bd93-c255-4f50-a6f9-88c26f7d801c) |
-| 2 | pass | 100 | 0.5 | 7.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1d44d634-da34-4e2a-8b5d-edb719e0fd84) |
-| 3 | pass | 100 | 0.3 | 3.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b4f05ab9-0b8c-4895-88f2-20f843d19d57) |
+| 1 | pass | 100 | 0.5 | 4.4 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4032bd93-c255-4f50-a6f9-88c26f7d801c) |
+| 2 | pass | 100 | 0.5 | 7.7 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1d44d634-da34-4e2a-8b5d-edb719e0fd84) |
+| 3 | pass | 100 | 0.3 | 3.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b4f05ab9-0b8c-4895-88f2-20f843d19d57) |
 
 ## What was observed on a clean machine
 

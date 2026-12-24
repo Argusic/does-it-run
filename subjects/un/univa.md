@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/univa
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 8.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9a8c18e4-9757-4d7b-8498-cb5ad7dd3f29) |
-| 2 | pass with mocks | 92 | 3 | 4.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bfe6970a-28b5-445d-b0b7-3b65b2ff262b) |
+| 1 | pass with mocks | 92 | 5 | 8.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9a8c18e4-9757-4d7b-8498-cb5ad7dd3f29) |
+| 2 | pass with mocks | 92 | 3 | 4.7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bfe6970a-28b5-445d-b0b7-3b65b2ff262b) |
 
 ## What was observed on a clean machine
 

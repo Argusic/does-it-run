@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/fast-plaid
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7.4 | 31 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/5d09bf10-197f-4104-a76b-cc95e974c8f8) |
-| 2 | pass | 100 | 7 | 15.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/82188d1f-735d-4256-aeb3-0942490a5dc0) |
+| 1 | pass | 100 | 7.4 | 31 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5d09bf10-197f-4104-a76b-cc95e974c8f8) |
+| 2 | pass | 100 | 7 | 15.3 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/82188d1f-735d-4256-aeb3-0942490a5dc0) |
 
 ## What was observed on a clean machine
 

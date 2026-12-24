@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/openmanus
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 7.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6563590c-4e96-4c95-9356-4478101ddb39) |
-| 2 | pass | 90 | 3 | 5.8 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b48ea45b-00c2-456b-bd4f-83fc278c3ae3) |
-| 3 | pass with mocks | 92 | 40 | 15.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/676e1b23-632d-43af-875b-c2e0a669f4ac) |
+| 1 | pass | 100 | 3 | 7.5 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6563590c-4e96-4c95-9356-4478101ddb39) |
+| 2 | pass | 90 | 3 | 5.8 | 2 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b48ea45b-00c2-456b-bd4f-83fc278c3ae3) |
+| 3 | pass with mocks | 92 | 40 | 15.6 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/676e1b23-632d-43af-875b-c2e0a669f4ac) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/webframe
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 19 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f4af2226-a9fe-4607-b1ff-6417910e896f) |
-| 2 | pass | 100 | 13 | 13.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/18814c26-34a2-40d5-b6ab-bfa9e380dab6) |
+| 1 | pass | 100 | 20 | 19 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f4af2226-a9fe-4607-b1ff-6417910e896f) |
+| 2 | pass | 100 | 13 | 13.7 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/18814c26-34a2-40d5-b6ab-bfa9e380dab6) |
 
 ## What was observed on a clean machine
 

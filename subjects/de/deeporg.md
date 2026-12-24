@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/deeporg
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 5.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bdc12bf5-aa22-40b7-84d7-d6cbcfc43d38) |
-| 2 | pass | 100 | 7 | 6.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4df1c471-b158-48fc-af52-6126825f454f) |
+| 1 | pass | 100 | 5 | 5.1 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bdc12bf5-aa22-40b7-84d7-d6cbcfc43d38) |
+| 2 | pass | 100 | 7 | 6.8 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4df1c471-b158-48fc-af52-6126825f454f) |
 
 ## What was observed on a clean machine
 

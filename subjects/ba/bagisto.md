@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/bagisto
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 27 | 31.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ea64aca2-336b-4dbd-aa8e-944515cf072b) |
-| 2 | pass | 96.67 | 8 | 16.1 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c6c95faa-04db-4b51-b214-6dc47b1b0a4d) |
-| 3 | pass | 100 | 17 | 17.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/f277918c-d20c-4f59-b026-ed30cb19246a) |
+| 1 | pass with mocks | 92 | 27 | 31.6 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ea64aca2-336b-4dbd-aa8e-944515cf072b) |
+| 2 | pass | 96.67 | 8 | 16.1 | 6 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c6c95faa-04db-4b51-b214-6dc47b1b0a4d) |
+| 3 | pass | 100 | 17 | 17.2 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f277918c-d20c-4f59-b026-ed30cb19246a) |
 
 ## What was observed on a clean machine
 

@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/django-oscar
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 11 | 11.3 | 4 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e90a6b14-ae68-4a7b-a9be-3ea807dbcad0) |
-| 2 | pass | 100 | 0.5 | 8.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/79dc098f-73ef-4c99-9016-cbc4740c6a30) |
-| 3 | pass | 100 | 22 | 11.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3d02f04e-da30-4ee8-81d4-46ddce30ae91) |
+| 1 | pass | 80 | 11 | 11.3 | 4 | 0 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/e90a6b14-ae68-4a7b-a9be-3ea807dbcad0) |
+| 2 | pass | 100 | 0.5 | 8.3 | 3 | 3 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/79dc098f-73ef-4c99-9016-cbc4740c6a30) |
+| 3 | pass | 100 | 22 | 11.5 | 2 | 2 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/3d02f04e-da30-4ee8-81d4-46ddce30ae91) |
 
 ## What was observed on a clean machine
 

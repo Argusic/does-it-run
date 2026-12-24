@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/loop-engineering
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 27.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a6e4fa6b-c718-4fde-ab98-57c5afb37169) |
-| 2 | pass | 100 | 8 | 9.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/803aac94-d591-49f7-b4fd-a8a54f10cd16) |
-| 3 | pass | 100 | 6 | 4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8ef4cd5e-fc47-4a14-a00a-0fac6ce8c891) |
+| 1 | pass | 100 | 27 | 27.6 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a6e4fa6b-c718-4fde-ab98-57c5afb37169) |
+| 2 | pass | 100 | 8 | 9.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/803aac94-d591-49f7-b4fd-a8a54f10cd16) |
+| 3 | pass | 100 | 6 | 4 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8ef4cd5e-fc47-4a14-a00a-0fac6ce8c891) |
 
 ## What was observed on a clean machine
 

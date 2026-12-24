@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/crispasr
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 36 | 36.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/856d0143-3912-4000-bd4a-844dd79b3c2c) |
-| 2 | pass | 100 | 21 | 21.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/148ae623-7fba-41b7-a8ca-df19cbd09339) |
+| 1 | pass | 100 | 36 | 36.1 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/856d0143-3912-4000-bd4a-844dd79b3c2c) |
+| 2 | pass | 100 | 21 | 21.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/148ae623-7fba-41b7-a8ca-df19cbd09339) |
 
 ## What was observed on a clean machine
 

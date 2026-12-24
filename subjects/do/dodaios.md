@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/dodaios
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.2 | 39.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/fc87a28f-ffcb-43d0-8469-5c784a7a56d1) |
-| 2 | pass | 80 | 1 | 19.5 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/466d2a50-73bf-499a-9ac4-c9db5f7ac02d) |
+| 1 | pass | 100 | 0.2 | 39.4 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/fc87a28f-ffcb-43d0-8469-5c784a7a56d1) |
+| 2 | pass | 80 | 1 | 19.5 | 1 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/466d2a50-73bf-499a-9ac4-c9db5f7ac02d) |
 
 ## What was observed on a clean machine
 

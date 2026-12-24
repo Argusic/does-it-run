@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/flamingo-commerce
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 20 | 7 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e3097d35-4c2d-4821-b9c6-18bf910cf649) |
-| 2 | pass | 100 | 2.5 | 6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/be817db0-0360-496f-b790-1c73dcdba218) |
+| 1 | pass | 80 | 20 | 7 | 1 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e3097d35-4c2d-4821-b9c6-18bf910cf649) |
+| 2 | pass | 100 | 2.5 | 6 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/be817db0-0360-496f-b790-1c73dcdba218) |
 
 ## What was observed on a clean machine
 

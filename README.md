@@ -4,13 +4,13 @@
 
 Does it run? Argusic installs real open source projects on a clean machine, with no human help, and records what happens. This repository is the public record of the verdicts, generated from the Argusic database. Nothing here is edited by hand.
 
-Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
+Last updated 2026-12-24T05:41:30Z · 4403 subjects · methodology 1.6
 
 ## Verdicts at a glance
 
-- runs: 3419
+- runs: 3435
 - runs with mocks: 699
-- could not verify: 266
+- could not verify: 264
 - not yet verified: 5
 
 ## All verdicts
@@ -36,7 +36,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [abacusai-bot](subjects/ab/abacusai-bot.md) | runs | 2026-11-24 | [argusic.com](https://argusic.com/subject/abacusai-bot) |
 | [abell](subjects/ab/abell.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/abell) |
 | [ableton-mcp](subjects/ab/ableton-mcp.md) | runs with mocks | 2026-11-09 | [argusic.com](https://argusic.com/subject/ableton-mcp) |
-| [abogen](subjects/ab/abogen.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/abogen) |
+| [abogen](subjects/ab/abogen.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/abogen) |
 | [abstruse](subjects/ab/abstruse.md) | runs | 2026-10-11 | [argusic.com](https://argusic.com/subject/abstruse) |
 | [abtop](subjects/ab/abtop.md) | runs | 2026-11-09 | [argusic.com](https://argusic.com/subject/abtop) |
 | [academic-file-converter](subjects/ac/academic-file-converter.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/subject/academic-file-converter) |
@@ -158,7 +158,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [agnix](subjects/ag/agnix.md) | runs | 2026-09-10 | [argusic.com](https://argusic.com/subject/agnix) |
 | [agno](subjects/ag/agno.md) | runs with mocks | 2026-12-15 | [argusic.com](https://argusic.com/subject/agno) |
 | [agy-byom](subjects/ag/agy-byom.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/agy-byom) |
-| [agy-fast](subjects/ag/agy-fast.md) | runs | 2026-11-24 | [argusic.com](https://argusic.com/subject/agy-fast) |
+| [agy-fast](subjects/ag/agy-fast.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/agy-fast) |
 | [agy-powertools](subjects/ag/agy-powertools.md) | runs | 2026-12-22 | [argusic.com](https://argusic.com/subject/agy-powertools) |
 | [agy-staff](subjects/ag/agy-staff.md) | runs with mocks | 2026-11-21 | [argusic.com](https://argusic.com/subject/agy-staff) |
 | [ahnlich](subjects/ah/ahnlich.md) | could not verify | 2026-11-30 | [argusic.com](https://argusic.com/subject/ahnlich) |
@@ -177,6 +177,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [ai-git-bot](subjects/ai/ai-git-bot.md) | runs | 2026-12-12 | [argusic.com](https://argusic.com/subject/ai-git-bot) |
 | [ai-goofish-monitor](subjects/ai/ai-goofish-monitor.md) | runs with mocks | 2026-09-22 | [argusic.com](https://argusic.com/subject/ai-goofish-monitor) |
 | [ai-hedge-fund](subjects/ai/ai-hedge-fund.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/ai-hedge-fund) |
+| [ai-iteration-cockpit](subjects/ai/ai-iteration-cockpit.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/ai-iteration-cockpit) |
 | [ai-java-workflow](subjects/ai/ai-java-workflow.md) | runs | 2026-12-19 | [argusic.com](https://argusic.com/subject/ai-java-workflow) |
 | [ai-job-search](subjects/ai/ai-job-search--ai-job-search-dev.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/run/33c005b8-e5ec-41f4-8de4-cd3e2b291865) |
 | [ai-job-search](subjects/ai/ai-job-search--madslorentzen.md) | runs | 2026-09-21 | [argusic.com](https://argusic.com/run/38a48ccf-0875-4eac-80a0-62461ec1689e) |
@@ -222,7 +223,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [algoliasearch-client-javascript](subjects/al/algoliasearch-client-javascript.md) | runs with mocks | 2026-11-15 | [argusic.com](https://argusic.com/subject/algoliasearch-client-javascript) |
 | [algoliasearch-client-php](subjects/al/algoliasearch-client-php.md) | runs with mocks | 2026-11-23 | [argusic.com](https://argusic.com/subject/algoliasearch-client-php) |
 | [aliexpress-product-scraper](subjects/al/aliexpress-product-scraper.md) | runs | 2026-12-06 | [argusic.com](https://argusic.com/subject/aliexpress-product-scraper) |
-| [alive-progress](subjects/al/alive-progress.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/alive-progress) |
+| [alive-progress](subjects/al/alive-progress.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/alive-progress) |
 | [aliyunpan](subjects/al/aliyunpan.md) | runs with mocks | 2026-11-07 | [argusic.com](https://argusic.com/subject/aliyunpan) |
 | [All-jellyfin-media-server](subjects/al/all-jellyfin-media-server.md) | could not verify | 2026-10-17 | [argusic.com](https://argusic.com/subject/all-jellyfin-media-server) |
 | [all-uncensored-ai](subjects/al/all-uncensored-ai.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/all-uncensored-ai) |
@@ -233,7 +234,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [alphacode](subjects/al/alphacode.md) | could not verify | 2026-11-27 | [argusic.com](https://argusic.com/subject/alphacode) |
 | [alphora](subjects/al/alphora.md) | runs with mocks | 2026-10-23 | [argusic.com](https://argusic.com/subject/alphora) |
 | [AlysisCode](subjects/al/alysiscode.md) | runs | 2026-12-11 | [argusic.com](https://argusic.com/subject/alysiscode) |
-| [Amagine3D](subjects/am/amagine3d.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/amagine3d) |
+| [Amagine3D](subjects/am/amagine3d.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/amagine3d) |
 | [amazon-q-developer-cli](subjects/am/amazon-q-developer-cli.md) | runs | 2026-11-12 | [argusic.com](https://argusic.com/subject/amazon-q-developer-cli) |
 | [Amazon-Skills](subjects/am/amazon-skills.md) | runs | 2026-11-21 | [argusic.com](https://argusic.com/subject/amazon-skills) |
 | [amber](subjects/am/amber.md) | runs | 2026-11-20 | [argusic.com](https://argusic.com/subject/amber) |
@@ -260,7 +261,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [antigravity-sdk-python](subjects/an/antigravity-sdk-python.md) | runs | 2026-11-08 | [argusic.com](https://argusic.com/subject/antigravity-sdk-python) |
 | [Antigravity-zh-CN](subjects/an/antigravity-zh-cn.md) | runs with mocks | 2026-12-03 | [argusic.com](https://argusic.com/subject/antigravity-zh-cn) |
 | [antirion](subjects/an/antirion.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/antirion) |
-| [ANUS](subjects/an/anus.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/anus) |
+| [ANUS](subjects/an/anus.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/anus) |
 | [anydoc](subjects/an/anydoc.md) | runs | 2026-12-16 | [argusic.com](https://argusic.com/subject/anydoc) |
 | [anymd](subjects/an/anymd.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/anymd) |
 | [AnyModelBot](subjects/an/anymodelbot.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/anymodelbot) |
@@ -334,7 +335,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [astron-rpa](subjects/as/astron-rpa.md) | runs | 2026-09-24 | [argusic.com](https://argusic.com/subject/astron-rpa) |
 | [Async](subjects/as/async--x-man-git.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/run/9e27a61f-1467-45b6-aba7-f888414af618) |
 | [Async](subjects/as/async--zykjshadow.md) | runs | 2026-09-19 | [argusic.com](https://argusic.com/run/71928312-56b5-435e-b716-0412e7f5769e) |
-| [async-http-client](subjects/as/async-http-client.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/async-http-client) |
+| [async-http-client](subjects/as/async-http-client.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/async-http-client) |
 | [ATAC](subjects/at/atac.md) | runs | 2026-11-09 | [argusic.com](https://argusic.com/subject/atac) |
 | [Ataru](subjects/at/ataru.md) | runs | 2026-12-05 | [argusic.com](https://argusic.com/subject/ataru) |
 | [Athena-Public](subjects/at/athena-public.md) | runs | 2026-11-24 | [argusic.com](https://argusic.com/subject/athena-public) |
@@ -413,7 +414,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [basalt](subjects/ba/basalt.md) | runs with mocks | 2026-12-20 | [argusic.com](https://argusic.com/subject/basalt) |
 | [bat](subjects/ba/bat.md) | runs | 2026-09-21 | [argusic.com](https://argusic.com/subject/bat) |
 | [bazar](subjects/ba/bazar.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/bazar) |
-| [bb-browser](subjects/bb/bb-browser.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/bb-browser) |
+| [bb-browser](subjects/bb/bb-browser.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/bb-browser) |
 | [beachpatrol](subjects/be/beachpatrol.md) | runs | 2026-11-20 | [argusic.com](https://argusic.com/subject/beachpatrol) |
 | [beads-ui](subjects/be/beads-ui.md) | runs | 2026-11-22 | [argusic.com](https://argusic.com/subject/beads-ui) |
 | [Beanbun](subjects/be/beanbun.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/beanbun) |
@@ -434,7 +435,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [betteroffice](subjects/be/betteroffice.md) | runs | 2026-09-20 | [argusic.com](https://argusic.com/subject/betteroffice) |
 | [bevy](subjects/be/bevy.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/bevy) |
 | [beyla](subjects/be/beyla.md) | could not verify | 2026-10-04 | [argusic.com](https://argusic.com/subject/beyla) |
-| [bfe](subjects/bf/bfe.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/bfe) |
+| [bfe](subjects/bf/bfe.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/bfe) |
 | [big-AGI](subjects/bi/big-agi.md) | runs | 2026-12-22 | [argusic.com](https://argusic.com/subject/big-agi) |
 | [bili-sync](subjects/bi/bili-sync.md) | runs | 2026-09-18 | [argusic.com](https://argusic.com/subject/bili-sync) |
 | [bilibili-cli](subjects/bi/bilibili-cli.md) | runs | 2026-12-09 | [argusic.com](https://argusic.com/subject/bilibili-cli) |
@@ -507,7 +508,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [browserless](subjects/br/browserless.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/subject/browserless) |
 | [BrowserSkill](subjects/br/browserskill.md) | runs | 2026-12-19 | [argusic.com](https://argusic.com/subject/browserskill) |
 | [bruno](subjects/br/bruno.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/bruno) |
-| [btrace](subjects/bt/btrace.md) | runs | 2026-11-29 | [argusic.com](https://argusic.com/subject/btrace) |
+| [btrace](subjects/bt/btrace.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/btrace) |
 | [bub](subjects/bu/bub.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/subject/bub) |
 | [Bubble-Card](subjects/bu/bubble-card.md) | could not verify | 2026-09-30 | [argusic.com](https://argusic.com/subject/bubble-card) |
 | [BubbleLab](subjects/bu/bubblelab.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/bubblelab) |
@@ -603,7 +604,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [chart-testing-action](subjects/ch/chart-testing-action.md) | runs | 2026-12-08 | [argusic.com](https://argusic.com/subject/chart-testing-action) |
 | [Chart.js](subjects/ch/chart-js.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/chart-js) |
 | [chat-demo](subjects/ch/chat-demo.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/chat-demo) |
-| [chat-on-steroids](subjects/ch/chat-on-steroids.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/chat-on-steroids) |
+| [chat-on-steroids](subjects/ch/chat-on-steroids.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/chat-on-steroids) |
 | [chatgpt-video-editing-skills](subjects/ch/chatgpt-video-editing-skills.md) | runs with mocks | 2026-11-24 | [argusic.com](https://argusic.com/subject/chatgpt-video-editing-skills) |
 | [ChattyPlay-Agent](subjects/ch/chattyplay-agent.md) | runs | 2026-10-11 | [argusic.com](https://argusic.com/subject/chattyplay-agent) |
 | [chatWeb](subjects/ch/chatweb.md) | runs with mocks | 2026-11-20 | [argusic.com](https://argusic.com/subject/chatweb) |
@@ -655,6 +656,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [claude-plugins-official](subjects/cl/claude-plugins-official.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/claude-plugins-official) |
 | [claude-powerline](subjects/cl/claude-powerline.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/claude-powerline) |
 | [claude-remotion-skill](subjects/cl/claude-remotion-skill.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/claude-remotion-skill) |
+| [claude-second-brain](subjects/cl/claude-second-brain.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/claude-second-brain) |
 | [claude-skills](subjects/cl/claude-skills.md) | runs | 2026-12-18 | [argusic.com](https://argusic.com/subject/claude-skills) |
 | [claude-tap](subjects/cl/claude-tap.md) | runs | 2026-11-09 | [argusic.com](https://argusic.com/subject/claude-tap) |
 | [claude-token-optimizer](subjects/cl/claude-token-optimizer.md) | runs | 2026-11-24 | [argusic.com](https://argusic.com/subject/claude-token-optimizer) |
@@ -711,7 +713,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [cloudprober](subjects/cl/cloudprober.md) | runs | 2026-11-30 | [argusic.com](https://argusic.com/subject/cloudprober) |
 | [cloudroom](subjects/cl/cloudroom.md) | runs | 2026-11-14 | [argusic.com](https://argusic.com/subject/cloudroom) |
 | [cloudroom-core](subjects/cl/cloudroom-core.md) | runs | 2026-11-14 | [argusic.com](https://argusic.com/subject/cloudroom-core) |
-| [Clouds-Against-Humanity](subjects/cl/clouds-against-humanity.md) | runs | 2026-12-07 | [argusic.com](https://argusic.com/subject/clouds-against-humanity) |
+| [Clouds-Against-Humanity](subjects/cl/clouds-against-humanity.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/clouds-against-humanity) |
 | [clsh](subjects/cl/clsh.md) | runs | 2026-10-18 | [argusic.com](https://argusic.com/subject/clsh) |
 | [Clypra](subjects/cl/clypra.md) | runs | 2026-09-05 | [argusic.com](https://argusic.com/subject/clypra) |
 | [cmd2](subjects/cm/cmd2.md) | runs | 2026-11-23 | [argusic.com](https://argusic.com/subject/cmd2) |
@@ -813,6 +815,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [conductor](subjects/co/conductor.md) | runs | 2026-12-16 | [argusic.com](https://argusic.com/subject/conductor) |
 | [Conduit](subjects/co/conduit.md) | runs | 2026-11-20 | [argusic.com](https://argusic.com/subject/conduit) |
 | [confluence-cli](subjects/co/confluence-cli.md) | runs | 2026-12-06 | [argusic.com](https://argusic.com/subject/confluence-cli) |
+| [connectonion](subjects/co/connectonion.md) | runs with mocks | 2026-12-23 | [argusic.com](https://argusic.com/subject/connectonion) |
 | [connet](subjects/co/connet.md) | runs | 2026-11-26 | [argusic.com](https://argusic.com/subject/connet) |
 | [Connexio](subjects/co/connexio.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/subject/connexio) |
 | [console](subjects/co/console.md) | runs | 2026-12-20 | [argusic.com](https://argusic.com/subject/console) |
@@ -850,7 +853,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [course2md](subjects/co/course2md.md) | runs | 2026-12-01 | [argusic.com](https://argusic.com/subject/course2md) |
 | [CovenantSQL](subjects/co/covenantsql.md) | runs with mocks | 2026-11-30 | [argusic.com](https://argusic.com/subject/covenantsql) |
 | [CowAgent](subjects/co/cowagent.md) | runs | 2026-12-15 | [argusic.com](https://argusic.com/subject/cowagent) |
-| [Cowart](subjects/co/cowart.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/cowart) |
+| [Cowart](subjects/co/cowart.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/cowart) |
 | [CoWork-OS](subjects/co/cowork-os.md) | runs | 2026-10-19 | [argusic.com](https://argusic.com/subject/cowork-os) |
 | [coze-loop](subjects/co/coze-loop.md) | could not verify | 2026-09-29 | [argusic.com](https://argusic.com/subject/coze-loop) |
 | [coze-studio](subjects/co/coze-studio.md) | runs with mocks | 2026-12-16 | [argusic.com](https://argusic.com/subject/coze-studio) |
@@ -858,7 +861,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [cpamp](subjects/cp/cpamp.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/subject/cpamp) |
 | [crabtalk](subjects/cr/crabtalk.md) | runs | 2026-10-14 | [argusic.com](https://argusic.com/subject/crabtalk) |
 | [craft-anything](subjects/cr/craft-anything.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/craft-anything) |
-| [craft-launcher](subjects/cr/craft-launcher.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/craft-launcher) |
+| [craft-launcher](subjects/cr/craft-launcher.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/craft-launcher) |
 | [crate](subjects/cr/crate.md) | runs | 2026-09-25 | [argusic.com](https://argusic.com/subject/crate) |
 | [crawl](subjects/cr/crawl.md) | runs | 2026-09-05 | [argusic.com](https://argusic.com/subject/crawl) |
 | [crawl4ai](subjects/cr/crawl4ai.md) | runs | 2026-12-13 | [argusic.com](https://argusic.com/subject/crawl4ai) |
@@ -1062,7 +1065,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [docs](subjects/do/docs.md) | runs with mocks | 2026-09-05 | [argusic.com](https://argusic.com/subject/docs) |
 | [docs-mcp-server](subjects/do/docs-mcp-server.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/subject/docs-mcp-server) |
 | [Dodaios](subjects/do/dodaios.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/subject/dodaios) |
-| [dograh](subjects/do/dograh.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/dograh) |
+| [dograh](subjects/do/dograh.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/dograh) |
 | [doit](subjects/do/doit.md) | runs | 2026-11-12 | [argusic.com](https://argusic.com/subject/doit) |
 | [DojoAgents](subjects/do/dojoagents.md) | runs | 2026-11-09 | [argusic.com](https://argusic.com/subject/dojoagents) |
 | [dolt](subjects/do/dolt.md) | runs | 2026-12-16 | [argusic.com](https://argusic.com/subject/dolt) |
@@ -1086,7 +1089,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [douyin-to-obsidian](subjects/do/douyin-to-obsidian.md) | runs with mocks | 2026-12-12 | [argusic.com](https://argusic.com/subject/douyin-to-obsidian) |
 | [doxx](subjects/do/doxx.md) | runs | 2026-11-09 | [argusic.com](https://argusic.com/subject/doxx) |
 | [DPP](subjects/dp/dpp.md) | runs | 2026-10-08 | [argusic.com](https://argusic.com/subject/dpp) |
-| [drama-skills](subjects/dr/drama-skills.md) | runs | 2026-11-29 | [argusic.com](https://argusic.com/subject/drama-skills) |
+| [drama-skills](subjects/dr/drama-skills.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/drama-skills) |
 | [dramaxis](subjects/dr/dramaxis.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/subject/dramaxis) |
 | [drawio-mcp-server](subjects/dr/drawio-mcp-server.md) | could not verify | 2026-10-07 | [argusic.com](https://argusic.com/subject/drawio-mcp-server) |
 | [drawio-skill](subjects/dr/drawio-skill.md) | runs | 2026-09-23 | [argusic.com](https://argusic.com/subject/drawio-skill) |
@@ -1114,7 +1117,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [dsh-market](subjects/ds/dsh-market.md) | runs | 2026-12-18 | [argusic.com](https://argusic.com/subject/dsh-market) |
 | [dsh-mobile](subjects/ds/dsh-mobile.md) | runs | 2026-12-18 | [argusic.com](https://argusic.com/subject/dsh-mobile) |
 | [dsh-modelgo-provider](subjects/ds/dsh-modelgo-provider.md) | runs | 2026-12-20 | [argusic.com](https://argusic.com/subject/dsh-modelgo-provider) |
-| [dsh-ops](subjects/ds/dsh-ops.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/dsh-ops) |
+| [dsh-ops](subjects/ds/dsh-ops.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/dsh-ops) |
 | [dsh-our-free-model](subjects/ds/dsh-our-free-model.md) | runs | 2026-12-13 | [argusic.com](https://argusic.com/subject/dsh-our-free-model) |
 | [dsh-purge](subjects/ds/dsh-purge--hunyisage.md) | runs | 2026-11-04 | [argusic.com](https://argusic.com/run/33183bca-d951-4a48-ae55-e436b25442de) |
 | [dsh-purge](subjects/ds/dsh-purge--kingcharleslzy-ai.md) | runs with mocks | 2026-12-17 | [argusic.com](https://argusic.com/run/89c1e2dd-c7ab-4615-b4bb-967ae43c179f) |
@@ -1222,7 +1225,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [esengine](subjects/es/esengine.md) | runs | 2026-11-20 | [argusic.com](https://argusic.com/subject/esengine) |
 | [esp-v2](subjects/es/esp-v2.md) | runs | 2026-12-07 | [argusic.com](https://argusic.com/subject/esp-v2) |
 | [esp32-ai](subjects/es/esp32-ai.md) | runs | 2026-11-08 | [argusic.com](https://argusic.com/subject/esp32-ai) |
-| [esp32-iphone-agent](subjects/es/esp32-iphone-agent.md) | runs | 2026-11-08 | [argusic.com](https://argusic.com/subject/esp32-iphone-agent) |
+| [esp32-iphone-agent](subjects/es/esp32-iphone-agent.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/esp32-iphone-agent) |
 | [ESPAltherma](subjects/es/espaltherma.md) | runs | 2026-11-26 | [argusic.com](https://argusic.com/subject/espaltherma) |
 | [ESPConnect](subjects/es/espconnect.md) | runs | 2026-11-11 | [argusic.com](https://argusic.com/subject/espconnect) |
 | [esphome-intercom](subjects/es/esphome-intercom.md) | runs | 2026-12-07 | [argusic.com](https://argusic.com/subject/esphome-intercom) |
@@ -1232,7 +1235,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [ethora](subjects/et/ethora.md) | runs | 2026-11-26 | [argusic.com](https://argusic.com/subject/ethora) |
 | [eva.js](subjects/ev/eva-js.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/subject/eva-js) |
 | [evcc](subjects/ev/evcc.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/evcc) |
-| [eve](subjects/ev/eve.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/eve) |
+| [eve](subjects/ev/eve.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/eve) |
 | [evennia](subjects/ev/evennia.md) | runs | 2026-10-04 | [argusic.com](https://argusic.com/subject/evennia) |
 | [event-management](subjects/ev/event-management.md) | runs | 2026-12-09 | [argusic.com](https://argusic.com/subject/event-management) |
 | [event-reduce](subjects/ev/event-reduce.md) | runs | 2026-11-22 | [argusic.com](https://argusic.com/subject/event-reduce) |
@@ -1243,7 +1246,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [evlog](subjects/ev/evlog.md) | runs | 2026-11-12 | [argusic.com](https://argusic.com/subject/evlog) |
 | [excheck](subjects/ex/ex-check.md) | runs | 2026-12-06 | [argusic.com](https://argusic.com/subject/ex-check) |
 | [exa-mcp-server](subjects/ex/exa-mcp-server.md) | runs with mocks | 2026-09-24 | [argusic.com](https://argusic.com/subject/exa-mcp-server) |
-| [exact](subjects/ex/exact.md) | could not verify | 2026-11-30 | [argusic.com](https://argusic.com/subject/exact) |
+| [exact](subjects/ex/exact.md) | could not verify | 2026-12-23 | [argusic.com](https://argusic.com/subject/exact) |
 | [examples](subjects/ex/examples--chromedp.md) | runs | 2026-11-30 | [argusic.com](https://argusic.com/run/8abd75fe-024c-4a3d-8ebe-8cd07b2793b5) |
 | [examples](subjects/ex/examples--elevenlabs.md) | runs with mocks | 2026-11-24 | [argusic.com](https://argusic.com/run/728ae98e-8995-4c46-841c-4f8d570e489b) |
 | [examples](subjects/ex/examples--hyperbrowserai.md) | runs with mocks | 2026-12-11 | [argusic.com](https://argusic.com/run/7bcf4ae3-8a1e-46ef-beb9-55ad512df39e) |
@@ -1286,7 +1289,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [fallow](subjects/fa/fallow.md) | runs | 2026-09-24 | [argusic.com](https://argusic.com/subject/fallow) |
 | [fast](subjects/fa/fast.md) | runs | 2026-12-09 | [argusic.com](https://argusic.com/subject/fast) |
 | [fast-agent](subjects/fa/fast-agent.md) | runs | 2026-09-30 | [argusic.com](https://argusic.com/subject/fast-agent) |
-| [Fast-Android-Networking](subjects/fa/fast-android-networking.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/fast-android-networking) |
+| [Fast-Android-Networking](subjects/fa/fast-android-networking.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/fast-android-networking) |
 | [fast-anything](subjects/fa/fast-anything.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/fast-anything) |
 | [fast-cli](subjects/fa/fast-cli.md) | runs | 2026-11-10 | [argusic.com](https://argusic.com/subject/fast-cli) |
 | [fast-excel-writer](subjects/fa/fast-excel-writer.md) | runs | 2026-12-07 | [argusic.com](https://argusic.com/subject/fast-excel-writer) |
@@ -1312,7 +1315,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [FeedMe](subjects/fe/feedme.md) | runs with mocks | 2026-11-22 | [argusic.com](https://argusic.com/subject/feedme) |
 | [feign](subjects/fe/feign.md) | runs | 2026-12-20 | [argusic.com](https://argusic.com/subject/feign) |
 | [fence](subjects/fe/fence.md) | could not verify | 2026-10-11 | [argusic.com](https://argusic.com/subject/fence) |
-| [ferret](subjects/fe/ferret.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/ferret) |
+| [ferret](subjects/fe/ferret.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/ferret) |
 | [FerretDB](subjects/fe/ferretdb.md) | could not verify | 2026-12-19 | [argusic.com](https://argusic.com/subject/ferretdb) |
 | [Ferrite](subjects/fe/ferrite.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/subject/ferrite) |
 | [ferrumc](subjects/fe/ferrumc.md) | runs | 2026-11-11 | [argusic.com](https://argusic.com/subject/ferrumc) |
@@ -1323,10 +1326,11 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [fettle](subjects/fe/fettle.md) | runs | 2026-09-20 | [argusic.com](https://argusic.com/subject/fettle) |
 | [ffetch](subjects/ff/ffetch.md) | runs | 2026-12-10 | [argusic.com](https://argusic.com/subject/ffetch) |
 | [ffmpeg-skill](subjects/ff/ffmpeg-skill.md) | runs | 2026-12-17 | [argusic.com](https://argusic.com/subject/ffmpeg-skill) |
-| [figcraft](subjects/fi/figcraft.md) | runs | 2026-11-29 | [argusic.com](https://argusic.com/subject/figcraft) |
+| [figcraft](subjects/fi/figcraft.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/figcraft) |
 | [Figma-Context-MCP](subjects/fi/figma-context-mcp.md) | runs | 2026-09-22 | [argusic.com](https://argusic.com/subject/figma-context-mcp) |
 | [figwright](subjects/fi/figwright.md) | runs | 2026-11-15 | [argusic.com](https://argusic.com/subject/figwright) |
 | [filament-kanban](subjects/fi/filament-kanban.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/filament-kanban) |
+| [file-commander](subjects/fi/file-commander.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/file-commander) |
 | [filmcraft](subjects/fi/filmcraft.md) | runs | 2026-12-17 | [argusic.com](https://argusic.com/subject/filmcraft) |
 | [Filtmall-Shopping-Skill](subjects/fi/filtmall-shopping-skill.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/filtmall-shopping-skill) |
 | [FinanceToolkit](subjects/fi/financetoolkit.md) | could not verify | 2026-09-29 | [argusic.com](https://argusic.com/subject/financetoolkit) |
@@ -1352,7 +1356,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [FlashRank](subjects/fl/flashrank.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/flashrank) |
 | [flashwright](subjects/fl/flashwright.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/subject/flashwright) |
 | [flask](subjects/fl/flask.md) | runs | 2026-09-05 | [argusic.com](https://argusic.com/subject/flask) |
-| [flat](subjects/fl/flat.md) | runs with mocks | 2026-09-28 | [argusic.com](https://argusic.com/subject/flat) |
+| [flat](subjects/fl/flat.md) | runs with mocks | 2026-12-23 | [argusic.com](https://argusic.com/subject/flat) |
 | [flexsearch](subjects/fl/flexsearch.md) | runs | 2026-12-18 | [argusic.com](https://argusic.com/subject/flexsearch) |
 | [fli](subjects/fl/fli.md) | runs with mocks | 2026-11-09 | [argusic.com](https://argusic.com/subject/fli) |
 | [flink-learning](subjects/fl/flink-learning.md) | runs | 2026-12-18 | [argusic.com](https://argusic.com/subject/flink-learning) |
@@ -1415,7 +1419,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [free-proxy-list](subjects/fr/free-proxy-list.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/free-proxy-list) |
 | [free247editor](subjects/fr/free247editor.md) | runs | 2026-12-12 | [argusic.com](https://argusic.com/subject/free247editor) |
 | [free4chat](subjects/fr/free4chat.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/free4chat) |
-| [freebie-radar](subjects/fr/freebie-radar.md) | runs | 2026-12-07 | [argusic.com](https://argusic.com/subject/freebie-radar) |
+| [freebie-radar](subjects/fr/freebie-radar.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/freebie-radar) |
 | [freebucks-proxy](subjects/fr/freebucks-proxy.md) | runs | 2026-12-08 | [argusic.com](https://argusic.com/subject/freebucks-proxy) |
 | [freeciv](subjects/fr/freeciv.md) | runs | 2026-09-18 | [argusic.com](https://argusic.com/subject/freeciv) |
 | [freecut](subjects/fr/freecut.md) | runs | 2026-09-05 | [argusic.com](https://argusic.com/subject/freecut) |
@@ -1426,7 +1430,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [freellmapi](subjects/fr/freellmapi.md) | runs | 2026-09-22 | [argusic.com](https://argusic.com/subject/freellmapi) |
 | [freeproxy](subjects/fr/freeproxy.md) | runs | 2026-11-25 | [argusic.com](https://argusic.com/subject/freeproxy) |
 | [FreeToken](subjects/fr/freetoken.md) | runs | 2026-12-17 | [argusic.com](https://argusic.com/subject/freetoken) |
-| [FreeVideo](subjects/fr/freevideo.md) | runs with mocks | 2026-11-23 | [argusic.com](https://argusic.com/subject/freevideo) |
+| [FreeVideo](subjects/fr/freevideo.md) | runs with mocks | 2026-12-23 | [argusic.com](https://argusic.com/subject/freevideo) |
 | [freshlytics](subjects/fr/freshlytics.md) | runs | 2026-09-19 | [argusic.com](https://argusic.com/subject/freshlytics) |
 | [freyr-js](subjects/fr/freyr-js.md) | could not verify | 2026-09-12 | [argusic.com](https://argusic.com/subject/freyr-js) |
 | [FridayOS1.0](subjects/fr/fridayos1-0.md) | runs | 2026-11-21 | [argusic.com](https://argusic.com/subject/fridayos1-0) |
@@ -1613,7 +1617,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [gptimageplayground](subjects/gp/gpt-image-playground.md) | runs | 2026-11-08 | [argusic.com](https://argusic.com/subject/gpt-image-playground) |
 | [gpt-image-canvas](subjects/gp/gpt-image-canvas.md) | runs with mocks | 2026-11-30 | [argusic.com](https://argusic.com/subject/gpt-image-canvas) |
 | [gpt-image2-ecommerce](subjects/gp/gpt-image2-ecommerce.md) | runs with mocks | 2026-12-02 | [argusic.com](https://argusic.com/subject/gpt-image2-ecommerce) |
-| [GPT-Image2-Skill](subjects/gp/gpt-image2-skill.md) | runs with mocks | 2026-11-29 | [argusic.com](https://argusic.com/subject/gpt-image2-skill) |
+| [GPT-Image2-Skill](subjects/gp/gpt-image2-skill.md) | runs with mocks | 2026-12-23 | [argusic.com](https://argusic.com/subject/gpt-image2-skill) |
 | [gpt-instruct](subjects/gp/gpt-instruct.md) | runs with mocks | 2026-12-18 | [argusic.com](https://argusic.com/subject/gpt-instruct) |
 | [gpt-load](subjects/gp/gpt-load.md) | runs | 2026-09-24 | [argusic.com](https://argusic.com/subject/gpt-load) |
 | [gpt-promo-scanner](subjects/gp/gpt-promo-scanner.md) | runs with mocks | 2026-11-20 | [argusic.com](https://argusic.com/subject/gpt-promo-scanner) |
@@ -1624,7 +1628,8 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [gpt-with-taste](subjects/gp/gpt-with-taste.md) | runs | 2026-11-30 | [argusic.com](https://argusic.com/subject/gpt-with-taste) |
 | [gptGrok2api](subjects/gp/gptgrok2api.md) | runs | 2026-12-08 | [argusic.com](https://argusic.com/subject/gptgrok2api) |
 | [gptme](subjects/gp/gptme.md) | runs | 2026-11-08 | [argusic.com](https://argusic.com/subject/gptme) |
-| [GPTPortal](subjects/gp/gptportal.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/subject/gptportal) |
+| [GPTPortal](subjects/gp/gptportal--zaki-1052.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/run/93e78292-eee4-4416-8b78-3e38248da289) |
+| [GPTPortal](subjects/gp/gptportal--zara-1052.md) | runs with mocks | 2026-12-23 | [argusic.com](https://argusic.com/run/5df478e5-dbb4-4b59-96d4-74aebced8b28) |
 | [gracy](subjects/gr/gracy.md) | runs | 2026-12-10 | [argusic.com](https://argusic.com/subject/gracy) |
 | [grafana-operator](subjects/gr/grafana-operator.md) | runs | 2026-11-15 | [argusic.com](https://argusic.com/subject/grafana-operator) |
 | [grafbase](subjects/gr/grafbase.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/grafbase) |
@@ -1695,7 +1700,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [harmonyos-ai-skill](subjects/ha/harmonyos-ai-skill.md) | could not verify | 2026-10-26 | [argusic.com](https://argusic.com/subject/harmonyos-ai-skill) |
 | [harness](subjects/ha/harness.md) | runs | 2026-12-15 | [argusic.com](https://argusic.com/subject/harness) |
 | [harness-anything](subjects/ha/harness-anything.md) | runs | 2026-09-18 | [argusic.com](https://argusic.com/subject/harness-anything) |
-| [harness-engineering](subjects/ha/harness-engineering.md) | runs | 2026-11-23 | [argusic.com](https://argusic.com/subject/harness-engineering) |
+| [harness-engineering](subjects/ha/harness-engineering.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/harness-engineering) |
 | [harness-remote](subjects/ha/harness-remote.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/harness-remote) |
 | [harness-score](subjects/ha/harness-score.md) | runs | 2026-11-24 | [argusic.com](https://argusic.com/subject/harness-score) |
 | [harness-sdk](subjects/ha/harness-sdk.md) | runs | 2026-12-20 | [argusic.com](https://argusic.com/subject/harness-sdk) |
@@ -1706,7 +1711,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [hass-entso-e](subjects/ha/hass-entso-e.md) | runs with mocks | 2026-12-09 | [argusic.com](https://argusic.com/subject/hass-entso-e) |
 | [hass-mcp](subjects/ha/hass-mcp.md) | runs with mocks | 2026-12-05 | [argusic.com](https://argusic.com/subject/hass-mcp) |
 | [hass-opnsense](subjects/ha/hass-opnsense.md) | runs with mocks | 2026-12-02 | [argusic.com](https://argusic.com/subject/hass-opnsense) |
-| [hass-xiaomi-miot](subjects/ha/hass-xiaomi-miot.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/hass-xiaomi-miot) |
+| [hass-xiaomi-miot](subjects/ha/hass-xiaomi-miot.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/hass-xiaomi-miot) |
 | [hatamoto](subjects/ha/hatamoto.md) | runs | 2026-11-25 | [argusic.com](https://argusic.com/subject/hatamoto) |
 | [hax](subjects/ha/hax.md) | runs with mocks | 2026-11-19 | [argusic.com](https://argusic.com/subject/hax) |
 | [haystack](subjects/ha/haystack.md) | runs | 2026-12-16 | [argusic.com](https://argusic.com/subject/haystack) |
@@ -1722,7 +1727,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [Heimdall](subjects/he/heimdall--linuxserver.md) | runs | 2026-09-23 | [argusic.com](https://argusic.com/run/491ff3f0-0f7c-4360-8823-3f9b2e8872ab) |
 | [helium](subjects/he/helium.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/helium) |
 | [helix](subjects/he/helix.md) | runs | 2026-12-15 | [argusic.com](https://argusic.com/subject/helix) |
-| [helix-db](subjects/he/helix-db.md) | runs | 2026-09-29 | [argusic.com](https://argusic.com/subject/helix-db) |
+| [helix-db](subjects/he/helix-db.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/helix-db) |
 | [helmor](subjects/he/helmor.md) | runs | 2026-11-30 | [argusic.com](https://argusic.com/subject/helmor) |
 | [herascrape](subjects/he/herascrape.md) | runs with mocks | 2026-12-12 | [argusic.com](https://argusic.com/subject/herascrape) |
 | [herdr](subjects/he/herdr.md) | runs | 2026-09-21 | [argusic.com](https://argusic.com/subject/herdr) |
@@ -1747,7 +1752,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [hexo-theme-stellar](subjects/he/hexo-theme-stellar.md) | runs | 2026-11-12 | [argusic.com](https://argusic.com/subject/hexo-theme-stellar) |
 | [hexstrike-ai](subjects/he/hexstrike-ai.md) | runs | 2026-09-23 | [argusic.com](https://argusic.com/subject/hexstrike-ai) |
 | [HGM](subjects/hg/hgm.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/hgm) |
-| [hibernate-orm](subjects/hi/hibernate-orm.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/hibernate-orm) |
+| [hibernate-orm](subjects/hi/hibernate-orm.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/hibernate-orm) |
 | [higress](subjects/hi/higress.md) | runs | 2026-12-20 | [argusic.com](https://argusic.com/subject/higress) |
 | [hikvision-client](subjects/hi/hikvision-client.md) | runs with mocks | 2026-12-10 | [argusic.com](https://argusic.com/subject/hikvision-client) |
 | [himalaya](subjects/hi/himalaya.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/himalaya) |
@@ -1778,7 +1783,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [homebutler](subjects/ho/homebutler.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/subject/homebutler) |
 | [HomeKey-ESP32](subjects/ho/homekey-esp32.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/homekey-esp32) |
 | [homelab](subjects/ho/homelab.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/subject/homelab) |
-| [homelable](subjects/ho/homelable.md) | runs | 2026-09-30 | [argusic.com](https://argusic.com/subject/homelable) |
+| [homelable](subjects/ho/homelable.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/homelable) |
 | [HomeSpan](subjects/ho/homespan.md) | runs with mocks | 2026-10-04 | [argusic.com](https://argusic.com/subject/homespan) |
 | [HomeTiles](subjects/ho/hometiles.md) | runs with mocks | 2026-12-08 | [argusic.com](https://argusic.com/subject/hometiles) |
 | [HomuraReader](subjects/ho/homurareader.md) | runs | 2026-12-12 | [argusic.com](https://argusic.com/subject/homurareader) |
@@ -1876,7 +1881,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [intelli-shell](subjects/in/intelli-shell.md) | runs | 2026-11-16 | [argusic.com](https://argusic.com/subject/intelli-shell) |
 | [intelligent-terminal](subjects/in/intelligent-terminal.md) | could not verify | 2026-10-04 | [argusic.com](https://argusic.com/subject/intelligent-terminal) |
 | [intent](subjects/in/intent.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/subject/intent) |
-| [intentkit](subjects/in/intentkit.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/intentkit) |
+| [intentkit](subjects/in/intentkit.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/intentkit) |
 | [IntuneCD](subjects/in/intunecd.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/intunecd) |
 | [invisibledots](subjects/in/invisible-dots.md) | runs | 2026-11-02 | [argusic.com](https://argusic.com/subject/invisible-dots) |
 | [invisiblepuppeteer](subjects/in/invisible-puppeteer.md) | runs | 2026-12-13 | [argusic.com](https://argusic.com/subject/invisible-puppeteer) |
@@ -1890,6 +1895,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [iot-inspector-client](subjects/io/iot-inspector-client.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/subject/iot-inspector-client) |
 | [iotdb](subjects/io/iotdb.md) | runs | 2026-09-24 | [argusic.com](https://argusic.com/subject/iotdb) |
 | [iowow](subjects/io/iowow.md) | runs | 2026-12-07 | [argusic.com](https://argusic.com/subject/iowow) |
+| [ip-as-logo-skill](subjects/ip/ip-as-logo-skill.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/ip-as-logo-skill) |
 | [ipatool](subjects/ip/ipatool.md) | runs | 2026-09-23 | [argusic.com](https://argusic.com/subject/ipatool) |
 | [ipc](subjects/ip/ipc.md) | runs | 2026-12-01 | [argusic.com](https://argusic.com/subject/ipc) |
 | [iPhone-use](subjects/ip/iphone-use.md) | runs with mocks | 2026-11-07 | [argusic.com](https://argusic.com/subject/iphone-use) |
@@ -1919,7 +1925,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [jafka](subjects/ja/jafka.md) | runs | 2026-11-23 | [argusic.com](https://argusic.com/subject/jafka) |
 | [JamAIBase](subjects/ja/jamaibase.md) | runs | 2026-10-10 | [argusic.com](https://argusic.com/subject/jamaibase) |
 | [jampack](subjects/ja/jampack.md) | runs | 2026-10-06 | [argusic.com](https://argusic.com/subject/jampack) |
-| [Jantt](subjects/ja/jantt.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/jantt) |
+| [Jantt](subjects/ja/jantt.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/jantt) |
 | [Janus](subjects/ja/janus.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/janus) |
 | [jarvis-assistant-vocal](subjects/ja/jarvis-assistant-vocal.md) | runs with mocks | 2026-11-25 | [argusic.com](https://argusic.com/subject/jarvis-assistant-vocal) |
 | [jarviscore-framework](subjects/ja/jarviscore-framework.md) | runs with mocks | 2026-12-13 | [argusic.com](https://argusic.com/subject/jarviscore-framework) |
@@ -2078,7 +2084,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [Krawl](subjects/kr/krawl.md) | could not verify | 2026-10-14 | [argusic.com](https://argusic.com/subject/krawl) |
 | [kronotop](subjects/kr/kronotop.md) | runs | 2026-12-07 | [argusic.com](https://argusic.com/subject/kronotop) |
 | [kross-hugo](subjects/kr/kross-hugo.md) | runs | 2026-12-08 | [argusic.com](https://argusic.com/subject/kross-hugo) |
-| [kube-state-metrics](subjects/ku/kube-state-metrics.md) | runs with mocks | 2026-11-06 | [argusic.com](https://argusic.com/subject/kube-state-metrics) |
+| [kube-state-metrics](subjects/ku/kube-state-metrics.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/kube-state-metrics) |
 | [kubeeye](subjects/ku/kubeeye.md) | runs | 2026-12-11 | [argusic.com](https://argusic.com/subject/kubeeye) |
 | [kubefwd](subjects/ku/kubefwd.md) | runs | 2026-09-30 | [argusic.com](https://argusic.com/subject/kubefwd) |
 | [kuberhealthy](subjects/ku/kuberhealthy.md) | runs | 2026-11-11 | [argusic.com](https://argusic.com/subject/kuberhealthy) |
@@ -2104,7 +2110,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [lanhu-mcp](subjects/la/lanhu-mcp.md) | runs | 2026-11-11 | [argusic.com](https://argusic.com/subject/lanhu-mcp) |
 | [lantunnel](subjects/la/lantunnel.md) | runs | 2026-12-13 | [argusic.com](https://argusic.com/subject/lantunnel) |
 | [lapce](subjects/la/lapce.md) | runs | 2026-12-15 | [argusic.com](https://argusic.com/subject/lapce) |
-| [laravel-backup](subjects/la/laravel-backup.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/laravel-backup) |
+| [laravel-backup](subjects/la/laravel-backup.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/laravel-backup) |
 | [laravel-cart](subjects/la/laravel-cart.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/subject/laravel-cart) |
 | [Laravel-Crawler-Detect](subjects/la/laravel-crawler-detect.md) | runs | 2026-12-06 | [argusic.com](https://argusic.com/subject/laravel-crawler-detect) |
 | [laravel-schemaless-attributes](subjects/la/laravel-schemaless-attributes.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/laravel-schemaless-attributes) |
@@ -2126,6 +2132,8 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [lazyspotify](subjects/la/lazyspotify.md) | runs with mocks | 2026-12-03 | [argusic.com](https://argusic.com/subject/lazyspotify) |
 | [lazywarden](subjects/la/lazywarden.md) | runs with mocks | 2026-11-21 | [argusic.com](https://argusic.com/subject/lazywarden) |
 | [lcu](subjects/lc/lcu.md) | runs with mocks | 2026-11-11 | [argusic.com](https://argusic.com/subject/lcu) |
+| [leafer](subjects/le/leafer.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/leafer) |
+| [leafer-ui](subjects/le/leafer-ui.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/leafer-ui) |
 | [Leaflet](subjects/le/leaflet.md) | runs | 2026-12-15 | [argusic.com](https://argusic.com/subject/leaflet) |
 | [leafwiki](subjects/le/leafwiki.md) | runs | 2026-09-18 | [argusic.com](https://argusic.com/subject/leafwiki) |
 | [lean-ctx](subjects/le/lean-ctx.md) | runs | 2026-09-25 | [argusic.com](https://argusic.com/subject/lean-ctx) |
@@ -2312,7 +2320,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [mcp](subjects/mc/mcp--phone-harness.md) | runs with mocks | 2026-11-21 | [argusic.com](https://argusic.com/run/49cd8e67-dc75-4a0f-a5fd-90d4e4af6eb4) |
 | [mcpexcalidraw](subjects/mc/mcp-excalidraw.md) | runs | 2026-11-11 | [argusic.com](https://argusic.com/subject/mcp-excalidraw) |
 | [mcp-agent](subjects/mc/mcp-agent.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/mcp-agent) |
-| [mcp-atlassian](subjects/mc/mcp-atlassian.md) | runs with mocks | 2026-11-06 | [argusic.com](https://argusic.com/subject/mcp-atlassian) |
+| [mcp-atlassian](subjects/mc/mcp-atlassian.md) | runs with mocks | 2026-12-23 | [argusic.com](https://argusic.com/subject/mcp-atlassian) |
 | [mcp-brasil](subjects/mc/mcp-brasil.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/subject/mcp-brasil) |
 | [MCP-Bridge](subjects/mc/mcp-bridge.md) | runs with mocks | 2026-11-20 | [argusic.com](https://argusic.com/subject/mcp-bridge) |
 | [mcp-chrome](subjects/mc/mcp-chrome.md) | runs with mocks | 2026-09-05 | [argusic.com](https://argusic.com/subject/mcp-chrome) |
@@ -2397,7 +2405,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [mex](subjects/me/mex.md) | runs | 2026-10-06 | [argusic.com](https://argusic.com/subject/mex) |
 | [MFCMouseEffect](subjects/mf/mfcmouseeffect.md) | runs | 2026-11-21 | [argusic.com](https://argusic.com/subject/mfcmouseeffect) |
 | [mg](subjects/mg/mg.md) | runs | 2026-11-24 | [argusic.com](https://argusic.com/subject/mg) |
-| [mianshiya](subjects/mi/mianshiya.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/mianshiya) |
+| [mianshiya](subjects/mi/mianshiya.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/mianshiya) |
 | [micro](subjects/mi/micro.md) | runs | 2026-12-16 | [argusic.com](https://argusic.com/subject/micro) |
 | [microduck](subjects/mi/microduck.md) | runs | 2026-12-18 | [argusic.com](https://argusic.com/subject/microduck) |
 | [micrometer](subjects/mi/micrometer.md) | runs | 2026-09-30 | [argusic.com](https://argusic.com/subject/micrometer) |
@@ -2426,6 +2434,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [minimax-code](subjects/mi/minimax-code.md) | runs | 2026-11-11 | [argusic.com](https://argusic.com/subject/minimax-code) |
 | [MiniMax-MCP](subjects/mi/minimax-mcp.md) | runs | 2026-11-14 | [argusic.com](https://argusic.com/subject/minimax-mcp) |
 | [minimind](subjects/mi/minimind.md) | runs | 2026-12-13 | [argusic.com](https://argusic.com/subject/minimind) |
+| [minisearch](subjects/mi/minisearch.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/minisearch) |
 | [miniserve](subjects/mi/miniserve.md) | runs | 2026-09-23 | [argusic.com](https://argusic.com/subject/miniserve) |
 | [Mink](subjects/mi/mink.md) | runs | 2026-11-14 | [argusic.com](https://argusic.com/subject/mink) |
 | [minreq](subjects/mi/minreq.md) | runs | 2026-12-10 | [argusic.com](https://argusic.com/subject/minreq) |
@@ -2476,7 +2485,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [mongo-go-driver](subjects/mo/mongo-go-driver.md) | runs with mocks | 2026-12-21 | [argusic.com](https://argusic.com/subject/mongo-go-driver) |
 | [mongo-ruby-driver](subjects/mo/mongo-ruby-driver.md) | runs | 2026-11-15 | [argusic.com](https://argusic.com/subject/mongo-ruby-driver) |
 | [mongoose](subjects/mo/mongoose.md) | runs | 2026-11-25 | [argusic.com](https://argusic.com/subject/mongoose) |
-| [monid](subjects/mo/monid.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/monid) |
+| [monid](subjects/mo/monid.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/monid) |
 | [Monogatari](subjects/mo/monogatari.md) | runs | 2026-11-21 | [argusic.com](https://argusic.com/subject/monogatari) |
 | [monolingual](subjects/mo/monolingual.md) | runs with mocks | 2026-11-20 | [argusic.com](https://argusic.com/subject/monolingual) |
 | [MonsterMusic](subjects/mo/monstermusic.md) | could not verify | 2026-10-18 | [argusic.com](https://argusic.com/subject/monstermusic) |
@@ -2525,7 +2534,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [mycart](subjects/my/mycart.md) | runs | 2026-12-05 | [argusic.com](https://argusic.com/subject/mycart) |
 | [mycli](subjects/my/mycli.md) | runs | 2026-12-19 | [argusic.com](https://argusic.com/subject/mycli) |
 | [mycompany](subjects/my/mycompany.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/subject/mycompany) |
-| [MyDouyin](subjects/my/mydouyin.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/subject/mydouyin) |
+| [MyDouyin](subjects/my/mydouyin.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/mydouyin) |
 | [mygo](subjects/my/mygo.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/mygo) |
 | [MyHOME](subjects/my/myhome.md) | runs with mocks | 2026-12-17 | [argusic.com](https://argusic.com/subject/myhome) |
 | [MyPerf4J](subjects/my/myperf4j.md) | runs with mocks | 2026-11-09 | [argusic.com](https://argusic.com/subject/myperf4j) |
@@ -2589,6 +2598,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [next-devtools-mcp](subjects/ne/next-devtools-mcp.md) | runs | 2026-11-30 | [argusic.com](https://argusic.com/subject/next-devtools-mcp) |
 | [next-drupal](subjects/ne/next-drupal.md) | runs with mocks | 2026-11-30 | [argusic.com](https://argusic.com/subject/next-drupal) |
 | [next-ecommerce](subjects/ne/next-ecommerce.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/subject/next-ecommerce) |
+| [next-enterprise](subjects/ne/next-enterprise.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/next-enterprise) |
 | [next-plaid](subjects/ne/next-plaid.md) | runs | 2026-11-24 | [argusic.com](https://argusic.com/subject/next-plaid) |
 | [next-video](subjects/ne/next-video.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/next-video) |
 | [next-wp](subjects/ne/next-wp.md) | runs | 2026-11-16 | [argusic.com](https://argusic.com/subject/next-wp) |
@@ -2811,8 +2821,8 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [OpenCut](subjects/op/opencut.md) | runs | 2026-09-20 | [argusic.com](https://argusic.com/subject/opencut) |
 | [OpenDots](subjects/op/opendots.md) | runs | 2026-12-22 | [argusic.com](https://argusic.com/subject/opendots) |
 | [openevolve](subjects/op/openevolve.md) | runs with mocks | 2026-09-06 | [argusic.com](https://argusic.com/subject/openevolve) |
-| [OpenExecutive](subjects/op/openexecutive--foreactlabs.md) | could not verify | 2026-11-29 | [argusic.com](https://argusic.com/run/c9399aff-7383-4255-b559-1239a1e57b1c) |
-| [OpenExecutive](subjects/op/openexecutive--sentelabsai.md) | could not verify | 2026-09-30 | [argusic.com](https://argusic.com/run/ec2e1638-f041-4f75-9a00-ac4441bcfef9) |
+| [OpenExecutive](subjects/op/openexecutive--foreactlabs.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/run/c9399aff-7383-4255-b559-1239a1e57b1c) |
+| [OpenExecutive](subjects/op/openexecutive--sentelabsai.md) | runs with mocks | 2026-12-24 | [argusic.com](https://argusic.com/run/ec2e1638-f041-4f75-9a00-ac4441bcfef9) |
 | [openfang](subjects/op/openfang.md) | runs | 2026-12-17 | [argusic.com](https://argusic.com/subject/openfang) |
 | [OpenFic](subjects/op/openfic.md) | runs | 2026-11-16 | [argusic.com](https://argusic.com/subject/openfic) |
 | [openfilm](subjects/op/openfilm.md) | runs | 2026-12-19 | [argusic.com](https://argusic.com/subject/openfilm) |
@@ -2901,7 +2911,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [osm](subjects/os/osm.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/subject/osm) |
 | [OSM2World](subjects/os/osm2world.md) | runs | 2026-11-21 | [argusic.com](https://argusic.com/subject/osm2world) |
 | [OSMExpress](subjects/os/osmexpress.md) | runs | 2026-12-09 | [argusic.com](https://argusic.com/subject/osmexpress) |
-| [osmnx](subjects/os/osmnx.md) | runs | 2026-11-29 | [argusic.com](https://argusic.com/subject/osmnx) |
+| [osmnx](subjects/os/osmnx.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/osmnx) |
 | [osmtogeojson](subjects/os/osmtogeojson.md) | runs | 2026-11-22 | [argusic.com](https://argusic.com/subject/osmtogeojson) |
 | [ospec](subjects/os/ospec.md) | runs with mocks | 2026-09-13 | [argusic.com](https://argusic.com/subject/ospec) |
 | [osrm-backend](subjects/os/osrm-backend.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/osrm-backend) |
@@ -3043,7 +3053,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [pinky](subjects/pi/pinky.md) | runs with mocks | 2026-11-15 | [argusic.com](https://argusic.com/subject/pinky) |
 | [pinloop-cli](subjects/pi/pinloop-cli.md) | runs with mocks | 2026-11-25 | [argusic.com](https://argusic.com/subject/pinloop-cli) |
 | [pinme](subjects/pi/pinme.md) | runs | 2026-11-09 | [argusic.com](https://argusic.com/subject/pinme) |
-| [pinot](subjects/pi/pinot.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/pinot) |
+| [pinot](subjects/pi/pinot.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/pinot) |
 | [pinout](subjects/pi/pinout.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/pinout) |
 | [pint](subjects/pi/pint.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/pint) |
 | [pintora](subjects/pi/pintora.md) | runs | 2026-11-16 | [argusic.com](https://argusic.com/subject/pintora) |
@@ -3071,7 +3081,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [playwright-go](subjects/pl/playwright-go.md) | runs | 2026-11-09 | [argusic.com](https://argusic.com/subject/playwright-go) |
 | [playwright-mcp](subjects/pl/playwright-mcp.md) | runs | 2026-09-21 | [argusic.com](https://argusic.com/subject/playwright-mcp) |
 | [Playwright-reCAPTCHA](subjects/pl/playwright-recaptcha.md) | runs | 2026-11-25 | [argusic.com](https://argusic.com/subject/playwright-recaptcha) |
-| [plexo](subjects/pl/plexo.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/plexo) |
+| [plexo](subjects/pl/plexo.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/plexo) |
 | [pluton](subjects/pl/pluton.md) | could not verify | 2026-10-12 | [argusic.com](https://argusic.com/subject/pluton) |
 | [ply2d](subjects/pl/ply2d.md) | runs | 2026-12-18 | [argusic.com](https://argusic.com/subject/ply2d) |
 | [pm-claude-skills](subjects/pm/pm-claude-skills.md) | runs | 2026-11-14 | [argusic.com](https://argusic.com/subject/pm-claude-skills) |
@@ -3118,7 +3128,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [printfilm](subjects/pr/printfilm.md) | runs | 2026-12-22 | [argusic.com](https://argusic.com/subject/printfilm) |
 | [Prism-Browser-Community](subjects/pr/prism-browser-community.md) | runs | 2026-11-22 | [argusic.com](https://argusic.com/subject/prism-browser-community) |
 | [Prism-Dashboard](subjects/pr/prism-dashboard.md) | runs with mocks | 2026-11-28 | [argusic.com](https://argusic.com/subject/prism-dashboard) |
-| [prism-download-manager](subjects/pr/prism-download-manager.md) | runs | 2026-12-15 | [argusic.com](https://argusic.com/subject/prism-download-manager) |
+| [prism-download-manager](subjects/pr/prism-download-manager.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/prism-download-manager) |
 | [PrismerCloud](subjects/pr/prismercloud.md) | runs with mocks | 2026-09-18 | [argusic.com](https://argusic.com/subject/prismercloud) |
 | [privacy-filter](subjects/pr/privacy-filter.md) | runs | 2026-12-06 | [argusic.com](https://argusic.com/subject/privacy-filter) |
 | [private-gpt](subjects/pr/private-gpt.md) | runs | 2026-09-05 | [argusic.com](https://argusic.com/subject/private-gpt) |
@@ -3235,7 +3245,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [quivr](subjects/qu/quivr.md) | runs | 2026-12-15 | [argusic.com](https://argusic.com/subject/quivr) |
 | [quotio](subjects/qu/quotio.md) | runs with mocks | 2026-11-07 | [argusic.com](https://argusic.com/subject/quotio) |
 | [qwen-audio-agent](subjects/qw/qwen-audio-agent.md) | runs | 2026-09-17 | [argusic.com](https://argusic.com/subject/qwen-audio-agent) |
-| [qwen21-nsfw-pose-skill](subjects/qw/qwen21-nsfw-pose-skill.md) | runs | 2026-10-21 | [argusic.com](https://argusic.com/subject/qwen21-nsfw-pose-skill) |
+| [qwen21-nsfw-pose-skill](subjects/qw/qwen21-nsfw-pose-skill.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/qwen21-nsfw-pose-skill) |
 | [qwengate](subjects/qw/qwengate.md) | runs | 2026-12-12 | [argusic.com](https://argusic.com/subject/qwengate) |
 | [QwenPaw](subjects/qw/qwenpaw.md) | runs | 2026-12-15 | [argusic.com](https://argusic.com/subject/qwenpaw) |
 | [QZoneExport](subjects/qz/qzoneexport.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/subject/qzoneexport) |
@@ -3262,7 +3272,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [ratel](subjects/ra/ratel.md) | could not verify | 2026-11-14 | [argusic.com](https://argusic.com/subject/ratel) |
 | [rats-search](subjects/ra/rats-search.md) | runs | 2026-11-12 | [argusic.com](https://argusic.com/subject/rats-search) |
 | [rattle](subjects/ra/rattle.md) | runs | 2026-12-19 | [argusic.com](https://argusic.com/subject/rattle) |
-| [Raven](subjects/ra/raven.md) | runs with mocks | 2026-11-07 | [argusic.com](https://argusic.com/subject/raven) |
+| [Raven](subjects/ra/raven.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/raven) |
 | [ravenseat](subjects/ra/ravenseat.md) | runs | 2026-12-12 | [argusic.com](https://argusic.com/subject/ravenseat) |
 | [rbfx](subjects/rb/rbfx.md) | runs with mocks | 2026-11-19 | [argusic.com](https://argusic.com/subject/rbfx) |
 | [rclone](subjects/rc/rclone.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/rclone) |
@@ -3277,7 +3287,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [react-gantt](subjects/re/react-gantt.md) | runs | 2026-12-12 | [argusic.com](https://argusic.com/subject/react-gantt) |
 | [react-h5-audio-player](subjects/re/react-h5-audio-player.md) | runs | 2026-11-23 | [argusic.com](https://argusic.com/subject/react-h5-audio-player) |
 | [react-hook-form](subjects/re/react-hook-form.md) | runs | 2026-12-15 | [argusic.com](https://argusic.com/subject/react-hook-form) |
-| [react-konva](subjects/re/react-konva.md) | runs | 2026-09-28 | [argusic.com](https://argusic.com/subject/react-konva) |
+| [react-konva](subjects/re/react-konva.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/react-konva) |
 | [react-lifecycle-methods-diagram](subjects/re/react-lifecycle-methods-diagram.md) | runs | 2026-11-09 | [argusic.com](https://argusic.com/subject/react-lifecycle-methods-diagram) |
 | [react-native-media-console](subjects/re/react-native-media-console.md) | runs | 2026-12-11 | [argusic.com](https://argusic.com/subject/react-native-media-console) |
 | [react-native-mmkv](subjects/re/react-native-mmkv.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/react-native-mmkv) |
@@ -3313,6 +3323,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [ReelCue](subjects/re/reelcue.md) | runs | 2026-12-22 | [argusic.com](https://argusic.com/subject/reelcue) |
 | [reelmimic](subjects/re/reelmimic.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/subject/reelmimic) |
 | [ref-tools-mcp](subjects/re/ref-tools-mcp.md) | runs with mocks | 2026-11-18 | [argusic.com](https://argusic.com/subject/ref-tools-mcp) |
+| [reformed-agent](subjects/re/reformed-agent.md) | could not verify | 2026-12-23 | [argusic.com](https://argusic.com/subject/reformed-agent) |
 | [reframe](subjects/re/reframe.md) | runs | 2026-12-08 | [argusic.com](https://argusic.com/subject/reframe) |
 | [reins](subjects/re/reins.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/subject/reins) |
 | [rek](subjects/re/rek.md) | runs | 2026-12-05 | [argusic.com](https://argusic.com/subject/rek) |
@@ -3361,10 +3372,11 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [reveal.js](subjects/re/reveal-js.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/reveal-js) |
 | [reverseproxyplug](subjects/re/reverse-proxy-plug.md) | runs | 2026-12-07 | [argusic.com](https://argusic.com/subject/reverse-proxy-plug) |
 | [reverse-api-engineer](subjects/re/reverse-api-engineer.md) | runs | 2026-12-22 | [argusic.com](https://argusic.com/subject/reverse-api-engineer) |
+| [Rhine-Music-Database](subjects/rh/rhine-music-database.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/rhine-music-database) |
 | [rich](subjects/ri/rich.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/rich) |
 | [riff](subjects/ri/riff.md) | runs | 2026-11-30 | [argusic.com](https://argusic.com/subject/riff) |
 | [riko](subjects/ri/riko.md) | runs | 2026-11-14 | [argusic.com](https://argusic.com/subject/riko) |
-| [riot](subjects/ri/riot.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/riot) |
+| [riot](subjects/ri/riot.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/riot) |
 | [ripgrep](subjects/ri/ripgrep.md) | runs | 2026-09-21 | [argusic.com](https://argusic.com/subject/ripgrep) |
 | [ripwire](subjects/ri/ripwire.md) | runs | 2026-09-18 | [argusic.com](https://argusic.com/subject/ripwire) |
 | [risingwave](subjects/ri/risingwave.md) | runs | 2026-12-20 | [argusic.com](https://argusic.com/subject/risingwave) |
@@ -3508,7 +3520,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [semble](subjects/se/semble.md) | runs | 2026-09-24 | [argusic.com](https://argusic.com/subject/semble) |
 | [SemIf-OpenJev](subjects/se/semif-openjev.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/semif-openjev) |
 | [sendspin-bt-bridge](subjects/se/sendspin-bt-bridge.md) | runs with mocks | 2026-12-06 | [argusic.com](https://argusic.com/subject/sendspin-bt-bridge) |
-| [SenseNova-Skills](subjects/se/sensenova-skills.md) | runs with mocks | 2026-11-06 | [argusic.com](https://argusic.com/subject/sensenova-skills) |
+| [SenseNova-Skills](subjects/se/sensenova-skills.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/sensenova-skills) |
 | [sensu-go](subjects/se/sensu-go.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/sensu-go) |
 | [sentrysearch](subjects/se/sentrysearch.md) | runs | 2026-11-08 | [argusic.com](https://argusic.com/subject/sentrysearch) |
 | [seonaut](subjects/se/seonaut.md) | runs | 2026-11-21 | [argusic.com](https://argusic.com/subject/seonaut) |
@@ -3528,7 +3540,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [setup-php](subjects/se/setup-php.md) | runs | 2026-11-09 | [argusic.com](https://argusic.com/subject/setup-php) |
 | [sh](subjects/sh/sh.md) | runs with mocks | 2026-11-09 | [argusic.com](https://argusic.com/subject/sh) |
 | [shadcn-ui-mcp-server](subjects/sh/shadcn-ui-mcp-server.md) | runs | 2026-11-10 | [argusic.com](https://argusic.com/subject/shadcn-ui-mcp-server) |
-| [shaders](subjects/sh/shaders.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/shaders) |
+| [shaders](subjects/sh/shaders.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/shaders) |
 | [ShadowEditor](subjects/sh/shadoweditor.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/subject/shadoweditor) |
 | [ShahanPanel](subjects/sh/shahanpanel.md) | runs with mocks | 2026-10-10 | [argusic.com](https://argusic.com/subject/shahanpanel) |
 | [shallow-backup](subjects/sh/shallow-backup.md) | runs | 2026-11-16 | [argusic.com](https://argusic.com/subject/shallow-backup) |
@@ -3579,21 +3591,22 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [siteone-crawler](subjects/si/siteone-crawler.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/siteone-crawler) |
 | [SkillSeekers](subjects/sk/skill-seekers.md) | runs | 2026-09-22 | [argusic.com](https://argusic.com/subject/skill-seekers) |
 | [skill-conductor](subjects/sk/skill-conductor.md) | runs | 2026-12-12 | [argusic.com](https://argusic.com/subject/skill-conductor) |
-| [skill-recorder](subjects/sk/skill-recorder.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/skill-recorder) |
+| [skill-recorder](subjects/sk/skill-recorder.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/skill-recorder) |
 | [skill-validator](subjects/sk/skill-validator.md) | runs | 2026-12-09 | [argusic.com](https://argusic.com/subject/skill-validator) |
 | [SkillEvaluator](subjects/sk/skillevaluator.md) | runs with mocks | 2026-11-23 | [argusic.com](https://argusic.com/subject/skillevaluator) |
 | [skillhub](subjects/sk/skillhub.md) | could not verify | 2026-09-29 | [argusic.com](https://argusic.com/subject/skillhub) |
 | [SkillOpt](subjects/sk/skillopt.md) | runs | 2026-12-17 | [argusic.com](https://argusic.com/subject/skillopt) |
 | [skills](subjects/sk/skills--alphagbm.md) | runs with mocks | 2026-11-10 | [argusic.com](https://argusic.com/run/d04eb4bb-b8ee-4469-9583-4af239792d2c) |
-| [skills](subjects/sk/skills--browser-act.md) | runs | 2026-09-29 | [argusic.com](https://argusic.com/run/65424f1f-7048-4b53-b2ae-77b93f8be507) |
+| [skills](subjects/sk/skills--browser-act.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/run/65424f1f-7048-4b53-b2ae-77b93f8be507) |
 | [skills](subjects/sk/skills--builderio.md) | runs | 2026-11-08 | [argusic.com](https://argusic.com/run/b9f95b51-1283-474b-b40f-7602c5b00066) |
 | [skills](subjects/sk/skills--davidondrej.md) | runs | 2026-11-08 | [argusic.com](https://argusic.com/run/d29fc2ca-924b-4c33-aaa7-e1b7f9112c73) |
 | [skills](subjects/sk/skills--google.md) | runs | 2026-12-16 | [argusic.com](https://argusic.com/run/8405f33c-bf9c-4bed-a684-686a47b58e16) |
 | [skills](subjects/sk/skills--microsoft.md) | runs with mocks | 2026-11-10 | [argusic.com](https://argusic.com/run/18801799-dce4-4c4c-9b72-e2940b119c91) |
 | [skills](subjects/sk/skills--qdrant.md) | runs | 2026-12-09 | [argusic.com](https://argusic.com/run/a1c38d68-95b5-4356-ad11-5ba54b184698) |
-| [skills](subjects/sk/skills--scenario-labs.md) | runs | 2026-11-09 | [argusic.com](https://argusic.com/run/933671e6-5683-4c06-ac01-9e5e47cd5ec0) |
+| [skills](subjects/sk/skills--scenario-labs.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/run/933671e6-5683-4c06-ac01-9e5e47cd5ec0) |
 | [skills](subjects/sk/skills--vercel-labs.md) | runs | 2026-12-20 | [argusic.com](https://argusic.com/run/53ce24c4-3fe7-4d36-a370-73dfcff8a40d) |
 | [skills-constitution](subjects/sk/skills-constitution.md) | runs | 2026-12-11 | [argusic.com](https://argusic.com/subject/skills-constitution) |
+| [skills-manager](subjects/sk/skills-manager.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/skills-manager) |
 | [skillsgate](subjects/sk/skillsgate.md) | runs | 2026-11-15 | [argusic.com](https://argusic.com/subject/skillsgate) |
 | [skPlayer](subjects/sk/skplayer.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/skplayer) |
 | [skrun](subjects/sk/skrun.md) | runs | 2026-12-12 | [argusic.com](https://argusic.com/subject/skrun) |
@@ -3790,11 +3803,12 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [Tangent](subjects/ta/tangent.md) | runs | 2026-11-25 | [argusic.com](https://argusic.com/subject/tangent) |
 | [tantivy](subjects/ta/tantivy.md) | runs | 2026-12-17 | [argusic.com](https://argusic.com/subject/tantivy) |
 | [tapo](subjects/ta/tapo.md) | runs | 2026-11-21 | [argusic.com](https://argusic.com/subject/tapo) |
+| [taskgenius-plugin](subjects/ta/taskgenius-plugin.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/taskgenius-plugin) |
 | [tasking-manager](subjects/ta/tasking-manager.md) | runs | 2026-11-24 | [argusic.com](https://argusic.com/subject/tasking-manager) |
 | [taskiq](subjects/ta/taskiq.md) | runs | 2026-11-11 | [argusic.com](https://argusic.com/subject/taskiq) |
 | [taskq](subjects/ta/taskq.md) | runs | 2026-11-16 | [argusic.com](https://argusic.com/subject/taskq) |
 | [Tasks.md](subjects/ta/tasks-md.md) | runs | 2026-11-11 | [argusic.com](https://argusic.com/subject/tasks-md) |
-| [taskwarrior](subjects/ta/taskwarrior.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/taskwarrior) |
+| [taskwarrior](subjects/ta/taskwarrior.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/taskwarrior) |
 | [taste-skill](subjects/ta/taste-skill.md) | runs | 2026-12-13 | [argusic.com](https://argusic.com/subject/taste-skill) |
 | [tavily-mcp](subjects/ta/tavily-mcp.md) | runs | 2026-11-11 | [argusic.com](https://argusic.com/subject/tavily-mcp) |
 | [TaxHacker](subjects/ta/taxhacker.md) | runs | 2026-09-24 | [argusic.com](https://argusic.com/subject/taxhacker) |
@@ -4031,7 +4045,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [universal-remote-card](subjects/un/universal-remote-card.md) | could not verify | 2026-11-27 | [argusic.com](https://argusic.com/subject/universal-remote-card) |
 | [Unla](subjects/un/unla.md) | could not verify | 2026-10-04 | [argusic.com](https://argusic.com/subject/unla) |
 | [Unlimited-OCR](subjects/un/unlimited-ocr.md) | runs with mocks | 2026-12-15 | [argusic.com](https://argusic.com/subject/unlimited-ocr) |
-| [Unlimited-SVG](subjects/un/unlimited-svg.md) | runs with mocks | 2026-12-11 | [argusic.com](https://argusic.com/subject/unlimited-svg) |
+| [Unlimited-SVG](subjects/un/unlimited-svg.md) | runs with mocks | 2026-12-24 | [argusic.com](https://argusic.com/subject/unlimited-svg) |
 | [unqlite-python](subjects/un/unqlite-python.md) | runs | 2026-09-19 | [argusic.com](https://argusic.com/subject/unqlite-python) |
 | [unslop-anything](subjects/un/unslop-anything.md) | runs | 2026-12-22 | [argusic.com](https://argusic.com/subject/unslop-anything) |
 | [unsnooze](subjects/un/unsnooze.md) | runs | 2026-12-11 | [argusic.com](https://argusic.com/subject/unsnooze) |
@@ -4162,7 +4176,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [vscode-front-matter](subjects/vs/vscode-front-matter.md) | could not verify | 2026-10-03 | [argusic.com](https://argusic.com/subject/vscode-front-matter) |
 | [vscode-java-dependency](subjects/vs/vscode-java-dependency.md) | runs | 2026-12-21 | [argusic.com](https://argusic.com/subject/vscode-java-dependency) |
 | [vscode-mermaid-preview](subjects/vs/vscode-mermaid-preview.md) | runs | 2026-12-10 | [argusic.com](https://argusic.com/subject/vscode-mermaid-preview) |
-| [vscode-restclient](subjects/vs/vscode-restclient.md) | could not verify | 2026-09-29 | [argusic.com](https://argusic.com/subject/vscode-restclient) |
+| [vscode-restclient](subjects/vs/vscode-restclient.md) | could not verify | 2026-12-24 | [argusic.com](https://argusic.com/subject/vscode-restclient) |
 | [VTCode](subjects/vt/vtcode.md) | runs | 2026-11-30 | [argusic.com](https://argusic.com/subject/vtcode) |
 | [vue-chartjs](subjects/vu/vue-chartjs.md) | runs | 2026-09-29 | [argusic.com](https://argusic.com/subject/vue-chartjs) |
 | [vue-codemirror6](subjects/vu/vue-codemirror6.md) | runs | 2026-12-12 | [argusic.com](https://argusic.com/subject/vue-codemirror6) |
@@ -4214,7 +4228,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [WebsiteBench](subjects/we/websitebench.md) | runs | 2026-11-23 | [argusic.com](https://argusic.com/subject/websitebench) |
 | [websocat](subjects/we/websocat.md) | runs | 2026-09-23 | [argusic.com](https://argusic.com/subject/websocat) |
 | [wechatpay-php](subjects/we/wechatpay-php.md) | runs | 2026-11-25 | [argusic.com](https://argusic.com/subject/wechatpay-php) |
-| [WechatSogou](subjects/we/wechatsogou.md) | could not verify | 2026-09-29 | [argusic.com](https://argusic.com/subject/wechatsogou) |
+| [WechatSogou](subjects/we/wechatsogou.md) | runs with mocks | 2026-12-23 | [argusic.com](https://argusic.com/subject/wechatsogou) |
 | [WeftCut](subjects/we/weftcut.md) | runs | 2026-12-03 | [argusic.com](https://argusic.com/subject/weftcut) |
 | [Weibo-archiver](subjects/we/weibo-archiver.md) | could not verify | 2026-10-19 | [argusic.com](https://argusic.com/subject/weibo-archiver) |
 | [wekan](subjects/we/wekan.md) | runs | 2026-12-16 | [argusic.com](https://argusic.com/subject/wekan) |
@@ -4271,7 +4285,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [Wireguard-panel](subjects/wi/wireguard-panel.md) | runs with mocks | 2026-12-12 | [argusic.com](https://argusic.com/subject/wireguard-panel) |
 | [wireguard-vanity-keygen](subjects/wi/wireguard-vanity-keygen.md) | runs | 2026-12-09 | [argusic.com](https://argusic.com/subject/wireguard-vanity-keygen) |
 | [wireguird](subjects/wi/wireguird.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/wireguird) |
-| [wireproxy](subjects/wi/wireproxy.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/wireproxy) |
+| [wireproxy](subjects/wi/wireproxy.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/wireproxy) |
 | [witr](subjects/wi/witr.md) | runs | 2026-09-22 | [argusic.com](https://argusic.com/subject/witr) |
 | [wizarr](subjects/wi/wizarr.md) | runs | 2026-09-17 | [argusic.com](https://argusic.com/subject/wizarr) |
 | [wmux](subjects/wm/wmux.md) | runs | 2026-12-02 | [argusic.com](https://argusic.com/subject/wmux) |
@@ -4330,7 +4344,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [xs](subjects/xs/xs.md) | runs | 2026-09-20 | [argusic.com](https://argusic.com/subject/xs) |
 | [xvideos](subjects/xv/xvideos.md) | runs | 2026-12-07 | [argusic.com](https://argusic.com/subject/xvideos) |
 | [xxl-crawler](subjects/xx/xxl-crawler.md) | runs | 2026-11-22 | [argusic.com](https://argusic.com/subject/xxl-crawler) |
-| [xyops](subjects/xy/xyops.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/subject/xyops) |
+| [xyops](subjects/xy/xyops.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/xyops) |
 | [yaak](subjects/ya/yaak.md) | runs | 2026-12-17 | [argusic.com](https://argusic.com/subject/yaak) |
 | [yantr](subjects/ya/yantr.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/yantr) |
 | [yao-meta-skill](subjects/ya/yao-meta-skill.md) | runs | 2026-11-10 | [argusic.com](https://argusic.com/subject/yao-meta-skill) |
@@ -4347,7 +4361,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [yolorouter](subjects/yo/yolorouter.md) | runs | 2026-12-04 | [argusic.com](https://argusic.com/subject/yolorouter) |
 | [yomikiru](subjects/yo/yomikiru.md) | runs | 2026-11-25 | [argusic.com](https://argusic.com/subject/yomikiru) |
 | [Yoopta-Editor](subjects/yo/yoopta-editor.md) | runs | 2026-09-03 | [argusic.com](https://argusic.com/subject/yoopta-editor) |
-| [YouDub-webui](subjects/yo/youdub-webui.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/youdub-webui) |
+| [YouDub-webui](subjects/yo/youdub-webui.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/youdub-webui) |
 | [YouPlot](subjects/yo/youplot.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/youplot) |
 | [Youtarr](subjects/yo/youtarr.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/subject/youtarr) |
 | [youtrackdb](subjects/yo/youtrackdb.md) | runs | 2026-09-10 | [argusic.com](https://argusic.com/subject/youtrackdb) |
@@ -4365,14 +4379,14 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [yuindex](subjects/yu/yuindex.md) | could not verify | 2026-11-23 | [argusic.com](https://argusic.com/subject/yuindex) |
 | [Yuxi](subjects/yu/yuxi.md) | runs | 2026-09-24 | [argusic.com](https://argusic.com/subject/yuxi) |
 | [zanadir](subjects/za/zanadir.md) | runs | 2026-12-20 | [argusic.com](https://argusic.com/subject/zanadir) |
-| [zapfast](subjects/za/zapfast.md) | runs | 2026-11-12 | [argusic.com](https://argusic.com/subject/zapfast) |
+| [zapfast](subjects/za/zapfast.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/zapfast) |
 | [zapflow](subjects/za/zapflow.md) | runs | 2026-12-05 | [argusic.com](https://argusic.com/subject/zapflow) |
 | [Zappa](subjects/za/zappa.md) | runs with mocks | 2026-10-01 | [argusic.com](https://argusic.com/subject/zappa) |
 | [zblogphp](subjects/zb/zblogphp.md) | runs | 2026-10-12 | [argusic.com](https://argusic.com/subject/zblogphp) |
 | [ZBProxy](subjects/zb/zbproxy.md) | runs | 2026-12-06 | [argusic.com](https://argusic.com/subject/zbproxy) |
 | [ZCode](subjects/zc/zcode.md) | runs | 2026-12-20 | [argusic.com](https://argusic.com/subject/zcode) |
 | [zed-globalization](subjects/ze/zed-globalization.md) | runs | 2026-10-11 | [argusic.com](https://argusic.com/subject/zed-globalization) |
-| [zensical](subjects/ze/zensical.md) | runs | 2026-11-06 | [argusic.com](https://argusic.com/subject/zensical) |
+| [zensical](subjects/ze/zensical.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/zensical) |
 | [zeppelin](subjects/ze/zeppelin.md) | runs | 2026-09-24 | [argusic.com](https://argusic.com/subject/zeppelin) |
 | [zero](subjects/ze/zero--gitlawb.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/run/cd553535-ed67-4bc1-8e87-50b55f4694f9) |
 | [zero](subjects/ze/zero--twigpine.md) | runs | 2026-11-13 | [argusic.com](https://argusic.com/run/7283309d-68ef-49b5-b173-eaf58c94ff0d) |
@@ -4380,7 +4394,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [zero2Agent](subjects/ze/zero2agent.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/zero2agent) |
 | [zeroclaw](subjects/ze/zeroclaw.md) | runs with mocks | 2026-12-15 | [argusic.com](https://argusic.com/subject/zeroclaw) |
 | [zerocode](subjects/ze/zerocode.md) | runs | 2026-11-19 | [argusic.com](https://argusic.com/subject/zerocode) |
-| [zerolang](subjects/ze/zerolang.md) | runs | 2026-11-07 | [argusic.com](https://argusic.com/subject/zerolang) |
+| [zerolang](subjects/ze/zerolang.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/zerolang) |
 | [zeron](subjects/ze/zeron.md) | runs | 2026-11-26 | [argusic.com](https://argusic.com/subject/zeron) |
 | [zeroshot](subjects/ze/zeroshot.md) | runs | 2026-11-30 | [argusic.com](https://argusic.com/subject/zeroshot) |
 | [zha-device-handlers](subjects/zh/zha-device-handlers.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/zha-device-handlers) |
@@ -4394,7 +4408,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [zoetrope](subjects/zo/zoetrope.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/zoetrope) |
 | [zookeeper](subjects/zo/zookeeper.md) | runs | 2026-12-18 | [argusic.com](https://argusic.com/subject/zookeeper) |
 | [zot](subjects/zo/zot.md) | runs with mocks | 2026-12-05 | [argusic.com](https://argusic.com/subject/zot) |
-| [zotero-mcp](subjects/zo/zotero-mcp.md) | runs with mocks | 2026-11-07 | [argusic.com](https://argusic.com/subject/zotero-mcp) |
+| [zotero-mcp](subjects/zo/zotero-mcp.md) | runs | 2026-12-23 | [argusic.com](https://argusic.com/subject/zotero-mcp) |
 | [zoxide](subjects/zo/zoxide.md) | runs | 2026-09-21 | [argusic.com](https://argusic.com/subject/zoxide) |
 | [zrepl](subjects/zr/zrepl.md) | runs | 2026-11-18 | [argusic.com](https://argusic.com/subject/zrepl) |
 | [zrok](subjects/zr/zrok.md) | runs | 2026-11-08 | [argusic.com](https://argusic.com/subject/zrok) |
@@ -4404,7 +4418,7 @@ Last updated 2026-12-23T04:45:17Z · 4389 subjects · methodology 1.6
 | [zustand](subjects/zu/zustand.md) | runs | 2026-12-14 | [argusic.com](https://argusic.com/subject/zustand) |
 | [zvec](subjects/zv/zvec.md) | runs | 2026-12-17 | [argusic.com](https://argusic.com/subject/zvec) |
 | [zvec-grep](subjects/zv/zvec-grep.md) | runs | 2026-11-08 | [argusic.com](https://argusic.com/subject/zvec-grep) |
-| [zword](subjects/zw/zword.md) | runs | 2026-12-22 | [argusic.com](https://argusic.com/subject/zword) |
+| [zword](subjects/zw/zword.md) | runs | 2026-12-24 | [argusic.com](https://argusic.com/subject/zword) |
 | [zx](subjects/zx/zx.md) | runs | 2026-12-15 | [argusic.com](https://argusic.com/subject/zx) |
 
 ## More

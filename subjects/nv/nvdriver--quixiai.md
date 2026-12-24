@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/run/6e872506-ea24-425e-abe3-d9844ed
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 9.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6e872506-ea24-425e-abe3-d9844edb7de2) |
-| 2 | pass with mocks | 92 | 9 | 6.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d8d0b0f8-b307-4fcf-b153-d9d2bf458140) |
-| 3 | pass with mocks | 92 | 11.2 | 3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0c2203c7-e5dd-4e0e-a312-bd77041f278e) |
+| 1 | pass with mocks | 92 | 2 | 9.4 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6e872506-ea24-425e-abe3-d9844edb7de2) |
+| 2 | pass with mocks | 92 | 9 | 6.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d8d0b0f8-b307-4fcf-b153-d9d2bf458140) |
+| 3 | pass with mocks | 92 | 11.2 | 3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0c2203c7-e5dd-4e0e-a312-bd77041f278e) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/wmux
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 23.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b23dcbf9-46f6-4163-9adc-c9f486ff0276) |
-| 2 | pass | 100 | 13 | 14.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2b08a6b7-0e92-40ac-9943-2afefa1ddcbf) |
+| 1 | pass | 100 | 15 | 23.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b23dcbf9-46f6-4163-9adc-c9f486ff0276) |
+| 2 | pass | 100 | 13 | 14.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2b08a6b7-0e92-40ac-9943-2afefa1ddcbf) |
 
 ## What was observed on a clean machine
 

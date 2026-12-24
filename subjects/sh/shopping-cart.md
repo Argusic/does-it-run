@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/shopping-cart
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 10.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/3e064399-1ec2-4f09-82fc-38f62cf0586b) |
-| 2 | pass | 100 | 16 | 16 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d4d1403d-675b-41c3-86d6-9a8685bbc831) |
+| 1 | pass with mocks | 92 | 8 | 10.1 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3e064399-1ec2-4f09-82fc-38f62cf0586b) |
+| 2 | pass | 100 | 16 | 16 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d4d1403d-675b-41c3-86d6-9a8685bbc831) |
 
 ## What was observed on a clean machine
 

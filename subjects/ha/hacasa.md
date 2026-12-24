@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/hacasa
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/57bf8a5c-d043-4405-9814-9ac5a194ed50) |
-| 2 | pass with mocks | 92 | 0.5 | 5.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f59a9779-52f8-44e0-8893-302901a4c512) |
+| 1 | pass with mocks | 92 | 2 | 4.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/57bf8a5c-d043-4405-9814-9ac5a194ed50) |
+| 2 | pass with mocks | 92 | 0.5 | 5.8 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f59a9779-52f8-44e0-8893-302901a4c512) |
 
 ## What was observed on a clean machine
 

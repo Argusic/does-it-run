@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/browserskill
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 17.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f51d542e-eb9f-4be1-b73a-3b4a97c81ec0) |
-| 2 | pass with mocks | 78.67 | 33 | 34.1 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bf12eb1a-47bb-4211-b274-09546381e48d) |
-| 3 | pass | 100 | 11 | 11.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/98444ed1-ffe7-4a40-a4e0-b913d469a2f4) |
+| 1 | pass | 100 | 14 | 17.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f51d542e-eb9f-4be1-b73a-3b4a97c81ec0) |
+| 2 | pass with mocks | 78.67 | 33 | 34.1 | 3 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bf12eb1a-47bb-4211-b274-09546381e48d) |
+| 3 | pass | 100 | 11 | 11.2 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/98444ed1-ffe7-4a40-a4e0-b913d469a2f4) |
 
 ## What was observed on a clean machine
 

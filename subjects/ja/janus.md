@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/janus
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 1.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a143ae58-0968-49d8-9615-42f3f6a6a82e) |
-| 2 | pass with mocks | 92 | 0.4 | 1.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c2cb765b-bd55-44c9-a1e9-d2e8b49d4570) |
-| 3 | pass | 100 | 4 | 1.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/33517021-3d67-4073-8036-b0e3f0c28d9a) |
+| 1 | pass | 100 | 1 | 1.4 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a143ae58-0968-49d8-9615-42f3f6a6a82e) |
+| 2 | pass with mocks | 92 | 0.4 | 1.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c2cb765b-bd55-44c9-a1e9-d2e8b49d4570) |
+| 3 | pass | 100 | 4 | 1.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/33517021-3d67-4073-8036-b0e3f0c28d9a) |
 
 ## What was observed on a clean machine
 

@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/daily-stock-analysis
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 3.5 | 39 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7baf3a9a-5128-46c4-a869-99120704b301) |
-| 2 | pass | 100 | 37 | 46.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/569619bb-51a8-4bc3-8785-db1aee2b57a7) |
-| 3 | pass | 100 | 5 | 21.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6eec845f-9c8b-4b36-92fc-795f116845bb) |
+| 1 | pass with mocks | 72 | 3.5 | 39 | 2 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7baf3a9a-5128-46c4-a869-99120704b301) |
+| 2 | pass | 100 | 37 | 46.4 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/569619bb-51a8-4bc3-8785-db1aee2b57a7) |
+| 3 | pass | 100 | 5 | 21.7 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6eec845f-9c8b-4b36-92fc-795f116845bb) |
 
 ## What was observed on a clean machine
 

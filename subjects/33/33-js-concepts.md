@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/33-js-concepts
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.05 | 7.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e48e2ac6-2954-4ee0-8727-737d86014160) |
-| 2 | pass with mocks | 92 | 0.15 | 8 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/17056578-84cd-4786-b5f8-54d5f57cd1c3) |
-| 3 | pass | 100 | 0.05 | 4.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c3825bbf-2fed-4bb6-af89-5979dd11856e) |
+| 1 | pass | 100 | 0.05 | 7.8 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e48e2ac6-2954-4ee0-8727-737d86014160) |
+| 2 | pass with mocks | 92 | 0.15 | 8 | 8 | 8 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/17056578-84cd-4786-b5f8-54d5f57cd1c3) |
+| 3 | pass | 100 | 0.05 | 4.4 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c3825bbf-2fed-4bb6-af89-5979dd11856e) |
 
 ## What was observed on a clean machine
 

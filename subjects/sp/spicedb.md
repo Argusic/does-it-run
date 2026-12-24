@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/spicedb
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 86.67 | 15 | 15.9 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/12a6c304-9361-48c1-85b8-377172e026da) |
-| 2 | pass | 95 | 26 | 26.3 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4f88cd42-b722-4611-a024-3109efdea706) |
-| 3 | pass | 100 | 5 | 9.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b7804afa-bf56-476d-b93e-27281db5f8c5) |
+| 1 | pass | 86.67 | 15 | 15.9 | 3 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/12a6c304-9361-48c1-85b8-377172e026da) |
+| 2 | pass | 95 | 26 | 26.3 | 4 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4f88cd42-b722-4611-a024-3109efdea706) |
+| 3 | pass | 100 | 5 | 9.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b7804afa-bf56-476d-b93e-27281db5f8c5) |
 
 ## What was observed on a clean machine
 

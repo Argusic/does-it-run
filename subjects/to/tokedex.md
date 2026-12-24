@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/tokedex
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 46 | 26.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/013af629-ca32-4e67-8e16-c424e3cdc7aa) |
-| 2 | pass | 100 | 12 | 19.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fffb2391-c758-4484-8dfb-c2408b90366f) |
+| 1 | pass with mocks | 92 | 46 | 26.5 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/013af629-ca32-4e67-8e16-c424e3cdc7aa) |
+| 2 | pass | 100 | 12 | 19.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/fffb2391-c758-4484-8dfb-c2408b90366f) |
 
 ## What was observed on a clean machine
 

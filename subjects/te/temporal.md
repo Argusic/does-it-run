@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/temporal
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 28.2 | 54.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/db3ff869-3dbc-4db3-b7a1-e4979d629b00) |
-| 2 | pass | 86.67 | 7 | 11.1 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/535fc2f5-522b-4a3e-8170-b49cf06e557c) |
-| 3 | pass | 100 | 16 | 18.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6925c70d-a38a-4c64-92d1-e39b70ec96cb) |
+| 1 | pass | 100 | 28.2 | 54.6 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/db3ff869-3dbc-4db3-b7a1-e4979d629b00) |
+| 2 | pass | 86.67 | 7 | 11.1 | 3 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/535fc2f5-522b-4a3e-8170-b49cf06e557c) |
+| 3 | pass | 100 | 16 | 18.8 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6925c70d-a38a-4c64-92d1-e39b70ec96cb) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/tokenfold
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/fe886217-b9ce-4d41-b709-d3de588a4d06) |
-| 2 | pass | 92 | 10 | 11.8 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f079259b-c551-4652-a7ea-c764c9bcd405) |
+| 1 | pass | 100 | 3 | 6.8 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/fe886217-b9ce-4d41-b709-d3de588a4d06) |
+| 2 | pass | 92 | 10 | 11.8 | 5 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f079259b-c551-4652-a7ea-c764c9bcd405) |
 
 ## What was observed on a clean machine
 

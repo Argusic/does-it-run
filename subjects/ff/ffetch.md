@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/ffetch
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 3.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/42221cf9-f4e9-44b8-b860-cef6dd256b47) |
-| 2 | pass | 100 | 41 | 14.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a1d66fb8-8587-4b86-80dd-fe1d432e6a96) |
+| 1 | pass | 100 | 2 | 3.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/42221cf9-f4e9-44b8-b860-cef6dd256b47) |
+| 2 | pass | 100 | 41 | 14.1 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a1d66fb8-8587-4b86-80dd-fe1d432e6a96) |
 
 ## What was observed on a clean machine
 

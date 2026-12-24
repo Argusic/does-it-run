@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/redux-requests
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 11 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/85e02e06-decf-4855-8974-715753dc9508) |
-| 2 | pass | 100 | 1 | 8.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0daa7192-2ca7-4162-bf5a-c6177d27a3fb) |
+| 1 | pass | 100 | 0.5 | 11 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/85e02e06-decf-4855-8974-715753dc9508) |
+| 2 | pass | 100 | 1 | 8.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0daa7192-2ca7-4162-bf5a-c6177d27a3fb) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/knowledge-rag
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 4.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3f71b019-8d59-4d72-8651-af3e4250565d) |
-| 2 | pass | 100 | 7 | 15.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/80e180fc-7270-4299-a745-120799ddd8f5) |
+| 1 | pass | 100 | 2 | 4.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3f71b019-8d59-4d72-8651-af3e4250565d) |
+| 2 | pass | 100 | 7 | 15.6 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/80e180fc-7270-4299-a745-120799ddd8f5) |
 
 ## What was observed on a clean machine
 

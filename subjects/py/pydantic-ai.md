@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/pydantic-ai
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 72 | 1 | 51.2 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/074f8ae0-5540-42e4-8189-fd1c48e6c501) |
-| 2 | pass | 97.5 | 0.4 | 18.6 | 8 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/ade5a505-47fc-47bd-9512-debd9d06d9f4) |
-| 3 | pass with mocks | 92 | 1.4 | 35.2 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/8081320d-82f4-48b8-bfef-ae0b500f2dfd) |
+| 1 | pass with mocks | 72 | 1 | 51.2 | 3 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/074f8ae0-5540-42e4-8189-fd1c48e6c501) |
+| 2 | pass | 97.5 | 0.4 | 18.6 | 8 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ade5a505-47fc-47bd-9512-debd9d06d9f4) |
+| 3 | pass with mocks | 92 | 1.4 | 35.2 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8081320d-82f4-48b8-bfef-ae0b500f2dfd) |
 
 ## What was observed on a clean machine
 

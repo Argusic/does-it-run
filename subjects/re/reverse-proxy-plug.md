@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/reverse-proxy-plug
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 9.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/911560be-ed10-4315-bb49-83a5bc53f2b9) |
-| 2 | pass | 100 | 10 | 9.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/60068ee2-2dbc-4ff6-bb88-35b3b75c0d7a) |
+| 1 | pass | 100 | 18 | 9.3 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/911560be-ed10-4315-bb49-83a5bc53f2b9) |
+| 2 | pass | 100 | 10 | 9.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/60068ee2-2dbc-4ff6-bb88-35b3b75c0d7a) |
 
 ## What was observed on a clean machine
 

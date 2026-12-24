@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/pinescript-ai
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 3.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d3363f68-0117-4f1f-baf4-2160d37d3dd1) |
-| 2 | pass | 100 | 9 | 5.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4e7a3b90-887b-4876-8d36-b495292c359e) |
+| 1 | pass | 100 | 12 | 3.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d3363f68-0117-4f1f-baf4-2160d37d3dd1) |
+| 2 | pass | 100 | 9 | 5.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4e7a3b90-887b-4876-8d36-b495292c359e) |
 
 ## What was observed on a clean machine
 

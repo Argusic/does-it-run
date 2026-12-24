@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/watermelondb
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.7 | 4.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d41bb8c1-b234-4958-bc61-aa76b2062e49) |
-| 2 | pass | 100 | 31 | 36.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e3c35b73-6ab6-4388-954d-2d1a8dc5affb) |
-| 3 | pass | 100 | 16 | 15.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e37ab88d-2066-4f30-90a3-dca88b0f244d) |
+| 1 | pass | 100 | 3.7 | 4.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d41bb8c1-b234-4958-bc61-aa76b2062e49) |
+| 2 | pass | 100 | 31 | 36.5 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e3c35b73-6ab6-4388-954d-2d1a8dc5affb) |
+| 3 | pass | 100 | 16 | 15.6 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e37ab88d-2066-4f30-90a3-dca88b0f244d) |
 
 ## What was observed on a clean machine
 

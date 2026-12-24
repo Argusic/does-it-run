@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/web-app
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.18 | 10.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0eeec667-8139-474c-bb5b-8aecdd468274) |
-| 2 | pass | 100 | 25 | 9.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3828c3ac-6ca0-4fdb-98e3-526b32376de7) |
+| 1 | pass with mocks | 92 | 0.18 | 10.3 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0eeec667-8139-474c-bb5b-8aecdd468274) |
+| 2 | pass | 100 | 25 | 9.4 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3828c3ac-6ca0-4fdb-98e3-526b32376de7) |
 
 ## What was observed on a clean machine
 

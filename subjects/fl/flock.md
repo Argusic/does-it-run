@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/flock
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/93ad5f67-165e-48fa-aafb-e4c5a7b1fce1) |
-| 2 | pass | 100 | 8 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/95770655-fff6-4d36-944c-bdf6898d770c) |
+| 1 | pass | 100 | 5 | 6.6 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/93ad5f67-165e-48fa-aafb-e4c5a7b1fce1) |
+| 2 | pass | 100 | 8 | 3.8 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/95770655-fff6-4d36-944c-bdf6898d770c) |
 
 ## What was observed on a clean machine
 

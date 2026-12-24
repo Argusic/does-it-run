@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/wiregate
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 11.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0493b453-0039-40bf-9b59-ff6d76a3800c) |
-| 2 | pass | 100 | 2 | 3.5 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/eec8022b-f5d5-4ba0-bbbe-057d58585aea) |
+| 1 | pass | 100 | 9 | 11.2 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0493b453-0039-40bf-9b59-ff6d76a3800c) |
+| 2 | pass | 100 | 2 | 3.5 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/eec8022b-f5d5-4ba0-bbbe-057d58585aea) |
 
 ## What was observed on a clean machine
 

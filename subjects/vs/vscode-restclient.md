@@ -1,6 +1,6 @@
 # vscode-restclient
 
-**Verdict: could not verify.** Argusic Score 65 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: could not verify.** Argusic Score 70 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/Huachao/vscode-restclient, licensed MIT, written in TypeScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/vscode-restclient
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 7.4 to 12.3 minutes
+- Valid runs: 3; wall time 2.6 to 12.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/vscode-restclient
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 50 | 4.5 | 7.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6a683ab8-cf01-4ef0-80eb-147798f7a373) |
 | 2 | fail | 80 | 10 | 12.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/508e88ed-7687-45d5-a8fc-63e99a22ca2f) |
+| 3 | fail | 80 | 0.7 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1adad30c-eebd-409d-99a2-ef296cf969ed) |
 
 ## What was observed on a clean machine
 

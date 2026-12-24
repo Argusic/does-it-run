@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/fast-anything
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 68 | 11.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c8d52f0c-b6bb-4208-89be-601d5c6b480e) |
-| 2 | pass | 100 | 3 | 19.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cfccdbd7-4275-4c21-bcd5-9d8108bde9ea) |
-| 3 | pass | 100 | 10 | 10.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7eaac89d-be56-4a17-a37b-49c0919ed1bc) |
+| 1 | pass | 100 | 68 | 11.8 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c8d52f0c-b6bb-4208-89be-601d5c6b480e) |
+| 2 | pass | 100 | 3 | 19.6 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/cfccdbd7-4275-4c21-bcd5-9d8108bde9ea) |
+| 3 | pass | 100 | 10 | 10.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7eaac89d-be56-4a17-a37b-49c0919ed1bc) |
 
 ## What was observed on a clean machine
 

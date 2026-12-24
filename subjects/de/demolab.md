@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/demolab
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 28 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/11aead1c-5d95-4237-a0a4-9ffd13f6de21) |
-| 2 | pass with mocks | 92 | 3 | 1.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9d7776fc-3f15-4cee-95ef-247af9b22b57) |
-| 3 | pass with mocks | 92 | 3 | 2.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/491c7879-3d5c-4f21-b8ba-d7ce7e79f954) |
+| 1 | pass with mocks | 92 | 28 | 9.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/11aead1c-5d95-4237-a0a4-9ffd13f6de21) |
+| 2 | pass with mocks | 92 | 3 | 1.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9d7776fc-3f15-4cee-95ef-247af9b22b57) |
+| 3 | pass with mocks | 92 | 3 | 2.8 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/491c7879-3d5c-4f21-b8ba-d7ce7e79f954) |
 
 ## What was observed on a clean machine
 

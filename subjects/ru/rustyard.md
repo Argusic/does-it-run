@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/rustyard
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 15.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a0b29633-a5a0-42cb-9318-d0b957509e32) |
-| 2 | pass | 100 | 9 | 8.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/05e633b9-73c5-47ea-921a-d28b5cc6d4c6) |
+| 1 | pass | 100 | 15 | 15.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a0b29633-a5a0-42cb-9318-d0b957509e32) |
+| 2 | pass | 100 | 9 | 8.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/05e633b9-73c5-47ea-921a-d28b5cc6d4c6) |
 
 ## What was observed on a clean machine
 

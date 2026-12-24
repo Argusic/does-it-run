@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/antemeridiem
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 16.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2c4d4d02-e747-4cb5-87d5-4582d865f3c4) |
-| 2 | pass | 100 | 2.5 | 9.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bd7df18e-682e-44e5-9b94-62fc888f87d4) |
+| 1 | pass | 100 | 18 | 16.7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2c4d4d02-e747-4cb5-87d5-4582d865f3c4) |
+| 2 | pass | 100 | 2.5 | 9.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bd7df18e-682e-44e5-9b94-62fc888f87d4) |
 
 ## What was observed on a clean machine
 

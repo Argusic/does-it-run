@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/excel
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 11.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b4bb9dc7-133f-4cce-a789-9bc384f0393b) |
-| 2 | pass | 100 | 2 | 9.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/4bc288fe-1788-41bb-8fc4-e821df36d737) |
+| 1 | pass | 100 | 2 | 11.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b4bb9dc7-133f-4cce-a789-9bc384f0393b) |
+| 2 | pass | 100 | 2 | 9.3 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4bc288fe-1788-41bb-8fc4-e821df36d737) |
 
 ## What was observed on a clean machine
 

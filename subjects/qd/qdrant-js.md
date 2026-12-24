@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/qdrant-js
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 5.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7bfa9cbb-7ca4-4a27-9df6-c44d34b27e88) |
-| 2 | pass | 100 | 1.5 | 5.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bb5710db-56bc-4899-bbdd-21abe527b544) |
+| 1 | pass | 100 | 0.5 | 5.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7bfa9cbb-7ca4-4a27-9df6-c44d34b27e88) |
+| 2 | pass | 100 | 1.5 | 5.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bb5710db-56bc-4899-bbdd-21abe527b544) |
 
 ## What was observed on a clean machine
 

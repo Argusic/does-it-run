@@ -1,6 +1,6 @@
 # ANUS
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 73.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/anus-dev/ANUS, licensed MIT, written in JavaScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/anus
 - Test commit: `44ba40854fbf0c1e9c7898c4cafb45fcd192a795`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 0.8 to 2.1 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 0.8 to 8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/anus
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.5 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cee5448d-b0ad-44e2-865e-61cf8adfe71f) |
 | 2 | pass | 100 | 2.5 | 0.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/229ae691-c150-48b0-94c1-20ef0621527e) |
+| 3 | fail | 20 | n/a | 8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8db71e6c-7cc4-469d-a985-410a5590b3b3) |
 
 ## What was observed on a clean machine
 

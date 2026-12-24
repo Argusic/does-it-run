@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/mnemo
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.6 | 3.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e5b76dc0-cb03-4177-baf2-337f4a9ec974) |
-| 2 | pass | 100 | 7 | 7.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9bbed249-7aba-425f-b609-479a5fad1081) |
+| 1 | pass | 100 | 0.6 | 3.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e5b76dc0-cb03-4177-baf2-337f4a9ec974) |
+| 2 | pass | 100 | 7 | 7.4 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9bbed249-7aba-425f-b609-479a5fad1081) |
 
 ## What was observed on a clean machine
 

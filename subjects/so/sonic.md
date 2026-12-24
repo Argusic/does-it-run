@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/sonic
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 26 | 35.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/591e0651-5d8c-4170-a0ca-307f6a3b1ac5) |
-| 2 | pass | 100 | 18 | 17.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/052b3081-f99a-4538-9e76-586ccc75ed8c) |
-| 3 | pass | 100 | 59 | 59.2 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/c086e5bb-bdc3-4439-bb34-4dd6bf420380) |
+| 1 | pass | 100 | 26 | 35.7 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/591e0651-5d8c-4170-a0ca-307f6a3b1ac5) |
+| 2 | pass | 100 | 18 | 17.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/052b3081-f99a-4538-9e76-586ccc75ed8c) |
+| 3 | pass | 100 | 59 | 59.2 | 8 | 8 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c086e5bb-bdc3-4439-bb34-4dd6bf420380) |
 
 ## What was observed on a clean machine
 

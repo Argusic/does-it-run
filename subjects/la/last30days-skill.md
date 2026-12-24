@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/last30days-skill
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 34 | 35.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/293683f9-f9d3-4500-aed8-8a2f006b8b80) |
-| 2 | pass with mocks | 92 | 3 | 35 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9945b947-7581-4488-9d20-28c53e3a32e7) |
-| 3 | pass with mocks | 92 | 0.2 | 8.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6f321609-a4de-478a-a5ec-b28b37f1037e) |
+| 1 | pass | 100 | 34 | 35.6 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/293683f9-f9d3-4500-aed8-8a2f006b8b80) |
+| 2 | pass with mocks | 92 | 3 | 35 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9945b947-7581-4488-9d20-28c53e3a32e7) |
+| 3 | pass with mocks | 92 | 0.2 | 8.9 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6f321609-a4de-478a-a5ec-b28b37f1037e) |
 
 ## What was observed on a clean machine
 

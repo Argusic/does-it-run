@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/openwhispr
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 71.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a7a1dee3-aab0-45dc-9ec9-1d9c1bccff0c) |
-| 2 | pass | 100 | 34 | 35 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7e8924e7-6035-4bb7-84d4-cea77ab33334) |
-| 3 | pass | 100 | 1.5 | 18 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1bf36b41-8438-48d0-975b-eaf5affe216c) |
+| 1 | pass | 100 | 2 | 71.4 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a7a1dee3-aab0-45dc-9ec9-1d9c1bccff0c) |
+| 2 | pass | 100 | 34 | 35 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7e8924e7-6035-4bb7-84d4-cea77ab33334) |
+| 3 | pass | 100 | 1.5 | 18 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1bf36b41-8438-48d0-975b-eaf5affe216c) |
 
 ## What was observed on a clean machine
 

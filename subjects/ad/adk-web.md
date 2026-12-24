@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/adk-web
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 4.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/41379950-6945-4d6e-a571-96c3a558bc6b) |
-| 2 | pass | 100 | 4 | 7.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a001eafe-e275-4557-945c-fb94989cac7f) |
+| 1 | pass | 100 | 5 | 4.8 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/41379950-6945-4d6e-a571-96c3a558bc6b) |
+| 2 | pass | 100 | 4 | 7.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a001eafe-e275-4557-945c-fb94989cac7f) |
 
 ## What was observed on a clean machine
 

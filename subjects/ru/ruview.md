@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/ruview
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 94.29 | 32 | 35.8 | 7 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/722c21f2-8b8c-48c3-bb88-09b6f0784aae) |
-| 2 | pass | 100 | 10 | 6.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/28ece27f-3e56-4048-97fb-d797a730c381) |
-| 3 | pass | 94.29 | 11 | 12.6 | 7 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/41d16b7e-0539-4f6c-9375-0be25069eaf9) |
+| 1 | pass | 94.29 | 32 | 35.8 | 7 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/722c21f2-8b8c-48c3-bb88-09b6f0784aae) |
+| 2 | pass | 100 | 10 | 6.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/28ece27f-3e56-4048-97fb-d797a730c381) |
+| 3 | pass | 94.29 | 11 | 12.6 | 7 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/41d16b7e-0539-4f6c-9375-0be25069eaf9) |
 
 ## What was observed on a clean machine
 

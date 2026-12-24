@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/owlr-ai
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/95a4645e-9d71-404d-97b1-fe2d01913878) |
-| 2 | pass | 100 | 17 | 13.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/96a93f08-eebc-43a5-b413-5ecd4b6a148d) |
+| 1 | pass | 100 | 18 | 2.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/95a4645e-9d71-404d-97b1-fe2d01913878) |
+| 2 | pass | 100 | 17 | 13.3 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/96a93f08-eebc-43a5-b413-5ecd4b6a148d) |
 
 ## What was observed on a clean machine
 

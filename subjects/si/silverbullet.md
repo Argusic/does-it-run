@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/silverbullet
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 20 | 18.5 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/071007b8-1182-4c90-8468-5b5a6d6844c1) |
-| 2 | pass | 100 | 23 | 30.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/25a9a176-bf97-4063-8188-2d4606b4b341) |
-| 3 | pass | 100 | 5 | 13.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6cae7f5b-eeca-4a38-b9b7-481ac46b1b7e) |
+| 1 | pass | 80 | 20 | 18.5 | 2 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/071007b8-1182-4c90-8468-5b5a6d6844c1) |
+| 2 | pass | 100 | 23 | 30.1 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/25a9a176-bf97-4063-8188-2d4606b4b341) |
+| 3 | pass | 100 | 5 | 13.7 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6cae7f5b-eeca-4a38-b9b7-481ac46b1b7e) |
 
 ## What was observed on a clean machine
 

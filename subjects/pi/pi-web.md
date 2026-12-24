@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/pi-web
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 28 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8854b11b-525f-4244-8555-34cc22287887) |
-| 2 | pass | 100 | 8 | 8.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/08b47150-2e85-4d79-8310-da564f0c0802) |
+| 1 | pass | 100 | 15 | 28 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8854b11b-525f-4244-8555-34cc22287887) |
+| 2 | pass | 100 | 8 | 8.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/08b47150-2e85-4d79-8310-da564f0c0802) |
 
 ## What was observed on a clean machine
 

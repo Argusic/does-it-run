@@ -1,6 +1,6 @@
 # esp32-iphone-agent
 
-**Verdict: runs.** Argusic Score 86 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 90.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/onehumanbeing/esp32-iphone-agent, licensed MIT, written in Swift.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/esp32-iphone-agent
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 5.3 to 6.6 minutes
+- Valid runs: 3; wall time 1.8 to 6.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/esp32-iphone-agent
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 72 | 3.2 | 5.3 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3551d3a7-6671-4ac7-9ada-2d58c2a37645) |
 | 2 | pass | 100 | 6 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/407bf1d0-fa3b-43d5-9f6a-8ea48fd2c0f5) |
+| 3 | pass | 100 | 0.15 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/11586c12-0f2d-450d-9174-dfc0d55c7b56) |
 
 ## What was observed on a clean machine
 

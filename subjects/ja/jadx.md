@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/jadx
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 9.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7b243176-f47e-480f-a30d-26eef3cd79bb) |
-| 2 | pass | 100 | 12 | 12.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bda41b6d-6b04-4f7a-829a-27292e27239c) |
-| 3 | pass | 100 | 8 | 9.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/23434b3d-89bc-4de5-9aa5-0f652071d8ec) |
+| 1 | pass | 100 | 10 | 9.5 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7b243176-f47e-480f-a30d-26eef3cd79bb) |
+| 2 | pass | 100 | 12 | 12.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bda41b6d-6b04-4f7a-829a-27292e27239c) |
+| 3 | pass | 100 | 8 | 9.4 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/23434b3d-89bc-4de5-9aa5-0f652071d8ec) |
 
 ## What was observed on a clean machine
 

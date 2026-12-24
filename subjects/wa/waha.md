@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/waha
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 61.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/72e203bc-d527-4039-b8e6-d903b85163cc) |
-| 2 | pass with mocks | 92 | 24 | 24.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d88afa7c-83be-4ea3-8970-770981a329cc) |
-| 3 | pass with mocks | 92 | 20 | 18.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/03735bd9-6fa9-4028-994b-b2033ee4fc71) |
+| 1 | pass with mocks | 92 | 15 | 61.7 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/72e203bc-d527-4039-b8e6-d903b85163cc) |
+| 2 | pass with mocks | 92 | 24 | 24.8 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d88afa7c-83be-4ea3-8970-770981a329cc) |
+| 3 | pass with mocks | 92 | 20 | 18.1 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/03735bd9-6fa9-4028-994b-b2033ee4fc71) |
 
 ## What was observed on a clean machine
 

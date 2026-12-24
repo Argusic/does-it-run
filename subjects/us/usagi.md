@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/usagi
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 36 | 37.8 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/1ba83d86-1ecf-4936-a894-d06eafbe9de8) |
-| 2 | pass | 100 | 30 | 14.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/030f7e29-d479-4533-9fbe-e8f45d5cca13) |
+| 1 | pass | 100 | 36 | 37.8 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1ba83d86-1ecf-4936-a894-d06eafbe9de8) |
+| 2 | pass | 100 | 30 | 14.5 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/030f7e29-d479-4533-9fbe-e8f45d5cca13) |
 
 ## What was observed on a clean machine
 

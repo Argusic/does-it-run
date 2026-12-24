@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/vortix
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 28 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/677e089e-af2b-473e-b078-e2cd008a4d95) |
-| 2 | pass | 100 | 4 | 18.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/aa2354de-ab64-41c6-9c60-46bb59bcb502) |
+| 1 | pass | 100 | 9 | 28 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/677e089e-af2b-473e-b078-e2cd008a4d95) |
+| 2 | pass | 100 | 4 | 18.8 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/aa2354de-ab64-41c6-9c60-46bb59bcb502) |
 
 ## What was observed on a clean machine
 

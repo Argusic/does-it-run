@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/planetiler
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 17.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b116ab0c-8b50-4681-8b16-2cdebb0aa148) |
-| 2 | pass | 100 | 3.5 | 24.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fdb7c087-46ed-49d6-9e31-38a29cc44a19) |
+| 1 | pass | 100 | 7 | 17.6 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b116ab0c-8b50-4681-8b16-2cdebb0aa148) |
+| 2 | pass | 100 | 3.5 | 24.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/fdb7c087-46ed-49d6-9e31-38a29cc44a19) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/meegle-cli
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 3.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/39a66821-6745-46cb-ab32-786cd28aeb61) |
-| 2 | pass with mocks | 92 | 0.8 | 13.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/61c712b8-b76f-4221-b32c-41c80bbf01d6) |
+| 1 | pass | 100 | 6 | 3.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/39a66821-6745-46cb-ab32-786cd28aeb61) |
+| 2 | pass with mocks | 92 | 0.8 | 13.4 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/61c712b8-b76f-4221-b32c-41c80bbf01d6) |
 
 ## What was observed on a clean machine
 

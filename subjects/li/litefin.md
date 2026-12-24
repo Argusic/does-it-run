@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/litefin
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.2 | 15.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/632d682c-a383-44bb-b769-628d5ce5d2f2) |
-| 2 | pass with mocks | 92 | 2 | 5.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c7a2b8d0-ab27-4876-9acf-add273fe7df6) |
+| 1 | pass | 100 | 0.2 | 15.6 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/632d682c-a383-44bb-b769-628d5ce5d2f2) |
+| 2 | pass with mocks | 92 | 2 | 5.1 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c7a2b8d0-ab27-4876-9acf-add273fe7df6) |
 
 ## What was observed on a clean machine
 

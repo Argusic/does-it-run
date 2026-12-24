@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/agentica
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6642cad7-aba0-4ed6-ba8a-34c2e4ed9414) |
-| 2 | pass | 100 | 1 | 7.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bf61239e-5e03-4331-965d-f86e6b3c45a3) |
+| 1 | pass | 100 | 5 | 4.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6642cad7-aba0-4ed6-ba8a-34c2e4ed9414) |
+| 2 | pass | 100 | 1 | 7.1 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bf61239e-5e03-4331-965d-f86e6b3c45a3) |
 
 ## What was observed on a clean machine
 

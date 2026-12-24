@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/flowforge
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d8dbd0b0-de0c-43ed-bc96-02e5cf24b674) |
-| 2 | pass | 100 | 5.5 | 4.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f993e723-811a-497f-8665-7b2af779d784) |
+| 1 | pass | 100 | 1 | 3.5 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d8dbd0b0-de0c-43ed-bc96-02e5cf24b674) |
+| 2 | pass | 100 | 5.5 | 4.7 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f993e723-811a-497f-8665-7b2af779d784) |
 
 ## What was observed on a clean machine
 

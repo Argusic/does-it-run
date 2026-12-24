@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/product-microgateway
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 24.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2eb218ca-3e30-49fd-885f-6a63eda5c01b) |
-| 2 | pass | 100 | 17 | 17.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7f6aa242-ee50-4081-9c87-f57a21cad5fc) |
+| 1 | pass | 100 | 25 | 24.5 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2eb218ca-3e30-49fd-885f-6a63eda5c01b) |
+| 2 | pass | 100 | 17 | 17.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7f6aa242-ee50-4081-9c87-f57a21cad5fc) |
 
 ## What was observed on a clean machine
 

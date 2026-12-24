@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/nearbeach
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 16.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/365efc0c-ed79-4d6f-9620-3465eae06c72) |
-| 2 | pass | 100 | 30 | 13.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6fd83720-bfe7-415a-a0df-af1021c29587) |
+| 1 | pass | 100 | 6 | 16.5 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/365efc0c-ed79-4d6f-9620-3465eae06c72) |
+| 2 | pass | 100 | 30 | 13.7 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6fd83720-bfe7-415a-a0df-af1021c29587) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/aural-oss
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.5 | 11.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/41a432c0-0693-473f-a749-2b1bc981e027) |
-| 2 | pass | 100 | 2 | 9.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/670f3759-573b-4f46-821b-4ac60a6f0243) |
+| 1 | pass with mocks | 92 | 0.5 | 11.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/41a432c0-0693-473f-a749-2b1bc981e027) |
+| 2 | pass | 100 | 2 | 9.5 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/670f3759-573b-4f46-821b-4ac60a6f0243) |
 
 ## What was observed on a clean machine
 

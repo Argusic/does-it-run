@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/mobile-mcp
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/16193f64-5a5d-4cb3-b5d8-175f18a82b51) |
-| 2 | pass with mocks | 92 | 2 | 9.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e150b6ee-6421-47cd-afb8-d76c041b287d) |
-| 3 | pass | 100 | 2 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4b4ed5c1-b11d-413b-b051-4ca89ebc581e) |
+| 1 | pass with mocks | 92 | 1 | 2.5 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/16193f64-5a5d-4cb3-b5d8-175f18a82b51) |
+| 2 | pass with mocks | 92 | 2 | 9.1 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e150b6ee-6421-47cd-afb8-d76c041b287d) |
+| 3 | pass | 100 | 2 | 2.1 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4b4ed5c1-b11d-413b-b051-4ca89ebc581e) |
 
 ## What was observed on a clean machine
 

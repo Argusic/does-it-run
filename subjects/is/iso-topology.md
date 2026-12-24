@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/iso-topology
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 9.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2d8296c4-b320-42f3-be8d-c51708152364) |
-| 2 | pass | 100 | 2 | 7.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/44f84d49-8730-4384-b273-f536446ca523) |
+| 1 | pass | 100 | 2 | 9.4 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2d8296c4-b320-42f3-be8d-c51708152364) |
+| 2 | pass | 100 | 2 | 7.4 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/44f84d49-8730-4384-b273-f536446ca523) |
 
 ## What was observed on a clean machine
 

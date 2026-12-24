@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/agent-video-toolkit
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 7.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a7cde2d8-83ba-48a0-9267-cda4e8b1d4e2) |
-| 2 | pass | 100 | 26 | 8.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ded7ac8a-0cef-40eb-8abe-80fa20483768) |
+| 1 | pass | 100 | 2 | 7.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a7cde2d8-83ba-48a0-9267-cda4e8b1d4e2) |
+| 2 | pass | 100 | 26 | 8.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ded7ac8a-0cef-40eb-8abe-80fa20483768) |
 
 ## What was observed on a clean machine
 

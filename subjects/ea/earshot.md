@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/earshot
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 32 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9146a1e0-e3f0-495f-9ac2-99f6b9861d09) |
-| 2 | pass | 100 | 1 | 18.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c4554c46-84a1-4ebd-a778-ae4717728136) |
-| 3 | pass | 100 | 1.2 | 12.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bfa46048-e594-4188-acf4-06dabd99e2a0) |
+| 1 | pass with mocks | 92 | 1 | 32 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9146a1e0-e3f0-495f-9ac2-99f6b9861d09) |
+| 2 | pass | 100 | 1 | 18.2 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c4554c46-84a1-4ebd-a778-ae4717728136) |
+| 3 | pass | 100 | 1.2 | 12.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bfa46048-e594-4188-acf4-06dabd99e2a0) |
 
 ## What was observed on a clean machine
 

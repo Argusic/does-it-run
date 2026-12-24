@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/node-red-contrib-uibuilder
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 34.3 | 35.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2dcc1b0d-c85e-483a-925b-9723c0399264) |
-| 2 | pass | 100 | 9 | 8.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e026e4d0-f06d-4fa2-b741-851fc505602b) |
+| 1 | pass | 100 | 34.3 | 35.5 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2dcc1b0d-c85e-483a-925b-9723c0399264) |
+| 2 | pass | 100 | 9 | 8.7 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e026e4d0-f06d-4fa2-b741-851fc505602b) |
 
 ## What was observed on a clean machine
 

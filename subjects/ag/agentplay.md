@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/agentplay
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 3 | 4.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3893724a-3a51-4c34-a220-b6f703af35f8) |
-| 2 | pass | 80 | 0.3 | 3.7 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/baf47b29-ccc0-40df-b04b-c2e0ff128da0) |
+| 1 | pass | 80 | 3 | 4.8 | 1 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3893724a-3a51-4c34-a220-b6f703af35f8) |
+| 2 | pass | 80 | 0.3 | 3.7 | 1 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/baf47b29-ccc0-40df-b04b-c2e0ff128da0) |
 
 ## What was observed on a clean machine
 

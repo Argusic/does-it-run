@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/incarnamind
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 6.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/25d7c853-78a3-4aed-9308-7834575cd90a) |
-| 2 | pass | 100 | 0 | 7.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/53680f38-61b4-475d-89ea-38f9b6a431b8) |
+| 1 | pass | 100 | 3 | 6.7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/25d7c853-78a3-4aed-9308-7834575cd90a) |
+| 2 | pass | 100 | 0 | 7.3 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/53680f38-61b4-475d-89ea-38f9b6a431b8) |
 
 ## What was observed on a clean machine
 

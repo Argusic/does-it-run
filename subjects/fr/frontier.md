@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/frontier
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 3.5 | 27.8 | 3 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1ad156ac-8b93-45a5-891f-d8d1ea0a009d) |
-| 2 | pass | 100 | 20 | 23.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1b746791-8bcd-46bd-85ae-228c36778f5e) |
+| 1 | pass | 80 | 3.5 | 27.8 | 3 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1ad156ac-8b93-45a5-891f-d8d1ea0a009d) |
+| 2 | pass | 100 | 20 | 23.1 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1b746791-8bcd-46bd-85ae-228c36778f5e) |
 
 ## What was observed on a clean machine
 

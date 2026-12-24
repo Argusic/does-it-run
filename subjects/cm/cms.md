@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/cms
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 10 | 12.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2e85ec4e-2b07-4970-998e-55f0f7868ebf) |
-| 2 | pass | 100 | 2 | 7.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/064c8a50-6ab2-437e-8d0d-f9296a480935) |
+| 1 | pass with mocks | 92 | 10 | 12.2 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2e85ec4e-2b07-4970-998e-55f0f7868ebf) |
+| 2 | pass | 100 | 2 | 7.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/064c8a50-6ab2-437e-8d0d-f9296a480935) |
 
 ## What was observed on a clean machine
 

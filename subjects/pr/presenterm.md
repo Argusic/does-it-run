@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/presenterm
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 6.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2188946c-efb3-4032-89e2-9708d14c723e) |
-| 2 | pass | 100 | 0.5 | 6.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/14379d78-a33b-49a4-b047-784aec24d429) |
-| 3 | pass | 100 | 2 | 3.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b57233d3-c24a-4574-8394-378c974f2fad) |
+| 1 | pass | 100 | 1 | 6.6 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2188946c-efb3-4032-89e2-9708d14c723e) |
+| 2 | pass | 100 | 0.5 | 6.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/14379d78-a33b-49a4-b047-784aec24d429) |
+| 3 | pass | 100 | 2 | 3.1 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b57233d3-c24a-4574-8394-378c974f2fad) |
 
 ## What was observed on a clean machine
 

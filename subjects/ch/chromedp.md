@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/chromedp
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 4.5 | 10.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/894283de-7413-4724-bf30-f9e047fd4f4b) |
-| 2 | pass | 95 | 25 | 45.6 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/80b0cc57-d24c-4fea-b84b-47db1e72b57f) |
-| 3 | pass | 100 | 15 | 15.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dff27e8c-51a5-4c1d-8a9c-aeb702a11e92) |
+| 1 | pass with mocks | 92 | 4.5 | 10.3 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/894283de-7413-4724-bf30-f9e047fd4f4b) |
+| 2 | pass | 95 | 25 | 45.6 | 4 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/80b0cc57-d24c-4fea-b84b-47db1e72b57f) |
+| 3 | pass | 100 | 15 | 15.5 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/dff27e8c-51a5-4c1d-8a9c-aeb702a11e92) |
 
 ## What was observed on a clean machine
 

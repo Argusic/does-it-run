@@ -2,7 +2,7 @@
 
 **Verdict: runs with mocks.** Argusic Score 84 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/mue/mue, licensed BSD-3-Clause, written in JavaScript.
+Project: https://github.com/mue/mue, licensed BSD-3-Clause, written in TypeScript.
 
 Evidence and recordings: https://argusic.com/subject/mue
 

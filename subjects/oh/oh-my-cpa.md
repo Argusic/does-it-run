@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/oh-my-cpa
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15.75 | 16 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3678ca32-6594-44ea-ba39-3512de2e81ea) |
-| 2 | pass | 100 | 25 | 8.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8ac404f8-3451-43de-bd17-2c084b23a7ce) |
+| 1 | pass | 100 | 15.75 | 16 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3678ca32-6594-44ea-ba39-3512de2e81ea) |
+| 2 | pass | 100 | 25 | 8.8 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8ac404f8-3451-43de-bd17-2c084b23a7ce) |
 
 ## What was observed on a clean machine
 

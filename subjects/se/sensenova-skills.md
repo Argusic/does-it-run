@@ -1,6 +1,6 @@
 # SenseNova-Skills
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 94.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/OpenSenseNova/SenseNova-Skills, licensed MIT, written in JavaScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/sensenova-skills
 - Test commit: `5abde96fed2148aaf6a0ed55f0f4708f2b0845f5`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 2; wall time 4.3 to 26.3 minutes
+- Test depth: run with mocked services, real run
+- Valid runs: 3; wall time 3.1 to 26.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/sensenova-skills
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 26 | 26.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/beee99fd-f9d0-4503-ab84-3231721d5cee) |
 | 2 | pass with mocks | 92 | 34 | 4.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/cb6ecdd2-5c7d-4174-9078-41af700e3846) |
+| 3 | pass | 100 | 18 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7eb34282-8dc5-4646-b733-036973455ed2) |
 
 ## What was observed on a clean machine
 

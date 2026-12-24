@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/awg-router
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 36.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/10614ddc-23af-405e-80bc-47f12aadc550) |
-| 2 | pass | 100 | 0 | 20.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6209a498-022f-4d8e-b651-d999f3a74131) |
+| 1 | pass | 100 | 0 | 36.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/10614ddc-23af-405e-80bc-47f12aadc550) |
+| 2 | pass | 100 | 0 | 20.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6209a498-022f-4d8e-b651-d999f3a74131) |
 
 ## What was observed on a clean machine
 

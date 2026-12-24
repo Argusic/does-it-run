@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/pixel-agents
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 6.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/46e7da24-e35b-40a2-9f32-5b5f43f1828a) |
-| 2 | pass | 100 | 4 | 5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ae0281a5-0675-4936-827a-188d9ff64719) |
-| 3 | pass | 100 | 4 | 6.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6c6476b2-9513-4246-8930-00f49ca508fb) |
+| 1 | pass | 100 | 12 | 6.7 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/46e7da24-e35b-40a2-9f32-5b5f43f1828a) |
+| 2 | pass | 100 | 4 | 5 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ae0281a5-0675-4936-827a-188d9ff64719) |
+| 3 | pass | 100 | 4 | 6.8 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6c6476b2-9513-4246-8930-00f49ca508fb) |
 
 ## What was observed on a clean machine
 

@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/freetoken
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 32 | 28.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4986ea59-1202-4793-b57c-9c422df5b627) |
-| 2 | pass with mocks | 92 | 20 | 23 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ab21d321-5f35-4d24-a0ed-6c65e5ce9f73) |
-| 3 | pass with mocks | 92 | 25 | 10.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/446a8bef-f78e-4749-8620-26bdf3a247f5) |
+| 1 | pass | 100 | 32 | 28.2 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4986ea59-1202-4793-b57c-9c422df5b627) |
+| 2 | pass with mocks | 92 | 20 | 23 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ab21d321-5f35-4d24-a0ed-6c65e5ce9f73) |
+| 3 | pass with mocks | 92 | 25 | 10.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/446a8bef-f78e-4749-8620-26bdf3a247f5) |
 
 ## What was observed on a clean machine
 

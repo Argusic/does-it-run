@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/pansy
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 12 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ac96ec1e-a8ea-46ec-9542-86a64fb2888a) |
-| 2 | pass | 100 | 15 | 11.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1063cd0a-f58d-415b-b8f1-f055d3e8a8b0) |
+| 1 | pass with mocks | 92 | 3 | 12 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ac96ec1e-a8ea-46ec-9542-86a64fb2888a) |
+| 2 | pass | 100 | 15 | 11.5 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1063cd0a-f58d-415b-b8f1-f055d3e8a8b0) |
 
 ## What was observed on a clean machine
 

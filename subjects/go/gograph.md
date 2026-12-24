@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/gograph
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bf03518e-e8e9-44cf-8654-01e5f4759178) |
-| 2 | pass | 100 | 1 | 11.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/664c18a5-ee56-406c-aa41-1e7de2ef6ba9) |
+| 1 | pass | 100 | 4 | 6 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bf03518e-e8e9-44cf-8654-01e5f4759178) |
+| 2 | pass | 100 | 1 | 11.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/664c18a5-ee56-406c-aa41-1e7de2ef6ba9) |
 
 ## What was observed on a clean machine
 

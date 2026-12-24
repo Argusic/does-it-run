@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/kuku
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 23 | 24 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/af374870-3d1c-4580-9888-d3cf121d44f7) |
-| 2 | pass | 100 | 8 | 8.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c2c95ddb-105b-4b6a-a3e7-1dde44574246) |
+| 1 | pass with mocks | 92 | 23 | 24 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/af374870-3d1c-4580-9888-d3cf121d44f7) |
+| 2 | pass | 100 | 8 | 8.2 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c2c95ddb-105b-4b6a-a3e7-1dde44574246) |
 
 ## What was observed on a clean machine
 

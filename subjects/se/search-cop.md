@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/search-cop
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 24 | 7.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/89c6d079-8f49-4e19-9070-d57e2ace3c08) |
-| 2 | pass | 100 | 8 | 8.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6989a68a-1218-406f-b9d2-c0d8cf7a4cda) |
+| 1 | pass | 100 | 24 | 7.2 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/89c6d079-8f49-4e19-9070-d57e2ace3c08) |
+| 2 | pass | 100 | 8 | 8.3 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6989a68a-1218-406f-b9d2-c0d8cf7a4cda) |
 
 ## What was observed on a clean machine
 

@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/shardingsphere-elasticjob
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 19.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5a47addd-bab6-45f4-84d1-e564b300d22b) |
-| 2 | pass | 100 | 12 | 26 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b5b0d179-a780-440f-87db-002ea21bb505) |
-| 3 | pass | 100 | 13 | 13.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fb2f8b3a-1b74-4779-beec-57d6493c6a22) |
+| 1 | pass | 100 | 7 | 19.6 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5a47addd-bab6-45f4-84d1-e564b300d22b) |
+| 2 | pass | 100 | 12 | 26 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b5b0d179-a780-440f-87db-002ea21bb505) |
+| 3 | pass | 100 | 13 | 13.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/fb2f8b3a-1b74-4779-beec-57d6493c6a22) |
 
 ## What was observed on a clean machine
 

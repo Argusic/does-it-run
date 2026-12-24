@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/proxyfor
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3aa0fd65-c527-4c88-8a0a-540377e3537d) |
-| 2 | pass | 100 | 9 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/28fdb01a-ce60-4d42-9c1d-322bb8df5fe8) |
+| 1 | pass | 100 | 2.5 | 4 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3aa0fd65-c527-4c88-8a0a-540377e3537d) |
+| 2 | pass | 100 | 9 | 6.1 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/28fdb01a-ce60-4d42-9c1d-322bb8df5fe8) |
 
 ## What was observed on a clean machine
 

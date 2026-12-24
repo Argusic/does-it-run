@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/loomflow
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fe56ba3b-bd15-4b3f-80d2-201b8c4545d9) |
-| 2 | pass | 100 | 10 | 10.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5464f48e-1779-49e2-88c4-aea8eb7259d6) |
+| 1 | pass with mocks | 92 | 12 | 4.7 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/fe56ba3b-bd15-4b3f-80d2-201b8c4545d9) |
+| 2 | pass | 100 | 10 | 10.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5464f48e-1779-49e2-88c4-aea8eb7259d6) |
 
 ## What was observed on a clean machine
 

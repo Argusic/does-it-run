@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/vicinity
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 12.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/79c47679-e592-4747-b289-f6e615daedca) |
-| 2 | pass | 100 | 27 | 8.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/41b6b34c-b70f-4172-a207-36921c2bcb22) |
+| 1 | pass | 100 | 2 | 12.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/79c47679-e592-4747-b289-f6e615daedca) |
+| 2 | pass | 100 | 27 | 8.6 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/41b6b34c-b70f-4172-a207-36921c2bcb22) |
 
 ## What was observed on a clean machine
 

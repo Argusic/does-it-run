@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/seecode
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 5.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8d886e28-d3b3-47fb-8ebb-de59bcd67788) |
-| 2 | pass | 100 | 3.5 | 1.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/181b1746-b7f1-4b7c-a31a-99471f980205) |
+| 1 | pass | 100 | 4.5 | 5.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8d886e28-d3b3-47fb-8ebb-de59bcd67788) |
+| 2 | pass | 100 | 3.5 | 1.6 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/181b1746-b7f1-4b7c-a31a-99471f980205) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/designpowers
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 1.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/52c6ee5b-ccf7-4311-9c3f-e33380a3f122) |
-| 2 | pass with mocks | 92 | 3 | 3.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6b2e55a1-a6a8-4a06-9708-6235975db0f6) |
+| 1 | pass | 100 | 0 | 1.5 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/52c6ee5b-ccf7-4311-9c3f-e33380a3f122) |
+| 2 | pass with mocks | 92 | 3 | 3.2 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6b2e55a1-a6a8-4a06-9708-6235975db0f6) |
 
 ## What was observed on a clean machine
 

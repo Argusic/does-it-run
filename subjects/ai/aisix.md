@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/aisix
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 17.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a67cfcc5-8eb4-4482-a753-96e3418af8d4) |
-| 2 | pass with mocks | 92 | 30 | 40.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c29c0379-479f-4a55-994a-748f3c1cdbb8) |
+| 1 | pass | 100 | 1 | 17.9 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a67cfcc5-8eb4-4482-a753-96e3418af8d4) |
+| 2 | pass with mocks | 92 | 30 | 40.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c29c0379-479f-4a55-994a-748f3c1cdbb8) |
 
 ## What was observed on a clean machine
 

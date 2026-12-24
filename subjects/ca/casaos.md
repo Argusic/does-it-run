@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/casaos
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 87 | 15 | 12.7 | 8 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/ab1fd228-6143-4633-9f14-02a543bcabc9) |
-| 2 | pass with mocks | 92 | 10 | 9.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c20c7d32-bd82-4e3d-8e84-219a86f2cb8e) |
-| 3 | pass with mocks | 87 | 10 | 7.1 | 12 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/a528b618-8feb-4291-b950-1dd4e414bc5f) |
+| 1 | pass with mocks | 87 | 15 | 12.7 | 8 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ab1fd228-6143-4633-9f14-02a543bcabc9) |
+| 2 | pass with mocks | 92 | 10 | 9.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c20c7d32-bd82-4e3d-8e84-219a86f2cb8e) |
+| 3 | pass with mocks | 87 | 10 | 7.1 | 12 | 9 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a528b618-8feb-4291-b950-1dd4e414bc5f) |
 
 ## What was observed on a clean machine
 

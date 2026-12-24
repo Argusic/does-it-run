@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/corpusos
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 12.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9f988a6c-f686-4eab-9e3f-d83ec41be59e) |
-| 2 | pass with mocks | 92 | 3 | 13.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/1b743f3b-017d-441c-a2bc-7ae684486edd) |
+| 1 | pass | 100 | 12 | 12.3 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9f988a6c-f686-4eab-9e3f-d83ec41be59e) |
+| 2 | pass with mocks | 92 | 3 | 13.7 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1b743f3b-017d-441c-a2bc-7ae684486edd) |
 
 ## What was observed on a clean machine
 

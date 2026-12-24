@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/lattice
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 45 | 15 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0a85a31b-7856-4d94-b13d-217c849d05e8) |
-| 2 | pass with mocks | 92 | 0.02 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/27498be4-e38b-442f-a562-68b1f51da6a6) |
+| 1 | pass | 80 | 45 | 15 | 1 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0a85a31b-7856-4d94-b13d-217c849d05e8) |
+| 2 | pass with mocks | 92 | 0.02 | 1.5 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/27498be4-e38b-442f-a562-68b1f51da6a6) |
 
 ## What was observed on a clean machine
 

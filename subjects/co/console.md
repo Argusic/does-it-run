@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/console
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 40 | 32.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/42f279eb-5429-449c-84a0-e409e4e147dc) |
-| 2 | pass | 100 | 12 | 14.8 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/492afb8b-a838-43de-962a-60558da0f9d5) |
-| 3 | pass | 100 | 8 | 7.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/7722f77c-a13d-464a-9f04-f231bbfc689c) |
+| 1 | pass | 100 | 40 | 32.7 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/42f279eb-5429-449c-84a0-e409e4e147dc) |
+| 2 | pass | 100 | 12 | 14.8 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/492afb8b-a838-43de-962a-60558da0f9d5) |
+| 3 | pass | 100 | 8 | 7.1 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7722f77c-a13d-464a-9f04-f231bbfc689c) |
 
 ## What was observed on a clean machine
 

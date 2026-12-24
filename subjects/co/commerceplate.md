@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/commerceplate
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5 | 9.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a3b16407-0181-49a4-be7e-11b1ed71e1f1) |
-| 2 | pass with mocks | 92 | 2 | 10.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0fa29718-56d5-4df9-85df-340787fb92a5) |
+| 1 | pass with mocks | 92 | 5 | 9.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a3b16407-0181-49a4-be7e-11b1ed71e1f1) |
+| 2 | pass with mocks | 92 | 2 | 10.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0fa29718-56d5-4df9-85df-340787fb92a5) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/telescope
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 3.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6100ff60-9e35-413a-a271-fd2841d70ec5) |
-| 2 | pass | 100 | 27 | 19.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7e2c9c93-9173-4d73-ad3b-2be083bd522f) |
+| 1 | pass | 100 | 1.5 | 3.3 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6100ff60-9e35-413a-a271-fd2841d70ec5) |
+| 2 | pass | 100 | 27 | 19.5 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7e2c9c93-9173-4d73-ad3b-2be083bd522f) |
 
 ## What was observed on a clean machine
 

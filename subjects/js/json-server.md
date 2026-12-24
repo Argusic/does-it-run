@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/json-server
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 1.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/91987f1b-968f-471d-b846-26afb1825a79) |
-| 2 | pass | 90 | 0.25 | 2.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/29368019-8ac5-4e52-b154-41cd6316b393) |
-| 3 | pass | 100 | 5 | 2.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/331d5d81-ed29-499c-bc35-95fc497be834) |
+| 1 | pass | 100 | 3 | 1.5 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/91987f1b-968f-471d-b846-26afb1825a79) |
+| 2 | pass | 90 | 0.25 | 2.9 | 2 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/29368019-8ac5-4e52-b154-41cd6316b393) |
+| 3 | pass | 100 | 5 | 2.2 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/331d5d81-ed29-499c-bc35-95fc497be834) |
 
 ## What was observed on a clean machine
 

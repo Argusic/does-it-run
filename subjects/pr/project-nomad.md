@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/project-nomad
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 18 | 23.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/debd241a-79c8-4ee9-b46c-e50f5f8cd557) |
-| 2 | pass | 100 | 28 | 35 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/8911de39-9d97-457c-8cfd-cff6be08f2fe) |
-| 3 | pass | 96.67 | 21 | 24.6 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a0a0dad6-e8c0-46a7-a329-41d02f739398) |
+| 1 | pass | 100 | 18 | 23.3 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/debd241a-79c8-4ee9-b46c-e50f5f8cd557) |
+| 2 | pass | 100 | 28 | 35 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8911de39-9d97-457c-8cfd-cff6be08f2fe) |
+| 3 | pass | 96.67 | 21 | 24.6 | 6 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a0a0dad6-e8c0-46a7-a329-41d02f739398) |
 
 ## What was observed on a clean machine
 

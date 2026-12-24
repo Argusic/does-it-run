@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/vmprint
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 3 | 18.1 | 4 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7be44515-abee-44db-b31e-3a7d2c79943b) |
-| 2 | pass | 100 | 0.8 | 5.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c3496889-7620-4d2b-a8a9-0d7a22f2ade6) |
+| 1 | pass | 80 | 3 | 18.1 | 4 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7be44515-abee-44db-b31e-3a7d2c79943b) |
+| 2 | pass | 100 | 0.8 | 5.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c3496889-7620-4d2b-a8a9-0d7a22f2ade6) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/teracrawl
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 15.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1941d381-b088-4538-aaa0-4587e3596bee) |
-| 2 | pass with mocks | 92 | 0.5 | 11.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/bf53fcc5-81bc-42aa-a7b8-837c017ed769) |
+| 1 | pass | 100 | 2 | 15.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1941d381-b088-4538-aaa0-4587e3596bee) |
+| 2 | pass with mocks | 92 | 0.5 | 11.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bf53fcc5-81bc-42aa-a7b8-837c017ed769) |
 
 ## What was observed on a clean machine
 

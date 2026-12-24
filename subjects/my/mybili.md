@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/mybili
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 4.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/faaaa290-b4a7-444a-8329-7600fa353314) |
-| 2 | pass | 100 | 5 | 18 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e2056fd7-81b6-4028-bb45-e47546421494) |
+| 1 | pass | 100 | 5 | 4.5 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/faaaa290-b4a7-444a-8329-7600fa353314) |
+| 2 | pass | 100 | 5 | 18 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e2056fd7-81b6-4028-bb45-e47546421494) |
 
 ## What was observed on a clean machine
 

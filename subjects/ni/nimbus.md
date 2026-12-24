@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/nimbus
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 17 | 9.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6e8a03c4-2cd2-498a-b5bc-bfff546a8183) |
-| 2 | pass | 100 | 27 | 8.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d868fec7-ebff-4f6f-87b8-8a071b77f1e1) |
+| 1 | pass | 100 | 17 | 9.4 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6e8a03c4-2cd2-498a-b5bc-bfff546a8183) |
+| 2 | pass | 100 | 27 | 8.1 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d868fec7-ebff-4f6f-87b8-8a071b77f1e1) |
 
 ## What was observed on a clean machine
 

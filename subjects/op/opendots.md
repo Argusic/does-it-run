@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/opendots
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 1 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e3ff139b-91ac-4a5b-abb7-755d576ce3e6) |
-| 2 | pass | 100 | 2 | 13.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/86a473ab-c1fd-4529-8932-bf5d8a48a014) |
-| 3 | pass | 100 | 10 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b02a2cc6-bff1-4f8c-bf97-6b1631950dcd) |
+| 1 | pass with mocks | 92 | 1 | 3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e3ff139b-91ac-4a5b-abb7-755d576ce3e6) |
+| 2 | pass | 100 | 2 | 13.9 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/86a473ab-c1fd-4529-8932-bf5d8a48a014) |
+| 3 | pass | 100 | 10 | 4.7 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b02a2cc6-bff1-4f8c-bf97-6b1631950dcd) |
 
 ## What was observed on a clean machine
 

@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/jeecgboot
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 54 | 55.4 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/ad243ee1-5d10-4447-ad47-fc7b77e4c6d0) |
-| 2 | pass | 100 | 60 | 49.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/976cfe1c-7d2f-4b76-8e91-51cf3f9e9ac5) |
-| 3 | pass with mocks | 80 | 8 | 7.1 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4bfe2f6b-64ae-4af0-b65d-1e2da052ec9c) |
+| 1 | pass | 100 | 54 | 55.4 | 8 | 8 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ad243ee1-5d10-4447-ad47-fc7b77e4c6d0) |
+| 2 | pass | 100 | 60 | 49.7 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/976cfe1c-7d2f-4b76-8e91-51cf3f9e9ac5) |
+| 3 | pass with mocks | 80 | 8 | 7.1 | 5 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4bfe2f6b-64ae-4af0-b65d-1e2da052ec9c) |
 
 ## What was observed on a clean machine
 

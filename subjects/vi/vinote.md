@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/vinote
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 15 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/10c9226a-2714-4628-a3ad-e91fd8f7bf5b) |
-| 2 | pass | 100 | 3 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/34788a6a-b215-4277-98ea-40c925ad1523) |
+| 1 | pass | 100 | 4 | 15 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/10c9226a-2714-4628-a3ad-e91fd8f7bf5b) |
+| 2 | pass | 100 | 3 | 4.6 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/34788a6a-b215-4277-98ea-40c925ad1523) |
 
 ## What was observed on a clean machine
 

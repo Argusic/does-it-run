@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/runner
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 16.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bdee6f35-9d96-4a7c-aed2-e8a76f955bd7) |
-| 2 | pass | 100 | 14 | 13 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/de5d34be-7d8a-4d36-b240-076e20f131d0) |
+| 1 | pass | 100 | 13 | 16.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bdee6f35-9d96-4a7c-aed2-e8a76f955bd7) |
+| 2 | pass | 100 | 14 | 13 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/de5d34be-7d8a-4d36-b240-076e20f131d0) |
 
 ## What was observed on a clean machine
 

@@ -1,6 +1,6 @@
 # WechatSogou
 
-**Verdict: could not verify.** Argusic Score 80 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 84 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/chyroc/WechatSogou, licensed Apache-2.0, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/wechatsogou
 - Test commit: `6a7e08caa82dd7cf47331d7c303f578a4b325360`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: no run possible
-- Valid runs: 2; wall time 5.9 to 12.6 minutes
+- Test depth: no run possible, run with mocked services
+- Valid runs: 3; wall time 3.2 to 12.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/wechatsogou
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 80 | 4 | 5.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/678b31c7-2190-47d5-9596-cf4388c99fc6) |
 | 2 | fail | 80 | 12 | 12.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0673a8ba-36ee-44dc-b630-e3d13f56205c) |
+| 3 | pass with mocks | 92 | 10 | 3.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2bd49133-5632-445b-bf4f-a6d68e6b0be9) |
 
 ## What was observed on a clean machine
 
@@ -41,5 +42,13 @@ Attempt 2:
 - 3 min: `nose test runner incompatible with Python 3.12 ('imp' module removed)`
 - 1 min: `Missing hot_index constants 'duanzi' and 'dianzan' in _WechatSogouHotIndexConst`
 - 1 min: `gen_hot_url index_urls dict missing entries for 'duanzi' and 'dianzan'`
+
+Attempt 3:
+
+- 3 min: `werkzeug.contrib.cache module removed in Werkzeug 3.x - FileSystemCache import fails`
+- 2 min: `nose test runner incompatible with Python 3.12 (imp module removed)`
+- 2 min: `Invalid regex escape sequences causing SyntaxWarnings in structuring.py and api.py`
+- 1 min: `JSON decode error in structuring.py __get_post_view_perm when response is not valid JSON`
+- 1 min: `Test const had typos: duplicated 'duanzi' and 'dianzan' that don't exist in source const.py`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

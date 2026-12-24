@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/huginn
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 11 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/730f7920-64de-4d1e-a15d-6b237ca7f520) |
-| 2 | pass | 100 | 62 | 68.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/09245a9d-2540-40ad-ad39-c4de58c93667) |
-| 3 | pass | 100 | 65.8 | 65.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/19f98387-e657-4822-9685-400d7d3fed06) |
+| 1 | pass | 100 | 27 | 11 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/730f7920-64de-4d1e-a15d-6b237ca7f520) |
+| 2 | pass | 100 | 62 | 68.2 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/09245a9d-2540-40ad-ad39-c4de58c93667) |
+| 3 | pass | 100 | 65.8 | 65.7 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/19f98387-e657-4822-9685-400d7d3fed06) |
 
 ## What was observed on a clean machine
 

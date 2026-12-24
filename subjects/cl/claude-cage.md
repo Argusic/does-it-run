@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/claude-cage
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 17 | 28.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/90766e48-b9e2-424d-b4f5-18237c90361b) |
-| 2 | pass with mocks | 92 | 17 | 17.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3c647ac9-881f-4653-a2f4-60ed19f44f1b) |
-| 3 | pass with mocks | 92 | 15 | 19.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e485f9f8-fc01-4ae0-aa7a-eb691b59fae8) |
+| 1 | pass | 100 | 17 | 28.7 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/90766e48-b9e2-424d-b4f5-18237c90361b) |
+| 2 | pass with mocks | 92 | 17 | 17.7 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3c647ac9-881f-4653-a2f4-60ed19f44f1b) |
+| 3 | pass with mocks | 92 | 15 | 19.4 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e485f9f8-fc01-4ae0-aa7a-eb691b59fae8) |
 
 ## What was observed on a clean machine
 

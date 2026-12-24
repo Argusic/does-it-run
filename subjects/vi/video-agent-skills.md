@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/video-agent-skills
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 27 | 9.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9afd98e7-98eb-4a49-a0ba-713f7b998399) |
-| 2 | pass | 100 | 15 | 15.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/bbab38d3-92be-416b-aa51-a59e918bbc64) |
+| 1 | pass | 100 | 27 | 9.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9afd98e7-98eb-4a49-a0ba-713f7b998399) |
+| 2 | pass | 100 | 15 | 15.1 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bbab38d3-92be-416b-aa51-a59e918bbc64) |
 
 ## What was observed on a clean machine
 

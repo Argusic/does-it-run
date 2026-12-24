@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/nextfloor
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 19.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1ae816db-40b8-45ee-b57e-5c9832723c87) |
-| 2 | pass | 100 | 10 | 11.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/644962f3-887a-4558-9201-8e4867a233d5) |
+| 1 | pass | 100 | 12 | 19.3 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1ae816db-40b8-45ee-b57e-5c9832723c87) |
+| 2 | pass | 100 | 10 | 11.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/644962f3-887a-4558-9201-8e4867a233d5) |
 
 ## What was observed on a clean machine
 

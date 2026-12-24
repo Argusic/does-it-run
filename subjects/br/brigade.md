@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/brigade
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 46.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/064473dd-3e86-4e0c-86b2-21203a03340f) |
-| 2 | pass | 100 | 6 | 39.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7bb66a84-d892-4411-8d7a-4317c9290b8f) |
-| 3 | pass | 100 | 30 | 16.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/70ea5a34-026e-44ba-b3ee-b96e14a66c6c) |
+| 1 | pass | 100 | 8 | 46.7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/064473dd-3e86-4e0c-86b2-21203a03340f) |
+| 2 | pass | 100 | 6 | 39.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7bb66a84-d892-4411-8d7a-4317c9290b8f) |
+| 3 | pass | 100 | 30 | 16.5 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/70ea5a34-026e-44ba-b3ee-b96e14a66c6c) |
 
 ## What was observed on a clean machine
 

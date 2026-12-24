@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/manim
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 20.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8f39deb1-39ee-4b66-b3cf-06af1fd6c49a) |
-| 2 | pass | 100 | 8 | 16.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/0ff9047d-86f6-4069-b530-c9581d3f8424) |
-| 3 | pass | 100 | 8 | 32.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4a5c0b43-d969-409a-ad07-10fbfcf4fcc8) |
+| 1 | pass | 100 | 14 | 20.3 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8f39deb1-39ee-4b66-b3cf-06af1fd6c49a) |
+| 2 | pass | 100 | 8 | 16.3 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0ff9047d-86f6-4069-b530-c9581d3f8424) |
+| 3 | pass | 100 | 8 | 32.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4a5c0b43-d969-409a-ad07-10fbfcf4fcc8) |
 
 ## What was observed on a clean machine
 

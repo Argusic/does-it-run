@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/zookeeper
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3.5 | 32.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1fe8174c-54b3-406e-bc35-4296e413a212) |
-| 2 | pass | 100 | 5 | 19 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ba2e960d-356a-4427-971d-16c4600fb8ad) |
-| 3 | pass | 100 | 7 | 6.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ebbbd334-344a-4b11-bbaf-0883312abdcd) |
+| 1 | pass | 100 | 3.5 | 32.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1fe8174c-54b3-406e-bc35-4296e413a212) |
+| 2 | pass | 100 | 5 | 19 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ba2e960d-356a-4427-971d-16c4600fb8ad) |
+| 3 | pass | 100 | 7 | 6.1 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ebbbd334-344a-4b11-bbaf-0883312abdcd) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/metis
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.3 | 34.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/043b9adb-d7ce-4e6d-bbe7-a671f2e74de9) |
-| 2 | pass | 93.33 | 76 | 13 | 6 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/67f5a27b-d696-47cc-bd4b-05a5acbfe3f9) |
+| 1 | pass with mocks | 92 | 0.3 | 34.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/043b9adb-d7ce-4e6d-bbe7-a671f2e74de9) |
+| 2 | pass | 93.33 | 76 | 13 | 6 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/67f5a27b-d696-47cc-bd4b-05a5acbfe3f9) |
 
 ## What was observed on a clean machine
 

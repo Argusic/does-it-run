@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/mongo-go-driver
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 6.5 | 6.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b8562621-4362-439a-83c5-7a4538a86ceb) |
-| 2 | pass with mocks | 92 | 3 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/11f1e3cc-b716-4ed9-80c5-269b10869a22) |
-| 3 | pass with mocks | 92 | 6 | 12.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/db6f873d-6cf8-4c58-944c-ec905112d92b) |
+| 1 | pass with mocks | 92 | 6.5 | 6.4 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b8562621-4362-439a-83c5-7a4538a86ceb) |
+| 2 | pass with mocks | 92 | 3 | 7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/11f1e3cc-b716-4ed9-80c5-269b10869a22) |
+| 3 | pass with mocks | 92 | 6 | 12.9 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/db6f873d-6cf8-4c58-944c-ec905112d92b) |
 
 ## What was observed on a clean machine
 

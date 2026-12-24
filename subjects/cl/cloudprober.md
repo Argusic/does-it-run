@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/cloudprober
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 16.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/25fb3473-8220-4cd9-85ca-595f42965271) |
-| 2 | pass | 100 | 19 | 22.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ec25b771-ce04-4584-98a4-81f5626df864) |
+| 1 | pass | 100 | 16 | 16.6 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/25fb3473-8220-4cd9-85ca-595f42965271) |
+| 2 | pass | 100 | 19 | 22.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ec25b771-ce04-4584-98a4-81f5626df864) |
 
 ## What was observed on a clean machine
 

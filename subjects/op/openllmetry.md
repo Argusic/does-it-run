@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/openllmetry
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 11.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/17accc50-3955-4d51-bbbd-20d4162f3621) |
-| 2 | pass | 100 | 12 | 2.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6e41a557-9ed3-402b-bb10-06f24ee1571f) |
-| 3 | pass | 100 | 0.5 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1d40306c-669c-4f82-be4f-c0959dd150a5) |
+| 1 | pass | 100 | 8 | 11.8 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/17accc50-3955-4d51-bbbd-20d4162f3621) |
+| 2 | pass | 100 | 12 | 2.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6e41a557-9ed3-402b-bb10-06f24ee1571f) |
+| 3 | pass | 100 | 0.5 | 4 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1d40306c-669c-4f82-be4f-c0959dd150a5) |
 
 ## What was observed on a clean machine
 

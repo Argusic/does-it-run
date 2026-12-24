@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/brooks-lint
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 12.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/994f6535-af30-4e26-95da-f0e3fcffb5b7) |
-| 2 | pass | 100 | 0.5 | 5.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2a82ed58-9769-4a5d-a116-8155302a26ca) |
+| 1 | pass | 100 | 0.5 | 12.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/994f6535-af30-4e26-95da-f0e3fcffb5b7) |
+| 2 | pass | 100 | 0.5 | 5.4 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2a82ed58-9769-4a5d-a116-8155302a26ca) |
 
 ## What was observed on a clean machine
 

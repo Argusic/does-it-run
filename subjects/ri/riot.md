@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/riot
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 3.2 to 12.4 minutes
+- Valid runs: 3; wall time 3.2 to 12.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/riot
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 3.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cef61b75-2dca-4c9e-a800-22235af626f5) |
 | 2 | pass | 100 | 18 | 12.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a8682e24-f590-4071-b357-dafa2e401107) |
+| 3 | pass | 100 | 2.5 | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/63387aae-2201-4cb7-816f-64e12981cac7) |
 
 ## What was observed on a clean machine
 

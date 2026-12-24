@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/curl-cffi
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 38.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/bcf43944-77dd-4a5d-a398-e0e4d8cd6bd8) |
-| 2 | pass | 100 | 1.2 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/70b9ca4a-4c89-4937-b392-fd383f744013) |
-| 3 | pass | 100 | 12 | 9.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/62b1ae73-1e9f-4645-a2ad-5c7042e1573a) |
+| 1 | pass | 100 | 12 | 38.1 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bcf43944-77dd-4a5d-a398-e0e4d8cd6bd8) |
+| 2 | pass | 100 | 1.2 | 6.6 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/70b9ca4a-4c89-4937-b392-fd383f744013) |
+| 3 | pass | 100 | 12 | 9.3 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/62b1ae73-1e9f-4645-a2ad-5c7042e1573a) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/nonecap-py
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.4 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/992a3c5f-a176-455f-931f-4504aacd6f0c) |
-| 2 | pass with mocks | 92 | 0.5 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/15df35a9-b5e2-49f0-9c1a-8578168dcb7e) |
+| 1 | pass | 100 | 0.4 | 1.4 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/992a3c5f-a176-455f-931f-4504aacd6f0c) |
+| 2 | pass with mocks | 92 | 0.5 | 1 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/15df35a9-b5e2-49f0-9c1a-8578168dcb7e) |
 
 ## What was observed on a clean machine
 

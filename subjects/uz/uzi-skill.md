@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/uzi-skill
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 20 | 21.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/58e011f8-fd59-4adb-8400-7766d4212edf) |
-| 2 | pass | 100 | 2.5 | 9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8ce33be0-2fa9-4f17-86e9-79de92d402eb) |
-| 3 | pass | 100 | 4 | 12.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/db0cebbc-db74-407c-bd18-c7819cb55bb1) |
+| 1 | pass with mocks | 92 | 20 | 21.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/58e011f8-fd59-4adb-8400-7766d4212edf) |
+| 2 | pass | 100 | 2.5 | 9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8ce33be0-2fa9-4f17-86e9-79de92d402eb) |
+| 3 | pass | 100 | 4 | 12.3 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/db0cebbc-db74-407c-bd18-c7819cb55bb1) |
 
 ## What was observed on a clean machine
 

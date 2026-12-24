@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/selfgraph
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 90 | 0.4 | 48.3 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cf90348e-3cc7-4b29-b0dc-f7fdd81f2c4e) |
-| 2 | pass | 80 | 1.2 | 16.7 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/383c9f28-f834-40c6-8a9a-3e01ca528327) |
+| 1 | pass | 90 | 0.4 | 48.3 | 2 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/cf90348e-3cc7-4b29-b0dc-f7fdd81f2c4e) |
+| 2 | pass | 80 | 1.2 | 16.7 | 1 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/383c9f28-f834-40c6-8a9a-3e01ca528327) |
 
 ## What was observed on a clean machine
 

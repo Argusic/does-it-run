@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/doom-engine-windows
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 22 | 21.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/8c873434-2953-4748-875b-06a656c01153) |
-| 2 | pass | 100 | 68 | 44.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4b813ed9-eb42-4881-8561-6e4eb16faaae) |
+| 1 | pass with mocks | 92 | 22 | 21.3 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8c873434-2953-4748-875b-06a656c01153) |
+| 2 | pass | 100 | 68 | 44.2 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4b813ed9-eb42-4881-8561-6e4eb16faaae) |
 
 ## What was observed on a clean machine
 

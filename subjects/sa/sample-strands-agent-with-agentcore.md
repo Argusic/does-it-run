@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/sample-strands-agent-with-a
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 6.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/74dc10cc-9948-42ec-a5b3-b1ccc4dcf31a) |
-| 2 | pass | 100 | 8 | 5.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/db4e9b48-d500-4509-9e29-357473222be6) |
+| 1 | pass | 100 | 4 | 6.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/74dc10cc-9948-42ec-a5b3-b1ccc4dcf31a) |
+| 2 | pass | 100 | 8 | 5.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/db4e9b48-d500-4509-9e29-357473222be6) |
 
 ## What was observed on a clean machine
 

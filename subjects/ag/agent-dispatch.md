@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/agent-dispatch
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 9 | 9.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8964ba89-eb29-484e-80a6-932878bab9e2) |
-| 2 | pass with mocks | 92 | 5 | 23.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/117ba61a-f922-41fd-a7b0-3b10c0a1d374) |
+| 1 | pass with mocks | 92 | 9 | 9.4 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8964ba89-eb29-484e-80a6-932878bab9e2) |
+| 2 | pass with mocks | 92 | 5 | 23.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/117ba61a-f922-41fd-a7b0-3b10c0a1d374) |
 
 ## What was observed on a clean machine
 

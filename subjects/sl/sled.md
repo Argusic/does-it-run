@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/sled
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.18 | 16.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/6b1f3396-f3ba-44bc-9ce8-9e1bf7ad0ace) |
-| 2 | pass | 100 | 7 | 18.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9c64742e-5da2-437c-b6b6-45ccfc6fee95) |
-| 3 | pass | 100 | 0.5 | 10.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9f52617a-7ae2-4b3b-88d1-11230e7a56ab) |
+| 1 | pass | 100 | 0.18 | 16.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6b1f3396-f3ba-44bc-9ce8-9e1bf7ad0ace) |
+| 2 | pass | 100 | 7 | 18.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9c64742e-5da2-437c-b6b6-45ccfc6fee95) |
+| 3 | pass | 100 | 0.5 | 10.5 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9f52617a-7ae2-4b3b-88d1-11230e7a56ab) |
 
 ## What was observed on a clean machine
 

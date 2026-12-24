@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/riff
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 3 | 21.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/67d74cb8-403c-47b6-a0c5-793ea057751c) |
-| 2 | pass | 100 | 0.4 | 7.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/4ef01fa8-a4a5-49f9-802b-1e500f2ecde4) |
+| 1 | pass with mocks | 92 | 3 | 21.3 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/67d74cb8-403c-47b6-a0c5-793ea057751c) |
+| 2 | pass | 100 | 0.4 | 7.5 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4ef01fa8-a4a5-49f9-802b-1e500f2ecde4) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/imdb-scout-mod
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 88.67 | 30 | 47 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ffac102d-5c5e-4b08-9350-95fa3d4a6848) |
-| 2 | pass with mocks | 92 | 4 | 16.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/72a95c17-d81e-467a-95e3-3e7cfa5d6fa8) |
+| 1 | pass with mocks | 88.67 | 30 | 47 | 6 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ffac102d-5c5e-4b08-9350-95fa3d4a6848) |
+| 2 | pass with mocks | 92 | 4 | 16.9 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/72a95c17-d81e-467a-95e3-3e7cfa5d6fa8) |
 
 ## What was observed on a clean machine
 

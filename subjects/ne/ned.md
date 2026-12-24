@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/ned
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 26.1 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/5ee204cc-e14e-49f2-8187-88e13d0b6ef0) |
-| 2 | pass | 100 | 28 | 28.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d308386c-e771-4391-8479-13ed5f2b01c5) |
+| 1 | pass | 100 | 25 | 26.1 | 8 | 8 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5ee204cc-e14e-49f2-8187-88e13d0b6ef0) |
+| 2 | pass | 100 | 28 | 28.9 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d308386c-e771-4391-8479-13ed5f2b01c5) |
 
 ## What was observed on a clean machine
 

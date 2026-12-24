@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/httpmq
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5.2 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ccbf3231-4174-4270-9c75-8f488c7574a2) |
-| 2 | pass | 100 | 2.5 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bdcfa6f3-dc56-4131-b810-b864fb6b9c70) |
+| 1 | pass | 100 | 5.2 | 4 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ccbf3231-4174-4270-9c75-8f488c7574a2) |
+| 2 | pass | 100 | 2.5 | 4.2 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bdcfa6f3-dc56-4131-b810-b864fb6b9c70) |
 
 ## What was observed on a clean machine
 

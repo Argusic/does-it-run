@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/500-ai-agents-projects
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 12 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/230540eb-50de-4c61-ba6a-419e3094649b) |
-| 2 | pass with mocks | 92 | 12 | 3.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a5a92008-4159-46b9-80ef-af7d3c129b9e) |
-| 3 | pass with mocks | 92 | 15 | 10.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fec8629b-9aa9-4ff5-9bd8-bbaefc1a71c5) |
+| 1 | pass | 100 | 4 | 12 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/230540eb-50de-4c61-ba6a-419e3094649b) |
+| 2 | pass with mocks | 92 | 12 | 3.7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a5a92008-4159-46b9-80ef-af7d3c129b9e) |
+| 3 | pass with mocks | 92 | 15 | 10.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/fec8629b-9aa9-4ff5-9bd8-bbaefc1a71c5) |
 
 ## What was observed on a clean machine
 

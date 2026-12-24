@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/nest-turbo-starter
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 8.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a9249871-3209-4cd7-a651-2ffdff1b9115) |
-| 2 | pass | 100 | 11 | 11.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/aa86af72-314d-4d11-811f-ae8232662b66) |
+| 1 | pass with mocks | 92 | 8 | 8.3 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a9249871-3209-4cd7-a651-2ffdff1b9115) |
+| 2 | pass | 100 | 11 | 11.6 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/aa86af72-314d-4d11-811f-ae8232662b66) |
 
 ## What was observed on a clean machine
 

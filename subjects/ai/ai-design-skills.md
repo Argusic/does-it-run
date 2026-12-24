@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/ai-design-skills
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.3 | 2.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0e6462d6-c431-42f7-931f-68333f55c00c) |
-| 2 | pass | 100 | 2.1 | 0.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a3ad7724-f7ca-4447-85b0-70217485d5a1) |
-| 3 | pass | 100 | 0.07 | 0.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e0d00903-4cfc-4dd9-906e-0f71ba75b6da) |
+| 1 | pass | 100 | 2.3 | 2.8 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0e6462d6-c431-42f7-931f-68333f55c00c) |
+| 2 | pass | 100 | 2.1 | 0.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a3ad7724-f7ca-4447-85b0-70217485d5a1) |
+| 3 | pass | 100 | 0.07 | 0.6 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e0d00903-4cfc-4dd9-906e-0f71ba75b6da) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/node-red-contrib-home-assis
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 2.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/af362770-87d2-4aae-bb73-637e9a3fd6c0) |
-| 2 | pass | 100 | 5 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d77d21ce-db9e-4658-8f26-f58e501384ef) |
+| 1 | pass | 100 | 1.5 | 2.1 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/af362770-87d2-4aae-bb73-637e9a3fd6c0) |
+| 2 | pass | 100 | 5 | 1.8 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d77d21ce-db9e-4658-8f26-f58e501384ef) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/knock-knock
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 62 | 19.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6cba2592-a85a-4248-bf67-436ef1f68eb6) |
-| 2 | pass | 100 | 7 | 5.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7f1a61b2-d296-4fe3-abf1-ba0eb1b20a19) |
+| 1 | pass with mocks | 92 | 62 | 19.3 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6cba2592-a85a-4248-bf67-436ef1f68eb6) |
+| 2 | pass | 100 | 7 | 5.6 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7f1a61b2-d296-4fe3-abf1-ba0eb1b20a19) |
 
 ## What was observed on a clean machine
 

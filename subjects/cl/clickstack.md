@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/clickstack
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.5 | 15.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/49e9395b-bc9c-414b-a214-3d7ae9752c99) |
-| 2 | pass | 100 | 27 | 27.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/bfee310a-14f9-46fd-bc84-b55313d628ce) |
-| 3 | pass | 100 | 8 | 29.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/385e5a4f-0dae-4f80-93ba-ff3f5bfe4864) |
+| 1 | pass with mocks | 92 | 2.5 | 15.6 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/49e9395b-bc9c-414b-a214-3d7ae9752c99) |
+| 2 | pass | 100 | 27 | 27.5 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bfee310a-14f9-46fd-bc84-b55313d628ce) |
+| 3 | pass | 100 | 8 | 29.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/385e5a4f-0dae-4f80-93ba-ff3f5bfe4864) |
 
 ## What was observed on a clean machine
 

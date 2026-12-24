@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/gophenberg
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 16 | 16.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/72a5b7e5-3daa-44aa-915e-82da3a113bf3) |
-| 2 | pass | 100 | 16 | 18.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/635a95b6-de7b-4452-bf66-a5e23a531824) |
+| 1 | pass | 100 | 16 | 16.7 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/72a5b7e5-3daa-44aa-915e-82da3a113bf3) |
+| 2 | pass | 100 | 16 | 18.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/635a95b6-de7b-4452-bf66-a5e23a531824) |
 
 ## What was observed on a clean machine
 

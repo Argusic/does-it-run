@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/gemini-app2api
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.1 | 4.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/74760be4-4e50-4a79-bcae-01ad6d79ad36) |
-| 2 | pass | 100 | 0.1 | 2.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/801631d5-3542-4d35-bca3-ade05dbb72c2) |
+| 1 | pass with mocks | 92 | 0.1 | 4.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/74760be4-4e50-4a79-bcae-01ad6d79ad36) |
+| 2 | pass | 100 | 0.1 | 2.9 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/801631d5-3542-4d35-bca3-ade05dbb72c2) |
 
 ## What was observed on a clean machine
 

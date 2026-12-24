@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/dailybrief
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2.1 | 33.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/72649c9a-e546-4ed1-9b03-836662d2c32e) |
-| 2 | pass with mocks | 92 | 6 | 13.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a7ffa5dc-065b-4449-aa20-5c557049d9ac) |
+| 1 | pass with mocks | 92 | 2.1 | 33.9 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/72649c9a-e546-4ed1-9b03-836662d2c32e) |
+| 2 | pass with mocks | 92 | 6 | 13.6 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a7ffa5dc-065b-4449-aa20-5c557049d9ac) |
 
 ## What was observed on a clean machine
 

@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/hunk
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 3 | 36.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0d4dbe81-6ad7-49f5-a7a8-5abc81c9e0f3) |
-| 2 | pass | 100 | 2 | 18.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8282aaea-bf8d-4703-a197-0b36f210b3e5) |
-| 3 | pass | 100 | 30 | 13.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ae1f9569-fe4e-4c27-b4cc-6d5815093e76) |
+| 1 | pass | 80 | 3 | 36.8 | 1 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0d4dbe81-6ad7-49f5-a7a8-5abc81c9e0f3) |
+| 2 | pass | 100 | 2 | 18.8 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8282aaea-bf8d-4703-a197-0b36f210b3e5) |
+| 3 | pass | 100 | 30 | 13.4 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ae1f9569-fe4e-4c27-b4cc-6d5815093e76) |
 
 ## What was observed on a clean machine
 

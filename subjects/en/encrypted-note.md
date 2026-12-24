@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/encrypted-note
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7.5 | 7.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e6836c33-fa36-44e7-bd92-684a3293c697) |
-| 2 | pass | 100 | 4 | 3.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/abfafc7e-ad62-4d51-b8ef-454a50b882d4) |
+| 1 | pass | 100 | 7.5 | 7.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e6836c33-fa36-44e7-bd92-684a3293c697) |
+| 2 | pass | 100 | 4 | 3.8 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/abfafc7e-ad62-4d51-b8ef-454a50b882d4) |
 
 ## What was observed on a clean machine
 

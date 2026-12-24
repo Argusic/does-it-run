@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/gpt-image2-ecommerce
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 7.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bfcf9d47-0a8f-4709-b9dd-c40afdcb825f) |
-| 2 | pass with mocks | 92 | 3 | 6.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/254c1f53-fed5-40f7-bc37-674fbb6130fa) |
+| 1 | pass with mocks | 92 | 8 | 7.2 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bfcf9d47-0a8f-4709-b9dd-c40afdcb825f) |
+| 2 | pass with mocks | 92 | 3 | 6.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/254c1f53-fed5-40f7-bc37-674fbb6130fa) |
 
 ## What was observed on a clean machine
 

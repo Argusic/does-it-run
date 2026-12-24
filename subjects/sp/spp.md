@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/spp
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 4.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a0c6c4db-fbd1-47da-a019-c45015fdb135) |
-| 2 | pass | 100 | 10 | 9.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01662fca-35f2-402f-b18f-cba7ec90bec2) |
+| 1 | pass | 100 | 1 | 4.1 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a0c6c4db-fbd1-47da-a019-c45015fdb135) |
+| 2 | pass | 100 | 10 | 9.6 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/01662fca-35f2-402f-b18f-cba7ec90bec2) |
 
 ## What was observed on a clean machine
 

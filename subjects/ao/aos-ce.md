@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/aos-ce
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6c87839e-41ac-40c1-b570-02c5c5e49142) |
-| 2 | pass with mocks | 77 | 5 | 13.8 | 4 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8997db62-10cf-4447-a97f-ebd5575f7898) |
-| 3 | pass | 100 | 3 | 4.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f696a417-e169-45ce-856a-a592828c27c2) |
+| 1 | pass | 100 | 5 | 4 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6c87839e-41ac-40c1-b570-02c5c5e49142) |
+| 2 | pass with mocks | 77 | 5 | 13.8 | 4 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8997db62-10cf-4447-a97f-ebd5575f7898) |
+| 3 | pass | 100 | 3 | 4.8 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f696a417-e169-45ce-856a-a592828c27c2) |
 
 ## What was observed on a clean machine
 

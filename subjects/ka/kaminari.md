@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/kaminari
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 3.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/55ae0b90-d366-493e-9c9c-3f602e1a3ea5) |
-| 2 | pass | 100 | 10 | 14.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9cc628da-2090-4cd1-804b-8570b41dcf75) |
+| 1 | pass | 100 | 0.5 | 3.5 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/55ae0b90-d366-493e-9c9c-3f602e1a3ea5) |
+| 2 | pass | 100 | 10 | 14.3 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9cc628da-2090-4cd1-804b-8570b41dcf75) |
 
 ## What was observed on a clean machine
 

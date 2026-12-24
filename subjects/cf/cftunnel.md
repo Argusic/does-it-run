@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/cftunnel
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 12.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b7b5c14f-f1a1-4843-ac9f-4175e189ae32) |
-| 2 | pass | 100 | 2 | 5.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/07be9541-b298-45bf-9437-398a3310f748) |
+| 1 | pass | 100 | 3 | 12.8 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b7b5c14f-f1a1-4843-ac9f-4175e189ae32) |
+| 2 | pass | 100 | 2 | 5.1 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/07be9541-b298-45bf-9437-398a3310f748) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/awesome-hermes-usecases
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 12.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/6e328073-e346-43f4-9b9e-ab750739c18f) |
-| 2 | pass | 100 | 2.3 | 8.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9cf35812-6229-4d8a-9cf8-ad0cd15481dc) |
+| 1 | pass | 100 | 2 | 12.3 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6e328073-e346-43f4-9b9e-ab750739c18f) |
+| 2 | pass | 100 | 2.3 | 8.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/9cf35812-6229-4d8a-9cf8-ad0cd15481dc) |
 
 ## What was observed on a clean machine
 

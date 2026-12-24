@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/geodesk
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 2.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fc734314-37f8-4a3e-a941-b9b8f57c2444) |
-| 2 | pass | 100 | 2 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3a463132-b6ea-4744-9c27-ac54a130382a) |
+| 1 | pass | 100 | 3 | 2.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/fc734314-37f8-4a3e-a941-b9b8f57c2444) |
+| 2 | pass | 100 | 2 | 2.2 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3a463132-b6ea-4744-9c27-ac54a130382a) |
 
 ## What was observed on a clean machine
 

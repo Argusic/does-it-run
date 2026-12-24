@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/marktext
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 15.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/83c6d904-e5b8-42b8-a710-76659cced5e2) |
-| 2 | pass | 100 | 5 | 8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/ce7fd052-fd23-4163-8d8f-d793c090de47) |
-| 3 | pass | 100 | 8 | 9.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e8a8d28c-8d5e-43ec-9c20-18bf514cf48a) |
+| 1 | pass | 100 | 15 | 15.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/83c6d904-e5b8-42b8-a710-76659cced5e2) |
+| 2 | pass | 100 | 5 | 8 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ce7fd052-fd23-4163-8d8f-d793c090de47) |
+| 3 | pass | 100 | 8 | 9.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e8a8d28c-8d5e-43ec-9c20-18bf514cf48a) |
 
 ## What was observed on a clean machine
 

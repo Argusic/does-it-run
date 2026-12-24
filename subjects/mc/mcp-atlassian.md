@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/mcp-atlassian
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 6.7 to 8.3 minutes
+- Valid runs: 3; wall time 3.4 to 8.3 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/mcp-atlassian
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 5 | 6.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c0ea8daa-c80e-41e8-b687-bd1d253d8dc6) |
 | 2 | pass with mocks | 92 | 0.08 | 8.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a4c35f12-97d8-4ee4-bfd8-fc9a21dad999) |
+| 3 | pass with mocks | 92 | 2.3 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/994b7d92-abaf-4283-a12a-6e8d3c3d6f60) |
 
 ## What was observed on a clean machine
 

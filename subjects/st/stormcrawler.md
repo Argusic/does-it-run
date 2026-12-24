@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/stormcrawler
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 15.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/759a6fe5-7509-45c3-a669-4b7831efa45d) |
-| 2 | pass | 100 | 14 | 19.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f6b0de80-c4a0-4398-ae33-50612857fd0e) |
+| 1 | pass | 100 | 5 | 15.3 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/759a6fe5-7509-45c3-a669-4b7831efa45d) |
+| 2 | pass | 100 | 14 | 19.8 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f6b0de80-c4a0-4398-ae33-50612857fd0e) |
 
 ## What was observed on a clean machine
 

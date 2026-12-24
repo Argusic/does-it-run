@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/invisible-puppeteer
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0b4f2ff5-0b8d-4ca5-8f31-32d5de86137c) |
-| 2 | pass | 100 | 0.12 | 9.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ff2cfe04-983a-4362-95e8-f0b95374822a) |
+| 1 | pass | 100 | 1 | 3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0b4f2ff5-0b8d-4ca5-8f31-32d5de86137c) |
+| 2 | pass | 100 | 0.12 | 9.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ff2cfe04-983a-4362-95e8-f0b95374822a) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/life-kline
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 7.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/75a19bc2-fa20-40f9-a774-18dd6c39aa40) |
-| 2 | pass | 100 | 2 | 3.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1072fe05-c06c-4a79-b3fc-d5e8392c6232) |
+| 1 | pass | 100 | 7 | 7.4 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/75a19bc2-fa20-40f9-a774-18dd6c39aa40) |
+| 2 | pass | 100 | 2 | 3.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1072fe05-c06c-4a79-b3fc-d5e8392c6232) |
 
 ## What was observed on a clean machine
 

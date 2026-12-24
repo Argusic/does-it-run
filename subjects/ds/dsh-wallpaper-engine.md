@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/dsh-wallpaper-engine
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 72.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/21cb6e1a-abf6-40a5-87aa-c50a7c8aa17b) |
-| 2 | pass with mocks | 92 | 8 | 9.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/764d1583-d8d2-4cfa-b2f0-9b0c1e5e7e27) |
-| 3 | pass | 100 | 35 | 34.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/1b97c764-1e9c-40ea-8140-25a851812a21) |
+| 1 | pass | 100 | 8 | 72.3 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/21cb6e1a-abf6-40a5-87aa-c50a7c8aa17b) |
+| 2 | pass with mocks | 92 | 8 | 9.4 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/764d1583-d8d2-4cfa-b2f0-9b0c1e5e7e27) |
+| 3 | pass | 100 | 35 | 34.9 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1b97c764-1e9c-40ea-8140-25a851812a21) |
 
 ## What was observed on a clean machine
 

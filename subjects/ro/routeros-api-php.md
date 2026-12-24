@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/routeros-api-php
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 11.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/5a8f2d9e-3f37-46bb-a069-a7efdb74eeff) |
-| 2 | pass with mocks | 92 | 8 | 11.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/66407e2f-c8cf-4a11-b6c0-cef8da19b59c) |
+| 1 | pass with mocks | 92 | 15 | 11.7 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5a8f2d9e-3f37-46bb-a069-a7efdb74eeff) |
+| 2 | pass with mocks | 92 | 8 | 11.2 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/66407e2f-c8cf-4a11-b6c0-cef8da19b59c) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/numaflow
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 39 | 39.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/34632f36-2b20-4d78-9db2-8590caeaddab) |
-| 2 | pass | 100 | 6 | 11.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/94baf779-bb48-48a3-a1ae-769f2b3b8619) |
+| 1 | pass with mocks | 92 | 39 | 39.7 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/34632f36-2b20-4d78-9db2-8590caeaddab) |
+| 2 | pass | 100 | 6 | 11.1 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/94baf779-bb48-48a3-a1ae-769f2b3b8619) |
 
 ## What was observed on a clean machine
 

@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/deer-flow
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 61.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/686691bf-5329-43e0-a397-8cc36eef8ee4) |
-| 2 | pass | 100 | 2 | 62.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/60ff7aff-a589-4680-87a0-44268347d598) |
-| 3 | pass | 100 | 31 | 31.3 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/0d476dfb-b796-4188-9a10-e3632cea823a) |
+| 1 | pass | 100 | 2 | 61.7 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/686691bf-5329-43e0-a397-8cc36eef8ee4) |
+| 2 | pass | 100 | 2 | 62.3 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/60ff7aff-a589-4680-87a0-44268347d598) |
+| 3 | pass | 100 | 31 | 31.3 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0d476dfb-b796-4188-9a10-e3632cea823a) |
 
 ## What was observed on a clean machine
 

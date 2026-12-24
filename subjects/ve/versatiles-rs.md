@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/versatiles-rs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 17 | 23 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/49dbeeb5-3c79-48fb-9bcc-2adf094bf0ff) |
-| 2 | pass | 100 | 21 | 13.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bb2e886f-da04-498a-9c84-832a590655cf) |
+| 1 | pass | 100 | 17 | 23 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/49dbeeb5-3c79-48fb-9bcc-2adf094bf0ff) |
+| 2 | pass | 100 | 21 | 13.7 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bb2e886f-da04-498a-9c84-832a590655cf) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/data
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 7.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f6310062-0d36-4893-b944-8d897b26b7b7) |
-| 2 | pass | 100 | 9 | 10.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1a4ea852-ede4-43d7-bb6d-cd423f62c083) |
+| 1 | pass | 100 | 6 | 7.3 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f6310062-0d36-4893-b944-8d897b26b7b7) |
+| 2 | pass | 100 | 9 | 10.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1a4ea852-ede4-43d7-bb6d-cd423f62c083) |
 
 ## What was observed on a clean machine
 

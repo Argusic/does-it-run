@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/timeshape
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 11.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4c92c0e3-78cb-4939-bc68-cad4a3ab3abe) |
-| 2 | pass | 100 | 5 | 5.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a1b2ea4a-a607-4f47-a79c-4071f01e00e2) |
+| 1 | pass | 100 | 12 | 11.3 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4c92c0e3-78cb-4939-bc68-cad4a3ab3abe) |
+| 2 | pass | 100 | 5 | 5.6 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a1b2ea4a-a607-4f47-a79c-4071f01e00e2) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/openflare
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 19 | 20.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/a1f1aed4-bad9-4027-ad81-c479320452df) |
-| 2 | pass | 100 | 28 | 14.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/de11ecd0-b578-42d2-80cc-db865dedbdc1) |
+| 1 | pass | 100 | 19 | 20.4 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a1f1aed4-bad9-4027-ad81-c479320452df) |
+| 2 | pass | 100 | 28 | 14.3 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/de11ecd0-b578-42d2-80cc-db865dedbdc1) |
 
 ## What was observed on a clean machine
 

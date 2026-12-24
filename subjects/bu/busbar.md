@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/busbar
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7.5 | 13.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1cef2b48-d270-487a-b01f-38a7bf7348ed) |
-| 2 | pass | 100 | 3 | 17.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cade528b-7e0d-46d7-9a9b-a34c5da39275) |
+| 1 | pass | 100 | 7.5 | 13.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1cef2b48-d270-487a-b01f-38a7bf7348ed) |
+| 2 | pass | 100 | 3 | 17.5 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/cade528b-7e0d-46d7-9a9b-a34c5da39275) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/deskdive
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 10 | 18.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/593b8953-88f3-4bbc-93b9-5a1b32b36d01) |
-| 2 | pass | 100 | 15 | 18.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bbffe093-8b24-486f-a073-9ab01e690e51) |
+| 1 | pass | 100 | 10 | 18.3 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/593b8953-88f3-4bbc-93b9-5a1b32b36d01) |
+| 2 | pass | 100 | 15 | 18.6 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bbffe093-8b24-486f-a073-9ab01e690e51) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/paper-age
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 8.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/32c38276-5bdd-4ac4-a49b-6ebf1d0b6709) |
-| 2 | pass | 100 | 2 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4fa3a678-5b38-4f12-9b1b-fc274bc80fbf) |
+| 1 | pass | 100 | 8 | 8.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/32c38276-5bdd-4ac4-a49b-6ebf1d0b6709) |
+| 2 | pass | 100 | 2 | 4.7 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/4fa3a678-5b38-4f12-9b1b-fc274bc80fbf) |
 
 ## What was observed on a clean machine
 

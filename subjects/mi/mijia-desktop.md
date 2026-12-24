@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/mijia-desktop
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 13 | 15.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b245a376-35bc-4a47-803d-c890e2ba8c68) |
-| 2 | pass | 100 | 10 | 9.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c572ea23-831e-4ac5-99d2-426daa38035e) |
+| 1 | pass with mocks | 92 | 13 | 15.1 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b245a376-35bc-4a47-803d-c890e2ba8c68) |
+| 2 | pass | 100 | 10 | 9.1 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c572ea23-831e-4ac5-99d2-426daa38035e) |
 
 ## What was observed on a clean machine
 

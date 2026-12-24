@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/whisper-tiktok
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 5.9 | 7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/58ebf6f3-2c64-4be5-bdf9-5b5b503f2231) |
-| 2 | pass with mocks | 92 | 2 | 11.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e101459e-2ca2-446e-8663-b62361850701) |
+| 1 | pass with mocks | 92 | 5.9 | 7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/58ebf6f3-2c64-4be5-bdf9-5b5b503f2231) |
+| 2 | pass with mocks | 92 | 2 | 11.5 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/e101459e-2ca2-446e-8663-b62361850701) |
 
 ## What was observed on a clean machine
 

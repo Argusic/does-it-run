@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/langchain4j-spring
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2.5 | 17.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1d746071-dcf4-4b1b-8bb8-7ce2d3236820) |
-| 2 | pass | 100 | 22 | 19.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/61d54b68-b0b5-4719-ba34-2f8a71456a99) |
+| 1 | pass | 100 | 2.5 | 17.6 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/1d746071-dcf4-4b1b-8bb8-7ce2d3236820) |
+| 2 | pass | 100 | 22 | 19.8 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/61d54b68-b0b5-4719-ba34-2f8a71456a99) |
 
 ## What was observed on a clean machine
 

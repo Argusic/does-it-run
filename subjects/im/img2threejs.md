@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/img2threejs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 28.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/10f2e903-8c77-41d2-be67-728c6a2f9744) |
-| 2 | pass | 100 | 0 | 7.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bfd20c3e-8f58-4ea5-98bc-2b703cf48202) |
-| 3 | pass | 100 | 0 | 11 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/023d2e1a-99ac-4d2b-a5c1-5cf16eca9f14) |
+| 1 | pass | 100 | 0 | 28.7 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/10f2e903-8c77-41d2-be67-728c6a2f9744) |
+| 2 | pass | 100 | 0 | 7.5 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bfd20c3e-8f58-4ea5-98bc-2b703cf48202) |
+| 3 | pass | 100 | 0 | 11 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/023d2e1a-99ac-4d2b-a5c1-5cf16eca9f14) |
 
 ## What was observed on a clean machine
 

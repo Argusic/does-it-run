@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/openjk-star-wars-jedi-engin
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 15 | 14.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6ae44206-65b5-4ab4-b014-917da08ef223) |
-| 2 | pass | 100 | 14 | 14.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/dd3a3a73-b4b2-4957-92f7-515f69ca326a) |
+| 1 | pass with mocks | 92 | 15 | 14.8 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/6ae44206-65b5-4ab4-b014-917da08ef223) |
+| 2 | pass | 100 | 14 | 14.7 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/dd3a3a73-b4b2-4957-92f7-515f69ca326a) |
 
 ## What was observed on a clean machine
 

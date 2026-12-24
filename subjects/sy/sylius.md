@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/sylius
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 23.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/45dadb57-5d9e-4f8f-8221-33e9accab981) |
-| 2 | pass | 100 | 32 | 42.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3cd1e5ae-7b88-4bc3-87a3-aa5148d436da) |
-| 3 | pass | 100 | 1 | 13 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2cad8942-cb32-4542-92d8-b4b1e5e4705a) |
+| 1 | pass | 100 | 25 | 23.8 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/45dadb57-5d9e-4f8f-8221-33e9accab981) |
+| 2 | pass | 100 | 32 | 42.6 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3cd1e5ae-7b88-4bc3-87a3-aa5148d436da) |
+| 3 | pass | 100 | 1 | 13 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2cad8942-cb32-4542-92d8-b4b1e5e4705a) |
 
 ## What was observed on a clean machine
 

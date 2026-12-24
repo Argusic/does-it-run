@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/noca
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4 | 7.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/dcebe4f4-9566-49cc-a686-cb0ba52e3bca) |
-| 2 | pass | 100 | 2 | 19.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0eef6313-7151-4af2-b258-cb810eb2b48e) |
-| 3 | pass | 100 | 2.1 | 11.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2f082bd9-0ac2-4fb6-80ca-98e64d94d1ec) |
+| 1 | pass | 100 | 4 | 7.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/dcebe4f4-9566-49cc-a686-cb0ba52e3bca) |
+| 2 | pass | 100 | 2 | 19.6 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0eef6313-7151-4af2-b258-cb810eb2b48e) |
+| 3 | pass | 100 | 2.1 | 11.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2f082bd9-0ac2-4fb6-80ca-98e64d94d1ec) |
 
 ## What was observed on a clean machine
 

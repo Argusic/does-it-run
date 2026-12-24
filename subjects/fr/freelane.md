@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/freelane
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8.5 | 5.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fbe07cc5-b89f-47c1-93f6-b6a6634a757a) |
-| 2 | pass | 100 | 5.2 | 3.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5d98b17e-dbb0-459f-a64c-305d8a75134b) |
+| 1 | pass | 100 | 8.5 | 5.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/fbe07cc5-b89f-47c1-93f6-b6a6634a757a) |
+| 2 | pass | 100 | 5.2 | 3.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5d98b17e-dbb0-459f-a64c-305d8a75134b) |
 
 ## What was observed on a clean machine
 

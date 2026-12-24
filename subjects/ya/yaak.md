@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/yaak
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23 | 24 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c225def5-2ebf-4789-8984-f2513730560c) |
-| 2 | pass | 100 | 7 | 10.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/f928f1ec-c9f3-4e5d-8f66-76eba07fa722) |
-| 3 | pass | 95 | 39 | 23.3 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ff70c7d9-be2a-41ad-8586-cfe3d3eea5a5) |
+| 1 | pass | 100 | 23 | 24 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c225def5-2ebf-4789-8984-f2513730560c) |
+| 2 | pass | 100 | 7 | 10.4 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f928f1ec-c9f3-4e5d-8f66-76eba07fa722) |
+| 3 | pass | 95 | 39 | 23.3 | 4 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ff70c7d9-be2a-41ad-8586-cfe3d3eea5a5) |
 
 ## What was observed on a clean machine
 

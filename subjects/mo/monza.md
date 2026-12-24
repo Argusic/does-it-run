@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/monza
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 80 | 11 | 12.4 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ab854da8-59ba-422a-9603-79cb63fb2d4c) |
-| 2 | pass | 90 | 14 | 14.1 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/58bc7f71-52bd-4baa-a2e9-7391ba6860e4) |
+| 1 | pass | 80 | 11 | 12.4 | 1 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ab854da8-59ba-422a-9603-79cb63fb2d4c) |
+| 2 | pass | 90 | 14 | 14.1 | 2 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/58bc7f71-52bd-4baa-a2e9-7391ba6860e4) |
 
 ## What was observed on a clean machine
 

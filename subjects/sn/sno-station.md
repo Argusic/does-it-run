@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/sno-station
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 28 | 15.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/98441262-1814-4b76-b289-5385f7023247) |
-| 2 | pass | 100 | 11 | 12.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/d57a3dc5-9517-45d0-b52d-d00a2fe4aac0) |
+| 1 | pass with mocks | 92 | 28 | 15.1 | 6 | 6 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/98441262-1814-4b76-b289-5385f7023247) |
+| 2 | pass | 100 | 11 | 12.1 | 7 | 7 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d57a3dc5-9517-45d0-b52d-d00a2fe4aac0) |
 
 ## What was observed on a clean machine
 

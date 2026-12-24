@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/corvus
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 6 | 7.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/845f0a2f-2e89-4d6f-a1de-0a3aa7f1998f) |
-| 2 | pass | 100 | 8 | 4.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5670ea2d-6b56-4260-a5ec-dca54f793e33) |
+| 1 | pass | 100 | 6 | 7.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/845f0a2f-2e89-4d6f-a1de-0a3aa7f1998f) |
+| 2 | pass | 100 | 8 | 4.4 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5670ea2d-6b56-4260-a5ec-dca54f793e33) |
 
 ## What was observed on a clean machine
 

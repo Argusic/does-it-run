@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/audiotext
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 8.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/efa56f02-99d1-4746-9382-a3638534774f) |
-| 2 | pass with mocks | 72 | 14.3 | 15.2 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/69ba5055-2c4c-47d4-83ee-8f5c6ffdf42a) |
+| 1 | pass | 100 | 9 | 8.4 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/efa56f02-99d1-4746-9382-a3638534774f) |
+| 2 | pass with mocks | 72 | 14.3 | 15.2 | 1 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/69ba5055-2c4c-47d4-83ee-8f5c6ffdf42a) |
 
 ## What was observed on a clean machine
 

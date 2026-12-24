@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/security-audit-skill
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/189cb7a5-4433-409e-94b2-877e77d87a7c) |
-| 2 | pass | 100 | 0 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/62ab86f6-b2ac-4d6f-853a-d95b97743319) |
-| 3 | pass | 100 | 0.5 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5cccec66-a433-4eb8-a449-cd0d3e1d771d) |
+| 1 | pass | 100 | 0 | 1.2 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/189cb7a5-4433-409e-94b2-877e77d87a7c) |
+| 2 | pass | 100 | 0 | 1.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/62ab86f6-b2ac-4d6f-853a-d95b97743319) |
+| 3 | pass | 100 | 0.5 | 1.7 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5cccec66-a433-4eb8-a449-cd0d3e1d771d) |
 
 ## What was observed on a clean machine
 

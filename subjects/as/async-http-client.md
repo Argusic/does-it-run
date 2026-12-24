@@ -13,15 +13,16 @@ Evidence and recordings: https://argusic.com/subject/async-http-client
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 10.6 to 30.1 minutes
+- Valid runs: 3; wall time 10.6 to 33 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 30.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/85a71dde-f56c-4e9a-91fa-38b66bcd12ad) |
-| 2 | pass | 100 | 10 | 10.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/403f8972-3cc8-4a3d-9caf-335b35302e89) |
+| 1 | pass | 100 | 0.5 | 30.1 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/85a71dde-f56c-4e9a-91fa-38b66bcd12ad) |
+| 2 | pass | 100 | 10 | 10.6 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/403f8972-3cc8-4a3d-9caf-335b35302e89) |
+| 3 | pass | 100 | 3 | 33 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/042d0441-ef84-480c-aa11-9bbb490c8d2a) |
 
 ## What was observed on a clean machine
 

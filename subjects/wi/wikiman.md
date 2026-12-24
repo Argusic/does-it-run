@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/wikiman
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 14 | 14.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d266dcd5-a0f1-4299-919e-97aa1c8ebd58) |
-| 2 | pass with mocks | 92 | 4 | 6.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/dafd9f90-aac0-47ed-bb50-876289c3acf0) |
+| 1 | pass | 100 | 14 | 14.2 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/d266dcd5-a0f1-4299-919e-97aa1c8ebd58) |
+| 2 | pass with mocks | 92 | 4 | 6.6 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/dafd9f90-aac0-47ed-bb50-876289c3acf0) |
 
 ## What was observed on a clean machine
 

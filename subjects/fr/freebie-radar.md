@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/freebie-radar
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 2.3 to 3.2 minutes
+- Valid runs: 3; wall time 2.3 to 5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/freebie-radar
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 7 | 2.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/651eeb98-f550-48ad-98c1-a5f43a21e6b1) |
 | 2 | pass | 100 | 8 | 3.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7d7944bc-15d0-4a73-b033-4575288f2fb3) |
+| 3 | pass | 100 | 5 | 5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/467508b0-11e7-4801-a3d6-3a0146b21613) |
 
 ## What was observed on a clean machine
 
@@ -37,5 +38,12 @@ Attempt 2:
 - 2 min: `pnpm global install blocked by EACCES permissions`
 - 1 min: `pnpm blocks esbuild build scripts by default`
 - 1 min: `Vite build fails on Node 18 due to @tailwindcss/oxide native binding requiring >=22.19`
+
+Attempt 3:
+
+- 1 min: `System Node.js is v18.19.1 but project requires >=22.5`
+- `pnpm not found in PATH`
+- `pnpm install blocked esbuild build scripts`
+- 1 min: `Vite build failed: @tailwindcss/oxide native binding missing (optional dep @tailwindcss/oxide-linux-x64-gnu not installed)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

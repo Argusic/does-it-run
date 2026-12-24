@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/utter
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 13.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/02e829a7-d73a-44ed-bb4d-75e48f03c8a5) |
-| 2 | pass with mocks | 92 | 7 | 7.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8c078c4e-7868-41f6-9d5f-7fe2318f78ba) |
+| 1 | pass | 100 | 13 | 13.1 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/02e829a7-d73a-44ed-bb4d-75e48f03c8a5) |
+| 2 | pass with mocks | 92 | 7 | 7.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/8c078c4e-7868-41f6-9d5f-7fe2318f78ba) |
 
 ## What was observed on a clean machine
 

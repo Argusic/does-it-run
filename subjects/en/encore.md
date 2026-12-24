@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/encore
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 45.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/2087668e-ea6a-4aec-9fd8-e0b6380a963c) |
-| 2 | pass | 100 | 31 | 25.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/410a93d2-e2e9-46c1-bf6b-3b1700c076db) |
-| 3 | pass | 100 | 23 | 22.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a91d9142-d88e-4be7-ab43-98f7e6606e5b) |
+| 1 | pass | 100 | 1 | 45.1 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2087668e-ea6a-4aec-9fd8-e0b6380a963c) |
+| 2 | pass | 100 | 31 | 25.2 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/410a93d2-e2e9-46c1-bf6b-3b1700c076db) |
+| 3 | pass | 100 | 23 | 22.3 | 5 | 5 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a91d9142-d88e-4be7-ab43-98f7e6606e5b) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/nesta
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 8 | 9.7 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c8459dd4-b46d-4d2a-8c7e-cae211a57948) |
-| 2 | pass | 100 | 28 | 11.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/0dab3eb9-15d3-425e-ad67-656a4ddde8a6) |
+| 1 | pass | 93.33 | 8 | 9.7 | 3 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c8459dd4-b46d-4d2a-8c7e-cae211a57948) |
+| 2 | pass | 100 | 28 | 11.6 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0dab3eb9-15d3-425e-ad67-656a4ddde8a6) |
 
 ## What was observed on a clean machine
 

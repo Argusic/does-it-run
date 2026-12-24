@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/mirothinker
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 11.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/5622df2f-e659-4666-a965-a5f5118e01b1) |
-| 2 | pass with mocks | 92 | 5 | 37.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/82166629-fc94-4f53-88ca-f843b2727a51) |
-| 3 | pass with mocks | 92 | 2 | 5.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0d7c5a16-9484-40a2-9f6d-2420f873e39d) |
+| 1 | pass with mocks | 92 | 12 | 11.6 | 1 | 1 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/5622df2f-e659-4666-a965-a5f5118e01b1) |
+| 2 | pass with mocks | 92 | 5 | 37.6 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/82166629-fc94-4f53-88ca-f843b2727a51) |
+| 3 | pass with mocks | 92 | 2 | 5.7 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/0d7c5a16-9484-40a2-9f6d-2420f873e39d) |
 
 ## What was observed on a clean machine
 

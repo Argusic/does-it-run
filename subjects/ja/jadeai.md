@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/jadeai
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 6.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/660cd9b3-cfb6-48ac-a5ee-7946e602a8b2) |
-| 2 | pass | 100 | 15 | 13.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2491d91a-887c-4b80-a6b9-db498536ca5f) |
+| 1 | pass | 100 | 7 | 6.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/660cd9b3-cfb6-48ac-a5ee-7946e602a8b2) |
+| 2 | pass | 100 | 15 | 13.1 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2491d91a-887c-4b80-a6b9-db498536ca5f) |
 
 ## What was observed on a clean machine
 

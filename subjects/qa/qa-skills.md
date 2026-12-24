@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/qa-skills
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.6 | 3.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ed712aee-7115-4fa1-8461-8bb153d6bcb3) |
-| 2 | pass | 100 | 3 | 16.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/32d40f93-0489-4995-a14a-ea5beab359fa) |
+| 1 | pass | 100 | 0.6 | 3.2 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/ed712aee-7115-4fa1-8461-8bb153d6bcb3) |
+| 2 | pass | 100 | 3 | 16.2 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/32d40f93-0489-4995-a14a-ea5beab359fa) |
 
 ## What was observed on a clean machine
 

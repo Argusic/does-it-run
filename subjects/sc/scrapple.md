@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/scrapple
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 8 | 9.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7becc32e-9a4e-41c0-9264-d33f60d78f20) |
-| 2 | pass | 100 | 8 | 3.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c810d3c1-44f7-4be7-89c4-58080c14f5ed) |
+| 1 | pass with mocks | 92 | 8 | 9.7 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/7becc32e-9a4e-41c0-9264-d33f60d78f20) |
+| 2 | pass | 100 | 8 | 3.3 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c810d3c1-44f7-4be7-89c4-58080c14f5ed) |
 
 ## What was observed on a clean machine
 

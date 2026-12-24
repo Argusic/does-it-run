@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/firefly
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 15.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3b79c058-36c2-4daf-9648-efd28b9b21ea) |
-| 2 | pass | 100 | 4.5 | 29.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a627a01b-94e5-4ed8-8f2a-58105da922d8) |
+| 1 | pass | 100 | 1 | 15.8 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/3b79c058-36c2-4daf-9648-efd28b9b21ea) |
+| 2 | pass | 100 | 4.5 | 29.9 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/a627a01b-94e5-4ed8-8f2a-58105da922d8) |
 
 ## What was observed on a clean machine
 

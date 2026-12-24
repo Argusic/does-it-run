@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/backend
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 93.33 | 19 | 21.5 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b464a647-7060-41d7-83d0-264adc1352a5) |
-| 2 | pass with mocks | 92 | 16 | 3.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/486941b1-ff1e-4d6c-a5ef-30bf2c78d145) |
+| 1 | pass | 93.33 | 19 | 21.5 | 3 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/b464a647-7060-41d7-83d0-264adc1352a5) |
+| 2 | pass with mocks | 92 | 16 | 3.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/486941b1-ff1e-4d6c-a5ef-30bf2c78d145) |
 
 ## What was observed on a clean machine
 
