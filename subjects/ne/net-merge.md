@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/net-merge
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 2.1 to 4.7 minutes
+- Valid runs: 3; wall time 2 to 4.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/net-merge
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/0948c215-59c7-45cc-afe1-6e0b3cc65ffb) |
 | 2 | pass | 100 | 1 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fa241dbc-bfcc-4d11-91ba-992489bbad0d) |
+| 3 | pass | 100 | 3.2 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ccd52d41-8470-4cb0-b622-9a2b772e1a17) |
 
 ## What was observed on a clean machine
 

@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/feign
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | 10 | 87.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4eb5f1e3-1705-4c99-ac6d-96e5ba18ab92) |
 | 2 | pass with mocks | 92 | 32 | 32 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/71e86a14-5d64-449c-8c29-7719ef402f8a) |
-| 3 | pass | 100 | 17.1 | 20.4 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/a2bb8316-c361-4b65-a79b-c41da556afee) |
+| 3 | pass | 100 | 17.1 | 20.4 | 7 | 7 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/a2bb8316-c361-4b65-a79b-c41da556afee) |
 
 ## What was observed on a clean machine
 

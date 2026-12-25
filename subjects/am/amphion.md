@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/amphion
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 18 | 25.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/60fe3cb8-a6da-4543-b5fb-c091176947ad) |
 | 2 | fail | 76.67 | 22.1 | 22.5 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/e2c9e98e-18a8-4796-882e-2644e290c55d) |
-| 3 | pass | 100 | 35 | 34.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/9b6544ef-ce59-421d-9f6d-733c20fa4602) |
+| 3 | pass | 100 | 35 | 34.3 | 4 | 4 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/9b6544ef-ce59-421d-9f6d-733c20fa4602) |
 
 ## What was observed on a clean machine
 

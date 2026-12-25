@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/opentypeless
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 5.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0a2489b0-7876-4289-a418-e5bde2f888f5) |
-| 2 | pass with mocks | 92 | 15 | 14.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/87e36945-e3e3-4ca8-97dc-4c963beaea63) |
+| 2 | pass with mocks | 92 | 15 | 14.5 | 5 | 5 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/87e36945-e3e3-4ca8-97dc-4c963beaea63) |
 
 ## What was observed on a clean machine
 

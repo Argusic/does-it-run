@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/ecapture
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 50 | 17 | 20 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/389e1113-bfe5-47c9-b90a-2a48ed50434d) |
 | 2 | fail | 80 | 26 | 26.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/d09dfc49-ebdd-48a2-aec0-af22fc305863) |
-| 3 | pass with mocks | 92 | 20 | 18.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bcb80d6b-46b4-4b2d-9d32-04bdc25a3e40) |
+| 3 | pass with mocks | 92 | 20 | 18.5 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/bcb80d6b-46b4-4b2d-9d32-04bdc25a3e40) |
 
 ## What was observed on a clean machine
 

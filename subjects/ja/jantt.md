@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/jantt
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 22 | 13.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e6e87853-81fc-4c31-bacf-8819e7d06e4b) |
-| 2 | pass | 100 | 12 | 15 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4accb922-d354-41e5-9a00-c81c0fbd4bea) |
-| 3 | pass | 100 | 0.5 | 7.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/93938314-a03e-4c91-81ab-bc73ad9fbc51) |
+| 1 | pass | 100 | 22 | 13.6 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/e6e87853-81fc-4c31-bacf-8819e7d06e4b) |
+| 2 | pass | 100 | 12 | 15 | 1 | 1 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/4accb922-d354-41e5-9a00-c81c0fbd4bea) |
+| 3 | pass | 100 | 0.5 | 7.3 | 4 | 4 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/93938314-a03e-4c91-81ab-bc73ad9fbc51) |
 
 ## What was observed on a clean machine
 

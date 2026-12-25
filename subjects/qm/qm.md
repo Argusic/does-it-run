@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/qm
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 12.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bcc89bf7-631c-4e98-859e-88ef771925ae) |
 | 2 | pass with mocks | 92 | 2 | 27.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7be5465c-9d57-4fd6-a8ff-154be8d72a1e) |
-| 3 | pass | 100 | 3.5 | 11.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f995b747-0e4a-4b9a-a372-c5bcdedb29c3) |
+| 3 | pass | 100 | 3.5 | 11.4 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/f995b747-0e4a-4b9a-a372-c5bcdedb29c3) |
 
 ## What was observed on a clean machine
 

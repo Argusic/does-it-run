@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/cineflow
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 6.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7618e6cb-69f3-4dbb-b738-320639abe5d4) |
-| 2 | pass | 100 | 0.5 | 18.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/93fe0077-1875-49db-b796-0963705cf64d) |
+| 2 | pass | 100 | 0.5 | 18.9 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/93fe0077-1875-49db-b796-0963705cf64d) |
 
 ## What was observed on a clean machine
 

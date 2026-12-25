@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/magic-nix-cache
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | 5 | 19.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/04c60a71-9e24-446a-b566-e52a9eec9b27) |
-| 2 | pass with mocks | 92 | 8.5 | 37.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f4921dc9-ff37-42e4-a30e-7789f1787c27) |
+| 2 | pass with mocks | 92 | 8.5 | 37.3 | 2 | 2 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/f4921dc9-ff37-42e4-a30e-7789f1787c27) |
 
 ## What was observed on a clean machine
 

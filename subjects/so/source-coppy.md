@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/brunnojob/source-coppy, licensed MIT, written in Python.
+Project: https://github.com/brunnojob/source-coppy, licensed MIT, written in JavaScript.
 
 Evidence and recordings: https://argusic.com/subject/source-coppy
 

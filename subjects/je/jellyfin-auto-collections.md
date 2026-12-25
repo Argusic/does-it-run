@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/jellyfin-auto-collections
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 27 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/370122cc-0875-47ef-bb6a-c155a17eee6b) |
-| 2 | pass with mocks | 92 | 0.5 | 6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1cf6d790-089f-4372-9278-6313f5c5cde6) |
+| 2 | pass with mocks | 92 | 0.5 | 6 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/1cf6d790-089f-4372-9278-6313f5c5cde6) |
 
 ## What was observed on a clean machine
 

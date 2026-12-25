@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/jarviscore-framework
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 44.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9889d532-5675-4d0e-bed9-7bce3c224dfd) |
+| 1 | pass with mocks | 92 | 12 | 44.5 | 0 | 0 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/9889d532-5675-4d0e-bed9-7bce3c224dfd) |
 | 2 | fail | 80 | 22 | 21.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/37e9211e-88e1-4bbe-ba1a-c9c1e232954a) |
 
 ## What was observed on a clean machine

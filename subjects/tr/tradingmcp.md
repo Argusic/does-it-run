@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/tradingmcp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 1.1 to 1.6 minutes
+- Valid runs: 3; wall time 1.1 to 1.8 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/tradingmcp
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f83878e2-9d20-408d-9c4e-acdb29a54626) |
 | 2 | pass | 100 | 0.1 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6fabcc89-acea-4f2f-ad95-fac337ca0939) |
+| 3 | pass | 100 | 0.05 | 1.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1ac3c712-23c6-429e-b333-705c3e6f8e61) |
 
 ## What was observed on a clean machine
 

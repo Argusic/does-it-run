@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/vidbee
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 80 | 4.5 | 4.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/876a21ff-0b01-45d0-a260-5734ee18b097) |
 | 2 | pass | 100 | 7 | 6.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/42cd5c71-c06d-4dd5-96b7-4dd91feba97b) |
-| 3 | pass | 100 | 12 | 16 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/4308c675-591b-4cce-aee2-0cd9d2843325) |
+| 3 | pass | 100 | 12 | 16 | 4 | 4 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/4308c675-591b-4cce-aee2-0cd9d2843325) |
 
 ## What was observed on a clean machine
 

@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/torlink
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 4.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8b260e93-95ec-42df-a79e-f0a8abcc2ae6) |
 | 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5953a688-749f-4360-b1bc-54567f05cb8f) |
-| 3 | pass | 100 | 0.2 | 1.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e291e7ec-a790-45b0-b6c0-4a3d330d8264) |
+| 3 | pass | 100 | 0.2 | 1.8 | 2 | 2 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/e291e7ec-a790-45b0-b6c0-4a3d330d8264) |
 
 ## What was observed on a clean machine
 

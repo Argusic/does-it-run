@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/mcms
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 24 | 23.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c6c328bd-5759-439e-aa50-f7528b578be5) |
+| 1 | pass with mocks | 92 | 24 | 23.7 | 4 | 4 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/c6c328bd-5759-439e-aa50-f7528b578be5) |
 | 2 | fail | 80 | 20 | 18.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/053adbb8-3494-4e85-8977-8cd0b9326ab2) |
 
 ## What was observed on a clean machine

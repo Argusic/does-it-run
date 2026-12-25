@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/aimeos
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 22.4 to 68 minutes
+- Valid runs: 3; wall time 19.2 to 68 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/aimeos
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 38 | 68 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/8e93e50a-7bc9-4131-9dfd-3f43f0c07f2e) |
 | 2 | pass with mocks | 92 | 16 | 22.4 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/b04a684e-4c5d-481e-824b-a12d9087aa3b) |
+| 3 | pass with mocks | 92 | 18 | 19.2 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/5d006a0d-90af-48d3-a8b2-32941a8113c2) |
 
 ## What was observed on a clean machine
 
@@ -46,5 +47,16 @@ Attempt 2:
 - 1 min: `Shop resource config passed relative 'laravel.sqlite' path which Doctrine/SQLite couldn't resolve`
 - 1 min: `The 'newid' SQL config (for getting last insert ID) lacked SQLite entry`
 - 2 min: `PHP built-in server hangs on real requests (timeout on curl)`
+
+Attempt 3:
+
+- 2 min: `PHP not installed in container`
+- 1 min: `Composer not installed`
+- 2 min: `Missing PHP intl extension in 'common' static build`
+- 3 min: `Doctrine DBAL rejects 'sqlite' driver name`
+- 2 min: `Setup connect macro in Setup.php doesn't handle sqlite`
+- 3 min: `SQLite 3.45 doesn't support ANSI OFFSET/FETCH NEXT syntax`
+- 3 min: `MySQL-specific functions LAST_INSERT_ID() and GET_LOCK() not available in SQLite`
+- 1 min: `MQueue Standard.php uses mysql-vs-ansi check that excludes sqlite`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

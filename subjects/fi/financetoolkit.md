@@ -1,6 +1,6 @@
 # FinanceToolkit
 
-**Verdict: could not verify.** Argusic Score 50 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: could not verify.** Argusic Score 40 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/JerBouma/FinanceToolkit, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/financetoolkit
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 27.5 to 37.2 minutes
+- Valid runs: 3; wall time 5.4 to 37.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/financetoolkit
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 37.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/36f5dedc-6b5d-4578-ac71-e610267c0427) |
 | 2 | fail | 80 | 4 | 27.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/096528cf-c82a-479f-a671-b8d553f86459) |
+| 3 | fail | 20 | n/a | 5.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9e4a59c0-3547-4273-abae-0923947f4059) |
 
 ## What was observed on a clean machine
 

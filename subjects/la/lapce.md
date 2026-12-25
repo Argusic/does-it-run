@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/lapce
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9910d7ac-9a7d-42e5-9f5a-aa56c8e9f762) |
 | 2 | pass | 100 | 17 | 20.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b38bdb49-5333-4801-a02b-21875fdb5e46) |
-| 3 | pass | 100 | 6.4 | 8.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8aa89beb-3b5d-457a-8462-d59414fac0ce) |
+| 3 | pass | 100 | 6.4 | 8.7 | 0 | 0 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/8aa89beb-3b5d-457a-8462-d59414fac0ce) |
 
 ## What was observed on a clean machine
 

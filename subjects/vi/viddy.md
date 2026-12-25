@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/viddy
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 8.6 to 10.2 minutes
+- Valid runs: 3; wall time 5.7 to 10.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/viddy
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 10.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f9b2269e-909a-49c6-84d9-f187e25254a1) |
 | 2 | pass | 100 | 2 | 8.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7e2da669-ead6-45fa-baed-345dda5bd93b) |
+| 3 | pass | 100 | 6 | 5.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/173691f3-23bf-45b8-be67-2febe2e2460b) |
 
 ## What was observed on a clean machine
 

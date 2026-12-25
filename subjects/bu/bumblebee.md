@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/bumblebee
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 1.7 to 3.6 minutes
+- Valid runs: 3; wall time 1.1 to 3.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/bumblebee
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6d919816-4b05-49a8-a351-ef2aadc9462c) |
 | 2 | pass | 100 | 4 | 1.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/08faa978-3d89-4819-8e1d-3dcbb52e153b) |
+| 3 | pass | 100 | 0.25 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ffbf1516-3c1c-492e-b5fa-cc7b612587d5) |
 
 ## What was observed on a clean machine
 

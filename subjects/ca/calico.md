@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/calico
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 62.22 | 43 | 56.7 | 9 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8871bd60-af3a-45d5-a906-b49112782453) |
 | 2 | fail | 80 | 29 | 30.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/c0c90b1f-8068-40fa-87b2-27cd292b00bf) |
-| 3 | pass | 100 | 26 | 19 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/48ac7fc1-f9b2-4a9c-bd1a-d797fbc41ac3) |
+| 3 | pass | 100 | 26 | 19 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/48ac7fc1-f9b2-4a9c-bd1a-d797fbc41ac3) |
 
 ## What was observed on a clean machine
 

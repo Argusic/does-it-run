@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/melonjs
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1e0f17fe-6fe3-40ac-a436-0d79e63ad242) |
 | 2 | fail | 35.71 | 3 | 28.7 | 7 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3f185778-0859-4add-a337-ed0abee71e83) |
-| 3 | pass | 100 | 12 | 10.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/e980e2d8-1177-40c9-b41b-d8b7af21e26a) |
+| 3 | pass | 100 | 12 | 10.1 | 7 | 7 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/e980e2d8-1177-40c9-b41b-d8b7af21e26a) |
 
 ## What was observed on a clean machine
 

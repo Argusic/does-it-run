@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/run/ca1f8a58-645b-4346-9e59-3bb4c34
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 50 | 12 | 12.7 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/ca1f8a58-645b-4346-9e59-3bb4c34a77e2) |
-| 2 | pass | 100 | 36 | 39.3 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/43670431-48d2-48e8-8ed2-89ea879793f7) |
+| 2 | pass | 100 | 36 | 39.3 | 9 | 9 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/43670431-48d2-48e8-8ed2-89ea879793f7) |
 | 3 | pass with mocks | 92 | 25 | 9.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3e422340-e828-4c48-9771-dd73d6197d0e) |
 
 ## What was observed on a clean machine

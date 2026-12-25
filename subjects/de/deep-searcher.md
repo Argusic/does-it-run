@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/deep-searcher
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 0.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/65545184-16ca-47b8-ad56-3a0d06176d88) |
 | 2 | pass with mocks | 92 | 1.5 | 4.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5b21db37-8d31-4fc6-8c9b-e6247a7f1bc7) |
-| 3 | pass with mocks | 92 | 1 | 5.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bfb71a0b-3f95-4dc9-8f8b-02a83fcdfc6b) |
+| 3 | pass with mocks | 92 | 1 | 5.4 | 1 | 1 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/bfb71a0b-3f95-4dc9-8f8b-02a83fcdfc6b) |
 
 ## What was observed on a clean machine
 

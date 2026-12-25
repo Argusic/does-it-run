@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/xyops
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 7.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7aa543e3-509b-4a5f-abba-8a5750403393) |
-| 2 | pass | 100 | 5 | 5.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9b6fcf11-305c-48b5-abbf-28e1902e3eec) |
-| 3 | pass | 100 | 5 | 5.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/95fa4ef4-b692-4296-a4f1-8d7018cf0d2c) |
+| 1 | pass | 100 | 7 | 7.1 | 2 | 2 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/7aa543e3-509b-4a5f-abba-8a5750403393) |
+| 2 | pass | 100 | 5 | 5.9 | 2 | 2 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/9b6fcf11-305c-48b5-abbf-28e1902e3eec) |
+| 3 | pass | 100 | 5 | 5.4 | 1 | 1 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/95fa4ef4-b692-4296-a4f1-8d7018cf0d2c) |
 
 ## What was observed on a clean machine
 

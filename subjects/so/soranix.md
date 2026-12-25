@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/soranix
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 85.33 | 0.5 | 14.5 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3ed8c914-9a30-4d13-a3a8-3f1e251b251f) |
+| 1 | pass with mocks | 85.33 | 0.5 | 14.5 | 3 | 2 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/3ed8c914-9a30-4d13-a3a8-3f1e251b251f) |
 | 2 | fail | 80 | 0.5 | 7.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d35d2f1b-8836-4dfe-bf30-bae47270ba95) |
 
 ## What was observed on a clean machine

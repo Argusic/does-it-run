@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/blade
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 44.7 to 48.4 minutes
+- Valid runs: 3; wall time 29.9 to 48.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/blade
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 47 | 48.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dea09f5c-6deb-45a2-ad92-361200ef5e7f) |
 | 2 | pass | 100 | 45 | 44.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1b5f96b2-9542-4d4e-87d6-6b5b2cfff1ff) |
+| 3 | pass | 100 | 29 | 29.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/70e3a529-403c-4d4f-8524-db04dc9a31de) |
 
 ## What was observed on a clean machine
 
@@ -38,5 +39,14 @@ Attempt 2:
 - 10 min: `MainTest#theAgentOnThisComputerIsTheFirstAdmin failed because BladeRuntime.isContainer() detects /.dockerenv and refuses to start without BLADE_URL. Test expects offline mode.`
 - 10 min: `ObservabilityAndStoppingTest#sigtermShutdownHookInBladeMainStopsCleanlyAfterDrainingRequests failed because Blade child process also hit container detection.`
 - 2 min: `ClientCodeTest#generatedBladeTsTypeChecksWithTscAndFailsWhenJavaRecordFieldChanges failed because template/web/node_modules/.bin/tsc was not present.`
+
+Attempt 3:
+
+- 6 min: `No JDK 27 installed. Downloaded and configured Eclipse Temurin JDK 27 EA from Adoptium.`
+- 2 min: `No Node 24+. Container had Node 18.`
+- 3 min: `No Postgres 16+ installed.`
+- 2 min: `Postgres failed to start: could not create lock file in /var/run/postgresql (no root)`
+- 4 min: `ClientCodeTest: Could not locate template/web/node_modules/.bin/tsc`
+- 5 min: `MainTest.theAgentOnThisComputerIsTheFirstAdmin and ObservabilityAndStoppingTest.sigtermShutdownHookInBladeMainStopsCleanlyAfterDrainingRequests failed because /.dockerenv exists triggering isContainer() check in child processes without BLAD`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

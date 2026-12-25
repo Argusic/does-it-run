@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/kube-state-metrics
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 7.5 | 8.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/5e857899-fdf0-4199-a66d-4e7bc067af5b) |
-| 2 | pass with mocks | 92 | 8 | 11.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fc824e9d-bc98-4f4e-8a80-692e343add29) |
-| 3 | pass | 100 | 6 | 6.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9fad7727-f954-4403-9205-fdac1c14d30a) |
+| 1 | pass with mocks | 92 | 7.5 | 8.8 | 2 | 2 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/5e857899-fdf0-4199-a66d-4e7bc067af5b) |
+| 2 | pass with mocks | 92 | 8 | 11.8 | 2 | 2 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/fc824e9d-bc98-4f4e-8a80-692e343add29) |
+| 3 | pass | 100 | 6 | 6.7 | 0 | 0 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/9fad7727-f954-4403-9205-fdac1c14d30a) |
 
 ## What was observed on a clean machine
 

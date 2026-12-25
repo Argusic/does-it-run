@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/bruno
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 67 | 68.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/25a9bd08-9124-4e64-bc89-eb4c69a5feb6) |
 | 2 | fail | 20 | n/a | 13 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6b679e41-a27a-4283-9538-696cddaf26eb) |
-| 3 | pass | 100 | 5.2 | 17.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b01a9fd8-d7bf-4030-91ca-f8e240bb39ba) |
+| 3 | pass | 100 | 5.2 | 17.4 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/b01a9fd8-d7bf-4030-91ca-f8e240bb39ba) |
 
 ## What was observed on a clean machine
 

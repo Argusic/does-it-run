@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/next-enterprise
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.13 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0e120f61-9334-4782-929c-af09d8fb3ec8) |
-| 2 | pass | 93.33 | 4 | 3.7 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/55131827-f6e7-4680-bb23-66286b72eb56) |
-| 3 | pass | 100 | 3 | 3.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d07defec-1ab8-4d2c-9743-8b1947151a6f) |
+| 1 | pass | 100 | 0.13 | 2 | 0 | 0 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/0e120f61-9334-4782-929c-af09d8fb3ec8) |
+| 2 | pass | 93.33 | 4 | 3.7 | 3 | 2 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/55131827-f6e7-4680-bb23-66286b72eb56) |
+| 3 | pass | 100 | 3 | 3.6 | 2 | 2 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/d07defec-1ab8-4d2c-9743-8b1947151a6f) |
 
 ## What was observed on a clean machine
 

@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/qwen21-nsfw-pose-skill
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 7.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/25318b89-4f64-4ec6-ab62-57ee4f3fd1f0) |
-| 2 | pass | 100 | 32 | 31.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fd675658-3742-42a5-a07c-b3e7d2c741ff) |
+| 2 | pass | 100 | 32 | 31.7 | 1 | 1 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/fd675658-3742-42a5-a07c-b3e7d2c741ff) |
 | 3 | pass with mocks | 92 | 16 | 16.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1898beab-489b-4a0f-a0b0-4a9ce9a8f2ba) |
 
 ## What was observed on a clean machine

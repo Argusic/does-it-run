@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/google-maps-scraper
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 80 | 3 | 5.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a278e8c4-1f7b-4359-8516-70e7cb9ecc6c) |
 | 2 | pass with mocks | 92 | 1.5 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ccee3d9b-aaae-4b31-8c25-242c7e0acf2d) |
-| 3 | pass | 100 | 4 | 7.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/be8202d9-2913-48ef-bba3-0035fc41a86b) |
+| 3 | pass | 100 | 4 | 7.6 | 1 | 1 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/be8202d9-2913-48ef-bba3-0035fc41a86b) |
 
 ## What was observed on a clean machine
 

@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/front-end-interview-handboo
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 10 | 10 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3a74a1e6-2c2a-43ae-85ff-afcd3976232c) |
 | 2 | fail | 80 | 8 | 6.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/fa5ecb9b-fde6-4605-9a51-1105ae20e141) |
-| 3 | pass | 100 | 5 | 12.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9ea22846-8afc-48a9-bc31-926c458703fa) |
+| 3 | pass | 100 | 5 | 12.6 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/9ea22846-8afc-48a9-bc31-926c458703fa) |
 
 ## What was observed on a clean machine
 

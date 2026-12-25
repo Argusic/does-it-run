@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/pstack-claude
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 3.4 to 8.4 minutes
+- Valid runs: 3; wall time 1 to 8.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/pstack-claude
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 3.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8853165c-8926-4e36-b386-ede8ae5f6e23) |
 | 2 | pass | 100 | 5 | 8.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8688d83d-cd74-4b74-9fe1-d1ef6c698a03) |
+| 3 | pass | 100 | 3 | 1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a4ae4997-d65d-4e20-949b-4d6451d61d4f) |
 
 ## What was observed on a clean machine
 
@@ -33,5 +34,9 @@ Attempt 1:
 Attempt 2:
 
 - 1.5 min: `bun binary not installed in the container`
+
+Attempt 3:
+
+- 2 min: `unzip not available, bun install script failed`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

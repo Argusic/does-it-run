@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/freebie-radar
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 7 | 2.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/651eeb98-f550-48ad-98c1-a5f43a21e6b1) |
-| 2 | pass | 100 | 8 | 3.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/7d7944bc-15d0-4a73-b033-4575288f2fb3) |
-| 3 | pass | 100 | 5 | 5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/467508b0-11e7-4801-a3d6-3a0146b21613) |
+| 1 | pass | 100 | 7 | 2.3 | 3 | 3 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/651eeb98-f550-48ad-98c1-a5f43a21e6b1) |
+| 2 | pass | 100 | 8 | 3.2 | 4 | 4 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/7d7944bc-15d0-4a73-b033-4575288f2fb3) |
+| 3 | pass | 100 | 5 | 5 | 4 | 4 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/467508b0-11e7-4801-a3d6-3a0146b21613) |
 
 ## What was observed on a clean machine
 

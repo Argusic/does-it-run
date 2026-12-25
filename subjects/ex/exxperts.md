@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/exxperts
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 23.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1197ce05-543d-472f-95a7-0c57e2d0d43d) |
+| 1 | pass | 100 | 3 | 23.4 | 2 | 2 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/1197ce05-543d-472f-95a7-0c57e2d0d43d) |
 | 2 | fail | 20 | n/a | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/33c05d5e-6a2f-4e40-887c-be01f24b09f2) |
 
 ## What was observed on a clean machine

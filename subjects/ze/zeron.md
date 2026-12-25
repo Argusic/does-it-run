@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/zeron
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d14bc241-a291-4f9a-88e9-035f18e8a69e) |
-| 2 | pass | 100 | 26 | 32.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/d33a52fe-87f9-418c-8dad-fad3ac66fdb3) |
+| 2 | pass | 100 | 26 | 32.1 | 4 | 4 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/d33a52fe-87f9-418c-8dad-fad3ac66fdb3) |
 
 ## What was observed on a clean machine
 

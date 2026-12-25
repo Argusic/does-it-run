@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/alloy
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 61.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f57ccb17-cdc7-41b1-9178-df52e3274ca8) |
-| 2 | pass | 86.67 | 2 | 69.7 | 3 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/720ee25b-c5b8-4b73-9733-feb784e8f5cb) |
+| 2 | pass | 86.67 | 2 | 69.7 | 3 | 1 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/720ee25b-c5b8-4b73-9733-feb784e8f5cb) |
 
 ## What was observed on a clean machine
 

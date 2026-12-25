@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/loongcollector
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7d155db3-3ea7-4a20-b680-36f5c2340fea) |
-| 2 | pass | 96.67 | 29 | 30.4 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/bb76de6a-a99f-49f5-a15a-2deac2105e4b) |
+| 2 | pass | 96.67 | 29 | 30.4 | 6 | 5 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/bb76de6a-a99f-49f5-a15a-2deac2105e4b) |
 
 ## What was observed on a clean machine
 

@@ -1,6 +1,6 @@
 # vike
 
-**Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 73.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/vikejs/vike, licensed MIT, written in TypeScript.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/vike
 - Test commit: `b163fd9a896ea9affd30aec162b3609b2f8184d5`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 12 to 44.9 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 8.3 to 44.9 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/vike
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 11 | 12 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/81047691-cafc-44bf-b184-c245636604f9) |
 | 2 | pass | 100 | 41 | 44.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a386c2da-dac2-454a-be0a-3189e34eab06) |
+| 3 | fail | 20 | n/a | 8.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/801f75bc-c612-4806-a393-5aeb84960f9c) |
 
 ## What was observed on a clean machine
 

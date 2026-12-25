@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/designcraft
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 31 to 73.2 minutes
+- Valid runs: 3; wall time 18.4 to 73.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/designcraft
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 22 | 31 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/477b6ebd-ead4-4d54-8d85-07dd6447fb22) |
 | 2 | pass | 100 | 10 | 73.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/70fad3cb-dd85-4c25-9671-c04326ee81d0) |
+| 3 | pass | 100 | 2.2 | 18.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/70fee463-c3da-4d6d-8f71-61aaea31a0c9) |
 
 ## What was observed on a clean machine
 

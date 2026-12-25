@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/crosspoint-reader
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 7 | 35.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f66d1aac-b77f-47d3-9eec-461fb6716909) |
-| 2 | pass | 100 | 18 | 18.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d8e778b6-b10e-4b59-8f16-2efe89d25168) |
+| 2 | pass | 100 | 18 | 18.3 | 2 | 2 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/d8e778b6-b10e-4b59-8f16-2efe89d25168) |
 | 3 | fail | 20 | n/a | 11.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3d79e27a-dbd6-434f-82a7-8f0b20d7a50f) |
 
 ## What was observed on a clean machine

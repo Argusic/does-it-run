@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/reactjs-interview-questions
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 7 | 17.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a40d8c26-dd79-41af-972b-b8f4a524f8fc) |
 | 2 | fail | 20 | n/a | 9.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d0211192-7786-456c-9bfd-50fd41556e3e) |
-| 3 | pass | 100 | 35 | 11.2 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/37b75f1f-44ea-44e9-b860-8ac59de03b29) |
+| 3 | pass | 100 | 35 | 11.2 | 8 | 8 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/37b75f1f-44ea-44e9-b860-8ac59de03b29) |
 
 ## What was observed on a clean machine
 

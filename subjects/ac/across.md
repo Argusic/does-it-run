@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/across
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 6.7 to 18.4 minutes
+- Valid runs: 3; wall time 6.7 to 18.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/across
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0 | 18.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/958a29d8-b4cd-486c-9440-3ea46fa473bb) |
 | 2 | pass | 100 | 0.2 | 6.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b5643c94-d609-4754-aca2-ea6420b602ca) |
+| 3 | pass | 100 | 0 | 10.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/701d0f82-877f-4ff5-bcf0-3a0713a6fa0d) |
 
 ## What was observed on a clean machine
 
@@ -32,5 +33,11 @@ Attempt 1:
 Attempt 2:
 
 - 0.3 min: `wget not installed; bench.sh uses hardcoded wget for speedtest download (has curl-based fallback for geo-IP only)`
+
+Attempt 3:
+
+- 2 min: `wget not available in container, needed by bench.sh`
+- 1 min: `speedtest binary not pre-installed`
+- `bench.sh uses cleanup trap that deletes speedtest-cli directory`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

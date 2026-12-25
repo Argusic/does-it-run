@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/shaders
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 9 | 10.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/922eea37-696e-468f-8aff-ce21b01421e4) |
 | 2 | pass with mocks | 92 | 6 | 29.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c25bee46-e450-4e61-8982-ebcc64c68c26) |
-| 3 | pass | 100 | 8.5 | 9.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f4c168bb-11c0-406c-b7f1-74ade3ea9802) |
+| 3 | pass | 100 | 8.5 | 9.2 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/f4c168bb-11c0-406c-b7f1-74ade3ea9802) |
 
 ## What was observed on a clean machine
 

@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/taskgenius-plugin
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 17 | 2.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a41a12c6-f3c8-4d83-a1d2-710d627745c2) |
-| 2 | pass | 100 | 1 | 12.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cd8d59e4-7c5a-4df7-bb98-e1057f736dbf) |
+| 1 | pass | 100 | 17 | 2.9 | 1 | 1 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/a41a12c6-f3c8-4d83-a1d2-710d627745c2) |
+| 2 | pass | 100 | 1 | 12.7 | 3 | 3 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/cd8d59e4-7c5a-4df7-bb98-e1057f736dbf) |
 
 ## What was observed on a clean machine
 

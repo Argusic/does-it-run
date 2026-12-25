@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/9router
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8.2 | 42 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6c9de159-ad3b-4e6f-bf1e-43978c798ae8) |
+| 1 | pass | 100 | 8.2 | 42 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/6c9de159-ad3b-4e6f-bf1e-43978c798ae8) |
 | 2 | fail | 20 | n/a | 17.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bd95c45c-cc5a-4818-b9da-de04e39d53ce) |
 | 3 | pass | 96.67 | 33 | 21.3 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/aef10d04-7b98-40aa-a34c-744d58a3e1be) |
 

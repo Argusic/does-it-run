@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/eve
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 13.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/061abccb-239d-41a9-98a3-e43f57db9ab9) |
-| 2 | pass | 100 | 2 | 9.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/4dd524ea-0319-4537-aba1-d5982ce5ef77) |
-| 3 | pass | 100 | 2 | 7.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d8e66323-1a3b-4d02-9b12-cbd7a5920157) |
+| 1 | pass | 100 | 13 | 13.8 | 0 | 0 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/061abccb-239d-41a9-98a3-e43f57db9ab9) |
+| 2 | pass | 100 | 2 | 9.2 | 1 | 1 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/4dd524ea-0319-4537-aba1-d5982ce5ef77) |
+| 3 | pass | 100 | 2 | 7.5 | 0 | 0 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/d8e66323-1a3b-4d02-9b12-cbd7a5920157) |
 
 ## What was observed on a clean machine
 

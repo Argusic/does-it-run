@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/impeccable
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 22.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/56f04504-d5e3-4ea5-b8d1-19ac89673e95) |
 | 2 | pass | 100 | 32 | 11.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3854d9b9-a4f4-4bd0-bc31-d824d709dc13) |
-| 3 | pass | 100 | 25 | 27.3 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/c542a3ca-7c3a-45dc-80d4-e6a677e2ca7a) |
+| 3 | pass | 100 | 25 | 27.3 | 10 | 10 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/c542a3ca-7c3a-45dc-80d4-e6a677e2ca7a) |
 
 ## What was observed on a clean machine
 

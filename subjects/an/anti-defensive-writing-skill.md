@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/anti-defensive-writing-skil
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 80 | 3 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6e22214b-854c-4226-86b8-ec0b3e4efc09) |
 | 2 | fail | 80 | 2 | 2.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/618bab43-8073-40bd-a0c5-2804f653bde2) |
-| 3 | pass | 100 | 3 | 3.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1232c688-3780-4d61-a17b-791fb79ef2bb) |
+| 3 | pass | 100 | 3 | 3.7 | 0 | 0 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/1232c688-3780-4d61-a17b-791fb79ef2bb) |
 
 ## What was observed on a clean machine
 

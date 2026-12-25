@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/cloudflared
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 43 | 44 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/758cfd6d-8673-44a9-850e-353d950417c1) |
 | 2 | fail | 20 | n/a | 15.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/928ed678-8c2a-49eb-ad9f-3ef3a96edb37) |
-| 3 | pass with mocks | 92 | 5 | 4.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f9a7f763-9167-4233-beb8-ad0db2c6674d) |
+| 3 | pass with mocks | 92 | 5 | 4.4 | 2 | 2 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/f9a7f763-9167-4233-beb8-ad0db2c6674d) |
 
 ## What was observed on a clean machine
 

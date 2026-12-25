@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/leafer
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 0.4 | 10.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/84f600ea-2f60-4b3c-8a57-4853e04d9047) |
-| 2 | pass | 100 | 2 | 2.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d957b2f2-3e94-4b04-96aa-f0cc54027b73) |
+| 1 | pass with mocks | 92 | 0.4 | 10.1 | 0 | 0 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/84f600ea-2f60-4b3c-8a57-4853e04d9047) |
+| 2 | pass | 100 | 2 | 2.5 | 2 | 2 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/d957b2f2-3e94-4b04-96aa-f0cc54027b73) |
 
 ## What was observed on a clean machine
 

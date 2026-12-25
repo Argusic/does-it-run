@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/run/2388ef6a-26b8-4798-9170-be6a945
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 18.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2388ef6a-26b8-4798-9170-be6a945beb6c) |
-| 2 | pass with mocks | 92 | 6 | 12.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7ca81e2d-951a-43f9-b2f0-5dd0ac4c6316) |
+| 2 | pass with mocks | 92 | 6 | 12.6 | 2 | 2 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/7ca81e2d-951a-43f9-b2f0-5dd0ac4c6316) |
 
 ## What was observed on a clean machine
 

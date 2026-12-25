@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/jekyll
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 25 | 25.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3dd7a8ef-53d2-4642-abd2-6fc8c44c426d) |
-| 2 | pass | 100 | 12 | 12.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/b72316a0-37af-43a4-9bc2-024197bdbf8f) |
+| 2 | pass | 100 | 12 | 12.3 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/b72316a0-37af-43a4-9bc2-024197bdbf8f) |
 | 3 | fail | 20 | n/a | 23.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/24c7da60-911a-447c-9a51-c2360a89344b) |
 
 ## What was observed on a clean machine

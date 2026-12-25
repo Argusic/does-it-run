@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/june
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 9.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2635b755-8915-4380-87fa-0d8b68abbbfd) |
-| 2 | pass with mocks | 92 | 10 | 10.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/9306a25a-6857-4110-8d30-9596641f907b) |
+| 2 | pass with mocks | 92 | 10 | 10.3 | 5 | 5 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/9306a25a-6857-4110-8d30-9596641f907b) |
 
 ## What was observed on a clean machine
 

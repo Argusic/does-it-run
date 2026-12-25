@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/openmuse
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 31.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a79ee9da-0ed7-472b-a3c2-90f65bbbdf71) |
 | 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/615f6722-2cc8-4637-ab62-d488f32ee813) |
-| 3 | pass with mocks | 92 | 8.5 | 9.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/36178b94-26f3-4d3f-a313-f947cb16cafc) |
+| 3 | pass with mocks | 92 | 8.5 | 9.1 | 2 | 2 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/36178b94-26f3-4d3f-a313-f947cb16cafc) |
 
 ## What was observed on a clean machine
 

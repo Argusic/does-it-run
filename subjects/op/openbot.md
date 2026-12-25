@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/openbot
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 93.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b1100af3-7b7a-40c9-a7b2-c8608d9c0969) |
 | 2 | fail | 77.14 | 6 | 48.9 | 7 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/38f37d69-8f60-4ac9-b85f-28e8a15c79c8) |
-| 3 | pass | 97.5 | 55 | 43.3 | 8 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/6c57db44-e0f9-4d64-ba31-221d548fc050) |
+| 3 | pass | 97.5 | 55 | 43.3 | 8 | 7 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/6c57db44-e0f9-4d64-ba31-221d548fc050) |
 
 ## What was observed on a clean machine
 

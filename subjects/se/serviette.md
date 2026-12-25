@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/serviette
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 1.2 | 86 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/13ecb31e-bc7a-4de0-a080-6169b0fd5d78) |
 | 2 | fail | 30 | 2.5 | 41.3 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e54b6368-2306-4a48-bfa9-9e9b14e9314b) |
-| 3 | pass with mocks | 92 | 8 | 14.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/7c87fdce-b490-4502-ab9c-309b5adc540e) |
+| 3 | pass with mocks | 92 | 8 | 14.2 | 1 | 1 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/7c87fdce-b490-4502-ab9c-309b5adc540e) |
 
 ## What was observed on a clean machine
 

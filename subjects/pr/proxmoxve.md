@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/proxmoxve
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 50 | 18 | 17.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/30d1a8a3-af07-4c6d-9d13-85cb4219334e) |
 | 2 | fail | 80 | 10 | 10.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c225befd-e9fe-4f28-a6a7-0e1947357511) |
-| 3 | pass | 100 | 3 | 10.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/51003ba6-140a-49bb-a91c-58833dfc2a25) |
+| 3 | pass | 100 | 3 | 10.4 | 6 | 6 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/51003ba6-140a-49bb-a91c-58833dfc2a25) |
 
 ## What was observed on a clean machine
 

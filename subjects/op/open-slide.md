@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/open-slide
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/60ca8515-8885-4b8f-9cb3-4ae89652580b) |
 | 2 | pass | 100 | 4.5 | 5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ee3cf67c-7cc3-45ba-a6b4-fa259777d743) |
-| 3 | pass | 100 | 14 | 3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/93723299-fdc9-4f5d-9184-b14be97a95d8) |
+| 3 | pass | 100 | 14 | 3 | 5 | 5 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/93723299-fdc9-4f5d-9184-b14be97a95d8) |
 
 ## What was observed on a clean machine
 

@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/pydoll
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 26.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/163de91f-4aef-4bb4-8057-189c14138a53) |
 | 2 | pass | 100 | 0.7 | 4.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6845308f-616c-4790-88d6-29e6c8a92aea) |
-| 3 | pass | 100 | 2.5 | 12.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/04cc2a4e-7863-427c-a4cd-6361b3d056ef) |
+| 3 | pass | 100 | 2.5 | 12.5 | 2 | 2 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/04cc2a4e-7863-427c-a4cd-6361b3d056ef) |
 
 ## What was observed on a clean machine
 

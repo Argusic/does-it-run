@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/harness2
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/060292fb-4aa5-493a-9ab5-618a9440cd82) |
 | 2 | fail | 20 | n/a | 0.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ce245ff3-cd1c-42c2-9f1d-b6f7ba5998eb) |
-| 3 | pass | 100 | 0.5 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ab5c2688-d6b4-42ec-990e-890171b68fe0) |
+| 3 | pass | 100 | 0.5 | 1.2 | 0 | 0 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/ab5c2688-d6b4-42ec-990e-890171b68fe0) |
 
 ## What was observed on a clean machine
 

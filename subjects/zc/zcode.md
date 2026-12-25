@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/zcode
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 32.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e1237878-d43a-4a8e-8e23-10cfc0b79a8a) |
 | 2 | pass | 100 | 12 | 12.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/150acdfd-763b-41d7-903c-9ac32c6aaf64) |
-| 3 | pass | 100 | 14 | 14.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2e7bc6c2-5cb9-47e0-9c3e-97ea2b452d77) |
+| 3 | pass | 100 | 14 | 14.2 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/2e7bc6c2-5cb9-47e0-9c3e-97ea2b452d77) |
 
 ## What was observed on a clean machine
 

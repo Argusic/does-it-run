@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/clouds-against-humanity
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 85.33 | 0.17 | 17.4 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/8a4af20a-e627-4dba-b496-040bafc34e16) |
-| 2 | pass | 100 | 25 | 50.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/393cee3d-3479-4390-8335-8dc1dd51211f) |
+| 2 | pass | 100 | 25 | 50.8 | 4 | 4 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/393cee3d-3479-4390-8335-8dc1dd51211f) |
 | 3 | pass with mocks | 92 | 5 | 23.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/edc5b44b-8007-4242-b256-88f9764d16b1) |
 
 ## What was observed on a clean machine

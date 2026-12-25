@@ -1,25 +1,25 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 21581 observed error lines in 9826 valid runs of 4403 tested subjects (generated 2026-12-24).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 21818 observed error lines in 9926 valid runs of 4415 tested subjects (generated 2026-12-25).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
 | Pattern | Error lines | Share | Subjects affected |
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
-| Permission denied | 173 | 0.8% | 153 |
-| Missing system library or header | 1117 | 5.2% | 530 |
-| Tool, runtime or component not installed | 3660 | 17.0% | 2080 |
-| Version mismatch | 2326 | 10.8% | 1485 |
-| Missing configuration or secret | 421 | 2.0% | 345 |
+| Permission denied | 174 | 0.8% | 154 |
+| Missing system library or header | 1125 | 5.2% | 536 |
+| Tool, runtime or component not installed | 3703 | 17.0% | 2098 |
+| Version mismatch | 2356 | 10.8% | 1499 |
+| Missing configuration or secret | 427 | 2.0% | 349 |
 | Source or download problem | 261 | 1.2% | 205 |
-| Network, timeout or service unreachable | 441 | 2.0% | 364 |
-| Dependency install or resolution failed | 2484 | 11.5% | 1570 |
-| Build or compile step failed | 859 | 4.0% | 664 |
-| The project's own tests failed | 2592 | 12.0% | 1333 |
-| Expected file or data not present | 350 | 1.6% | 296 |
-| Error inside the project's code | 239 | 1.1% | 199 |
-| Other | 6639 | 30.8% | 2633 |
+| Network, timeout or service unreachable | 443 | 2.0% | 366 |
+| Dependency install or resolution failed | 2503 | 11.5% | 1583 |
+| Build or compile step failed | 873 | 4.0% | 670 |
+| The project's own tests failed | 2631 | 12.1% | 1348 |
+| Expected file or data not present | 353 | 1.6% | 299 |
+| Error inside the project's code | 241 | 1.1% | 201 |
+| Other | 6709 | 30.7% | 2652 |
 
 ## Port already in use
 

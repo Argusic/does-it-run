@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/nightingale
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3496e5ac-06e8-41f2-9e10-8d07cd400bab) |
 | 2 | pass | 88 | 7.5 | 13.4 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2d168c7f-3e89-4a1e-bc6b-79d3245ba792) |
-| 3 | pass | 100 | 9 | 9.1 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/d7199cf2-b3ee-436e-9ea4-0832aebddbfb) |
+| 3 | pass | 100 | 9 | 9.1 | 9 | 9 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/d7199cf2-b3ee-436e-9ea4-0832aebddbfb) |
 
 ## What was observed on a clean machine
 

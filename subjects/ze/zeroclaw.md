@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/zeroclaw
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 73.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/347e187d-ff0a-4d82-8f95-47f70b154ce9) |
-| 2 | pass with mocks | 92 | 7.5 | 23.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/08905a4c-fa49-4764-8d98-eec421a6a872) |
+| 2 | pass with mocks | 92 | 7.5 | 23.2 | 1 | 1 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/08905a4c-fa49-4764-8d98-eec421a6a872) |
 | 3 | fail | 20 | n/a | 51 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/08abeeeb-980a-4343-b7da-6752e57ddff9) |
 
 ## What was observed on a clean machine

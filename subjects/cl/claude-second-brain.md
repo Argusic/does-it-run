@@ -20,8 +20,8 @@ Evidence and recordings: https://argusic.com/subject/claude-second-brain
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 2 | 2.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/fae73a94-8999-4779-b85f-15acd836b4de) |
-| 2 | pass | 100 | 0.27 | 5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c8a0630a-ab51-4903-a791-dfc3d5577209) |
+| 1 | pass | 100 | 2 | 2.8 | 4 | 4 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/fae73a94-8999-4779-b85f-15acd836b4de) |
+| 2 | pass | 100 | 0.27 | 5 | 2 | 2 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/c8a0630a-ab51-4903-a791-dfc3d5577209) |
 
 ## What was observed on a clean machine
 

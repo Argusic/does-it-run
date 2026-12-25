@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/file-commander
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 12.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/204c31c1-edbd-4cc7-88e3-0d9d4e4da89a) |
+| 1 | pass | 100 | 13 | 12.9 | 5 | 5 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/204c31c1-edbd-4cc7-88e3-0d9d4e4da89a) |
 | 2 | fail | 20 | n/a | 22.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/13247e8e-3cef-4570-bf4f-d5bb4ffe0228) |
 
 ## What was observed on a clean machine

@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/morsel
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 96 | 6 | 6.1 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c903a645-f37e-41f0-9239-be688dd31afa) |
+| 1 | pass | 96 | 6 | 6.1 | 5 | 4 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/c903a645-f37e-41f0-9239-be688dd31afa) |
 | 2 | fail | 20 | n/a | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/57f49fb2-f7a2-4e49-87ae-1b3b84c0819e) |
 
 ## What was observed on a clean machine

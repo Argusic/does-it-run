@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/starlight
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ee0556b9-4374-4c3c-b18a-b12c99e483df) |
 | 2 | pass | 100 | 0.5 | 4.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c0e5181c-7f2a-4b83-8d77-0e1751b0e56f) |
-| 3 | pass | 100 | 2 | 2.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8f6a4ac8-f58f-42d6-9e5c-af8924881334) |
+| 3 | pass | 100 | 2 | 2.6 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/8f6a4ac8-f58f-42d6-9e5c-af8924881334) |
 
 ## What was observed on a clean machine
 

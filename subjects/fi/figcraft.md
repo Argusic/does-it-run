@@ -20,9 +20,9 @@ Evidence and recordings: https://argusic.com/subject/figcraft
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 36.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cecfcf47-d01b-4d72-857c-c5ed27054d16) |
-| 2 | pass | 100 | 49 | 51.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2f210d52-c8c0-48bc-860d-1ab3c8c737d4) |
-| 3 | pass | 100 | 4 | 21.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/be3465e0-04da-4780-8ee9-40507fdbf994) |
+| 1 | pass | 100 | 5 | 36.7 | 0 | 0 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/cecfcf47-d01b-4d72-857c-c5ed27054d16) |
+| 2 | pass | 100 | 49 | 51.5 | 2 | 2 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/2f210d52-c8c0-48bc-860d-1ab3c8c737d4) |
+| 3 | pass | 100 | 4 | 21.9 | 0 | 0 | standard | reviewed on 2026-12-24 | [run](https://argusic.com/run/be3465e0-04da-4780-8ee9-40507fdbf994) |
 
 ## What was observed on a clean machine
 

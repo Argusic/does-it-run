@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/leann
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 89.5 | 85 | 86.8 | 8 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/62ac26cb-addf-401a-823a-9c49ece21739) |
 | 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/091cfc43-fd80-4dbe-aa95-400729649302) |
-| 3 | pass | 100 | 2 | 13.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/514627ec-5641-4d04-be47-3ecbea930efd) |
+| 3 | pass | 100 | 2 | 13.6 | 2 | 2 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/514627ec-5641-4d04-be47-3ecbea930efd) |
 
 ## What was observed on a clean machine
 
