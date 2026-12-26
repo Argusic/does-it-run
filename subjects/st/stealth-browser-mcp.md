@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/stealth-browser-mcp
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 14.9 to 20.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

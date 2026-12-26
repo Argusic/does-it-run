@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/esp-v2
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 11.1 to 74.7 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

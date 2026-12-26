@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/dagger
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 21.9 to 28.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

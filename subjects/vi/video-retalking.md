@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/video-retalking
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 7.5 to 23.1 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/video-retalking
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 12 | 7.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3606df44-a0b9-4421-90d4-7691a795e8ad) |
 | 2 | pass | 100 | 12 | 12.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6d942f00-4b5c-41b1-be78-c5144664fd67) |
-| 3 | pass | 100 | 24 | 23.1 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cf67cd7a-e97a-4896-b616-0540f2bbc6f1) |
+| 3 | pass | 100 | 24 | 23.1 | 3 | 3 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/cf67cd7a-e97a-4896-b616-0540f2bbc6f1) |
 
 ## What was observed on a clean machine
 

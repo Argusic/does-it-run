@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/steel-browser
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 10.1 to 17.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

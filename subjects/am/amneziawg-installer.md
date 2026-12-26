@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/amneziawg-installer
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 36.1 to 60.4 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

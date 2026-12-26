@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T04:44:29.568Z",
-  "methodology_version": "1.6",
+  "generated_at": "2026-12-26T11:43:44.930Z",
+  "methodology_version": "1.7",
   "subjects": [
     {
       "slug": "0ad",
@@ -2133,6 +2133,16 @@
       "evidence_url": "https://argusic.com/subject/alloy"
     },
     {
+      "slug": "alma",
+      "name": "alma",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 2,
+      "argusic_score": 60,
+      "project_url": "https://github.com/yetone/alma",
+      "evidence_url": "https://argusic.com/subject/alma"
+    },
+    {
       "slug": "alook",
       "name": "alook",
       "verdict": "runs",
@@ -2873,6 +2883,16 @@
       "evidence_url": "https://argusic.com/subject/arcadedb"
     },
     {
+      "slug": "arcana",
+      "name": "arcana",
+      "verdict": "runs with mocks",
+      "tested_on": "2026-12-26",
+      "valid_runs": 1,
+      "argusic_score": 92,
+      "project_url": "https://github.com/tyxben/arcana",
+      "evidence_url": "https://argusic.com/subject/arcana"
+    },
+    {
       "slug": "archify",
       "name": "archify",
       "verdict": "runs",
@@ -3091,6 +3111,16 @@
       "argusic_score": 96,
       "project_url": "https://github.com/EthanXiang777/ash-agents",
       "evidence_url": "https://argusic.com/subject/ash-agents"
+    },
+    {
+      "slug": "askgit",
+      "name": "askgit",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 2,
+      "argusic_score": 100,
+      "project_url": "https://github.com/patrickdevivo/askgit",
+      "evidence_url": "https://argusic.com/subject/askgit"
     },
     {
       "slug": "aspeak",
@@ -4503,6 +4533,16 @@
       "evidence_url": "https://argusic.com/subject/blood"
     },
     {
+      "slug": "blood-browser",
+      "name": "blood-browser",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 2,
+      "argusic_score": 100,
+      "project_url": "https://github.com/context-dot-dev/blood-browser",
+      "evidence_url": "https://argusic.com/subject/blood-browser"
+    },
+    {
       "slug": "bloom",
       "name": "Bloom",
       "verdict": "runs with mocks",
@@ -5821,6 +5861,16 @@
       "argusic_score": 73.3,
       "project_url": "https://github.com/dgtlmoon/changedetection.io",
       "evidence_url": "https://argusic.com/subject/changedetection-io"
+    },
+    {
+      "slug": "channelterm",
+      "name": "ChannelTerm",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 2,
+      "argusic_score": 96,
+      "project_url": "https://github.com/akira-init1/ChannelTerm",
+      "evidence_url": "https://argusic.com/subject/channelterm"
     },
     {
       "slug": "chapar",
@@ -9433,6 +9483,16 @@
       "evidence_url": "https://argusic.com/subject/deepcrawl"
     },
     {
+      "slug": "deepfolio",
+      "name": "deepfolio",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 2,
+      "argusic_score": 100,
+      "project_url": "https://github.com/AnotiaWang/deepfolio",
+      "evidence_url": "https://argusic.com/subject/deepfolio"
+    },
+    {
       "slug": "deepgram-python-sdk",
       "name": "deepgram-python-sdk",
       "verdict": "runs with mocks",
@@ -10681,6 +10741,16 @@
       "argusic_score": 96.7,
       "project_url": "https://github.com/apache/doris-flink-connector",
       "evidence_url": "https://argusic.com/subject/doris-flink-connector"
+    },
+    {
+      "slug": "dormer",
+      "name": "dormer",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 2,
+      "argusic_score": 96,
+      "project_url": "https://github.com/danielwh2/dormer",
+      "evidence_url": "https://argusic.com/subject/dormer"
     },
     {
       "slug": "doska",
@@ -15561,6 +15631,16 @@
       "argusic_score": 97.3,
       "project_url": "https://github.com/gocd/gocd",
       "evidence_url": "https://argusic.com/subject/gocd"
+    },
+    {
+      "slug": "gocker",
+      "name": "gocker",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 1,
+      "argusic_score": 100,
+      "project_url": "https://github.com/boracomet/gocker",
+      "evidence_url": "https://argusic.com/subject/gocker"
     },
     {
       "slug": "goclone",
@@ -22223,6 +22303,16 @@
       "evidence_url": "https://argusic.com/subject/loongsuite-go"
     },
     {
+      "slug": "looot",
+      "name": "looot",
+      "verdict": "runs with mocks",
+      "tested_on": "2026-12-26",
+      "valid_runs": 1,
+      "argusic_score": 92,
+      "project_url": "https://github.com/loootai/looot",
+      "evidence_url": "https://argusic.com/subject/looot"
+    },
+    {
       "slug": "loop-engineering",
       "name": "loop-engineering",
       "verdict": "runs",
@@ -22641,6 +22731,16 @@
       "argusic_score": 80,
       "project_url": "https://github.com/DeterminateSystems/magic-nix-cache-action",
       "evidence_url": "https://argusic.com/subject/magic-nix-cache-action"
+    },
+    {
+      "slug": "magic-scraper",
+      "name": "magic-scraper",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 2,
+      "argusic_score": 100,
+      "project_url": "https://github.com/Abomination81/magic-scraper",
+      "evidence_url": "https://argusic.com/subject/magic-scraper"
     },
     {
       "slug": "magnetissimo",
@@ -30873,6 +30973,16 @@
       "evidence_url": "https://argusic.com/subject/polodb"
     },
     {
+      "slug": "pomerado",
+      "name": "pomerado",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 2,
+      "argusic_score": 96,
+      "project_url": "https://github.com/Pomerado/pomerado",
+      "evidence_url": "https://argusic.com/subject/pomerado"
+    },
+    {
       "slug": "pomerium",
       "name": "pomerium",
       "verdict": "runs",
@@ -32251,6 +32361,16 @@
       "argusic_score": 95,
       "project_url": "https://github.com/kraina-ai/quackosm",
       "evidence_url": "https://argusic.com/subject/quackosm"
+    },
+    {
+      "slug": "quant",
+      "name": "QUANT",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 1,
+      "argusic_score": 100,
+      "project_url": "https://github.com/noqter/QUANT",
+      "evidence_url": "https://argusic.com/subject/quant"
     },
     {
       "slug": "quantdinger",
@@ -34191,6 +34311,16 @@
       "argusic_score": 100,
       "project_url": "https://github.com/yicheng47/runner",
       "evidence_url": "https://argusic.com/subject/runner"
+    },
+    {
+      "slug": "runpool",
+      "name": "runpool",
+      "verdict": "runs with mocks",
+      "tested_on": "2026-12-26",
+      "valid_runs": 1,
+      "argusic_score": 92,
+      "project_url": "https://github.com/rhobuild/runpool",
+      "evidence_url": "https://argusic.com/subject/runpool"
     },
     {
       "slug": "ruoyi-office",
@@ -37501,6 +37631,16 @@
       "argusic_score": 100,
       "project_url": "https://github.com/JiHong88/suneditor",
       "evidence_url": "https://argusic.com/subject/suneditor"
+    },
+    {
+      "slug": "sung",
+      "name": "Sung",
+      "verdict": "runs",
+      "tested_on": "2026-12-26",
+      "valid_runs": 2,
+      "argusic_score": 92.7,
+      "project_url": "https://github.com/yappologistic/Sung",
+      "evidence_url": "https://argusic.com/subject/sung"
     },
     {
       "slug": "suno2api-go",
@@ -42301,6 +42441,16 @@
       "argusic_score": 84,
       "project_url": "https://github.com/chyroc/WechatSogou",
       "evidence_url": "https://argusic.com/subject/wechatsogou"
+    },
+    {
+      "slug": "weflow-cli",
+      "name": "weflow-cli",
+      "verdict": "runs with mocks",
+      "tested_on": "2026-12-26",
+      "valid_runs": 2,
+      "argusic_score": 56,
+      "project_url": "https://github.com/zhuobichen/weflow-cli",
+      "evidence_url": "https://argusic.com/subject/weflow-cli"
     },
     {
       "slug": "weftcut",

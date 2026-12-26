@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/awesome-gamedev-agent-skill
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 2.9 to 3.5 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

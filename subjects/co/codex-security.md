@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/codex-security
 - Worker type: cpu
 - Test depth: run with mocked services, real run, no run possible
 - Valid runs: 3; wall time 12.2 to 58.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

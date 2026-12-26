@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/f-ck-data-brokers
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 0.8 to 2.7 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

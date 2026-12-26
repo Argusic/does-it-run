@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/appworld
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 33.8 to 37.4 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

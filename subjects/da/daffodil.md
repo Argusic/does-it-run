@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/daffodil
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 42.5 to 50.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

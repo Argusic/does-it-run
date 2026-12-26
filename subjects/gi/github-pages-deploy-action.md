@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/github-pages-deploy-action
 - Worker type: cpu
 - Test depth: run with mocked services, real run, no run possible
 - Valid runs: 3; wall time 2.4 to 9.7 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

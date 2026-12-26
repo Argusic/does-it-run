@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/cyberapi
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 35.8 to 66.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

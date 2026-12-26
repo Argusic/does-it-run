@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/gridcraft
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 3; wall time 43.6 to 73.5 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/mapcn
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 4.4 to 8.1 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

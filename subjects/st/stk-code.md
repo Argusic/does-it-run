@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/stk-code
 - Worker type: cpu
 - Test depth: run with mocked services, real run, no run possible
 - Valid runs: 3; wall time 19.6 to 28.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

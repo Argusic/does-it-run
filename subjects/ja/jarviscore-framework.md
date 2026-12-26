@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/jarviscore-framework
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 21.9 to 44.5 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ai-real-estate-assistant
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 8.2 to 27.5 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

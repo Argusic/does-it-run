@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/etcd-backup-restore
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 25.5 to 41.5 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/openchoreo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 44.4 to 69 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

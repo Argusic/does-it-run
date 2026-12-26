@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/parcel
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 3; wall time 26 to 43.1 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

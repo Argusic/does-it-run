@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/notectl
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.1 to 15.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

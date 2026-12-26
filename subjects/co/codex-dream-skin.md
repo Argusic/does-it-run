@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/codex-dream-skin
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 3.4 to 5.8 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

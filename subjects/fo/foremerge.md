@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/foremerge
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 2.6 to 3.5 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ai-agent-skills
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.8 to 19.9 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

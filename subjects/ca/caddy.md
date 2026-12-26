@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/caddy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 3.4 to 6.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

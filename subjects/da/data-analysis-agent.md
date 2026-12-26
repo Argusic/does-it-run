@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/data-analysis-agent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.5 to 4.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 4.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a1d0a40e-1a07-42ac-814e-678b5f08d338) |
-| 2 | pass | 100 | 2 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/fdffa3d2-5a92-4c36-869b-6c17e9c658b6) |
+| 2 | pass | 100 | 2 | 4.6 | 0 | 0 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/fdffa3d2-5a92-4c36-869b-6c17e9c658b6) |
 
 ## What was observed on a clean machine
 

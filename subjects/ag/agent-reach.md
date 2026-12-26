@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/agent-reach
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 2.4 to 7.5 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

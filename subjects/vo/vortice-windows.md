@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/vortice-windows
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 18.5 to 21.4 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

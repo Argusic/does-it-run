@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/cc-pane
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 56.2 to 60.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

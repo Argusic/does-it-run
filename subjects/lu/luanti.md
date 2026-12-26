@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/luanti
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 11.1 to 56.9 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

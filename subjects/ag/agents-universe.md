@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/agents-universe
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 5.7 to 36.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

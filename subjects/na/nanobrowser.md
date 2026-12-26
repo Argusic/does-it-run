@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/nanobrowser
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services, real run
 - Valid runs: 3; wall time 14.7 to 17 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

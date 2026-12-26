@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/sherpa-onnx
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 1.9 to 7.2 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

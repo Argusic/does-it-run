@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/quicky
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.8 to 89.8 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

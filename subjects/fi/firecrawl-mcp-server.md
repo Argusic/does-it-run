@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/firecrawl-mcp-server
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 4 to 24.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

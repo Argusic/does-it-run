@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/file-commander
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 12.9 to 22.2 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

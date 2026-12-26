@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/pi-herdsman
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 25.8 to 34.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

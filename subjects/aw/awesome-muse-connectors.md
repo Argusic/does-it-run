@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/awesome-muse-connectors
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 0.6 to 6.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

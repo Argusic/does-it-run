@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/pi-agent-browser-native
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 38.5 to 84.2 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/anymodelbot
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 8.9 to 18.5 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

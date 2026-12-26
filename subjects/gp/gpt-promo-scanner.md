@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/gpt-promo-scanner
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 11.9 to 43.2 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

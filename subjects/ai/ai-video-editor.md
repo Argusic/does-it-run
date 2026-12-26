@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ai-video-editor
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 3; wall time 2.9 to 10.7 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

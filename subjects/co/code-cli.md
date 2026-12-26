@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/code-cli
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 34.8 to 75.8 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

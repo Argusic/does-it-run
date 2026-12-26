@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/boost
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 7.6 to 15.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

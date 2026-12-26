@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/iobroker-javascript
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8.3 to 10.1 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

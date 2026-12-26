@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/future-agi
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 3; wall time 24.9 to 50.2 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/future-agi
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 49 | 50.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/e29d078a-c6ee-4dc2-994f-6cf3c840e464) |
 | 2 | fail | 43.33 | 45 | 41.3 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/59ba1caa-6ac6-4c9d-a03c-9d05aea9c77c) |
-| 3 | pass with mocks | 92 | 18 | 24.9 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3c907556-ff02-4719-a74a-6851c3b40ddc) |
+| 3 | pass with mocks | 92 | 18 | 24.9 | 4 | 4 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/3c907556-ff02-4719-a74a-6851c3b40ddc) |
 
 ## What was observed on a clean machine
 

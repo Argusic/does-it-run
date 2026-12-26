@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/langsmith-sdk
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 44.9 to 87 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

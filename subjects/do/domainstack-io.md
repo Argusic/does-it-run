@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/domainstack-io
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 4; wall time 14.4 to 87.2 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

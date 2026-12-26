@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/centra-gideon-agent
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 47.4 to 71.2 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

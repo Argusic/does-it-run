@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/openmeld
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 49.5 to 59.2 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

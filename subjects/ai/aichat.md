@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/aichat
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 2.5 to 7.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

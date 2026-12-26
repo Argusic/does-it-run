@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/nginx
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 1.6 to 5.8 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

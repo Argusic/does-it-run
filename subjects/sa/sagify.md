@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/sagify
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 14.3 to 14.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

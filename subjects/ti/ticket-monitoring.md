@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ticket-monitoring
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 43.6 to 48.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

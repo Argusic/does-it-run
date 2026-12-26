@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/aimeos
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 19.2 to 68 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

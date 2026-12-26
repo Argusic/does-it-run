@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/face-recognition-api-javasc
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 4.4 to 4.4 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

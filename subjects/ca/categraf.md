@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/categraf
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 26.2 to 30.2 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

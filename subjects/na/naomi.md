@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/naomi
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.8 to 31.9 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

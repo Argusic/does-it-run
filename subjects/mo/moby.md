@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/moby
 - Worker type: cpu
 - Test depth: real run, run with mocked services, no run possible
 - Valid runs: 3; wall time 31.8 to 76.4 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

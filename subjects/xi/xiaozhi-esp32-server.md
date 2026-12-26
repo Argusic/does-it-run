@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/xiaozhi-esp32-server
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 7.2 to 11.7 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

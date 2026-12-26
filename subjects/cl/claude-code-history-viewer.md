@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/claude-code-history-viewer
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 23 to 42.8 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

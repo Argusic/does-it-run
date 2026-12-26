@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/n8n-skills
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 2.1 to 8.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

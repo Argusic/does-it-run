@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ecommerce-skills
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 1.2 to 5.1 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

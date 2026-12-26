@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/phpmetrics
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 1.4 to 6.5 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

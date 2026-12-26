@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/rsc-harness
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 29.7 to 66 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 94.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/ashishpatel26/500-AI-Agents-Projects, licensed MIT, written in Python.
+Project: https://github.com/ashishpatel26/500-AI-Agents-Projects, licensed MIT, written in JavaScript.
 
 Evidence and recordings: https://argusic.com/subject/500-ai-agents-projects
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/500-ai-agents-projects
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 3.7 to 12 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

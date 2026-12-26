@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/google-maps-scraper-kit
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 7.4 to 8.8 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

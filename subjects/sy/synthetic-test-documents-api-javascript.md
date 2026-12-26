@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/synthetic-test-documents-ap
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 3 to 3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

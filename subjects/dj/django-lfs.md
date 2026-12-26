@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/django-lfs
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 18.6 to 60.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

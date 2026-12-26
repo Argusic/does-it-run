@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/xerj
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 2.7 to 36.5 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

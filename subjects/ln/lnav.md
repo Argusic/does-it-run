@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/lnav
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 4; wall time 39.3 to 42 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

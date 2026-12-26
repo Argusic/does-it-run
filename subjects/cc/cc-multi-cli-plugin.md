@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/cc-multi-cli-plugin
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 2.2 to 4.1 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

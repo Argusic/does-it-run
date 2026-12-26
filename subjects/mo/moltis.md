@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/moltis
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 21.1 to 48.4 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

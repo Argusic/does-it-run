@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/crabtalk
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 9.6 to 9.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/openworker
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 6.1 to 28.1 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

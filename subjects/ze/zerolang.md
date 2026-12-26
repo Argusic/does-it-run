@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/zerolang
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 12.2 to 45.7 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

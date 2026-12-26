@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/clip-js
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3 to 4.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

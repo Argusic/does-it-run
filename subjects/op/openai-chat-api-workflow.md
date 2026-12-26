@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/openai-chat-api-workflow
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.6 to 11.4 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

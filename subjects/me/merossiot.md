@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/merossiot
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 8.6 to 19.3 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

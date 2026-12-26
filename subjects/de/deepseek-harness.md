@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/deepseek-harness
 - Worker type: cpu
 - Test depth: run with mocked services, real run, no run possible
 - Valid runs: 6; wall time 6.2 to 90.8 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/glslviewer
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 6 to 12.6 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 13 | 6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ac5a01e6-5984-48cc-aff0-1d878249666c) |
-| 2 | pass | 100 | 8 | 8.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/5d3dccc8-e5cf-4dd3-bb9b-4a5db824531f) |
+| 2 | pass | 100 | 8 | 8.1 | 4 | 4 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/5d3dccc8-e5cf-4dd3-bb9b-4a5db824531f) |
 | 3 | fail | 50 | 27 | 12.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/b0680106-d344-497c-ad47-5e3c37d5ffdb) |
 
 ## What was observed on a clean machine

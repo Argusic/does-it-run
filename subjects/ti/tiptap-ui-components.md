@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/tiptap-ui-components
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 2.2 to 3.9 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

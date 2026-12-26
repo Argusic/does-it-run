@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/quickwit
 - Worker type: cpu
 - Test depth: real run, no run possible, run with mocked services
 - Valid runs: 3; wall time 28.6 to 77.1 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 

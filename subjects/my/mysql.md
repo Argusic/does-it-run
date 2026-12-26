@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/mysql
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 5.8 to 11.8 minutes
-- Methodology: version 1.6, https://argusic.com/methodology
+- Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
 
