@@ -1,6 +1,6 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 21818 observed error lines in 9926 valid runs of 4415 tested subjects (generated 2026-12-25).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 22021 observed error lines in 10010 valid runs of 4421 tested subjects (generated 2026-12-26).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
@@ -8,18 +8,18 @@ A line is placed in the first group below whose rule it matches, in the order sh
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
 | Permission denied | 174 | 0.8% | 154 |
-| Missing system library or header | 1125 | 5.2% | 536 |
-| Tool, runtime or component not installed | 3703 | 17.0% | 2098 |
-| Version mismatch | 2356 | 10.8% | 1499 |
-| Missing configuration or secret | 427 | 2.0% | 349 |
-| Source or download problem | 261 | 1.2% | 205 |
-| Network, timeout or service unreachable | 443 | 2.0% | 366 |
-| Dependency install or resolution failed | 2503 | 11.5% | 1583 |
-| Build or compile step failed | 873 | 4.0% | 670 |
-| The project's own tests failed | 2631 | 12.1% | 1348 |
-| Expected file or data not present | 353 | 1.6% | 299 |
-| Error inside the project's code | 241 | 1.1% | 201 |
-| Other | 6709 | 30.7% | 2652 |
+| Missing system library or header | 1138 | 5.2% | 537 |
+| Tool, runtime or component not installed | 3742 | 17.0% | 2111 |
+| Version mismatch | 2381 | 10.8% | 1510 |
+| Missing configuration or secret | 432 | 2.0% | 352 |
+| Source or download problem | 265 | 1.2% | 207 |
+| Network, timeout or service unreachable | 446 | 2.0% | 366 |
+| Dependency install or resolution failed | 2521 | 11.4% | 1590 |
+| Build or compile step failed | 881 | 4.0% | 673 |
+| The project's own tests failed | 2658 | 12.1% | 1358 |
+| Expected file or data not present | 354 | 1.6% | 300 |
+| Error inside the project's code | 242 | 1.1% | 202 |
+| Other | 6768 | 30.7% | 2665 |
 
 ## Port already in use
 
@@ -77,9 +77,9 @@ The project expected a setting, key or file that a fresh checkout does not carry
 
 Example runs:
 
+- aci, attempt 3: https://argusic.com/run/4982811b-da0d-40b6-98df-72c21390de76
 - act, attempt 2: https://argusic.com/run/dccb25c2-4bdf-47c0-9fd1-3739327b1e3a
 - agent-browser, attempt 1: https://argusic.com/run/5084027b-e339-48b7-8129-f7b2ed9cef9a
-- agent-orchestrator, attempt 3: https://argusic.com/run/8f74191d-5506-4af7-9502-a550b43d2f36
 
 ## Source or download problem
 

@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/fluvio
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0864924e-ef6e-473f-b8ed-137a9ad8ad30) |
 | 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a38c0f29-5ed4-4374-b569-72a2d2c034dd) |
-| 3 | pass | 100 | 18 | 19.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3ba9b690-e71d-45ee-9acc-053954b550a6) |
+| 3 | pass | 100 | 18 | 19.6 | 2 | 2 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/3ba9b690-e71d-45ee-9acc-053954b550a6) |
 
 ## What was observed on a clean machine
 

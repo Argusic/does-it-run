@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/antemeridiem
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 9.9 to 16.7 minutes
+- Valid runs: 3; wall time 9.8 to 16.7 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/antemeridiem
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 18 | 16.7 | 3 | 3 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/2c4d4d02-e747-4cb5-87d5-4582d865f3c4) |
 | 2 | pass | 100 | 2.5 | 9.9 | 2 | 2 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/bd7df18e-682e-44e5-9b94-62fc888f87d4) |
+| 3 | pass | 100 | 10 | 9.8 | 0 | 0 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/7fee6ba3-4864-4f64-96e9-043972f981f8) |
 
 ## What was observed on a clean machine
 

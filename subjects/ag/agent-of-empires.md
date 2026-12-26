@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/agent-of-empires
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 12.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ca490b30-0bc6-457a-acfb-5ef514f493be) |
 | 2 | fail | 20 | n/a | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b5c86e2f-be8d-478b-a735-406f3a4d0906) |
-| 3 | pass | 100 | 28 | 42.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8a7094ee-2617-492d-935d-bf4f68bae5fa) |
+| 3 | pass | 100 | 28 | 42.8 | 4 | 4 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/8a7094ee-2617-492d-935d-bf4f68bae5fa) |
 
 ## What was observed on a clean machine
 

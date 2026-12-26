@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/testsprite-cli
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/74282be7-7e7c-4547-9bab-297cc75705a4) |
 | 2 | pass with mocks | 92 | 9 | 10.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9cf63cc4-53e3-49eb-9b28-b50513239ca0) |
-| 3 | pass | 100 | 5 | 27.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/a3f80f9b-c2ab-4916-b46a-5277ef586db9) |
+| 3 | pass | 100 | 5 | 27.7 | 4 | 4 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/a3f80f9b-c2ab-4916-b46a-5277ef586db9) |
 
 ## What was observed on a clean machine
 

@@ -1,6 +1,6 @@
 # B
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 68 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/AhmadHassan-BTed/B, licensed MIT, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/b
 - Test commit: `d34943d3ea89a9dbf2d0104e5ccf31c5696d35f4`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 2; wall time 22.1 to 28.4 minutes
+- Test depth: run with mocked services, no run possible
+- Valid runs: 3; wall time 6.4 to 28.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/b
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 23 | 28.4 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/10b66630-1ad4-4a89-8f46-a6f92654b534) |
 | 2 | pass with mocks | 92 | 7 | 22.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/038920e0-728e-4a31-85e6-4d6581812643) |
+| 3 | fail | 20 | n/a | 6.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9743a0ce-f6e8-4325-b7f0-40815161eeab) |
 
 ## What was observed on a clean machine
 

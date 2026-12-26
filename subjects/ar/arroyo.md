@@ -1,6 +1,6 @@
 # arroyo
 
-**Verdict: runs.** Argusic Score 60 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 46.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/ArroyoSystems/arroyo, licensed Apache-2.0, written in Rust.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/arroyo
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible, real run
-- Valid runs: 2; wall time 43.6 to 49.6 minutes
+- Valid runs: 3; wall time 43.6 to 57.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/arroyo
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 49.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cff9cfe9-61e2-413a-abbc-c4ca77f54761) |
 | 2 | pass | 100 | 25 | 43.6 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/e5576039-70fc-447d-8c3d-003c28d57f85) |
+| 3 | fail | 20 | n/a | 57.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7afd400a-ae5b-4ef1-aa4f-04ac9840962a) |
 
 ## What was observed on a clean machine
 

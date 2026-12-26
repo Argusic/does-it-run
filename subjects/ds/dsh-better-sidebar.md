@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/dsh-better-sidebar
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 40.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f09405f0-1f4a-4946-9c10-cb4314fbadd6) |
 | 2 | pass with mocks | 92 | 25 | 77.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c3d11dc0-61bd-44db-a544-a4ae1acae00a) |
-| 3 | pass | 100 | 3 | 22.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/617a3d8c-506f-4e09-86f1-bf9c02f8c1a7) |
+| 3 | pass | 100 | 3 | 22.1 | 5 | 5 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/617a3d8c-506f-4e09-86f1-bf9c02f8c1a7) |
 
 ## What was observed on a clean machine
 

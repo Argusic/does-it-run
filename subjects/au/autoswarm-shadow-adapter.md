@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/autoswarm-shadow-adapter
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 1.7 to 3.2 minutes
+- Valid runs: 3; wall time 1.7 to 3.5 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/autoswarm-shadow-adapter
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 3.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b24030ab-a137-4ddf-904c-8427b86eae5d) |
 | 2 | pass | 100 | 0.2 | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/80dbdbd4-7052-4ccf-b60e-b818157829d6) |
+| 3 | pass | 100 | 3 | 3.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b0ff0b19-7208-43d2-9bd9-ece8d915cd20) |
 
 ## What was observed on a clean machine
 

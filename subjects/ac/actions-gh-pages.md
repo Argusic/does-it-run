@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/actions-gh-pages
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 15 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b8c95ce7-e392-47d6-ae28-381cd3b07194) |
 | 2 | pass with mocks | 92 | 2 | 1.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/41c17588-ef01-4c57-89d6-ee43dfb46f54) |
-| 3 | pass with mocks | 92 | 1.5 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/69e0d170-ddc7-40a0-8e51-12bee96b83d7) |
+| 3 | pass with mocks | 92 | 1.5 | 2 | 1 | 1 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/69e0d170-ddc7-40a0-8e51-12bee96b83d7) |
 
 ## What was observed on a clean machine
 

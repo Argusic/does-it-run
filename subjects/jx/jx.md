@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/jx
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 5.4 to 14.4 minutes
+- Valid runs: 3; wall time 3.8 to 14.4 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/jx
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 14.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2799ff49-90c2-428e-99b0-5ca7716a4bf6) |
 | 2 | pass | 100 | 22 | 5.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d82a04ee-254f-489b-b6d1-59f96ba2cc96) |
+| 3 | pass | 100 | 2 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/78a82930-f705-4338-8098-33401cef01e6) |
 
 ## What was observed on a clean machine
 

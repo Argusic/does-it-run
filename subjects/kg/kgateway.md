@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/kgateway
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/099bd449-d677-480f-a939-dff5910e0ced) |
 | 2 | timeout | none | n/a | 87.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/244f8256-b5e0-42b2-a1ae-2d448869c19c) |
-| 3 | pass | 100 | 13 | 14.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d481f001-d0ff-4728-9905-0a4fbdef8c66) |
+| 3 | pass | 100 | 13 | 14.6 | 3 | 3 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/d481f001-d0ff-4728-9905-0a4fbdef8c66) |
 
 ## What was observed on a clean machine
 

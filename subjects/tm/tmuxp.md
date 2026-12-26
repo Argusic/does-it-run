@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/tmuxp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 7.7 to 10.6 minutes
+- Valid runs: 3; wall time 4.4 to 10.6 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/tmuxp
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 22 | 10.6 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/90e4b4c3-2d88-4257-9166-f2351684454f) |
 | 2 | pass | 100 | 7 | 7.7 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/393149a0-80aa-482f-9722-095296aee48c) |
+| 3 | pass | 100 | 4.2 | 4.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/25e1580d-f361-4749-9dbe-fb879f7be23e) |
 
 ## What was observed on a clean machine
 
@@ -43,5 +44,9 @@ Attempt 2:
 - 4 min: `tmuxp CLI --help crashed: template HOME in tmux wrapper broke under pytest HOME monkeypatch`
 - 3 min: `2 color tests fail only because harness exports NO_COLOR=1, which the app honors`
 - 2 min: `test_search_no_args_shows_help FileNotFoundError: 'tmuxp' not on subprocess PATH`
+
+Attempt 3:
+
+- 2 min: `NO_COLOR=1 env var caused test_highlight_matches_with_colors and test_highlight_matches_multiple to fail in tests/cli/test_search.py because Colors(ColorMode.ALWAYS) respects NO_COLOR precedence`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -2,7 +2,7 @@
 
 **Verdict: runs with mocks.** Argusic Score 82.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/mixooo/Soranix, licensed MIT, written in JavaScript.
+Project: https://github.com/mixooo/Soranix, licensed MIT, written in Rust.
 
 Evidence and recordings: https://argusic.com/subject/soranix
 

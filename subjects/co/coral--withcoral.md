@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/run/e12033dd-2c9d-4a58-a28a-ef0acac
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 87 to 87 minutes
+- Valid runs: 3; wall time 87 to 87 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/run/e12033dd-2c9d-4a58-a28a-ef0acac
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e12033dd-2c9d-4a58-a28a-ef0acac68ab1) |
 | 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0589c7b3-9837-400e-b3e8-c93cedf04770) |
+| 3 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6ad5eacf-253d-4219-8804-25c921d82fb4) |
 
 ## What was observed on a clean machine
 

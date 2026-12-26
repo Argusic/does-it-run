@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/blood
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 93.33 | 20 | 39.2 | 3 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9d0c1d25-4a1a-4a15-a253-96c780fa80a4) |
 | 2 | pass | 100 | 19 | 19.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1b39a1aa-70a8-4d0b-a467-30839b8e9435) |
-| 3 | pass | 100 | 30 | 19.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/88a4af80-6905-447e-b7e1-8fc97abe3952) |
+| 3 | pass | 100 | 30 | 19.2 | 4 | 4 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/88a4af80-6905-447e-b7e1-8fc97abe3952) |
 
 ## What was observed on a clean machine
 

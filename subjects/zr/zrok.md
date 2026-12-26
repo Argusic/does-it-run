@@ -1,6 +1,6 @@
 # zrok
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/openziti/zrok, licensed Apache-2.0, written in Go.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/zrok
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 11.3 to 27.2 minutes
+- Valid runs: 3; wall time 3.4 to 27.2 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/zrok
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 10 | 11.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bbd1efd2-6118-4bb5-850c-4db95b6fda2c) |
 | 2 | pass with mocks | 92 | 42 | 27.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/bc2895dc-1280-4380-b410-d2e57d3f164a) |
+| 3 | pass | 100 | 8 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b035775e-62a7-49ea-ae46-5d95418cecaa) |
 
 ## What was observed on a clean machine
 

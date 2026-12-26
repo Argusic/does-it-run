@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/skillhub
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 35.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/337034ee-6748-4ac4-b11f-d369e9089d82) |
 | 2 | timeout | none | 21 | 88.5 | 5 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/f232c919-5404-46be-9830-ef0a271c1ebe) |
-| 3 | pass with mocks | 92 | 29 | 31.1 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/ac43ac1e-4c4f-459a-8640-3dd36bdb9f9b) |
+| 3 | pass with mocks | 92 | 29 | 31.1 | 10 | 10 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/ac43ac1e-4c4f-459a-8640-3dd36bdb9f9b) |
 
 ## What was observed on a clean machine
 

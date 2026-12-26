@@ -1,6 +1,6 @@
 # Codex-X
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/yynxxxxx/Codex-X, licensed MIT, written in Rust.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/codex-x
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 6 to 40 minutes
+- Valid runs: 3; wall time 6 to 40 minutes
 - Methodology: version 1.6, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/codex-x
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 14 | 6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/c07fe855-75a5-4172-ba3c-afaef3661a3d) |
 | 2 | pass | 100 | 40 | 40 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/849db2b4-75a7-42c1-bb63-4d977abef151) |
+| 3 | pass | 100 | 12 | 22 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/eb421e63-ac8f-4948-b661-3a0c493a6a53) |
 
 ## What was observed on a clean machine
 
@@ -44,5 +45,16 @@ Attempt 2:
 - 2 min: `Runtime: libdw.so.1 and liborc-0.4.so.0 not found`
 - 1 min: `Runtime: libxslt.so.1 not found`
 - `Desktop app: WebKitNetworkProcess not found at hardcoded /usr/lib/x86_64-linux-gnu/webkit2gtk-4.1/`
+
+Attempt 3:
+
+- 2 min: `No Rust toolchain installed`
+- 1 min: `Node.js 18 too old for Vite 7 (needs ^20.19.0 || >=22.12.0)`
+- 1 min: `pnpm not available, npm install -g fails due to permissions`
+- 1 min: `pnpm requires build script approval`
+- 8 min: `Missing Tauri system -dev libraries (libwebkit2gtk-4.1-dev, libgtk-3-dev, etc.)`
+- 1 min: `Missing runtime libraries at link time (libz, libpango, etc.)`
+- 3 min: `Missing runtime libraries at launch (libxslt, libgstreamer, libdw, etc.)`
+- 2 min: `WebKit subprocess absolute path (/usr/lib/.../WebKitNetworkProcess) not writable`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

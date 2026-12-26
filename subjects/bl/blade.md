@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/blade
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 47 | 48.4 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/dea09f5c-6deb-45a2-ad92-361200ef5e7f) |
 | 2 | pass | 100 | 45 | 44.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/1b5f96b2-9542-4d4e-87d6-6b5b2cfff1ff) |
-| 3 | pass | 100 | 29 | 29.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/70e3a529-403c-4d4f-8524-db04dc9a31de) |
+| 3 | pass | 100 | 29 | 29.9 | 6 | 6 | standard | reviewed on 2026-12-25 | [run](https://argusic.com/run/70e3a529-403c-4d4f-8524-db04dc9a31de) |
 
 ## What was observed on a clean machine
 

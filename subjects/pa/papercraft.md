@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/papercraft
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.5 | 10.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/fca88b63-3863-4c8a-ad47-826062ef588f) |
 | 2 | pass | 100 | 2 | 11 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/aa70bafb-a9f3-4b6f-b239-409551f7a99e) |
-| 3 | pass | 100 | 5 | 14.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/72fde6f6-a273-49b7-a25d-dbc721054f7e) |
+| 3 | pass | 100 | 5 | 14.7 | 3 | 3 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/72fde6f6-a273-49b7-a25d-dbc721054f7e) |
 
 ## What was observed on a clean machine
 

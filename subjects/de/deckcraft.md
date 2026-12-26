@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/deckcraft
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 56.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1d7ac880-b238-4f8d-b7ec-8538370f56bb) |
 | 2 | fail | 20 | n/a | 12.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d7de7b4c-6683-4e34-9387-ae19996ff5c1) |
-| 3 | pass | 100 | 8 | 26.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/10249063-47b4-4b25-8335-abb9c06537ea) |
+| 3 | pass | 100 | 8 | 26.2 | 3 | 3 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/10249063-47b4-4b25-8335-abb9c06537ea) |
 
 ## What was observed on a clean machine
 
