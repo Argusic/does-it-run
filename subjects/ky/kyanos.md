@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/kyanos
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 31.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/954c7fd0-8dc3-4494-a44a-4d491c0ca2a9) |
 | 2 | fail | 20 | n/a | 38 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b307e0c9-3086-499d-a0b7-3d0906ca452c) |
-| 3 | pass | 100 | 9.3 | 16.9 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/fa54fc67-107b-434c-928b-7e69333cc3c7) |
+| 3 | pass | 100 | 9.3 | 16.9 | 9 | 9 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/fa54fc67-107b-434c-928b-7e69333cc3c7) |
 
 ## What was observed on a clean machine
 

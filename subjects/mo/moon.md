@@ -1,6 +1,6 @@
 # moon
 
-**Verdict: could not verify.** Not scored (no completed run has a score).
+**Verdict: could not verify.** Argusic Score 20 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/moonrepo/moon, licensed MIT, written in Rust.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/moon
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible
-- Valid runs: 2; wall time 87 to 87 minutes
+- Valid runs: 3; wall time 87 to 93.5 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/moon
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c9d490fb-df95-44d5-8a7d-dca9b85d0912) |
 | 2 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e3d1ed99-a749-4f08-8257-0c5d00199886) |
+| 3 | fail | 20 | n/a | 93.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4a49a4b9-19a6-44e5-8128-0fca7706ff93) |
 
 ## What was observed on a clean machine
 

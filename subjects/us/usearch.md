@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/usearch
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 7.4 to 18.1 minutes
+- Valid runs: 3; wall time 6 to 18.1 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/usearch
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 18 | 18.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0fd3d717-8a1c-4f00-aba3-cddfd782f93f) |
 | 2 | pass | 100 | 3.5 | 7.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0c60f7ff-a682-4d6b-9e30-7954fe7aa499) |
+| 3 | pass | 100 | 0.5 | 6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/2b1c14c0-7432-4be3-93c4-d33932ba814f) |
 
 ## What was observed on a clean machine
 
@@ -34,5 +35,11 @@ Attempt 2:
 
 - 2.5 min: `Python.h: No such file or directory during pip install`
 - `test_sqlite_minimal_json_cosine_vector_search FAILED - sqlite3.OperationalError: libsqlite3.so cannot open shared object file`
+
+Attempt 3:
+
+- 2 min: `Building from source (editable install) failed: missing python3-dev headers (Python.h)`
+- 1 min: `JavaScript npm install failed: missing numkong.gypi submodule`
+- 0.5 min: `SQLite extension tests fail: no prebuilt sqlite extension binary`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

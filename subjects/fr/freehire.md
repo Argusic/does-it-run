@@ -1,6 +1,6 @@
 # freehire
 
-**Verdict: runs.** Argusic Score 94 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 69.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/strelov1/freehire, licensed MIT, written in Go.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/freehire
 - Test commit: `900408d7e3172193966064f096b4dbf4e5d78b2a`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 28.7 to 46.1 minutes
+- Test depth: real run, run with mocked services, no run possible
+- Valid runs: 3; wall time 15.2 to 46.1 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/freehire
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 96 | 44 | 46.1 | 5 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/826e9b2f-a20d-4b28-b586-b1248bf1f311) |
 | 2 | pass with mocks | 92 | 22 | 28.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f2c90700-a2de-4f2a-903d-a8b39b5966cb) |
+| 3 | fail | 20 | n/a | 15.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/845df97c-de48-4aa6-b9a9-e194ecbb745f) |
 
 ## What was observed on a clean machine
 

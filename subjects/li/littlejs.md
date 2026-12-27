@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/littlejs
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 10 to 40.8 minutes
+- Valid runs: 3; wall time 2 to 40.8 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/littlejs
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.25 | 40.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/cbd77144-e7cd-4fdb-aa01-4bbde9c63bd5) |
 | 2 | pass | 100 | 0.3 | 10 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/ca41cc86-a0a0-4a9b-b1df-5b3c5728b685) |
+| 3 | pass | 100 | 0.27 | 2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1c0181f9-a55e-4850-b724-ee6f01e9884f) |
 
 ## What was observed on a clean machine
 
@@ -41,5 +42,9 @@ Attempt 2:
 - `box2d.wasm.js is CJS but "type":"module" made .js files ESM, breaking createRequire`
 - `navigator not defined for shareURL test`
 - `Node 18 --test does not expand ** glob patterns`
+
+Attempt 3:
+
+- 2 min: `test/util.test.mjs:108 - navigator is not defined in Node test environment when shareURL test runs`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/askgit
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 22 | 46.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/812115c7-ca66-4fef-a81c-2cf33998be0e) |
-| 2 | pass | 100 | 19 | 18.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/f3c3b6d7-515f-4fde-bdf7-3aaabd1782b8) |
+| 2 | pass | 100 | 19 | 18.3 | 2 | 2 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/f3c3b6d7-515f-4fde-bdf7-3aaabd1782b8) |
 
 ## What was observed on a clean machine
 

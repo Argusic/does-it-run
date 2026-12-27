@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/eko
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 80 | 7 | 8.2 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/695131be-17c3-4a66-b8d6-f7faf72fd399) |
 | 2 | pass with mocks | 80 | 12 | 27.3 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/9ca87832-ef93-4752-992b-f43d3c968777) |
-| 3 | pass with mocks | 92 | 8 | 3.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/eb3c2651-537a-4d40-9ad6-bfabd32080d5) |
+| 3 | pass with mocks | 92 | 8 | 3.7 | 4 | 4 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/eb3c2651-537a-4d40-9ad6-bfabd32080d5) |
 
 ## What was observed on a clean machine
 

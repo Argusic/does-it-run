@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/cds
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 4 | 42.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/59fcd7a5-4086-42c8-9905-a2db037daddb) |
 | 2 | pass with mocks | 92 | 30 | 35.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/ba132f5c-8055-4984-88f3-2a3e4e9ca9d4) |
-| 3 | pass with mocks | 92 | 13 | 13.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/efe5c0e4-18aa-4fe6-81e9-dcdae8ad7429) |
+| 3 | pass with mocks | 92 | 13 | 13.2 | 3 | 3 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/efe5c0e4-18aa-4fe6-81e9-dcdae8ad7429) |
 
 ## What was observed on a clean machine
 

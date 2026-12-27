@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/tradingagents-astock
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 4.2 to 12.6 minutes
+- Valid runs: 3; wall time 4.2 to 12.6 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/tradingagents-astock
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 8 | 12.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6cfc7ee4-114e-4e76-94ab-491cad36943e) |
 | 2 | pass with mocks | 92 | 3 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d15d7bba-5ffd-4a06-bb16-b5926f4fd82f) |
+| 3 | pass with mocks | 92 | 3 | 11.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bf119f21-ad44-4139-95e2-99566470a080) |
 
 ## What was observed on a clean machine
 
@@ -34,5 +35,9 @@ Attempt 1:
 Attempt 2:
 
 - 2 min: `3 tests failed due to timezone mismatch: test_is_historical[TODAY], test_fund_flow_keeps_realtime_for_today, test_fundamentals_silent_for_today`
+
+Attempt 3:
+
+- 5 min: `Timezone mismatch: TODAY computed with UTC datetime.now() but _is_historical() compares against Asia/Shanghai _market_today() (3 tests in test_lookahead_guard.py failed)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

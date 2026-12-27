@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/sprite-gen
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 11.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0579f7a0-a57d-4d0f-b00d-f68c35531062) |
 | 2 | pass | 100 | 1.2 | 74.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ee57806a-fbd4-4963-abc8-a19229124fc9) |
-| 3 | pass | 100 | 0.5 | 41.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1707aba7-49b9-45b5-ba8e-bc2941abbd5e) |
+| 3 | pass | 100 | 0.5 | 41.1 | 1 | 1 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/1707aba7-49b9-45b5-ba8e-bc2941abbd5e) |
 
 ## What was observed on a clean machine
 

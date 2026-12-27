@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/moss-tts-nano
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 15.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/abe639dc-a9a3-4270-a053-54610793642c) |
 | 2 | pass | 100 | 8 | 33.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a4eff959-5c92-4a3a-aaeb-407e2e15cfbf) |
-| 3 | pass | 100 | 1.5 | 14 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d097c95e-5b20-4371-9e17-4944f0f5aeb6) |
+| 3 | pass | 100 | 1.5 | 14 | 1 | 1 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/d097c95e-5b20-4371-9e17-4944f0f5aeb6) |
 
 ## What was observed on a clean machine
 

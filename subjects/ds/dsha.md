@@ -1,6 +1,6 @@
 # DSHA
 
-**Verdict: runs.** Argusic Score 95 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 96.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/DSH-APP/DSHA, licensed MIT, written in Java.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/dsha
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 17.3 to 18.8 minutes
+- Valid runs: 3; wall time 14.6 to 18.8 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/dsha
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 90 | 16 | 17.3 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f4ae3651-66b1-4fd4-af00-44017d1939c5) |
 | 2 | pass | 100 | 18 | 18.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/72646041-41cb-47b1-8f42-e0948529bdb3) |
+| 3 | pass | 100 | 14 | 14.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/3effd16e-df08-46ae-ae34-e814cc5cd4c8) |
 
 ## What was observed on a clean machine
 

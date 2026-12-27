@@ -1,6 +1,6 @@
 # kubefwd
 
-**Verdict: runs.** Argusic Score 90 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 93.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/txn2/kubefwd, licensed Apache-2.0, written in Go.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/kubefwd
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: no run possible, real run
-- Valid runs: 2; wall time 6.9 to 16.1 minutes
+- Valid runs: 3; wall time 6.9 to 16.1 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/kubefwd
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 80 | 4 | 16.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3945b60b-a4e0-47c7-af86-3ea731197708) |
 | 2 | pass | 100 | 5 | 6.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/26f81b84-96c2-45f8-83f3-02f311d6e6ed) |
+| 3 | pass | 100 | 8 | 9.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/de341ee1-e635-41b1-bdd3-754901bcc888) |
 
 ## What was observed on a clean machine
 

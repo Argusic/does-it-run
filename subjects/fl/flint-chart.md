@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/flint-chart
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 22 | 14 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/2478592b-a61d-4c80-97a1-e2dc089879a3) |
 | 2 | pass | 100 | 8 | 8.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/e7d60045-e20b-49d1-8288-2a0987ce95ae) |
-| 3 | pass | 100 | 6 | 6.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/e902e8ea-6d2b-42fd-8ec8-aee0521b8b01) |
+| 3 | pass | 100 | 6 | 6.5 | 3 | 3 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/e902e8ea-6d2b-42fd-8ec8-aee0521b8b01) |
 
 ## What was observed on a clean machine
 

@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/scylla
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 8.1 to 9.6 minutes
+- Valid runs: 3; wall time 6.3 to 9.6 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/scylla
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 2.5 | 9.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3ad479c2-2aff-436a-84ea-394c942c0072) |
 | 2 | pass with mocks | 92 | 7 | 8.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/62271cbb-8012-4773-9cc0-974593649290) |
+| 3 | pass with mocks | 92 | 6 | 6.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3ef105bf-b5b4-45b5-8f06-f65a905fac16) |
 
 ## What was observed on a clean machine
 
@@ -42,5 +43,12 @@ Attempt 2:
 - 1 min: `Scheduler.stop() crashes when scheduler was never started (--skip-scheduler)`
 - 1 min: `Frontend SPA routes not served (404 on /geo)`
 - `Node engine warnings for sass/chokidar (requires node >=20.19, have v18.19)`
+
+Attempt 3:
+
+- 2 min: `scylla/assets directory missing , frontend not built`
+- 1 min: `Worker tests fail: playwright needs SCYLLA_BUNDLED_CHROMIUM=1 for headless Chromium`
+- 1 min: `Validator test_latency tries to ping unreachable external IP`
+- 1 min: `Scheduler.stop() crashes with AttributeError when worker_process is None (--skip-scheduler)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

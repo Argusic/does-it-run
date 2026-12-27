@@ -1,6 +1,6 @@
 # gptme
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/gptme/gptme, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/gptme
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 34.3 to 53.2 minutes
+- Valid runs: 3; wall time 21.8 to 53.2 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/gptme
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2.5 | 34.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c30557c7-7054-46de-a19c-8fb996573730) |
 | 2 | pass with mocks | 92 | 22 | 53.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/98246fb3-d536-4352-8d16-a3aca775a266) |
+| 3 | pass | 100 | 0.15 | 21.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5ab5aefd-4d3f-4028-91d0-41a0cb4593ff) |
 
 ## What was observed on a clean machine
 
@@ -38,5 +39,11 @@ Attempt 2:
 - `test_cli.py::test_command_summarize: KeyError , ANTHROPIC_API_KEY not set`
 - `test_agent.py::test_install_detects_existing_workspace: fails because no systemd in container`
 - `test_agent.py, test_cli.py, test_tools_shell.py, test_shell_restart.py: timed out (30s) due to tests that spawn blocking subprocesses`
+
+Attempt 3:
+
+- 1 min: `gh CLI not installed - tests using shutil.which('gh') returned None`
+- 3 min: `gptme-agent install checks service manager before workspace validity`
+- 8 min: `Rich 15.0.0 no longer auto-enables color_system for StringIO Console; Syntax highlighting broken`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

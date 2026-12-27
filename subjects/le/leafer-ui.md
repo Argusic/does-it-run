@@ -1,6 +1,6 @@
 # leafer-ui
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/leaferjs/leafer-ui, licensed MIT, written in TypeScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/leafer-ui
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 3.3 to 4.4 minutes
+- Valid runs: 3; wall time 2.2 to 4.4 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/leafer-ui
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 2 | 4.4 | 4 | 4 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/c351114c-43e6-4eed-b32d-9518a2cab55c) |
 | 2 | pass | 100 | 0.14 | 3.3 | 0 | 0 | standard | reviewed on 2026-12-23 | [run](https://argusic.com/run/f085b24f-4576-4d34-90bb-610c2582dc49) |
+| 3 | pass | 100 | 0.37 | 2.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/133098cf-03c7-4afc-be63-6878d8c6538f) |
 
 ## What was observed on a clean machine
 

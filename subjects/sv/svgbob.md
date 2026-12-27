@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/svgbob
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 2.5 to 2.8 minutes
+- Valid runs: 3; wall time 2.5 to 2.8 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/svgbob
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5fffebf3-0fbd-4b09-a0c9-53e79c3e5c10) |
 | 2 | pass | 100 | 1 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bd03ef3d-16d9-4c45-8e4a-ff2fbf9008cb) |
+| 3 | pass | 100 | 1 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e3deb46e-0074-4e02-818e-c614f9b20ee1) |
 
 ## What was observed on a clean machine
 

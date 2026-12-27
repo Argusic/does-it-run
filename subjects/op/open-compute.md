@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/open-compute
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 76 | 78.7 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/8e0f7344-ddab-44ac-b65e-ecf22675a342) |
 | 2 | pass | 100 | 39 | 39.3 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/f990307e-bcd2-499a-8b87-7b6a5ef3c9c9) |
-| 3 | pass | 100 | 15 | 24.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/11d44fe7-3c44-428a-9f72-fe5f93d90cf4) |
+| 3 | pass | 100 | 15 | 24.3 | 5 | 5 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/11d44fe7-3c44-428a-9f72-fe5f93d90cf4) |
 
 ## What was observed on a clean machine
 

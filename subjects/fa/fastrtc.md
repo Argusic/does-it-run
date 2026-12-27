@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/fastrtc
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 10 | 6.6 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e07b13fe-51aa-49ba-b3de-992b1739a066) |
 | 2 | pass | 100 | 10 | 31.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/98f20222-a4af-4df8-9ea1-ac7ccd0c54c9) |
-| 3 | pass | 100 | 5 | 15.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/0182d05f-77c5-46ae-800e-1dbcc8ae658c) |
+| 3 | pass | 100 | 5 | 15.9 | 3 | 3 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/0182d05f-77c5-46ae-800e-1dbcc8ae658c) |
 
 ## What was observed on a clean machine
 
