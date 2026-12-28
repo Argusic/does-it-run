@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/dormer
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 8.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3c5d581c-7c28-4008-8b45-c9f9b89bdfc4) |
+| 1 | pass | 100 | 8 | 8.3 | 3 | 3 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/3c5d581c-7c28-4008-8b45-c9f9b89bdfc4) |
 | 2 | pass with mocks | 92 | 18 | 17.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/5c9f2aba-8c38-4832-88b3-6d8456b59a5d) |
 
 ## What was observed on a clean machine

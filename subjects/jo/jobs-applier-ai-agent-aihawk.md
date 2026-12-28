@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 94.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk, licensed MIT, written in Python.
+Project: https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk, licensed MIT, written in TypeScript.
 
 Evidence and recordings: https://argusic.com/subject/jobs-applier-ai-agent-aihawk
 

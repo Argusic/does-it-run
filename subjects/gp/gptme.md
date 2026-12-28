@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/gptme
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2.5 | 34.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c30557c7-7054-46de-a19c-8fb996573730) |
 | 2 | pass with mocks | 92 | 22 | 53.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/98246fb3-d536-4352-8d16-a3aca775a266) |
-| 3 | pass | 100 | 0.15 | 21.8 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5ab5aefd-4d3f-4028-91d0-41a0cb4593ff) |
+| 3 | pass | 100 | 0.15 | 21.8 | 3 | 3 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/5ab5aefd-4d3f-4028-91d0-41a0cb4593ff) |
 
 ## What was observed on a clean machine
 

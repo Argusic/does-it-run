@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/weflow-cli
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 4.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/879fb918-75fa-4cfb-9af3-da7a6c9673e0) |
-| 2 | pass with mocks | 92 | 22 | 18.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/a788a861-ecbe-47be-825c-fca88a68bf1a) |
+| 2 | pass with mocks | 92 | 22 | 18.6 | 5 | 5 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/a788a861-ecbe-47be-825c-fca88a68bf1a) |
 
 ## What was observed on a clean machine
 

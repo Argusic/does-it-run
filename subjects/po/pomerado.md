@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/pomerado
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 5 | 49 | 3 | 3 | standard | reviewed on 2026-12-26 | [run](https://argusic.com/run/b333586c-5a99-42db-8a4d-58aef6020912) |
-| 2 | pass | 100 | 32 | 31.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3935cb70-081e-43e0-a142-44da2eafca52) |
+| 2 | pass | 100 | 32 | 31.8 | 1 | 1 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/3935cb70-081e-43e0-a142-44da2eafca52) |
 
 ## What was observed on a clean machine
 

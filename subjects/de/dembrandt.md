@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/dembrandt
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 8.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/bc06443a-26b1-43a9-aa2e-bc684731b848) |
 | 2 | pass | 100 | 2 | 6.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/aa9afc7b-a9b5-425e-bdb1-97caaa684348) |
-| 3 | pass | 100 | 15 | 15.6 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b65bd541-98d6-4b83-81f9-2624889c8bc6) |
+| 3 | pass | 100 | 15 | 15.6 | 4 | 4 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/b65bd541-98d6-4b83-81f9-2624889c8bc6) |
 
 ## What was observed on a clean machine
 

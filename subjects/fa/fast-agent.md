@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/fast-agent
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 19.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/93653658-ade5-468a-bab1-2f70a1377419) |
-| 2 | pass | 100 | 0.15 | 30.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ce15db30-6af2-4c1e-9582-9529a05ab44d) |
+| 2 | pass | 100 | 0.15 | 30.2 | 2 | 2 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/ce15db30-6af2-4c1e-9582-9529a05ab44d) |
 | 3 | pass with mocks | 92 | 0.1 | 38.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/de305488-59a5-4731-b3a5-9a62cf21460c) |
 
 ## What was observed on a clean machine

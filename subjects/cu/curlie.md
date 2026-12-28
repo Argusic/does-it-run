@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/curlie
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 11.5 to 17.2 minutes
+- Valid runs: 3; wall time 0.7 to 17.2 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/curlie
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 17 | 17.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c47cf430-62a0-4014-9c31-f6733b80b000) |
 | 2 | pass | 100 | 11 | 11.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b834921e-1339-42e2-b059-15629b9305e0) |
+| 3 | pass | 100 | 2 | 0.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/19094790-d3b5-4468-a799-ad564ebe6276) |
 
 ## What was observed on a clean machine
 

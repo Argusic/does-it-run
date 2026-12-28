@@ -1,6 +1,6 @@
 # google_workspace_mcp
 
-**Verdict: runs.** Argusic Score 86 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 90.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/taylorwilsdon/google_workspace_mcp, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/google-workspace-mcp
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 4.6 to 30.8 minutes
+- Valid runs: 3; wall time 1.4 to 30.8 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/google-workspace-mcp
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 72 | 2 | 30.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/15676ab7-82a8-4653-a25d-ada5d944ff82) |
 | 2 | pass | 100 | 0.5 | 4.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b5467bf5-afe9-4961-8eb7-c3bf07bbb693) |
+| 3 | pass | 100 | 3.4 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bf1b0479-cd7f-40fc-b9ea-4c23d0b83837) |
 
 ## What was observed on a clean machine
 

@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/mtail
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b39431a1-b158-4360-b7b1-08310a729a6c) |
 | 2 | pass | 100 | 1.5 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bd8f8fbc-5be5-4c25-9bb8-52246bb639b1) |
-| 3 | pass | 100 | 2 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e28af8b3-ad55-4fd5-a05c-fb8ec4a4706e) |
+| 3 | pass | 100 | 2 | 1.9 | 0 | 0 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/e28af8b3-ad55-4fd5-a05c-fb8ec4a4706e) |
 
 ## What was observed on a clean machine
 

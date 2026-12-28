@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/openscience
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 42 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e3fc4f68-8c13-4aef-b094-007fd7b5614f) |
 | 2 | fail | 20 | n/a | 77.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/659da0ba-469e-428c-b06a-92b1ab0461ee) |
-| 3 | pass | 100 | 8 | 14.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f869687d-9694-486d-a5fd-0b16f0489c99) |
+| 3 | pass | 100 | 8 | 14.4 | 4 | 4 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/f869687d-9694-486d-a5fd-0b16f0489c99) |
 
 ## What was observed on a clean machine
 

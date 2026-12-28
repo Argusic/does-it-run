@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/obsidian-wiki
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 7.2 | 4.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0e3c01a5-b3bf-467c-a989-73377bfc96af) |
 | 2 | pass | 100 | 3.5 | 7.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a68594f2-ccdf-446b-b495-3e45d6a8b392) |
-| 3 | pass | 100 | 3.2 | 4.7 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/9ef68b87-8413-4621-8d22-65849c3bf8d3) |
+| 3 | pass | 100 | 3.2 | 4.7 | 1 | 1 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/9ef68b87-8413-4621-8d22-65849c3bf8d3) |
 
 ## What was observed on a clean machine
 

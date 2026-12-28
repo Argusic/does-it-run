@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/nub
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 32 | 32.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4f355fc2-6652-4caf-8c1e-90b933bdee1c) |
 | 2 | fail | 20 | n/a | 37.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/edeeab21-0381-4cdd-8624-91cefcc6274c) |
-| 3 | pass | 100 | 22.5 | 23.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2420fc69-f877-41a6-a932-efd6d93794b9) |
+| 3 | pass | 100 | 22.5 | 23.3 | 2 | 2 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/2420fc69-f877-41a6-a932-efd6d93794b9) |
 
 ## What was observed on a clean machine
 

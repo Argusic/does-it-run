@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/kubefwd
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 80 | 4 | 16.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/3945b60b-a4e0-47c7-af86-3ea731197708) |
 | 2 | pass | 100 | 5 | 6.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/26f81b84-96c2-45f8-83f3-02f311d6e6ed) |
-| 3 | pass | 100 | 8 | 9.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/de341ee1-e635-41b1-bdd3-754901bcc888) |
+| 3 | pass | 100 | 8 | 9.9 | 0 | 0 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/de341ee1-e635-41b1-bdd3-754901bcc888) |
 
 ## What was observed on a clean machine
 

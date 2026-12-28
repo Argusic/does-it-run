@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/docker-volume-backup
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 4 | 6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9d86090b-2921-4a0b-aeba-6ba6872e8992) |
 | 2 | pass | 100 | 2 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4962607d-64a3-4bff-ba96-48dd61aecf97) |
-| 3 | pass | 100 | 2.5 | 3.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7e49abd3-95ae-42e5-b09c-09f7c9842ee7) |
+| 3 | pass | 100 | 2.5 | 3.4 | 0 | 0 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/7e49abd3-95ae-42e5-b09c-09f7c9842ee7) |
 
 ## What was observed on a clean machine
 

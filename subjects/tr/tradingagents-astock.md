@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/tradingagents-astock
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 8 | 12.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6cfc7ee4-114e-4e76-94ab-491cad36943e) |
 | 2 | pass with mocks | 92 | 3 | 4.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/d15d7bba-5ffd-4a06-bb16-b5926f4fd82f) |
-| 3 | pass with mocks | 92 | 3 | 11.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/bf119f21-ad44-4139-95e2-99566470a080) |
+| 3 | pass with mocks | 92 | 3 | 11.9 | 3 | 3 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/bf119f21-ad44-4139-95e2-99566470a080) |
 
 ## What was observed on a clean machine
 

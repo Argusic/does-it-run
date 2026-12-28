@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/quant
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 14 | 8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/96762a14-e5f6-484a-a2ed-c69292dd2663) |
-| 2 | pass | 100 | 20 | 21.7 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/3cfdee34-d667-465f-a732-c2d84e39cfe0) |
+| 2 | pass | 100 | 20 | 21.7 | 4 | 4 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/3cfdee34-d667-465f-a732-c2d84e39cfe0) |
 
 ## What was observed on a clean machine
 

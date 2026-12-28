@@ -1,6 +1,6 @@
 # Vibe-Skills
 
-**Verdict: runs.** Argusic Score 93.5 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 95.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/foryourhealth111-pixel/Vibe-Skills, licensed Apache-2.0, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/vibe-skills
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services, real run
-- Valid runs: 2; wall time 37.2 to 58.9 minutes
+- Valid runs: 3; wall time 10.5 to 58.9 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/vibe-skills
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0.5 | 58.9 | 10 | 10 | standard | not yet reviewed | [run](https://argusic.com/run/a38a2599-05e1-4fbe-b51f-cedf088420f7) |
 | 2 | pass | 95 | 2.1 | 37.2 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/267b4baf-56a4-4640-861d-efdfaa9d57a2) |
+| 3 | pass | 100 | 38 | 10.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/d948ec77-64b5-4091-893c-786c7f24801e) |
 
 ## What was observed on a clean machine
 
@@ -44,5 +45,11 @@ Attempt 2:
 - 2 min: `test_vibe_skill_entry_contract.py::test_vibe_skill_entry_stays_sop_sized_and_avoids_overtriggering_language fails because SKILL.md has 286 lines but threshold was 245`
 - 1 min: `test_repo_layout_contract.py::test_clean_architecture_roots_exist fails because docs/architecture is a file not directory`
 - `3 PowerShell-dependent tests fail: pwsh not installed in container (tests/runtime_neutral/test_simple_powershell_installer_wrappers.py, test_check_installed_runtime_root.py, test_bash_test_support.py)`
+
+Attempt 3:
+
+- 3 min: `tests/contract/test_repo_layout_contract.py::test_clean_architecture_roots_exist failed: docs/architecture directory missing`
+- 1 min: `tests/unit/test_vibe_skill_entry_contract.py::test_vibe_skill_entry_stays_sop_sized_and_avoids_overtriggering_language failed: SKILL.md has 286 lines, threshold was 245`
+- 2 min: `tests/unit/test_local_kernel_execution.py::test_run_local_kernel_rejects_symlinked_files_inside_a_legacy_run failed: DID NOT RAISE ValueError - legacy_projection is disabled in v4.1.0`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

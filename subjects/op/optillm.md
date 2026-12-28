@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/optillm
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 31.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9dfc0a6c-e751-42b7-be61-d411dde58f59) |
-| 2 | pass | 100 | 18.5 | 22.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/1c63620f-e508-474e-a701-ffdba81ed444) |
+| 2 | pass | 100 | 18.5 | 22.3 | 2 | 2 | standard | reviewed on 2026-12-27 | [run](https://argusic.com/run/1c63620f-e508-474e-a701-ffdba81ed444) |
 | 3 | pass with mocks | 92 | 11 | 21.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b8bfac4b-04b6-4a97-8363-117410616a52) |
 
 ## What was observed on a clean machine
