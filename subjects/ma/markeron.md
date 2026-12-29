@@ -2,7 +2,7 @@
 
 **Verdict: could not verify.** Argusic Score 36.7 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/ifer47/markeron, licensed MIT, written in TypeScript.
+Project: https://github.com/ifer47/markeron, licensed GPL-3.0, written in TypeScript.
 
 Evidence and recordings: https://argusic.com/subject/markeron
 

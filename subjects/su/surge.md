@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/surge
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 7 | 20.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/9459cc84-2e3b-410a-b5e0-f7721908ad78) |
 | 2 | pass | 100 | 1.5 | 4.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/96782805-3d4d-4351-b712-01fa502f7679) |
-| 3 | pass | 100 | 3.3 | 2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/50641c27-53a7-416c-a20f-c9dcf72e2cb4) |
+| 3 | pass | 100 | 3.3 | 2 | 0 | 0 | standard | reviewed on 2026-12-29 | [run](https://argusic.com/run/50641c27-53a7-416c-a20f-c9dcf72e2cb4) |
 
 ## What was observed on a clean machine
 

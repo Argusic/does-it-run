@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/photon
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 6.1 to 9.1 minutes
+- Valid runs: 3; wall time 3.8 to 9.1 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/photon
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 9 | 9.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a2044caa-f39e-4221-901c-82e42ce4669a) |
 | 2 | pass | 100 | 3.3 | 6.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e6a58182-6008-4042-bc33-a2b87a5104ae) |
+| 3 | pass | 100 | 2.5 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a232b0fd-3a6f-44dc-bc5b-a8c225e26ca0) |
 
 ## What was observed on a clean machine
 

@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/thesvg
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 95 | 12 | 3.1 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a5b7f4a5-dc31-4dc3-8965-4ae187a7f404) |
 | 2 | pass | 100 | 6 | 5.5 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/8bc96776-799e-4a0f-84e5-482925856ee8) |
-| 3 | pass | 100 | 2 | 9.9 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/87240936-d55d-4287-a38a-54ecca04e66b) |
+| 3 | pass | 100 | 2 | 9.9 | 6 | 6 | standard | reviewed on 2026-12-29 | [run](https://argusic.com/run/87240936-d55d-4287-a38a-54ecca04e66b) |
 
 ## What was observed on a clean machine
 

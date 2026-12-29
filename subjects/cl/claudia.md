@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/claudia
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0 | 41.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/67ae2181-d3bb-4114-8fec-f70422070994) |
 | 2 | pass with mocks | 87 | 0.05 | 35.8 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/8d3eecd8-944d-44ed-86d2-03bc653170e0) |
-| 3 | pass with mocks | 92 | 0.09 | 16.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/a7d97cee-977c-47ea-b0c2-cf5723516ca9) |
+| 3 | pass with mocks | 92 | 0.09 | 16.9 | 3 | 3 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/a7d97cee-977c-47ea-b0c2-cf5723516ca9) |
 
 ## What was observed on a clean machine
 

@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/mcp-feedback-enhanced
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1.5 | 3.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0cce0558-5fda-4592-ab4e-aa5d6430ffec) |
 | 2 | pass | 100 | 3.5 | 3.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/07875266-42bc-4803-89f9-b7451e28af4c) |
-| 3 | pass | 100 | 0.5 | 11.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c66dda77-706d-4062-9d5b-d39c8dcacde5) |
+| 3 | pass | 100 | 0.5 | 11.6 | 2 | 2 | standard | reviewed on 2026-12-29 | [run](https://argusic.com/run/c66dda77-706d-4062-9d5b-d39c8dcacde5) |
 
 ## What was observed on a clean machine
 

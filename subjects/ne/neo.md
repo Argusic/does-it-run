@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/neo
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 5.5 to 5.8 minutes
+- Valid runs: 3; wall time 5.5 to 6.1 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/neo
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 5.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e58fcbfc-0993-4c20-98a3-a31207407dea) |
 | 2 | pass | 100 | 3 | 5.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2fb7c3e5-1afb-45f8-b749-62fcce1b60f5) |
+| 3 | pass | 100 | 22 | 6.1 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/a25a6cba-b40e-4194-b32f-5e555ebb4f26) |
 
 ## What was observed on a clean machine
 
@@ -33,5 +34,10 @@ Attempt 1:
 Attempt 2:
 
 - 1 min: `Node.js v18 installed, project requires >=24`
+
+Attempt 3:
+
+- 3 min: `Node.js 18 installed but project requires >=24, Playwright requires >=20`
+- `highlight.js build failed under Node 18 due to ESM require() of commander`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

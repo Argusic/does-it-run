@@ -2,7 +2,7 @@
 
 **Verdict: could not verify.** Argusic Score 20 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/spec-kitty/spec-kitty, licensed MIT, written in Python.
+Project: https://github.com/spec-kitty/spec-kitty, licensed EUPL-1.2, written in Python.
 
 Evidence and recordings: https://argusic.com/run/2eefbe57-9a73-41f6-be14-2fd6b1634433
 

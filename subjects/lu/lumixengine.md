@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/lumixengine
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 1.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/adb24309-982b-457b-9469-21ec1f4c6fd3) |
 | 2 | pass | 100 | 0 | 77.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4bd4e8d0-266e-4d69-b880-182bce79e3e9) |
-| 3 | pass | 100 | 17 | 17.9 | 8 | 8 | standard | not yet reviewed | [run](https://argusic.com/run/871b46f0-cf09-4d1a-805c-1c85cf96d592) |
+| 3 | pass | 100 | 17 | 17.9 | 8 | 8 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/871b46f0-cf09-4d1a-805c-1c85cf96d592) |
 
 ## What was observed on a clean machine
 

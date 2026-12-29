@@ -1,6 +1,6 @@
 # django-shop
 
-**Verdict: runs.** Argusic Score 98.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 95.6 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/awesto/django-shop, licensed BSD-3-Clause, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/django-shop
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 4.6 to 44.7 minutes
+- Valid runs: 3; wall time 4.6 to 44.7 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/django-shop
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 96.67 | 35 | 44.7 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/cf3ae804-1062-41e5-b3f9-b62f44c9f2cf) |
 | 2 | pass | 100 | 3 | 4.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/22993021-7368-415c-bc19-e605bd930c38) |
+| 3 | pass | 90 | 35 | 17.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b1c5eb6a-9982-4d88-846c-3bbfac307fce) |
 
 ## What was observed on a clean machine
 
@@ -41,5 +42,10 @@ Attempt 2:
 - 1 min: `lxml 4.5.0 fails to compile on python3.12 (missing C headers)`
 - 1 min: `pytest 5.3.1 crashes on Python 3.12: AttributeError: __spec__ from old py package`
 - 1 min: `urllib3 1.25.9 missing packages.six.moves module`
+
+Attempt 3:
+
+- 60 min: `django-shop v1.2.4 requires Django<3.1 but Python 3.12 incompatible with Django 3.0 without distutils; upgrading to Django 4.2 broke many APIs`
+- 15 min: `test_fulfill_order_partially fails: admin POST returns 200 instead of 302`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/nanolize
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | timeout | none | n/a | 87 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ee4ffb78-b158-4f7b-9e18-562a4350127f) |
-| 2 | pass | 100 | 11.1 | 48.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/7fe90916-bd20-4d10-a0f7-0a851d4637b8) |
+| 2 | pass | 100 | 11.1 | 48.5 | 3 | 3 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/7fe90916-bd20-4d10-a0f7-0a851d4637b8) |
 | 3 | pass | 80 | 0.3 | 37.7 | 2 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/984b3480-cac4-4b06-b57c-04afa4186805) |
 
 ## What was observed on a clean machine

@@ -1,6 +1,6 @@
 # paths-filter
 
-**Verdict: runs.** Argusic Score 90 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 93.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/dorny/paths-filter, licensed MIT, written in TypeScript.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/paths-filter
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 3.3 to 29.8 minutes
+- Valid runs: 3; wall time 1.6 to 29.8 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/paths-filter
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1.7 | 3.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/a6c3af86-277f-4fa8-a14f-82782a0a112c) |
 | 2 | pass | 80 | 3 | 29.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/2fd4f737-e3ce-4765-a88f-e9352937bf7e) |
+| 3 | pass | 100 | 2 | 1.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b3d20281-808f-4593-8233-8a22cdcb18af) |
 
 ## What was observed on a clean machine
 

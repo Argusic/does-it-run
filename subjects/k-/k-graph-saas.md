@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/k-graph-saas
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 8 | 12.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/19def056-8891-4aec-866e-476a523ba69e) |
-| 2 | pass | 95 | 8 | 13 | 4 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/313a68dc-eb80-4f3b-acb4-9488df91a067) |
+| 2 | pass | 95 | 8 | 13 | 4 | 3 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/313a68dc-eb80-4f3b-acb4-9488df91a067) |
 
 ## What was observed on a clean machine
 

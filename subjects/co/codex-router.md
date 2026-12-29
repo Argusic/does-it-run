@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/codex-router
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 29.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/41c47dfb-b95f-4c1f-916f-22527e89099e) |
 | 2 | fail | 20 | n/a | 12 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8372644a-fe5d-41d1-92cc-adf68ac87160) |
-| 3 | pass | 100 | 43 | 22.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/121e30fc-6e0b-468e-9506-dc8b9f5e489c) |
+| 3 | pass | 100 | 43 | 22.4 | 3 | 3 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/121e30fc-6e0b-468e-9506-dc8b9f5e489c) |
 
 ## What was observed on a clean machine
 

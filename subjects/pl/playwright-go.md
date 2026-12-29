@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/playwright-go
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 11 | 41.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/5cd14fae-4b77-4780-ad9e-f86b81832404) |
 | 2 | pass | 100 | 25 | 30.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3c085174-c516-4811-94a8-3d5048d84dc5) |
-| 3 | pass | 100 | 6.5 | 12.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/22e0c940-2220-46a2-afc3-d795b874a2b4) |
+| 3 | pass | 100 | 6.5 | 12.3 | 1 | 1 | standard | reviewed on 2026-12-29 | [run](https://argusic.com/run/22e0c940-2220-46a2-afc3-d795b874a2b4) |
 
 ## What was observed on a clean machine
 

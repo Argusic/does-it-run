@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/doxx
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1.5 | 9.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/6ed57a12-4666-47a1-9c83-2227ec3e2aaf) |
 | 2 | pass | 100 | 7 | 11.8 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/240f60bb-be7c-4fc2-bb77-7ba7e89e1611) |
-| 3 | pass | 100 | 11 | 8.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/cc51d4a1-d3e2-4a78-9158-f0743235347b) |
+| 3 | pass | 100 | 11 | 8.4 | 1 | 1 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/cc51d4a1-d3e2-4a78-9158-f0743235347b) |
 
 ## What was observed on a clean machine
 

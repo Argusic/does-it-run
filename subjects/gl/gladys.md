@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/gladys
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, no run possible
-- Valid runs: 2; wall time 10.5 to 82.8 minutes
+- Valid runs: 3; wall time 10.5 to 87.2 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/gladys
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 82.8 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/e91270db-dbb6-4f45-a6a2-0adddb6b2f38) |
 | 2 | fail | 20 | n/a | 10.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b25dce97-1e8f-4c51-9d02-d43b374e766c) |
+| 3 | timeout | none | n/a | 87.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/80645068-f7d2-41b9-9868-83d1491d76aa) |
 
 ## What was observed on a clean machine
 

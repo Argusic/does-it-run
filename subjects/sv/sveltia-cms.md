@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/sveltia-cms
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 11.9 to 26 minutes
+- Valid runs: 3; wall time 10.1 to 26 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/sveltia-cms
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 0.1 | 26 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/d2256c18-953b-4d86-9ceb-a73303322deb) |
 | 2 | pass | 100 | 9.5 | 11.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/ad18bf0d-6163-4618-b2c7-8aeccbea47ab) |
+| 3 | pass | 100 | 2 | 10.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e37ec203-dc3d-4670-9c79-0bf90de22061) |
 
 ## What was observed on a clean machine
 

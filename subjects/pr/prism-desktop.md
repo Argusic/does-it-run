@@ -21,7 +21,7 @@ Evidence and recordings: https://argusic.com/subject/prism-desktop
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 8 | 60.3 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/48bd4527-3877-420a-8c93-7f15b3e99196) |
-| 2 | pass | 100 | 13 | 18.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/eb5204ae-5283-434b-9b8f-aff17e6a8954) |
+| 2 | pass | 100 | 13 | 18.5 | 1 | 1 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/eb5204ae-5283-434b-9b8f-aff17e6a8954) |
 
 ## What was observed on a clean machine
 

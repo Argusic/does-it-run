@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/viu
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 2.5 to 18.9 minutes
+- Valid runs: 3; wall time 2.5 to 18.9 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/viu
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1.2 | 18.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/8a07f78a-eca0-4192-980b-9e2aeae3f17e) |
 | 2 | pass | 100 | 2 | 2.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/afe1474f-128f-4fcb-b9c1-11ee77ad3f51) |
+| 3 | pass | 100 | 1.5 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/c6867bf9-dcd6-4fd0-b7d4-d55e845fec47) |
 
 ## What was observed on a clean machine
 

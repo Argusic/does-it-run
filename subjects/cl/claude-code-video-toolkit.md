@@ -1,6 +1,6 @@
 # claude-code-video-toolkit
 
-**Verdict: runs.** Argusic Score 91 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 94 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/digitalsamba/claude-code-video-toolkit, licensed MIT, written in Python.
 
@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/claude-code-video-toolkit
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 7.4 to 16.4 minutes
+- Valid runs: 3; wall time 7.4 to 16.4 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/claude-code-video-toolkit
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 90 | 12 | 16.4 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/178e078f-6f40-4816-b2a5-05ab26c76655) |
 | 2 | pass with mocks | 92 | 7.2 | 7.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7fd1d688-8b23-4dfb-87a4-f61ef194c843) |
+| 3 | pass | 100 | 14 | 13.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7452c4d8-3fd3-4a81-a67b-75dd274b3861) |
 
 ## What was observed on a clean machine
 

@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/xiaozhi-esp32
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | 0 | 12.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/319a334d-a0ae-4853-8aa6-33514517b345) |
 | 2 | pass | 100 | 14.2 | 33.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/394531fb-99bb-4942-a3b3-e46ae62992a7) |
-| 3 | pass | 100 | 36 | 35.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/3bb4f3c1-727d-49a1-896e-55cbc7f84b79) |
+| 3 | pass | 100 | 36 | 35.4 | 1 | 1 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/3bb4f3c1-727d-49a1-896e-55cbc7f84b79) |
 
 ## What was observed on a clean machine
 

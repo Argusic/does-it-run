@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/doracms
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: run with mocked services
-- Valid runs: 2; wall time 25.8 to 50.1 minutes
+- Valid runs: 3; wall time 17.9 to 50.1 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/doracms
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 25 | 50.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/fa6f89f1-b0b4-408c-a596-866939b3278d) |
 | 2 | pass with mocks | 92 | 1.5 | 25.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c72f7174-a9ea-47cc-ae86-d6cf1a1409de) |
+| 3 | pass with mocks | 92 | 18 | 17.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/f43e5a6f-5ef2-4cb2-88f8-6d5ab5ede3a6) |
 
 ## What was observed on a clean machine
 
@@ -41,5 +42,15 @@ Attempt 2:
 - 1 min: `Missing test/mock_data.js - content-publish-ai.test.js could not load`
 - 2 min: `Missing test fixtures for framework test (service + favicon)`
 - `Server cannot start without Redis - Bull queue crashes on startup`
+
+Attempt 3:
+
+- 2 min: `pnpm not found in PATH`
+- 8 min: `MongoDB not available - app requires MongoDB for startup`
+- 6 min: `Redis not available - egg-redis and Bull queue try to connect on startup`
+- 1 min: `Framework test fixture missing favicon.ico`
+- 1 min: `Framework test fails - 'Can not define middleware' in config.default.js`
+- 1 min: `Webhook integration tests fail - mongoose models not registered`
+- `page-rendering-integration test fails - missing fixture directory`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

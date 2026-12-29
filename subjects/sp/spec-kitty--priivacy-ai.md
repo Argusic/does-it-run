@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/Priivacy-ai/spec-kitty, licensed MIT, written in Python.
+Project: https://github.com/Priivacy-ai/spec-kitty, licensed EUPL-1.2, written in Python.
 
 Evidence and recordings: https://argusic.com/run/071aa891-96e3-448f-ae93-5c0de6cc0012
 

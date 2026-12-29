@@ -13,7 +13,7 @@ Evidence and recordings: https://argusic.com/subject/arxiv-mcp-server
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 1.9 to 2.3 minutes
+- Valid runs: 3; wall time 1.2 to 2.3 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/arxiv-mcp-server
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 5 | 1.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6c024d79-7d03-44fd-b921-c48dcfff878f) |
 | 2 | pass | 100 | 12 | 2.3 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f99bcf87-991e-4be1-a403-4a5c0491a995) |
+| 3 | pass | 100 | 2 | 1.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/99de1efb-4dc8-4ce7-adfc-ae647fc720de) |
 
 ## What was observed on a clean machine
 

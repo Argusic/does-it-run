@@ -1,6 +1,6 @@
 # Autonomous-Company
 
-**Verdict: runs.** Argusic Score 94 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 69.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/MaxMiksa/Autonomous-Company, licensed MIT, written in Python.
 
@@ -12,8 +12,8 @@ Evidence and recordings: https://argusic.com/subject/autonomous-company
 - Test commit: `c7c60dbd40d2d122adaad107f378420f8d614d7a`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: real run
-- Valid runs: 2; wall time 16.8 to 18.3 minutes
+- Test depth: real run, no run possible
+- Valid runs: 3; wall time 16.1 to 18.3 minutes
 - Methodology: version 1.7, https://argusic.com/methodology
 
 ## Runs
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/autonomous-company
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 88 | 50 | 18.3 | 5 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fcd0b7b2-229c-45e1-84a7-052d8bef970f) |
 | 2 | pass | 100 | 0.5 | 16.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/0387209f-6eda-42f7-82ce-880ce0e3fe0c) |
+| 3 | fail | 20 | n/a | 16.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6443b424-e478-4932-830e-f9044e4b129e) |
 
 ## What was observed on a clean machine
 

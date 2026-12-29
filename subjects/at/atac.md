@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/atac
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 14.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/82c3d525-b2a2-426b-af45-f7cefe52d827) |
 | 2 | fail | 80 | 3.5 | 4.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/646b2450-53ff-4d8a-9df6-e42d80228674) |
-| 3 | pass | 100 | 8 | 8.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/86e19418-5984-4bb7-972a-e3777d9e20d6) |
+| 3 | pass | 100 | 8 | 8.1 | 0 | 0 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/86e19418-5984-4bb7-972a-e3777d9e20d6) |
 
 ## What was observed on a clean machine
 

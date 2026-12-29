@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/lunar
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 0 | 21 | 21.8 | 1 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/01d35a52-f3cc-4ce7-9540-c1b3b8dc7417) |
 | 2 | pass | 100 | 9 | 36 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/52b3779f-6d34-4718-9604-7fd50dbbdbb9) |
-| 3 | pass | 100 | 18 | 20.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/c5ec98c8-8580-44ef-8bfd-bfd22ffb5ce2) |
+| 3 | pass | 100 | 18 | 20.4 | 3 | 3 | standard | reviewed on 2026-12-28 | [run](https://argusic.com/run/c5ec98c8-8580-44ef-8bfd-bfd22ffb5ce2) |
 
 ## What was observed on a clean machine
 
