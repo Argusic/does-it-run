@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/sidex
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 23.1 to 45.9 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/sidex
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 45 | 33.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6497df2c-12e7-4760-8d52-52301228d9fa) |
 | 2 | pass | 100 | 68 | 45.9 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/ff2fabed-ff3c-42ab-afca-710509b7f976) |
-| 3 | pass | 100 | 23 | 23.1 | 9 | 9 | standard | not yet reviewed | [run](https://argusic.com/run/8a23e526-2ed3-48cb-a231-3915cbd7a72e) |
+| 3 | pass | 100 | 23 | 23.1 | 9 | 9 | standard | reviewed on 2026-12-30 | [run](https://argusic.com/run/8a23e526-2ed3-48cb-a231-3915cbd7a72e) |
 
 ## What was observed on a clean machine
 

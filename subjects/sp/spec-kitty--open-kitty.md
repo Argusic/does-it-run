@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/open-kitty/spec-kitty, licensed MIT, written in Python.
+Project: https://github.com/open-kitty/spec-kitty, licensed EUPL-1.2, written in Python.
 
 Evidence and recordings: https://argusic.com/run/b7599850-185d-48b6-aa3a-c34e7f849322
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/run/b7599850-185d-48b6-aa3a-c34e7f8
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 38.2 to 48 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

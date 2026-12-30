@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/500-ai-agents-projects
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 3.7 to 12 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

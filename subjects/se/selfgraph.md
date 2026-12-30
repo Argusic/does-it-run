@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 85 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/hydra-db/selfgraph, licensed Apache-2.0, written in Python.
+Project: https://github.com/hydra-db/selfgraph, licensed Apache-2.0, written in TypeScript.
 
 Evidence and recordings: https://argusic.com/subject/selfgraph
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/selfgraph
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 16.7 to 48.3 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

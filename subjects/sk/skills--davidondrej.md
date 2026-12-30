@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/run/d29fc2ca-924b-4c33-aaa7-e1b7f91
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 2.2 to 14 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

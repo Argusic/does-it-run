@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 97.5 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/1yefuwang1/vectorlite, licensed Apache-2.0, written in Rust.
+Project: https://github.com/1yefuwang1/vectorlite, licensed NOASSERTION, written in Rust.
 
 Evidence and recordings: https://argusic.com/subject/vectorlite
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/vectorlite
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.3 to 38.1 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

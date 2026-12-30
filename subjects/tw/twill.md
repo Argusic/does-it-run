@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/twill
 - Worker type: cpu
 - Test depth: real run, no run possible, run with mocked services
 - Valid runs: 3; wall time 10.2 to 18 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

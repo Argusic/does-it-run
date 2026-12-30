@@ -2,7 +2,7 @@
 
 **Verdict: could not verify.** Argusic Score 35 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/MonchiLin/antigravity-agent, licensed MIT, written in TypeScript.
+Project: https://github.com/MonchiLin/antigravity-agent, licensed MIT, written in Rust.
 
 Evidence and recordings: https://argusic.com/subject/antigravity-agent
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/antigravity-agent
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 0.7 to 3.4 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

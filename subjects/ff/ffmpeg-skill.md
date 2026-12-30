@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/kajisho5/ffmpeg-skill, licensed MIT, written in Rust.
+Project: https://github.com/kajisho5/ffmpeg-skill, licensed NOASSERTION, written in Rust.
 
 Evidence and recordings: https://argusic.com/subject/ffmpeg-skill
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ffmpeg-skill
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 16.6 to 72.1 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

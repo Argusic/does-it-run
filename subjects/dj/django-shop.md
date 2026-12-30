@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/django-shop
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 4.6 to 44.7 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 96.67 | 35 | 44.7 | 6 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/cf3ae804-1062-41e5-b3f9-b62f44c9f2cf) |
-| 2 | pass | 100 | 3 | 4.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/22993021-7368-415c-bc19-e605bd930c38) |
+| 2 | pass | 100 | 3 | 4.6 | 5 | 5 | standard | reviewed on 2026-12-29 | [run](https://argusic.com/run/22993021-7368-415c-bc19-e605bd930c38) |
 | 3 | pass | 90 | 35 | 17.9 | 2 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/b1c5eb6a-9982-4d88-846c-3bbfac307fce) |
 
 ## What was observed on a clean machine

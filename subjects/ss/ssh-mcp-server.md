@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/ssh-mcp-server
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 6.1 to 10 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 7 | 6.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/1dcb64da-7800-465d-b651-a0d801c31cf8) |
-| 2 | pass | 100 | 0.1 | 10 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/53285da1-d91f-46e9-9da2-6bf0fc5fad2b) |
+| 2 | pass | 100 | 0.1 | 10 | 1 | 1 | standard | reviewed on 2026-12-29 | [run](https://argusic.com/run/53285da1-d91f-46e9-9da2-6bf0fc5fad2b) |
 
 ## What was observed on a clean machine
 

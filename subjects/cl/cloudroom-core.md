@@ -1,6 +1,6 @@
 # cloudroom-core
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/davidondrej/cloudroom-core, licensed Apache-2.0, written in TypeScript.
 
@@ -13,8 +13,8 @@ Evidence and recordings: https://argusic.com/subject/cloudroom-core
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 12.4 to 33.1 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Valid runs: 3; wall time 5.9 to 33.1 minutes
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/cloudroom-core
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 32 | 33.1 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/81369796-def0-4dac-881a-0b1e9dd6aa83) |
 | 2 | pass with mocks | 92 | 12 | 12.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8cc1803b-3464-4a7e-a1a6-be1ac97e6656) |
+| 3 | pass | 100 | 4 | 5.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/df0f14dd-9663-4057-8059-a56e4b168e98) |
 
 ## What was observed on a clean machine
 
@@ -35,5 +36,10 @@ Attempt 1:
 Attempt 2:
 
 - 3 min: `2 observability tests failed due to umask permissions on /tmp working dirs`
+
+Attempt 3:
+
+- 2 min: `test observability::tests::private_stderr_rotation_counts_encoded_bytes_and_keeps_two_private_files failed: write_stderr rejected temp dir with unsafe permissions`
+- `test observability::tests::database_outage_keeps_local_diagnostics_and_overload_is_visible failed: harness-diagnostics/stderr.jsonl was never written because write_stderr failed`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

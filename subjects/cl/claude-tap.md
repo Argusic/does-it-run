@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/claude-tap
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 6.2 to 9.5 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/claude-tap
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 10 | 6.2 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/fda143ac-367f-4b9a-b6d5-a696423715cc) |
 | 2 | pass | 100 | 7 | 7.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/34f8765b-f7bc-4830-88bf-600e5059b707) |
-| 3 | pass | 100 | 0.4 | 9.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/33967c0b-8e43-498b-af7d-2c2b75db5e4e) |
+| 3 | pass | 100 | 0.4 | 9.5 | 3 | 3 | standard | reviewed on 2026-12-29 | [run](https://argusic.com/run/33967c0b-8e43-498b-af7d-2c2b75db5e4e) |
 
 ## What was observed on a clean machine
 

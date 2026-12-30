@@ -1,6 +1,6 @@
 # tilemill
 
-**Verdict: runs with mocks.** Argusic Score 92 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs with mocks.** Argusic Score 68 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/tilemill-project/tilemill, licensed BSD-3-Clause, written in JavaScript.
 
@@ -12,9 +12,9 @@ Evidence and recordings: https://argusic.com/subject/tilemill
 - Test commit: `d2c8348aa8d01ffb4607a04bb4b9c9d948df2560`
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
-- Test depth: run with mocked services
-- Valid runs: 2; wall time 39.5 to 52.8 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Test depth: run with mocked services, no run possible
+- Valid runs: 3; wall time 13.1 to 52.8 minutes
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/tilemill
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 1.2 | 39.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3704a45b-2ab4-41a8-9cb9-35477688816e) |
 | 2 | pass with mocks | 92 | 10 | 52.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b3b6b2d4-c66c-4525-b4c6-f5dd0fcdbbc3) |
+| 3 | fail | 20 | n/a | 13.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/cab6caaf-2d41-403b-9fff-f3607af447da) |
 
 ## What was observed on a clean machine
 

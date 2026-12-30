@@ -2,7 +2,7 @@
 
 **Verdict: could not verify.** Argusic Score 80 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/blader/humanizer, licensed MIT, written in Python.
+Project: https://github.com/blader/humanizer, licensed MIT.
 
 Evidence and recordings: https://argusic.com/subject/humanizer
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/humanizer
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 3; wall time 0.9 to 4.8 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

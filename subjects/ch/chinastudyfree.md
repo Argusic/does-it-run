@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/tanle-mtr/ChinaStudyFree, licensed MIT, written in TypeScript.
+Project: https://github.com/tanle-mtr/ChinaStudyFree, licensed NOASSERTION, written in TypeScript.
 
 Evidence and recordings: https://argusic.com/subject/chinastudyfree
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/chinastudyfree
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 6.4 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

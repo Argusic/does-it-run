@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/omnara
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 8.5 to 56.9 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/omnara
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 55 | 56.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6947485e-358c-4ac5-8559-5e9cabed2d7a) |
 | 2 | pass | 100 | 35 | 43.4 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/c1d979ea-5460-4166-bc46-42e1b151cd98) |
-| 3 | pass | 100 | 1 | 8.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/55740eff-9c48-4010-b4b7-3a715f51bac9) |
+| 3 | pass | 100 | 1 | 8.5 | 3 | 3 | standard | reviewed on 2026-12-29 | [run](https://argusic.com/run/55740eff-9c48-4010-b4b7-3a715f51bac9) |
 
 ## What was observed on a clean machine
 

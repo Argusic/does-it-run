@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/zappa
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 28.6 to 39.7 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/doracms
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 17.9 to 50.1 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/doracms
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 25 | 50.1 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/fa6f89f1-b0b4-408c-a596-866939b3278d) |
 | 2 | pass with mocks | 92 | 1.5 | 25.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/c72f7174-a9ea-47cc-ae86-d6cf1a1409de) |
-| 3 | pass with mocks | 92 | 18 | 17.9 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/f43e5a6f-5ef2-4cb2-88f8-6d5ab5ede3a6) |
+| 3 | pass with mocks | 92 | 18 | 17.9 | 7 | 7 | standard | reviewed on 2026-12-29 | [run](https://argusic.com/run/f43e5a6f-5ef2-4cb2-88f8-6d5ab5ede3a6) |
 
 ## What was observed on a clean machine
 

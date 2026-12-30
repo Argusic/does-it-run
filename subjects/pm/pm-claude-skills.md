@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/mohitagw15856/pm-claude-skills, licensed MIT, written in JavaScript.
+Project: https://github.com/mohitagw15856/pm-claude-skills, licensed MIT, written in HTML.
 
 Evidence and recordings: https://argusic.com/subject/pm-claude-skills
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/pm-claude-skills
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 3.4 to 3.6 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/openultron
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 15.8 to 54.4 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/openultron
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 74.5 | 3.5 | 54.4 | 8 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/8e3b8fd9-bbe8-4223-a12d-3fe781df6431) |
 | 2 | pass with mocks | 92 | 2.12 | 22.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/4b402f9f-e088-4078-99e3-cba2c9bbfbb9) |
-| 3 | pass | 100 | 12 | 15.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/9f23dab4-d4ea-4ec8-bb21-1ea392cf1d96) |
+| 3 | pass | 100 | 12 | 15.8 | 5 | 5 | standard | reviewed on 2026-12-29 | [run](https://argusic.com/run/9f23dab4-d4ea-4ec8-bb21-1ea392cf1d96) |
 
 ## What was observed on a clean machine
 

@@ -13,8 +13,8 @@ Evidence and recordings: https://argusic.com/subject/gobackup
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run
-- Valid runs: 2; wall time 5.9 to 6.5 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Valid runs: 3; wall time 4.2 to 6.5 minutes
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/gobackup
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 6.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d13c7aef-1c95-446d-80dd-1bfa10d586b0) |
 | 2 | pass | 100 | 8 | 5.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3f2d8560-ea66-4de0-a118-0a998b9aa17e) |
+| 3 | pass | 100 | 4 | 4.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6bf3e539-b50a-4d50-a77b-554ef82e2b8b) |
 
 ## What was observed on a clean machine
 
@@ -35,5 +36,11 @@ Attempt 2:
 - 3 min: `No Go compiler in container (not root, cannot apt install)`
 - 2 min: `web/dist not built; go:embed pattern fails without it`
 - 1 min: `sqlite3 not installed - integration tests/tests/test.sh would fail`
+
+Attempt 3:
+
+- 1 min: `go: not found - Go toolchain not installed in container`
+- 0.5 min: `web/api.go:27:12: pattern dist: no matching files found - web/dist directory missing for embed`
+- 1 min: `too many open files in config test - viper.WatchConfig() leaked inotify watchers on each Init() call`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.

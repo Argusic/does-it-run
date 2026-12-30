@@ -1,6 +1,6 @@
 # engine
 
-**Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
+**Verdict: runs.** Argusic Score 97.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
 Project: https://github.com/g3n/engine, licensed BSD-2-Clause, written in Go.
 
@@ -13,8 +13,8 @@ Evidence and recordings: https://argusic.com/subject/engine
 - Worker image digest: `sha256:cdd920bce7839e4d5ee566bccfa91f8cd7e91a1ae507c6cbe94dffde7808dd1c`
 - Worker type: cpu
 - Test depth: real run, run with mocked services
-- Valid runs: 2; wall time 31.1 to 48.4 minutes
-- Methodology: version 1.7, https://argusic.com/methodology
+- Valid runs: 3; wall time 5.4 to 48.4 minutes
+- Methodology: version 1.8, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,6 +22,7 @@ Evidence and recordings: https://argusic.com/subject/engine
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 29 | 31.1 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/d892ecbd-e3f3-4a74-831e-67d9d87a3d87) |
 | 2 | pass with mocks | 92 | 53 | 48.4 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/6e786d86-70c3-41b2-bbf0-84e56b0fffc8) |
+| 3 | pass | 100 | 5 | 5.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/81efc334-2da2-47d9-826b-5410e0fc506a) |
 
 ## What was observed on a clean machine
 
@@ -41,5 +42,11 @@ Attempt 2:
 - 15 min: `cgo treats ptrdiff_t (GLsizeiptr typedef) as pointer type, causing 'cannot use _Ctype_long as unsafe.Pointer' in glVertexAttribPointer`
 - 3 min: `Missing X11 extension headers Xge.h and Xfixes.h needed by XInput2.h`
 - 4 min: `Linker cannot find -lGL, -lX11, -lXrandr, -lXxf86vm, -lXi, -lXcursor despite runtime .so files existing`
+
+Attempt 3:
+
+- 1 min: `Go compiler not found in container`
+- 3 min: `Missing X11, GL, OpenAL, Vorbis development headers (xorg-dev libgl1-mesa-dev libopenal-dev libvorbis-dev)`
+- 1 min: `Missing shared library symlinks for linker (-lGL, -lopenal, etc.)`
 
 These are observations of what the environment printed, not a statement about the project's quality. Full logs and the terminal recording of each run are on the run pages above.
