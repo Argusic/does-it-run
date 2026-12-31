@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/hot-updater
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 12.9 to 35.3 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

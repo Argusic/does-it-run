@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/rosenpass
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 9.9 to 10.7 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

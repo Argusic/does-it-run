@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/hyperframes
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 17.8 to 68.8 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

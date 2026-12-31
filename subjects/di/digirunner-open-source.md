@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/digirunner-open-source
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 8.1 to 10.3 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

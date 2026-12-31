@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/agent-qa
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 82.6 to 87 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

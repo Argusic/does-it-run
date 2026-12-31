@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/geek-life
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 3.6 to 23.3 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

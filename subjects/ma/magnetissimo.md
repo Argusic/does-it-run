@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/magnetissimo
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 4.7 to 16.7 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/magnetissimo
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3.5 | 4.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/25ac8f0c-87db-40c8-bf6b-08eda9d50955) |
 | 2 | pass | 100 | 12 | 8.7 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/7a1ef030-10e8-4793-9ecd-a06cfe5e5b1b) |
-| 3 | pass | 100 | 16 | 16.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/15667f19-ed73-43fc-85b0-6021dd148027) |
+| 3 | pass | 100 | 16 | 16.7 | 3 | 3 | standard | reviewed on 2026-12-30 | [run](https://argusic.com/run/15667f19-ed73-43fc-85b0-6021dd148027) |
 
 ## What was observed on a clean machine
 

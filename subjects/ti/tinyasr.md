@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/tinyasr
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 5.5 to 5.5 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

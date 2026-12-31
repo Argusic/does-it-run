@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/flow-mcp
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 1.6 to 3.1 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

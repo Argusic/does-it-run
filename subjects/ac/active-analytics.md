@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/active-analytics
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 18.9 to 18.9 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

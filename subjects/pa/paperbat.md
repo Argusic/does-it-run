@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/paperbat
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 4.6 to 8.6 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

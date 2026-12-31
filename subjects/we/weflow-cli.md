@@ -2,7 +2,7 @@
 
 **Verdict: runs with mocks.** Argusic Score 56 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/zhuobichen/weflow-cli, licensed MIT, written in Python.
+Project: https://github.com/zhuobichen/weflow-cli, licensed MIT, written in TypeScript.
 
 Evidence and recordings: https://argusic.com/subject/weflow-cli
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/weflow-cli
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 4.9 to 18.6 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

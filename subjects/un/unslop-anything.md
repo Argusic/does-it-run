@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 93.3 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/erkamyaman/unslop-anything, licensed MIT, written in JavaScript.
+Project: https://github.com/erkamyaman/unslop-anything, licensed MIT, written in TypeScript.
 
 Evidence and recordings: https://argusic.com/subject/unslop-anything
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/unslop-anything
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 12.5 to 26.1 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

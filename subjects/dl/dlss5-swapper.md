@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/dlss5-swapper
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 27.6 to 27.6 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

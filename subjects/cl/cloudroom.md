@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/cloudroom
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 7.6 to 28.9 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/cloudroom
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 7 | 28.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2fbcd85a-38e9-4054-9f0d-27225d88a525) |
 | 2 | pass | 100 | 9 | 27.9 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/c8c385f7-487e-47fd-ab44-9daad3615e71) |
-| 3 | pass | 100 | 4.7 | 7.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/dce529b9-40dc-4af0-bcd3-5d30dd7fb7ee) |
+| 3 | pass | 100 | 4.7 | 7.6 | 2 | 2 | standard | reviewed on 2026-12-30 | [run](https://argusic.com/run/dce529b9-40dc-4af0-bcd3-5d30dd7fb7ee) |
 
 ## What was observed on a clean machine
 

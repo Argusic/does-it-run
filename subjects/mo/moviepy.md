@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/moviepy
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 17.7 to 17.7 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

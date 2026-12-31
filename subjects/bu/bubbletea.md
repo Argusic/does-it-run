@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/bubbletea
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 6.1 to 9.7 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/camera-ui
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.1 to 15.7 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/gortex
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 68.7 to 84.5 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/gortex
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1 | 68.7 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/33dbf063-fb4e-433f-9bee-77867754304b) |
 | 2 | pass with mocks | 92 | 2.5 | 75.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/3996edfc-eaba-4603-aac6-119e63982763) |
-| 3 | pass | 100 | 9 | 84.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/efe213c6-6cf9-4c74-8398-36489b684fc3) |
+| 3 | pass | 100 | 9 | 84.5 | 5 | 5 | standard | reviewed on 2026-12-30 | [run](https://argusic.com/run/efe213c6-6cf9-4c74-8398-36489b684fc3) |
 
 ## What was observed on a clean machine
 

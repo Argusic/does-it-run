@@ -14,14 +14,14 @@ Evidence and recordings: https://argusic.com/subject/excalidraw-rs
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 19.8 to 25.4 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 28 | 25.4 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/b05f1f1d-7c53-45a9-9791-145ad3bacf2f) |
-| 2 | pass | 100 | 10 | 19.8 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/1a80179d-6049-4742-bd3a-7d75e9597e6b) |
+| 2 | pass | 100 | 10 | 19.8 | 4 | 4 | standard | reviewed on 2026-12-30 | [run](https://argusic.com/run/1a80179d-6049-4742-bd3a-7d75e9597e6b) |
 
 ## What was observed on a clean machine
 

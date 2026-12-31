@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/fast-excel-writer
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 2; wall time 8.1 to 11.2 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

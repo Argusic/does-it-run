@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/terragrunt
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 12.7 to 26.9 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

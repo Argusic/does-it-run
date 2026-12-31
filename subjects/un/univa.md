@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/univa
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 4.7 to 8.7 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/comfortable-mexican-sofa
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 31.1 to 52.5 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

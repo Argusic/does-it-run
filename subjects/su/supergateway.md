@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/supergateway
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 3; wall time 37.7 to 78.3 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/supergateway
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 0.5 | 78.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/ca5ec4ad-2de4-496a-9e19-7f8e9fe46521) |
 | 2 | fail | 20 | n/a | 70.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/e1a7dc00-5d70-4df4-a237-5e70c8baffab) |
-| 3 | pass with mocks | 92 | 37 | 37.7 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/35128a4a-f0eb-4837-a38d-94efdcf33a98) |
+| 3 | pass with mocks | 92 | 37 | 37.7 | 2 | 2 | standard | reviewed on 2026-12-30 | [run](https://argusic.com/run/35128a4a-f0eb-4837-a38d-94efdcf33a98) |
 
 ## What was observed on a clean machine
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/claude-desktop-zh-cn
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 3; wall time 3.7 to 18.5 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

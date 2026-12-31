@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/redux
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 2.6 to 20.2 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

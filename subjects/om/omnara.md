@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/omnara
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 8.5 to 56.9 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

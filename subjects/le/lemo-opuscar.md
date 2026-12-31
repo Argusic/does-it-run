@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/lemo-opuscar
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 2.5 to 31.7 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

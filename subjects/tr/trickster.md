@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/trickster
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 12.6 to 32.6 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/gobackup
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 4.2 to 6.5 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/gobackup
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 8 | 6.5 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/d13c7aef-1c95-446d-80dd-1bfa10d586b0) |
 | 2 | pass | 100 | 8 | 5.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/3f2d8560-ea66-4de0-a118-0a998b9aa17e) |
-| 3 | pass | 100 | 4 | 4.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/6bf3e539-b50a-4d50-a77b-554ef82e2b8b) |
+| 3 | pass | 100 | 4 | 4.2 | 3 | 3 | standard | reviewed on 2026-12-31 | [run](https://argusic.com/run/6bf3e539-b50a-4d50-a77b-554ef82e2b8b) |
 
 ## What was observed on a clean machine
 

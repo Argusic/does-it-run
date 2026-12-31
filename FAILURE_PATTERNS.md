@@ -1,6 +1,6 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 22713 observed error lines in 10361 valid runs of 4477 tested subjects (generated 2026-12-29).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 22751 observed error lines in 10380 valid runs of 4494 tested subjects (generated 2026-12-30).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
@@ -8,18 +8,18 @@ A line is placed in the first group below whose rule it matches, in the order sh
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
 | Permission denied | 178 | 0.8% | 157 |
-| Missing system library or header | 1176 | 5.2% | 546 |
-| Tool, runtime or component not installed | 3872 | 17.0% | 2167 |
-| Version mismatch | 2462 | 10.8% | 1551 |
-| Missing configuration or secret | 449 | 2.0% | 359 |
+| Missing system library or header | 1179 | 5.2% | 548 |
+| Tool, runtime or component not installed | 3877 | 17.0% | 2172 |
+| Version mismatch | 2471 | 10.9% | 1558 |
+| Missing configuration or secret | 452 | 2.0% | 361 |
 | Source or download problem | 270 | 1.2% | 211 |
 | Network, timeout or service unreachable | 460 | 2.0% | 375 |
-| Dependency install or resolution failed | 2583 | 11.4% | 1618 |
+| Dependency install or resolution failed | 2585 | 11.4% | 1620 |
 | Build or compile step failed | 910 | 4.0% | 690 |
-| The project's own tests failed | 2778 | 12.2% | 1403 |
-| Expected file or data not present | 365 | 1.6% | 310 |
+| The project's own tests failed | 2784 | 12.2% | 1408 |
+| Expected file or data not present | 367 | 1.6% | 312 |
 | Error inside the project's code | 251 | 1.1% | 208 |
-| Other | 6940 | 30.6% | 2716 |
+| Other | 6948 | 30.5% | 2723 |
 
 ## Port already in use
 

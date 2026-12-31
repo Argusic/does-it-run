@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/browser-use
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 32.3 to 74.7 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

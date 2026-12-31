@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/serviette
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 14.2 to 86 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

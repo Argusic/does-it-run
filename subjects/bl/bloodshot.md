@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/bloodshot
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 22.4 to 49.7 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/bloodshot
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | fail | 20 | n/a | 22.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6e6c9803-e132-4955-9408-ee0f12198093) |
 | 2 | pass | 100 | 49 | 49.7 | 7 | 7 | standard | not yet reviewed | [run](https://argusic.com/run/47c2e344-9fd9-485a-a5a2-ad0f04481d66) |
-| 3 | pass | 100 | 34 | 33.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/2a8d9fbb-a75f-462d-9600-ff7071dea9cf) |
+| 3 | pass | 100 | 34 | 33.8 | 2 | 2 | standard | reviewed on 2026-12-30 | [run](https://argusic.com/run/2a8d9fbb-a75f-462d-9600-ff7071dea9cf) |
 
 ## What was observed on a clean machine
 

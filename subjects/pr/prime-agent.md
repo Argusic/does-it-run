@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/prime-agent
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 8.3 to 64.9 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/dnote
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 4.9 to 12.2 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/dnote
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 15 | 12.2 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/b73c3bf7-d62b-4867-a95f-5e5c3d105a91) |
 | 2 | pass | 100 | 5 | 5.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/e126bb8d-a363-4d1e-9373-05d3044b31c5) |
-| 3 | pass | 100 | 1 | 4.9 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/f185ee32-b59f-4882-96c0-9a44df4902b3) |
+| 3 | pass | 100 | 1 | 4.9 | 1 | 1 | standard | reviewed on 2026-12-31 | [run](https://argusic.com/run/f185ee32-b59f-4882-96c0-9a44df4902b3) |
 
 ## What was observed on a clean machine
 

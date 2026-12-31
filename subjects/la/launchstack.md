@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/launchstack
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 26.4 to 33.2 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

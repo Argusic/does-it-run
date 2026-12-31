@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/professional-programming
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 3; wall time 2.8 to 10.2 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/doom-engine-windows
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 21.3 to 44.2 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

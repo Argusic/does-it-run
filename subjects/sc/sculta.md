@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/sculta
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 1.7 to 53.3 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

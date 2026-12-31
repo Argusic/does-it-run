@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/claw-code
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 4; wall time 4.9 to 9.9 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

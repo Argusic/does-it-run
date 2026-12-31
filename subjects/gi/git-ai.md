@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/git-ai
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 29.3 to 45.3 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 
@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/git-ai
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 3 | 29.3 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7cdb26d2-45bb-49a5-96a5-91e56568fb96) |
 | 2 | pass | 100 | 38 | 45.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9bc7a7e5-285f-4a90-8e70-8463cd567a49) |
-| 3 | pass | 100 | 12 | 30.9 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/36b2b03a-4743-454e-9ef8-7a9d651e3edc) |
+| 3 | pass | 100 | 12 | 30.9 | 3 | 3 | standard | reviewed on 2026-12-30 | [run](https://argusic.com/run/36b2b03a-4743-454e-9ef8-7a9d651e3edc) |
 
 ## What was observed on a clean machine
 

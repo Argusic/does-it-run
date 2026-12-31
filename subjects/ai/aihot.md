@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/aihot
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 4.3 to 12.8 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

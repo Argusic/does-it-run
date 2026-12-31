@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/agent-video-toolkit
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 4.8 to 8.2 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

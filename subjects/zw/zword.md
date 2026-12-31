@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/zword
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 26.7 to 85.1 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

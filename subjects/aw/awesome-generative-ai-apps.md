@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/awesome-generative-ai-apps
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 15.1 to 15.1 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

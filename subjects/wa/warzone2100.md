@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/warzone2100
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 3; wall time 42 to 75.3 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

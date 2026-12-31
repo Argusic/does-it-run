@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/octomind
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 69.5 to 74.7 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 

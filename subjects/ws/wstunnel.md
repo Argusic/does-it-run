@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/wstunnel
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 5.5 to 19.9 minutes
-- Methodology: version 1.8, https://argusic.com/methodology
+- Methodology: version 1.9, https://argusic.com/methodology
 
 ## Runs
 
