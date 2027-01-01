@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/sniffnet
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 18.8 to 18.8 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 28 | 18.8 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/7ad4f3c0-cf59-4d8c-9c87-18c7a0f59d12) |
+| 1 | pass | 100 | 28 | 18.8 | 5 | 5 | standard | reviewed on 2026-12-31 | [run](https://argusic.com/run/7ad4f3c0-cf59-4d8c-9c87-18c7a0f59d12) |
 
 ## What was observed on a clean machine
 

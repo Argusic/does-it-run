@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/twscrape
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 3; wall time 1 to 2.1 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

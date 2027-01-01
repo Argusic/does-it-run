@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/audioscript
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 8.6 to 22.2 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

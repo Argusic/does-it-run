@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/dreamshift
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 6.5 to 37.9 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

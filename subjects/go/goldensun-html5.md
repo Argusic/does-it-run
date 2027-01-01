@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/goldensun-html5
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.7 to 4.8 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/fli
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 3; wall time 5.7 to 9.9 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

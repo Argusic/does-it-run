@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/tasking-manager
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 19.3 to 26.1 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

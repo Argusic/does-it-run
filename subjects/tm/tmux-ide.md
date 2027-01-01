@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/tmux-ide
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 2; wall time 10.5 to 37.4 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

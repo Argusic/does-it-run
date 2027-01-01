@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/rtk
 - Worker type: cpu
 - Test depth: no run possible, real run
 - Valid runs: 4; wall time 4.6 to 9.3 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

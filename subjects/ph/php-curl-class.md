@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/php-curl-class
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 31.9 to 73.9 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

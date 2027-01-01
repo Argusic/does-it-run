@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/hex
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 4.5 to 39.4 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ai-engineering-coach
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 4.3 to 30.3 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

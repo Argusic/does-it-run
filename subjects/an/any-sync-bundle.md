@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/any-sync-bundle
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 4.4 to 5.5 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

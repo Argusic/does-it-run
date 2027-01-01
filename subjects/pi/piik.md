@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/TNTcraftHIM/Piik, licensed MIT, written in Rust.
+Project: https://github.com/TNTcraftHIM/Piik, licensed MIT, written in TypeScript.
 
 Evidence and recordings: https://argusic.com/subject/piik
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/piik
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 3.9 to 12.3 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

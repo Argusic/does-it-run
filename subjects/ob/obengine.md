@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/obengine
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 17.9 to 37.2 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/uilayouts
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 4; wall time 15.6 to 31.7 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

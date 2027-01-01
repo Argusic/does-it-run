@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/ecx
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 9.8 to 9.8 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 9.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/dcca8e45-0d8a-45b2-90fe-02d015a71671) |
+| 1 | pass | 100 | 1 | 9.8 | 0 | 0 | standard | reviewed on 2026-12-31 | [run](https://argusic.com/run/dcca8e45-0d8a-45b2-90fe-02d015a71671) |
 
 ## What was observed on a clean machine
 

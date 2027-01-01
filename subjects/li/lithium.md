@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/lithium
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 14.4 to 27.6 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

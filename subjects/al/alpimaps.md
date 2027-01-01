@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/alpimaps
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 4.3 to 4.3 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 4.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/126b43a3-49fc-4c3d-b6bc-80ed980ddb53) |
+| 1 | pass | 100 | 1.5 | 4.3 | 0 | 0 | standard | reviewed on 2026-12-31 | [run](https://argusic.com/run/126b43a3-49fc-4c3d-b6bc-80ed980ddb53) |
 
 ## What was observed on a clean machine
 

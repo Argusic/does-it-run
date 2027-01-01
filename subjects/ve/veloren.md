@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/veloren
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 42 to 90.8 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

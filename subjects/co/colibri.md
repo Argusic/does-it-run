@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/colibri
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 3; wall time 24.1 to 37.6 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

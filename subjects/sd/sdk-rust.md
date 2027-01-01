@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/sdk-rust
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 24.7 to 76 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

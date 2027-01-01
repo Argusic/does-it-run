@@ -2,7 +2,7 @@
 
 **Verdict: runs with mocks.** Argusic Score 48.5 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/OpenCCU/OpenCCU, licensed Apache-2.0, written in Shell.
+Project: https://github.com/OpenCCU/OpenCCU, licensed Apache-2.0, written in Python.
 
 Evidence and recordings: https://argusic.com/subject/openccu
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/openccu
 - Worker type: cpu
 - Test depth: no run possible, run with mocked services
 - Valid runs: 2; wall time 6.4 to 10.2 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

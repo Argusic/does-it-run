@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/better-chatbot
 - Worker type: cpu
 - Test depth: run with mocked services, no run possible
 - Valid runs: 2; wall time 11.3 to 15.7 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

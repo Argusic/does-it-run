@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/mystify
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 27.4 to 27.4 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 33 | 27.4 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/ac94eab1-aa28-43b5-9b5e-b1a1d097f210) |
+| 1 | pass | 100 | 33 | 27.4 | 3 | 3 | standard | reviewed on 2026-12-31 | [run](https://argusic.com/run/ac94eab1-aa28-43b5-9b5e-b1a1d097f210) |
 
 ## What was observed on a clean machine
 

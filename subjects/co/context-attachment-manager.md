@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/context-attachment-manager
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 3.4 to 6.4 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

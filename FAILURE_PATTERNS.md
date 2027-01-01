@@ -1,6 +1,6 @@
 # Failure patterns
 
-What the clean machine printed when a project was installed and run, grouped by kind. Computed from 22751 observed error lines in 10380 valid runs of 4494 tested subjects (generated 2026-12-30).
+What the clean machine printed when a project was installed and run, grouped by kind. Computed from 22822 observed error lines in 10415 valid runs of 4529 tested subjects (generated 2026-12-31).
 
 A line is placed in the first group below whose rule it matches, in the order shown; anything else is "Other". The percentages are shares of all observed error lines.
 
@@ -8,18 +8,18 @@ A line is placed in the first group below whose rule it matches, in the order sh
 |---|---|---|---|
 | Port already in use | 19 | 0.1% | 17 |
 | Permission denied | 178 | 0.8% | 157 |
-| Missing system library or header | 1179 | 5.2% | 548 |
-| Tool, runtime or component not installed | 3877 | 17.0% | 2172 |
-| Version mismatch | 2471 | 10.9% | 1558 |
-| Missing configuration or secret | 452 | 2.0% | 361 |
-| Source or download problem | 270 | 1.2% | 211 |
+| Missing system library or header | 1187 | 5.2% | 553 |
+| Tool, runtime or component not installed | 3892 | 17.1% | 2183 |
+| Version mismatch | 2478 | 10.9% | 1564 |
+| Missing configuration or secret | 453 | 2.0% | 362 |
+| Source or download problem | 271 | 1.2% | 212 |
 | Network, timeout or service unreachable | 460 | 2.0% | 375 |
-| Dependency install or resolution failed | 2585 | 11.4% | 1620 |
-| Build or compile step failed | 910 | 4.0% | 690 |
-| The project's own tests failed | 2784 | 12.2% | 1408 |
-| Expected file or data not present | 367 | 1.6% | 312 |
+| Dependency install or resolution failed | 2592 | 11.4% | 1625 |
+| Build or compile step failed | 914 | 4.0% | 694 |
+| The project's own tests failed | 2793 | 12.2% | 1414 |
+| Expected file or data not present | 368 | 1.6% | 313 |
 | Error inside the project's code | 251 | 1.1% | 208 |
-| Other | 6948 | 30.5% | 2723 |
+| Other | 6966 | 30.5% | 2735 |
 
 ## Port already in use
 
@@ -48,8 +48,8 @@ A build or launch step needed a system package that was not installed.
 Example runs:
 
 - 0ad, attempt 2: https://argusic.com/run/19c34cdc-acd7-4d8f-ba3a-b6f02169729a
+- 3b1b/manim, attempt 1: https://argusic.com/run/9d325045-eff4-4781-8e86-3b30579999f6
 - actsasindexed, attempt 1: https://argusic.com/run/36daae6d-2ae3-42d9-b136-bf1252f43773
-- addok, attempt 1: https://argusic.com/run/3ce89028-aef1-4fd5-840a-9a0c5bfebb20
 
 ## Tool, runtime or component not installed
 
@@ -118,8 +118,8 @@ A build, compile or import step stopped with an error.
 Example runs:
 
 - 0ad, attempt 2: https://argusic.com/run/a3f8b8d5-9983-4188-9476-ad481c6956eb
+- 3b1b/manim, attempt 1: https://argusic.com/run/9d325045-eff4-4781-8e86-3b30579999f6
 - 9routerx, attempt 2: https://argusic.com/run/201144e7-e99d-4518-a791-130d060a448c
-- acl, attempt 1: https://argusic.com/run/5d5a6c5b-4a2c-480c-9e88-8a7cb388f8e7
 
 ## The project's own tests failed
 

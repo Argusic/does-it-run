@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/cloudroom-core
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 5.9 to 33.1 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

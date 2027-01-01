@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/nginxproxyguard
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 5.5 to 5.5 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 12 | 5.5 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/26454d0e-0d84-487c-9bf0-d7cd7a768d33) |
+| 1 | pass with mocks | 92 | 12 | 5.5 | 3 | 3 | standard | reviewed on 2026-12-31 | [run](https://argusic.com/run/26454d0e-0d84-487c-9bf0-d7cd7a768d33) |
 
 ## What was observed on a clean machine
 

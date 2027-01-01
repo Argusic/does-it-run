@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/get-brolls
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 34.4 to 34.4 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

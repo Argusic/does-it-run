@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ms-365-electron
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 5.5 to 6.3 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

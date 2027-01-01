@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/comics-downloader
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 8.1 to 74.4 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

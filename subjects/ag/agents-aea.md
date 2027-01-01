@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/agents-aea
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 13.9 to 31.8 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/homer
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 2.2 to 2.2 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 3 | 2.2 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/9cfd130e-5b98-4354-aee4-3e73458b7a38) |
+| 1 | pass | 100 | 3 | 2.2 | 3 | 3 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/9cfd130e-5b98-4354-aee4-3e73458b7a38) |
 
 ## What was observed on a clean machine
 

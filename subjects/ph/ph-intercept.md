@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 96 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/m00grin/ph-intercept, licensed MIT, written in JavaScript.
+Project: https://github.com/m00grin/ph-intercept, licensed MIT, written in Python.
 
 Evidence and recordings: https://argusic.com/subject/ph-intercept
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ph-intercept
 - Worker type: cpu
 - Test depth: run with mocked services, real run
 - Valid runs: 2; wall time 8 to 11.2 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

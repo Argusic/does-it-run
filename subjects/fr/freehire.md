@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/freehire
 - Worker type: cpu
 - Test depth: real run, run with mocked services, no run possible
 - Valid runs: 3; wall time 15.2 to 46.1 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

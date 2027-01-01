@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/enterpriseagentframework
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 22.6 to 33.7 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

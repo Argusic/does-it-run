@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/resource-radar
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 16.6 to 16.6 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 13 | 16.6 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/cddc5208-2eab-4967-b5a7-b2b5dab2963e) |
+| 1 | pass | 100 | 13 | 16.6 | 3 | 3 | standard | reviewed on 2026-12-31 | [run](https://argusic.com/run/cddc5208-2eab-4967-b5a7-b2b5dab2963e) |
 
 ## What was observed on a clean machine
 

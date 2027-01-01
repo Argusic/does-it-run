@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/outsmart-cli
 - Worker type: cpu
 - Test depth: no run possible
 - Valid runs: 2; wall time 3.5 to 21.2 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

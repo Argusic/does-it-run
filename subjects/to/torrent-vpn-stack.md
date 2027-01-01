@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/torrent-vpn-stack
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 1; wall time 5.6 to 5.6 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 16 | 5.6 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/e4eedc76-e9ea-4c88-9aeb-2eaff873d707) |
+| 1 | pass with mocks | 92 | 16 | 5.6 | 2 | 2 | standard | reviewed on 2026-12-31 | [run](https://argusic.com/run/e4eedc76-e9ea-4c88-9aeb-2eaff873d707) |
 
 ## What was observed on a clean machine
 

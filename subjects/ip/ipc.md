@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ipc
 - Worker type: cpu
 - Test depth: real run, no run possible
 - Valid runs: 2; wall time 55.3 to 76.8 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/transfuse
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 10.3 to 10.3 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 12 | 10.3 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/f6ed61c0-80db-4b53-b1f5-cb225c03684e) |
+| 1 | pass | 100 | 12 | 10.3 | 4 | 4 | standard | reviewed on 2026-12-31 | [run](https://argusic.com/run/f6ed61c0-80db-4b53-b1f5-cb225c03684e) |
 
 ## What was observed on a clean machine
 

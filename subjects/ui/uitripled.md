@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/uitripled
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 4; wall time 8.5 to 23 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

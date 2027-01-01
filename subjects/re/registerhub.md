@@ -14,13 +14,13 @@ Evidence and recordings: https://argusic.com/subject/registerhub
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 1; wall time 6.8 to 6.8 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 6.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/a1d06e91-bc4c-4350-ae98-81751c9d27d1) |
+| 1 | pass | 100 | 4.5 | 6.8 | 0 | 0 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/a1d06e91-bc4c-4350-ae98-81751c9d27d1) |
 
 ## What was observed on a clean machine
 

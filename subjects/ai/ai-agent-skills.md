@@ -2,7 +2,7 @@
 
 **Verdict: runs.** Argusic Score 100 of 100 (the mean of the recorded run scores; a timeout is not scored).
 
-Project: https://github.com/MoizIbnYousaf/ai-agent-skills, licensed MIT, written in JavaScript.
+Project: https://github.com/MoizIbnYousaf/ai-agent-skills, licensed MIT, written in TypeScript.
 
 Evidence and recordings: https://argusic.com/subject/ai-agent-skills
 
@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ai-agent-skills
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 2; wall time 13.8 to 19.9 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

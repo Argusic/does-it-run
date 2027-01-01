@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ha-google-home
 - Worker type: cpu
 - Test depth: run with mocked services
 - Valid runs: 2; wall time 6.3 to 8.3 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

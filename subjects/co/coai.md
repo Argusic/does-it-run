@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/coai
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 15.4 to 17.7 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/debezium
 - Worker type: cpu
 - Test depth: real run, run with mocked services
 - Valid runs: 3; wall time 31.9 to 74.1 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 

@@ -14,7 +14,7 @@ Evidence and recordings: https://argusic.com/subject/ply2d
 - Worker type: cpu
 - Test depth: real run
 - Valid runs: 3; wall time 2.1 to 4 minutes
-- Methodology: version 1.9, https://argusic.com/methodology
+- Methodology: version 1.10, https://argusic.com/methodology
 
 ## Runs
 
