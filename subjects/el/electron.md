@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/electron
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 5 | 13.2 | 4 | 4 | standard | not yet reviewed | [run](https://argusic.com/run/cd848d6f-9632-4981-9bf1-ef38e9fd2135) |
+| 1 | pass | 100 | 5 | 13.2 | 4 | 4 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/cd848d6f-9632-4981-9bf1-ef38e9fd2135) |
 
 ## What was observed on a clean machine
 

@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/tradingagents
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass with mocks | 92 | 2 | 2.3 | 3 | 3 | standard | not yet reviewed | [run](https://argusic.com/run/02fa17b4-b463-4dde-a6f5-eb532f32ebc7) |
+| 1 | pass with mocks | 92 | 2 | 2.3 | 3 | 3 | standard | reviewed on 2027-01-02 | [run](https://argusic.com/run/02fa17b4-b463-4dde-a6f5-eb532f32ebc7) |
 
 ## What was observed on a clean machine
 

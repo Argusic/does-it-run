@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/svelte
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 15 | 15.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/4d2cce8d-bf0c-4d65-a125-d610414952ce) |
+| 1 | pass | 100 | 15 | 15.4 | 2 | 2 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/4d2cce8d-bf0c-4d65-a125-d610414952ce) |
 
 ## What was observed on a clean machine
 

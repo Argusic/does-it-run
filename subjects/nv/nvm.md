@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/nvm
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1.5 | 24.6 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/6d145107-5c9a-4008-915f-d3865b25f4d4) |
+| 1 | pass | 100 | 1.5 | 24.6 | 5 | 5 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/6d145107-5c9a-4008-915f-d3865b25f4d4) |
 
 ## What was observed on a clean machine
 

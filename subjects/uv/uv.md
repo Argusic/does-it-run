@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/uv
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 4.5 | 19.5 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/813f9a3a-f777-4fb8-b574-8755756c9232) |
+| 1 | pass | 100 | 4.5 | 19.5 | 0 | 0 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/813f9a3a-f777-4fb8-b574-8755756c9232) |
 
 ## What was observed on a clean machine
 

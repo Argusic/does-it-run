@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/dragonflydb-piko
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 1 | 5.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/1c736801-43f6-47f0-9deb-1e088f5dd3b8) |
+| 1 | pass | 100 | 1 | 5.4 | 0 | 0 | standard | reviewed on 2027-01-02 | [run](https://argusic.com/run/1c736801-43f6-47f0-9deb-1e088f5dd3b8) |
 
 ## What was observed on a clean machine
 

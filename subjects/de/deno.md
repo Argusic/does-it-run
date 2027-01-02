@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/deno
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 23 | 55.5 | 5 | 5 | standard | not yet reviewed | [run](https://argusic.com/run/8b9c1dc3-f435-405c-a4db-74765fb61c65) |
+| 1 | pass | 100 | 23 | 55.5 | 5 | 5 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/8b9c1dc3-f435-405c-a4db-74765fb61c65) |
 
 ## What was observed on a clean machine
 

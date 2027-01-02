@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/syncthing
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 20 | 17.4 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/7e0fd16b-e5c3-4d8e-a6b0-e5bc3fcb9b91) |
+| 1 | pass | 100 | 20 | 17.4 | 2 | 2 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/7e0fd16b-e5c3-4d8e-a6b0-e5bc3fcb9b91) |
 
 ## What was observed on a clean machine
 

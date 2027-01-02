@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/knowifylab-understand-anyth
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 25 | 39.2 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/743c542b-f410-4d53-b086-d6db64ec8aa5) |
+| 1 | pass | 100 | 25 | 39.2 | 6 | 6 | standard | reviewed on 2027-01-02 | [run](https://argusic.com/run/743c542b-f410-4d53-b086-d6db64ec8aa5) |
 
 ## What was observed on a clean machine
 

@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/3b1b-manim
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 9 | 10.1 | 6 | 6 | standard | not yet reviewed | [run](https://argusic.com/run/9d325045-eff4-4781-8e86-3b30579999f6) |
+| 1 | pass | 100 | 9 | 10.1 | 6 | 6 | standard | reviewed on 2027-01-02 | [run](https://argusic.com/run/9d325045-eff4-4781-8e86-3b30579999f6) |
 
 ## What was observed on a clean machine
 

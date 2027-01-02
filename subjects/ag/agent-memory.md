@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/agent-memory
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 2 | 2.8 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/900c9a18-b14f-473d-98a5-dcec2032052c) |
 | 2 | pass | 100 | 0.3 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/f5a42b21-3ef6-46a9-a248-f2b78a4221f0) |
-| 3 | pass | 100 | 1 | 1.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/4953a84d-bcd1-4bf7-b8fd-01193fdf0682) |
+| 3 | pass | 100 | 1 | 1.4 | 0 | 0 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/4953a84d-bcd1-4bf7-b8fd-01193fdf0682) |
 
 ## What was observed on a clean machine
 

@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/twscrape
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass with mocks | 92 | 1 | 1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/0c756b39-23d6-44c8-bf9e-8ac02e92e9e9) |
 | 2 | pass with mocks | 92 | 2 | 2.1 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/179e3fdc-27cb-40c3-af95-a5604f1b9448) |
-| 3 | pass with mocks | 92 | 0.2 | 1.3 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/45fc356c-f477-4b6c-bf97-9acf448cd9bb) |
+| 3 | pass with mocks | 92 | 0.2 | 1.3 | 0 | 0 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/45fc356c-f477-4b6c-bf97-9acf448cd9bb) |
 
 ## What was observed on a clean machine
 

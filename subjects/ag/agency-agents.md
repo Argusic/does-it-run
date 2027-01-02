@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/agency-agents
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 20.2 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/60849d4a-c20b-41ac-ad87-22e3a0964795) |
+| 1 | pass | 100 | 0 | 20.2 | 1 | 1 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/60849d4a-c20b-41ac-ad87-22e3a0964795) |
 
 ## What was observed on a clean machine
 

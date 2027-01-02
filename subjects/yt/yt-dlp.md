@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/yt-dlp
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 8 | 3.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/906cdb7e-0268-49f5-9dd5-fe540dc0e010) |
+| 1 | pass | 100 | 8 | 3.1 | 0 | 0 | standard | reviewed on 2027-01-02 | [run](https://argusic.com/run/906cdb7e-0268-49f5-9dd5-fe540dc0e010) |
 
 ## What was observed on a clean machine
 

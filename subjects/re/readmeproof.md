@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/readmeproof
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0.5 | 1.1 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/5828f4f7-4b7b-4c64-aadc-e9d285000658) |
+| 1 | pass | 100 | 0.5 | 1.1 | 0 | 0 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/5828f4f7-4b7b-4c64-aadc-e9d285000658) |
 
 ## What was observed on a clean machine
 

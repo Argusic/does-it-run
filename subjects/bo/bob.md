@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/bob
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 0 | 5.4 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/bba88b1f-88af-4116-8270-7d58fabbf0e8) |
+| 1 | pass | 100 | 0 | 5.4 | 0 | 0 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/bba88b1f-88af-4116-8270-7d58fabbf0e8) |
 
 ## What was observed on a clean machine
 

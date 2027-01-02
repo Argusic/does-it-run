@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/weave-office
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 11 | 11.8 | 2 | 2 | standard | not yet reviewed | [run](https://argusic.com/run/b407f0e9-dcb7-4c56-bb8f-34cecc053c89) |
+| 1 | pass | 100 | 11 | 11.8 | 2 | 2 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/b407f0e9-dcb7-4c56-bb8f-34cecc053c89) |
 
 ## What was observed on a clean machine
 

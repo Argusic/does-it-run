@@ -22,7 +22,7 @@ Evidence and recordings: https://argusic.com/subject/korean-law-mcp
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | pass | 100 | 1.5 | 2.6 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/76b01a92-b369-45f3-ba60-47f776acefb2) |
 | 2 | pass | 100 | 3 | 2.9 | 0 | 0 | standard | not yet reviewed | [run](https://argusic.com/run/6bd835f5-94ed-4f5d-9456-b42acc277b7f) |
-| 3 | pass | 100 | 2 | 2.5 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/11dff0c7-a824-4acd-8fb8-aeac638560a4) |
+| 3 | pass | 100 | 2 | 2.5 | 1 | 1 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/11dff0c7-a824-4acd-8fb8-aeac638560a4) |
 
 ## What was observed on a clean machine
 

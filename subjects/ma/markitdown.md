@@ -20,7 +20,7 @@ Evidence and recordings: https://argusic.com/subject/markitdown
 
 | Attempt | Status | Score | Install (min) | Wall (min) | Errors observed | Errors resolved | Agent | Review | Run page |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | pass | 100 | 31 | 22 | 1 | 1 | standard | not yet reviewed | [run](https://argusic.com/run/2a6b74ad-447a-4e9b-ba29-74ea69f2f561) |
+| 1 | pass | 100 | 31 | 22 | 1 | 1 | standard | reviewed on 2027-01-01 | [run](https://argusic.com/run/2a6b74ad-447a-4e9b-ba29-74ea69f2f561) |
 
 ## What was observed on a clean machine
 
